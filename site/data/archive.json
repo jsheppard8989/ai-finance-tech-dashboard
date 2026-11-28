@@ -1,6 +1,39 @@
 {
   "insights": [
     {
+      "id": 748,
+      "title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
+      "source_type": "podcast",
+      "source_name": "Moonshots with Peter Diamandis",
+      "source_date": "2026-11-28",
+      "summary": "The episode argues that longevity therapeutics could become an even bigger economic opportunity than AI, using GLP-1 and AI revenue/loss comparisons to frame how large the market may become. The hosts and David Sinclair contrast companies like Lilly, Anthropic, and OpenAI with the potential scale of anti-aging drugs, while Sinclair argues that age-related disease is a solvable problem rather than a biological destiny.\n\nSinclair explains his information-theory-of-aging thesis: aging is driven by loss of epigenetic information, and cells can be pushed back toward a younger state by restoring a reset program. He says his team has seen encouraging early human safety signals with ER100, a gene therapy aimed at retinal ganglion cells, but he is careful to frame it as a safety trial and not proof of efficacy. He also discusses SL100, a pill/drink-style program built from three molecules, saying it has produced strong rejuvenation signals in mice and could be line-of-sight for humans next year.\n\nA major theme is that AI will accelerate this field by improving clocks, screening molecules, and optimizing interventions much faster than traditional timelines. Sinclair and the hosts repeatedly stress that the bottleneck is not just molecule discovery, but validation, safety prediction, and regulatory cadence, though better AI tools could still cut years off the process. The episode also touches on reprogramming as a possible route to cancer treatment and memory restoration in dementia models.\n\nThe discussion broadens into the social and funding implications of longevity. Sinclair argues that public and private support, including Friends of Sinclair Lab, can let experiments start immediately instead of waiting through long grant cycles, and he says the broader impact of successful rejuvenation would reshape fear, ethics, and attitudes toward death. The hosts also raise contrarian questions about where the epigenetic \u201cbackup copy\u201d lives and whether it may be something other than DNA.",
+      "key_takeaway": "Longevity may become a much larger market than AI if epigenetic reprogramming therapies translate from early human safety signals and mouse rejuvenation into scalable treatments.",
+      "tickers_mentioned": [
+        "LLY"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 0,
+      "display_order": 0,
+      "added_date": "2026-11-28",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 737,
+      "notable_quotes": [
+        {
+          "speaker": "David Sinclair",
+          "quote": "I went from my three four million dollar budget a year to zero."
+        },
+        {
+          "speaker": "one host",
+          "quote": "it was not even meant to test efficacy it's a great result. Sorry. It's an encouraging result. If you can't encourage a result. Yes I will say it was a great result."
+        },
+        {
+          "speaker": "one host",
+          "quote": "those molecules could go into humans next year"
+        }
+      ]
+    },
+    {
       "id": 744,
       "title": "WarTalk: Why China Lost the Gunpowder Age",
       "source_type": "podcast",
@@ -17690,6 +17723,24 @@
   "definitions": [],
   "overton": [
     {
+      "id": 364,
+      "term": "AI native SDLC",
+      "description": "A software development lifecycle designed around AI-first workflows, where autonomous agents handle much of the coding and planning. The sponsor claim is that this can materially boost engineering throughput.",
+      "first_detected_date": "2026-11-26",
+      "last_mentioned_date": "2026-11-28",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If reproducible, this could reshape enterprise software economics and create winners in developer tooling and automation.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 732,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 737,
+      "last_mentioned_speaker": null
+    },
+    {
       "id": 360,
       "term": "Agent swarms",
       "description": "Multiple AI agents working together rather than as a single assistant. Wu treats this as a step-change because coordination raises both capability and safety risk.",
@@ -17784,8 +17835,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 38,
+      "last_mentioned_date": "2026-11-28",
+      "mention_count": 39,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -17794,16 +17845,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 736,
-      "last_mentioned_speaker": "Gabe Greenberg"
+      "last_mentioned_episode_id": 737,
+      "last_mentioned_speaker": null
     },
     {
       "id": 342,
       "term": "perplexity",
       "description": "A metric for how surprised a language model is, on average, by the correct next words in pre-training. It is presented as a relatively clean metric for pre-training progress.",
       "first_detected_date": "2026-11-17",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 6,
+      "last_mentioned_date": "2026-11-28",
+      "mention_count": 7,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Perplexity matters because it is one of the clearer signals for whether pre-training is improving, even if it is less helpful for open-ended research tasks.",
@@ -17812,7 +17863,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 735,
+      "last_mentioned_episode_id": 737,
       "last_mentioned_speaker": null
     },
     {
@@ -18432,8 +18483,8 @@
       "term": "floor",
       "description": "for digital production by making it easier for anyone to create, but it does not automatically raise the \"ceiling\" of quality; humans still raise the ceiling through boldness, craft, and novel point o",
       "first_detected_date": "2026-10-20",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 34,
+      "last_mentioned_date": "2026-11-28",
+      "mention_count": 35,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": null,
@@ -18442,8 +18493,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 592,
       "first_detected_speaker": "Karan Singhal",
-      "last_mentioned_episode_id": 733,
-      "last_mentioned_speaker": "Sean Rad"
+      "last_mentioned_episode_id": 737,
+      "last_mentioned_speaker": null
     },
     {
       "id": 314,
@@ -18864,8 +18915,8 @@
       "term": "Superintelligence",
       "description": "The panel used the term to describe the next stage of AI capability, including federal policy, national security, science, and labor automation. It was treated as the organizing frame for the episode rather than a narrow technical label.",
       "first_detected_date": "2026-09-27",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 28,
+      "last_mentioned_date": "2026-11-28",
+      "mention_count": 29,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because policy, compute procurement, and infrastructure funding are being reframed around superintelligence-scale capability.",
@@ -18874,7 +18925,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 526,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 735,
+      "last_mentioned_episode_id": 737,
       "last_mentioned_speaker": null
     },
     {
@@ -19040,6 +19091,24 @@
       "last_mentioned_speaker": "Cathie Wood"
     },
     {
+      "id": 363,
+      "term": "AI and Longevity",
+      "description": "The integration of artificial intelligence in enhancing human longevity and health outcomes.",
+      "first_detected_date": "2026-09-15",
+      "last_mentioned_date": "2026-11-28",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "The intersection of AI and biotechnology could lead to unprecedented advancements in health and lifespan.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 478,
+      "first_detected_speaker": "Martine Rothblatt",
+      "last_mentioned_episode_id": 737,
+      "last_mentioned_speaker": "Martine Rothblatt"
+    },
+    {
       "id": 285,
       "term": "Loops",
       "description": "An operational framework where AI systems handle repetitive tasks in cascading scopes, from individual personal workflows up to large parts of an entire company, freeing humans for strategic and intuitive work.",
@@ -19116,8 +19185,8 @@
       "term": "Simulation",
       "description": "The use of models and computer programs to represent and analyze real or imagined systems or situations.",
       "first_detected_date": "2026-08-21",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 50,
+      "last_mentioned_date": "2026-11-28",
+      "mention_count": 51,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Simulation technology can provide significant insights for decision-making, making investments in this area potentially valuable.",
@@ -19126,7 +19195,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 420,
       "first_detected_speaker": "June",
-      "last_mentioned_episode_id": 735,
+      "last_mentioned_episode_id": 737,
       "last_mentioned_speaker": null
     },
     {
@@ -19440,8 +19509,8 @@
       "term": "ASI",
       "description": "Artificial super intelligence, as Richard Socher defined it, means systems that exceed not just individual humans but humanity combined across multiple spaces of intelligence, including perception, communication, social interaction, creativity, speed, reasoning, math, and metacognition.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-11-24",
-      "mention_count": 40,
+      "last_mentioned_date": "2026-11-28",
+      "mention_count": 41,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Timeline disagreements around ASI affect long-duration capital allocation to frontier labs, compute, robotics, biotech, and defense autonomy.",
@@ -19450,16 +19519,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 319,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 724,
-      "last_mentioned_speaker": "Max Ferens"
+      "last_mentioned_episode_id": 737,
+      "last_mentioned_speaker": null
     },
     {
       "id": 135,
       "term": "Healthspan",
       "description": "The period of life spent in good health, free from chronic disease and disability, as distinguished from simple lifespan extension.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-11-04",
-      "mention_count": 16,
+      "last_mentioned_date": "2026-11-28",
+      "mention_count": 17,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Consumer willingness to pay directly for healthspan optimization creates premium pricing power and recurring revenue opportunities outside insurance reimbursement.",
@@ -19468,8 +19537,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 319,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 646,
-      "last_mentioned_speaker": "Peter Diamandis (host)"
+      "last_mentioned_episode_id": 737,
+      "last_mentioned_speaker": null
     },
     {
       "id": 255,
@@ -19998,8 +20067,8 @@
       "term": "Singularity",
       "description": "The episode frames biology as approaching a point where AI, compute, DNA synthesis, multiplex editing, and artificial gestation could allow CAD-like design of organisms. Lamm said this kind of design world is less than 10 years away.",
       "first_detected_date": "2026-05-15",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 103,
+      "last_mentioned_date": "2026-11-28",
+      "mention_count": 104,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This matters for synthetic biology, lab automation, genomics data infrastructure, and companies building tools that turn biological design into an engineering workflow.",
@@ -20008,7 +20077,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 221,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 735,
+      "last_mentioned_episode_id": 737,
       "last_mentioned_speaker": null
     },
     {
@@ -20124,8 +20193,8 @@
       "term": "AGI",
       "description": "AGI refers to Artificial General Intelligence, a type of AI that can understand, learn, and apply intelligence across a wide range of tasks, similar to human cognitive abilities.",
       "first_detected_date": "2026-05-07",
-      "last_mentioned_date": "2026-11-25",
-      "mention_count": 143,
+      "last_mentioned_date": "2026-11-28",
+      "mention_count": 144,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on companies developing AGI technologies as they are likely to drive significant industry transformations.",
@@ -20134,8 +20203,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 204,
       "first_detected_speaker": "Demis Hassabis",
-      "last_mentioned_episode_id": 729,
-      "last_mentioned_speaker": "Thariq Shihipar"
+      "last_mentioned_episode_id": 737,
+      "last_mentioned_speaker": null
     },
     {
       "id": 162,
@@ -21204,8 +21273,8 @@
       "term": "AI Agents",
       "description": "Software systems that write code, select infrastructure, create databases, and execute workflows with less direct human action. Garman described agents as changing cloud design because they need fast APIs, context layers, low tail latency, short-lived permissions, and disposable resources.",
       "first_detected_date": "2026-02-28",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 162,
+      "last_mentioned_date": "2026-11-28",
+      "mention_count": 163,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shifts value toward cloud platforms and tools that can support agent-native security, permissions, latency, and resource creation.",
@@ -21214,7 +21283,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 31,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 735,
+      "last_mentioned_episode_id": 737,
       "last_mentioned_speaker": null
     },
     {
