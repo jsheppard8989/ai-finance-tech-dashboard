@@ -1051,10 +1051,11 @@ def export_website_data():
 def run_publish_quote_check_fail_open(main_content, db):
     """Flag transcript mismatches without changing or delaying exported content."""
     try:
-        from publish_quote_check import check_main_page_summaries
+        from publish_quote_check import check_main_page_summaries, print_flagged_misses
         misses = check_main_page_summaries(main_content, db)
         if misses:
             print(f"  ⚠ Publish quote check flagged {len(misses)} miss(es); publishing unchanged")
+            print_flagged_misses(misses)
     except Exception as exc:
         print(f"  ⚠ Publish quote check failed open: {type(exc).__name__}: {exc}")
     return main_content

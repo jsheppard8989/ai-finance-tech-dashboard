@@ -15,6 +15,7 @@ from workspace_paths import PIPELINE_DIR, STATE_DIR, TRANSCRIPT_DIR
 
 MATCH_THRESHOLD = 0.85
 DEFAULT_LOG_PATH = STATE_DIR / "quote_check.jsonl"
+FLAGGED_LINE_CHARS = 160
 
 SUMMARY_FIELDS = frozenset({
     "summary",
@@ -189,6 +190,31 @@ def _append_misses(misses: list[dict[str, Any]], log_path: Path | str) -> None:
     with path.open("a", encoding="utf-8") as handle:
         for miss in misses:
             handle.write(json.dumps(miss, ensure_ascii=False) + "\n")
+
+
+def format_flagged_miss(miss: dict[str, Any], *, limit: int = FLAGGED_LINE_CHARS) -> str:
+    """One console line for a flagged miss: episode id, field, and truncated text."""
+    episode_id = miss.get("episode_id")
+    field = str(miss.get("field") or "").strip()
+    kind = str(miss.get("kind") or "").strip()
+    text = re.sub(r"\s+", " ", str(miss.get("text") or "")).strip()
+    if len(text) > limit:
+        text = text[:limit].rstrip() + "..."
+    parts = [f"episode {episode_id}"]
+    if field:
+        parts.append(field)
+    if kind:
+        parts.append(f"({kind})")
+    line = " ".join(parts)
+    if text:
+        line += f": {text}"
+    return line
+
+
+def print_flagged_misses(misses: list[dict[str, Any]], *, limit: int = FLAGGED_LINE_CHARS) -> None:
+    """Print each flagged line so the export log shows what was flagged, not only the count."""
+    for miss in misses:
+        print(f"    {format_flagged_miss(miss, limit=limit)}")
 
 
 def check_episode_summary(

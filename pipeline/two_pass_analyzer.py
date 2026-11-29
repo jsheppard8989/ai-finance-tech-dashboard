@@ -31,10 +31,13 @@ from speaker_attribution import (
     OUR_VOICE_WORDING_RULES,
     QUOTE_CHECK_RULES,
     SPEAKER_ATTRIBUTION_RULES,
+    TITLE_AND_NOTES_NAME_RULES,
     episode_roster,
     is_host_panel_show,
+    name_context_block,
     roster_block,
     show_roster,
+    truncate_show_notes,
 )
 
 EXTRACTION_PROMPT_BASE = """
@@ -494,8 +497,9 @@ def build_extraction_prompt(
     """Build the full extraction prompt with episode metadata for speaker attribution."""
     
     metadata_block = ""
-    
-    if podcast_name or episode_title or episode_date:
+    notes = truncate_show_notes(show_notes)
+
+    if podcast_name or episode_title or episode_date or notes:
         metadata_block += "EPISODE METADATA:\n"
         if podcast_name:
             metadata_block += f"- Podcast: {podcast_name}\n"
@@ -503,6 +507,8 @@ def build_extraction_prompt(
             metadata_block += f"- Episode Title: {episode_title}\n"
         if episode_date:
             metadata_block += f"- Episode Date: {episode_date}\n"
+        if notes:
+            metadata_block += "- Show notes (feed description):\n" + notes + "\n"
         metadata_block += "\n"
     
     panel_show = is_host_panel_show(podcast_name)
@@ -532,6 +538,7 @@ def build_extraction_prompt(
     prompt = EXTRACTION_PROMPT_BASE
     if metadata_block:
         prompt += metadata_block
+    prompt += TITLE_AND_NOTES_NAME_RULES + "\n"
     prompt += EXTRACTION_PROMPT_SUFFIX
     prompt += transcript
     
@@ -1228,12 +1235,36 @@ def pass1_extract(
     return merged, total_input, total_output
 
 
+def build_pass2_brief_prompt(
+    extraction_json: str,
+    episode_title: str = "",
+    show_notes: str = "",
+) -> str:
+    """REAL ALPHA brief prompt, with episode title and show notes for name spelling."""
+    return name_context_block(episode_title, show_notes) + SYNTHESIS_PROMPT + extraction_json
+
+
+def build_pass2_contract_prompt(
+    extraction_json: str,
+    podcast_name: str = "",
+    episode_title: str = "",
+    show_notes: str = "",
+) -> str:
+    """Site-contract prompt, with roster, title, and show notes for name spelling."""
+    roster_txt = roster_block(podcast_name, show_notes) if podcast_name else ""
+    prefix = (roster_txt + "\n" if roster_txt else "") + name_context_block(episode_title, show_notes)
+    return SITE_CONTRACT_PROMPT.replace(
+        "Extraction data:\n", prefix + "Extraction data:\n", 1
+    ) + extraction_json
+
+
 def pass2_synthesize(
     client,
     extraction_json: str,
     podcast_name: str = "",
     extraction_dict: Dict = None,
     show_notes: str = "",
+    episode_title: str = "",
 ) -> Tuple[str, Dict, int, int, bool]:
     """Pass 2: Synthesize REAL ALPHA brief + site contract from extraction JSON using mini.
     
@@ -1248,7 +1279,9 @@ def pass2_synthesize(
     total_out = 0
     was_truncated = False
     
-    prompt_brief = SYNTHESIS_PROMPT + extraction_json
+    prompt_brief = build_pass2_brief_prompt(
+        extraction_json, episode_title=episode_title, show_notes=show_notes
+    )
     brief_content, inp1, out1, truncated1 = call_openai_text(
         client, PASS2_MODEL, prompt_brief, max_tokens=12000
     )
@@ -1258,10 +1291,12 @@ def pass2_synthesize(
     
     print(f"    Pass 2a (brief) tokens: {inp1:,} in / {out1:,} out", flush=True)
     
-    roster_txt = roster_block(podcast_name, show_notes) if podcast_name else ""
-    prompt_contract = SITE_CONTRACT_PROMPT.replace(
-        "Extraction data:\n", (roster_txt + "\n" if roster_txt else "") + "Extraction data:\n", 1
-    ) + extraction_json
+    prompt_contract = build_pass2_contract_prompt(
+        extraction_json,
+        podcast_name=podcast_name,
+        episode_title=episode_title,
+        show_notes=show_notes,
+    )
     site_contract, inp2, out2 = call_openai_json(client, PASS2_MODEL, prompt_contract)
     total_inp += inp2
     total_out += out2
@@ -1470,7 +1505,8 @@ def analyze_transcript_two_pass(
     
     print(f"    Pass 2: Synthesizing with {PASS2_MODEL}...", flush=True)
     brief, site_contract, p2_in, p2_out, was_truncated = pass2_synthesize(
-        client, extraction_json, podcast_name, extraction_dict=extraction, show_notes=show_notes
+        client, extraction_json, podcast_name, extraction_dict=extraction,
+        show_notes=show_notes, episode_title=episode_title,
     )
     
     if was_truncated:

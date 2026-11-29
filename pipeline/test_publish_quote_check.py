@@ -133,3 +133,31 @@ def test_no_transcript_logs_one_miss(tmp_path):
     line = json.loads(log.read_text(encoding="utf-8"))
     assert line["episode_id"] == 711
     assert line["podcast"] == "The Test Show"
+
+
+def test_fail_open_prints_flagged_line_text(monkeypatch, capsys):
+    long_line = "Maddox launched a vacuum robot " + ("word " * 80)
+    misses = [{
+        "episode_id": 738,
+        "podcast": "The a16z Show",
+        "field": "key_takeaway",
+        "kind": "name",
+        "text": long_line,
+        "best_match_score": 0.0,
+        "transcript_path": "/tmp/ep.txt",
+    }]
+    main_content = {"insights": [_card()]}
+
+    monkeypatch.setattr(checker, "check_main_page_summaries", lambda *args, **kwargs: misses)
+    returned = export_data.run_publish_quote_check_fail_open(main_content, db=object())
+    assert returned is main_content
+    out = capsys.readouterr().out
+    assert "flagged 1 miss" in out.lower()
+    assert "738" in out
+    assert "key_takeaway" in out
+    assert "Maddox launched a vacuum robot" in out
+    assert long_line not in out
+    formatted = checker.format_flagged_miss(misses[0])
+    assert formatted.startswith("episode 738 key_takeaway (name): Maddox launched a vacuum robot")
+    assert formatted.endswith("...")
+    assert len(formatted) < len("episode 738 key_takeaway (name): " + long_line)
