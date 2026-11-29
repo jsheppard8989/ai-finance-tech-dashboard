@@ -11,7 +11,8 @@ Inputs (box paths by default; tests pass fixtures):
 What it publishes:
   * record: EVERY closed trade in the book (pre- and post-reset) and every official
     open trade, with wins/losses, win rate, realized P&L, average P&L as % of max loss
-  * the STRC cash park on its own line, outside the trade record
+  * the STRC cash park on its own line, outside the trade record, with its daily dividends
+    credited to the cash sleeve on each payment date (pipeline/strc_dividends.py)
   * one % basis on every row: P&L as % of max loss
   * per-row "mark as of" time and a stale flag (a newer NYSE session has closed with no newer quote)
   * per-row audit: leg bid/ask, quote times and the fill arithmetic
@@ -43,6 +44,7 @@ if str(_HERE) not in sys.path:
 
 import market_calendar as mc  # noqa: E402
 import pull_scoreboard_quotes as pq  # noqa: E402
+import strc_dividends as sd  # noqa: E402
 from site_text_sanitize import find_style_gate_hits  # noqa: E402
 
 CT = ZoneInfo("America/Chicago")
@@ -650,6 +652,7 @@ def build_equity_curve(
     saved_legs: list[dict[str, str]],
     spy_closes: dict[str, float],
     now: datetime | None = None,
+    dividend_rows: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Book value at each session's last complete read vs $100,000 in SPY at the reset."""
     start_cash = float((book.get("book") or {}).get("starting_cash") or 100000.0)
@@ -683,6 +686,8 @@ def build_equity_curve(
         held = [p for p in positions if pq.parse_ct_timestamp(p.get("opened_at_ct")) and
                 pq.parse_ct_timestamp(p.get("opened_at_ct")) <= read_ts]
         cash = start_cash - sum(float(p["cost"]) for p in held)
+        cash += sum(r["amount"] for r in dividend_rows or []
+                    if not r.get("in_book_cash") and r["payment_date"] <= d.isoformat())
         value = cash
         ok = True
         for p in held:
@@ -722,7 +727,8 @@ def build_equity_curve(
         "base_date": BENCHMARK_BASE_DATE,
         "base_spy_close": base,
         "note": ("Book: $100,000 paper book since the Nov 15 reset, including the STRC cash park, valued at each "
-                 "session's last complete quote read with the closing-side fill rule. SPY: $100,000 at the Nov 13 "
+                 "session's last complete quote read with the closing-side fill rule, plus STRC dividends paid by "
+                 "that date. SPY: $100,000 at the Nov 13 "
                  "official close, valued at each official daily close."),
         "points": [first] + out_points,
         "gaps": gaps,
@@ -737,7 +743,9 @@ def build_scoreboard(
     history: list[dict[str, Any]] | None = None,
     spy_closes: dict[str, float] | None = None,
     now_ct: datetime | None = None,
+    dividends: dict[str, Any] | None = None,
 ) -> tuple[dict[str, Any], list[dict[str, str]]]:
+    """dividends: output of strc_dividends.compute_dividends (None = no dividend line)."""
     now = (now_ct or datetime.now(CT)).astimezone(CT)
     saved_legs = saved_legs or []
     held: list[dict[str, str]] = []
@@ -778,7 +786,9 @@ def build_scoreboard(
     # ---- book (since reset)
     meta = book.get("book") or {}
     start_cash = r2(meta.get("starting_cash") or 100000.0)
-    cash = r2(meta.get("cash") or 0.0)
+    book_cash = r2(meta.get("cash") or 0.0)
+    div_credit = r2(dividends["cash_credit"]) if dividends else 0.0
+    cash = r2(book_cash + div_credit)
     post_reset_realized = r2(sum(r["pnl"] for r in closed_rows if not r["pre_reset"]))
     all_open = open_rows + park_rows
     open_value = r2(sum(r["value"] for r in all_open))
@@ -797,13 +807,17 @@ def build_scoreboard(
         pre_realized = r2(sum(r["pnl"] for r in closed_rows if r["pre_reset"]))
         if prior is not None and abs(pre_realized - float(prior)) > TOL:
             held.append({"id": "_record", "ticker": "BOOK", "reason": f"pre-reset realized {pre_realized} != book {prior}"})
-        if abs((cash + open_cost) - (start_cash + post_reset_realized)) > 0.05:
+        if abs((book_cash + open_cost) - (start_cash + post_reset_realized)) > 0.05:
             held.append({"id": "_book", "ticker": "BOOK",
-                         "reason": f"cash {cash} + open cost {open_cost} != start {start_cash} + realized {post_reset_realized}"})
-        if abs(total_pnl - r2(open_value - open_cost + post_reset_realized)) > 0.05:
+                         "reason": f"cash {book_cash} + open cost {open_cost} != start {start_cash} + realized {post_reset_realized}"})
+        if abs(total_pnl - r2(open_value - open_cost + post_reset_realized + div_credit)) > 0.05:
             held.append({"id": "_book", "ticker": "BOOK", "reason": "book P&L does not tie to rows"})
 
-    curve = build_equity_curve(book, history or [], saved_legs, spy_closes or {}, now)
+    curve = build_equity_curve(book, history or [], saved_legs, spy_closes or {}, now,
+                               dividends["rows"] if dividends else None)
+    cash_park = park_rows[0] if park_rows else None
+    if cash_park is not None and dividends is not None:
+        cash_park["dividends"] = sd.describe(dividends)
 
     scoreboard = {
         "schema_version": SCHEMA_VERSION,
@@ -832,6 +846,8 @@ def build_scoreboard(
         "book": {
             "starting_cash": start_cash,
             "cash": cash,
+            **({"cash_before_dividends": book_cash, "dividends_paid": div_credit,
+                "dividends_pending": r2(dividends["pending_total"])} if dividends else {}),
             "open_value": open_value,
             "book_value": book_value,
             "total_pnl": total_pnl,
@@ -839,7 +855,7 @@ def build_scoreboard(
             "trades_pnl": r2(open_pnl + post_reset_realized),
             "park_pnl": park_pnl,
         },
-        "cash_park": park_rows[0] if park_rows else None,
+        "cash_park": cash_park,
         "open": open_rows,
         "closed": closed_rows,
         "equity_curve": curve,
@@ -884,6 +900,21 @@ def verify_existing_scoreboard(sb: dict[str, Any], book: dict[str, Any]) -> list
         errs.append("record realized != sum of closed rows")
     if abs(bk.get("book_value", 0) - (bk.get("cash", 0) + bk.get("open_value", 0))) > TOL:
         errs.append("book value != cash + open value")
+    div = (sb.get("cash_park") or {}).get("dividends")
+    if div:
+        rows = div.get("rows") or []
+        if abs(div["paid_total"] - sum(r["amount"] for r in rows if r["status"] == "paid")) > TOL:
+            errs.append("dividends paid != sum of paid rows")
+        if abs(div["pending_total"] - sum(r["amount"] for r in rows if r["status"] == "pending")) > TOL:
+            errs.append("dividends pending != sum of pending rows")
+        if len({r["record_date"] for r in rows}) != len(rows):
+            errs.append("a dividend record date is credited twice")
+        if abs(bk.get("cash", 0) - (bk.get("cash_before_dividends", 0) + bk.get("dividends_paid", 0))) > TOL:
+            errs.append("cash != book cash + dividends paid")
+        if abs(bk.get("dividends_paid", 0) - div.get("cash_credit", 0)) > TOL:
+            errs.append("book dividends != cash park dividend credit")
+        if abs(bk.get("cash_before_dividends", 0) - float((book.get("book") or {}).get("cash") or 0)) > TOL:
+            errs.append("cash before dividends differs from book cash")
     if "Today's" in json.dumps(sb):
         errs.append("'Today's' label present")
     return errs
@@ -901,6 +932,9 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--now", default=None, help="ISO time to build as of (tests)")
     ap.add_argument("--verify-only", action="store_true")
     ap.add_argument("--strict", action="store_true", help="exit 1 if any row is held")
+    ap.add_argument("--dividend-schedule", type=Path, default=sd.SCHEDULE_PATH)
+    ap.add_argument("--book-dir", type=Path, default=None, help="dated books for the STRC share history (default: the book's folder)")
+    ap.add_argument("--no-dividends", action="store_true")
     args = ap.parse_args(argv)
 
     book_path = pq.resolve_book_path(args.book)
@@ -925,7 +959,23 @@ def main(argv: list[str] | None = None) -> int:
         quotes = pq.normalize_quotes(book, quotes_dir=args.quotes_dir, now=now, saved_legs=saved)
     history = pq.load_csv_history(args.quotes_dir)
     spy = pq.load_closes(args.spy_closes or (args.quotes_dir / "spy_closes.csv"))
-    sb, held = build_scoreboard(book, quotes, saved, history, spy, now)
+    dividends = None
+    if not args.no_dividends:
+        if args.dividend_schedule.is_file():
+            books = sd.load_book_history(args.book_dir or book_path.parent, book)
+            dividends = sd.compute_dividends(sd.load_schedule(args.dividend_schedule), sd.share_events(books), now,
+                                             (book.get("book") or {}).get("dividends_in_cash_through"))
+            print(f"STRC dividends: paid {money(dividends['paid_total'])} through {dividends['paid_through']}, "
+                  f"pending {money(dividends['pending_total'])}, {len(dividends['rows'])} record dates")
+            if dividends.get("gap"):
+                print("STRC DIVIDEND GAP: " + dividends["gap"]["note"], file=sys.stderr)
+                args.held_log.parent.mkdir(parents=True, exist_ok=True)
+                with args.held_log.open("a", encoding="utf-8") as f:
+                    f.write(json.dumps({"at_ct": now.isoformat(timespec="seconds"), "id": "strc-dividends",
+                                        "ticker": "STRC", "reason": dividends["gap"]["note"]}) + "\n")
+        else:
+            print(f"STRC dividends: no schedule at {args.dividend_schedule}; no dividend line", file=sys.stderr)
+    sb, held = build_scoreboard(book, quotes, saved, history, spy, now, dividends)
     if held:
         args.held_log.parent.mkdir(parents=True, exist_ok=True)
         with args.held_log.open("a", encoding="utf-8") as f:

@@ -33,6 +33,11 @@
     '.sb .sb-park-t{font-weight:700;color:#e2e8f0}',
     '.sb .sb-park-r{font-size:.74rem;color:var(--sb-mut);margin-top:.25rem}',
     '.sb .sb-bookline{font-size:.8rem;color:var(--sb-mut);margin:.5rem 0 0}',
+    '.sb .sb-div{margin-top:.35rem}',
+    '.sb .sb-div summary{cursor:pointer;color:#e2e8f0}',
+    '.sb .sb-div table{border-collapse:collapse;margin:.4rem 0 .2rem;font-size:.74rem}',
+    '.sb .sb-div th,.sb .sb-div td{padding:.12rem .55rem .12rem 0;text-align:left}',
+    '.sb .sb-div td.n,.sb .sb-div th.n{text-align:right}',
     '.sb table.sb-t{width:100%;border-collapse:collapse;font-size:.8rem;font-variant-numeric:tabular-nums}',
     '.sb .sb-t th{text-align:left;font-size:.66rem;text-transform:uppercase;letter-spacing:.04em;color:var(--sb-mut);padding:.45rem .5rem;border-bottom:1px solid rgba(255,255,255,.14);white-space:nowrap;vertical-align:bottom}',
     '.sb .sb-t td{padding:.55rem .5rem;border-bottom:1px solid var(--sb-line);vertical-align:top;color:#dbe4f3}',
@@ -188,6 +193,25 @@
       '<p class="sb-asof">Open trades: ' + asOf(r.open_mark_label, r.open_stale_after_ct, r.open_is_stale, r.open_stale_after_label) + '</p>';
   }
 
+  function dividendsHtml(v) {
+    if (!v) return '';
+    var rows = v.rows || [];
+    var head = '<span class="sb-park-t">' + esc(v.label || 'STRC dividends to cash') + ':</span> ' +
+      '<span class="' + cls(v.paid_total) + '">' + smoney(v.paid_total) + '</span> paid' +
+      (v.paid_through_label ? ' through ' + esc(v.paid_through_label) : '') +
+      (v.pending_total ? ' · ' + money(v.pending_total) + ' declared, not yet paid' : '') +
+      (v.rate_pct != null ? ' · ' + num(v.rate_pct, 2) + '%/yr' : '');
+    var table = rows.length ? '<table><thead><tr><th>Record date</th><th>Paid</th><th class="n">Shares</th>' +
+      '<th class="n">Per share</th><th class="n">Amount</th></tr></thead><tbody>' +
+      rows.map(function (r) {
+        return '<tr><td>' + esc(r.record_label) + '</td><td>' + esc(r.payment_label) + (r.status === 'pending' ? ' (pending)' : '') +
+          '</td><td class="n">' + num(r.shares, 0) + '</td><td class="n">$' + num(r.per_share, 2) + '</td><td class="n">' + money(r.amount) + '</td></tr>';
+      }).join('') + '</tbody></table>' : '';
+    return '<details class="sb-div"><summary>' + head + '</summary>' + table +
+      '<div class="sb-park-r">' + esc(v.rule || '') + ' Source: ' + esc(v.source || '') +
+      (v.gap ? ' ' + esc(v.gap.note) : '') + '</div></details>';
+  }
+
   function parkHtml(d) {
     var p = d.cash_park, b = d.book;
     if (!p) return '';
@@ -195,10 +219,13 @@
       unitPrice(p.entry_text) + ' (' + money(p.cost) + ') \u00b7 mark ' + unitPrice(p.mark_text) + ' = ' + money(p.value) + ' \u00b7 <span class="' + cls(p.pnl) + '">' +
       smoney(p.pnl) + ' (' + spct(p.pnl_pct_max_loss, 2) + ' of cost)</span></div>' +
       '<div class="sb-asof">' + asOf(p.mark_label, p.stale_after_ct, p.is_stale, p.stale_after_label) + '</div>' +
+      dividendsHtml(p.dividends) +
       '<div class="sb-park-r">' + esc(p.park_rule || '') + ' It is left out of the trade record above.</div></div>' +
       '<p class="sb-bookline">$100,000 paper book since the Nov 15 reset: <b>' + money(b.book_value) + '</b> (' +
       '<span class="' + cls(b.total_pnl) + '">' + smoney(b.total_pnl) + ', ' + spct(b.total_return_pct, 2) + '</span>) = ' +
-      'open trades ' + smoney(b.trades_pnl) + ', cash park ' + smoney(b.park_pnl) + ', cash ' + money(b.cash) + '.</p>';
+      'open trades ' + smoney(b.trades_pnl) + ', cash park ' + smoney(b.park_pnl) +
+      (b.dividends_paid != null ? ', STRC dividends ' + smoney(b.dividends_paid) : '') +
+      ', cash ' + money(b.cash) + (b.dividends_paid ? ' (dividends included)' : '') + '.</p>';
   }
 
   function openTable(rows) {
@@ -306,6 +333,8 @@
           '<span class="' + cls(o.pnl) + '">' + smoney(o.pnl) + ' (' + spct(o.pnl_pct_max_loss, 1) + ' of max loss)</span></li>';
       }).join('') +
       (p ? '<li><span class="sb-mut">Cash park, not a trade: ' + esc(p.ticker) + '</span><span class="' + cls(p.pnl) + '">' + smoney(p.pnl) + '</span></li>' : '') +
+      (p && p.dividends ? '<li><span class="sb-mut">STRC dividends to cash' + (p.dividends.paid_through_label ? ', through ' + esc(p.dividends.paid_through_label) : '') +
+        '</span><span class="' + cls(p.dividends.paid_total) + '">' + smoney(p.dividends.paid_total) + '</span></li>' : '') +
       '</ul><a class="sb-more" href="trades.html">See all ' + (r.closed_count + r.open_count) + ' trades, with the math</a>';
   }
 
