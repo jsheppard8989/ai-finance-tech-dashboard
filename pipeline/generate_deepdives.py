@@ -1110,6 +1110,43 @@ Return ONLY this JSON:
 EXTRACTION_DEEPDIVE_PROMPT = EXTRACTION_DEEPDIVE_PROMPT.replace("__OUR_VOICE_WORDING_RULES__", OUR_VOICE_WORDING_RULES)
 
 
+def _sidecar_title_and_notes(episode_id: Optional[int], fallback_title: str = "") -> tuple:
+    """Load episode title and show notes from the DB row and transcript sidecar."""
+    title = (fallback_title or "").strip()
+    notes = ""
+    if not episode_id:
+        return title, notes
+    try:
+        conn = get_db_connection()
+        row = conn.execute(
+            "SELECT episode_title, transcript_path FROM podcast_episodes WHERE id=?",
+            (episode_id,),
+        ).fetchone()
+        conn.close()
+    except Exception:
+        return title, notes
+    if not row:
+        return title, notes
+    if not title:
+        title = (row["episode_title"] or "").strip()
+    raw_path = row["transcript_path"] if "transcript_path" in row.keys() else None
+    if not raw_path:
+        return title, notes
+    try:
+        tp = Path(raw_path)
+        if not tp.is_absolute():
+            tp = Path(__file__).parent / tp
+        meta = tp.parent / f"{tp.stem}.meta.json"
+        if meta.is_file():
+            data = json.loads(meta.read_text(encoding="utf-8"))
+            notes = (data.get("show_notes") or data.get("description") or "").strip()
+            if not title:
+                title = (data.get("episode_title") or "").strip()
+    except Exception:
+        pass
+    return title, notes
+
+
 def _build_extraction_deepdive_prompt(
     extraction_json: str,
     insight_summary: str,
@@ -1118,7 +1155,11 @@ def _build_extraction_deepdive_prompt(
     host_name: Optional[str] = None,
     guest_names: Optional[List[str]] = None,
     retry_hint: str = "",
+    episode_title: str = "",
+    show_notes: str = "",
 ) -> str:
+    from speaker_attribution import name_context_block
+
     speaker_block = ""
     if host_name or guest_names:
         speakers = []
@@ -1128,12 +1169,14 @@ def _build_extraction_deepdive_prompt(
             speakers.append(f"Guests: {', '.join(guest_names)}")
         speaker_block = f"\n\nKNOWN SPEAKERS:\n{chr(10).join(speakers)}\n"
 
+    name_block = "\n" + name_context_block(episode_title, show_notes, for_deepdive=True)
+
     retry_block = ""
     if retry_hint.strip():
         retry_block = f"\n\nVALIDATION RETRY — fix the following:\n{retry_hint}\n"
 
     return f"""{EXTRACTION_DEEPDIVE_PROMPT}
-{speaker_block}
+{speaker_block}{name_block}
 Insight Summary (do NOT just paraphrase this):
 {insight_summary}
 
@@ -1195,6 +1238,8 @@ def generate_deep_dive_from_extraction(
     host_name: Optional[str] = None,
     guest_names: Optional[List[str]] = None,
     retry_hint: str = "",
+    episode_title: str = "",
+    show_notes: str = "",
 ) -> Tuple[Optional[dict], Optional[str], Optional[dict]]:
     """Generate deep dive from extraction JSON using gpt-5.4-mini.
     
@@ -1216,6 +1261,8 @@ def generate_deep_dive_from_extraction(
         host_name=host_name,
         guest_names=guest_names,
         retry_hint=retry_hint,
+        episode_title=episode_title,
+        show_notes=show_notes,
     )
 
     model = "gpt-5.4-mini"
@@ -1480,6 +1527,8 @@ def run_extraction_deep_dive_attempts(
     turns=None,
     check_log_path=None,
     preserve_generic_labels: bool = False,
+    episode_title: str = "",
+    show_notes: str = "",
 ) -> Tuple[Optional[Dict[str, Any]], Optional[str], Optional[dict]]:
     """Generate deep dive from extraction with retries for structural checks.
     
@@ -1503,6 +1552,8 @@ def run_extraction_deep_dive_attempts(
             host_name=host_name,
             guest_names=guest_names,
             retry_hint=retry_hint,
+            episode_title=episode_title,
+            show_notes=show_notes,
         )
         
         if usage_info:
@@ -1964,6 +2015,9 @@ def generate_missing_deepdives(
                 
                 if openai_client:
                     _tx = _safe_source_content(insight_id, source_type, episode_id)
+                    _ep_title, _ep_notes = _sidecar_title_and_notes(
+                        episode_id, fallback_title=title
+                    )
                     content, err_detail, usage_info = run_extraction_deep_dive_attempts(
                         openai_client,
                         extraction_json,
@@ -1977,6 +2031,8 @@ def generate_missing_deepdives(
                         turns=_caption_turns_for_episode(episode_id, _tx, source_name or ""),
                         check_log_path=check_log_path,
                         preserve_generic_labels=has_speaker_override,
+                        episode_title=_ep_title,
+                        show_notes=_ep_notes,
                     )
                 else:
                     err_detail = "No OpenAI client available for extraction mode"

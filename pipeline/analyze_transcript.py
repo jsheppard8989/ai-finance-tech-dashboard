@@ -474,7 +474,8 @@ def analyze_transcript_with_ai(
 
     from speaker_attribution import (
         CLIP_RULES, EMERGING_TERM_SPEAKER_FIELD, HYPOTHETICAL_RULES, OUR_VOICE_WORDING_RULES,
-        QUOTE_CHECK_RULES, SPEAKER_ATTRIBUTION_RULES, roster_block,
+        QUOTE_CHECK_RULES, SPEAKER_ATTRIBUTION_RULES, TITLE_AND_NOTES_NAME_RULES,
+        roster_block, truncate_show_notes,
     )
 
     name_block = ""
@@ -486,6 +487,10 @@ def analyze_transcript_with_ai(
             + name_hint.strip()
             + "\n\n"
         )
+    notes = truncate_show_notes(show_notes)
+    if notes:
+        name_block += "Show notes (feed description):\n" + notes + "\n\n"
+    name_block += TITLE_AND_NOTES_NAME_RULES + "\n"
     _roster = roster_block(podcast_name, show_notes)
     if _roster:
         name_block += _roster + "\n"
