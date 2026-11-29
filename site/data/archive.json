@@ -1,6 +1,39 @@
 {
   "insights": [
     {
+      "id": 749,
+      "title": "Why the Road to Rosie Starts With a Vacuum | Matic",
+      "source_type": "podcast",
+      "source_name": "The a16z Show",
+      "source_date": "2026-11-29",
+      "summary": "The episode centers on Maddox\u2019s view that home robotics should start with one reliable job, not a general-purpose humanoid. Mayhul Nariowala argues the company began by solving floor cleaning, then building trust through reliability, perception, and repeated real-world performance before expanding into broader household tasks.\n\nA major technical theme is that robotics is far harder than software, especially in messy home environments where failures are difficult to diagnose. Mayhul says Maddox spent about three and a half years reaching \u201cfive nines\u201d of SLAM accuracy and claims the company is among the only ones with such precise mapping. He also emphasizes that all processing happens locally on the robot, with no cloud, as part of the security and product design.\n\nThe business side focuses on real-world scale and data. The host notes Maddox has raised over $60 million, while Mayhul says the company has data from over 16,000 homes, produces about 200 robots per day when running smoothly, and has grown from 9 employees in early 2020 to more than 200. Pricing is framed around roughly $2,000 or less, with earlier iterations around $1,000 to $1,500, to make the device more like consumer electronics than a luxury purchase.\n\nThe roadmap is explicitly phased: trusted floor cleaner first, then trusted organizer, then trusted housekeeper. Mayhul contrasts Maddox\u2019s vision-first approach with older robots like iRobot, arguing those products were built before modern computer vision and could not see homes in full 3D. The episode\u2019s broader thesis is that reliability, on-device intelligence, and household data are the path to durable adoption.",
+      "key_takeaway": "Maddox\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
+      "tickers_mentioned": [
+        "IRBT"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-11-29",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 738,
+      "notable_quotes": [
+        {
+          "speaker": "Mayhul Nariowala (co-founder and president, Maddox)",
+          "quote": "It took us about three and a half years to get to a point where it's has a five nines of accuracy."
+        },
+        {
+          "speaker": "Mayhul Nariowala (co-founder and president, Maddox)",
+          "quote": "Everything just processed locally on this machine."
+        },
+        {
+          "speaker": "Mayhul Nariowala (co-founder and president, Maddox)",
+          "quote": "If hardware is 10x harder than software, I think robotics is 100x harder."
+        }
+      ]
+    },
+    {
       "id": 748,
       "title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
       "source_type": "podcast",
@@ -533,7 +566,7 @@
         "MSFT"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-24",
       "archived_date": null,
@@ -17835,8 +17868,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-11-28",
-      "mention_count": 39,
+      "last_mentioned_date": "2026-11-29",
+      "mention_count": 40,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -17845,8 +17878,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 737,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 738,
+      "last_mentioned_speaker": "Mayhul Nariowala"
     },
     {
       "id": 342,
@@ -18483,8 +18516,8 @@
       "term": "floor",
       "description": "for digital production by making it easier for anyone to create, but it does not automatically raise the \"ceiling\" of quality; humans still raise the ceiling through boldness, craft, and novel point o",
       "first_detected_date": "2026-10-20",
-      "last_mentioned_date": "2026-11-28",
-      "mention_count": 35,
+      "last_mentioned_date": "2026-11-29",
+      "mention_count": 36,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": null,
@@ -18493,8 +18526,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 592,
       "first_detected_speaker": "Karan Singhal",
-      "last_mentioned_episode_id": 737,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 738,
+      "last_mentioned_speaker": "Mayhul Nariowala"
     },
     {
       "id": 314,
