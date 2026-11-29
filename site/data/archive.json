@@ -12,7 +12,7 @@
         "LLY"
       ],
       "sentiment": "neutral",
-      "display_on_main": 0,
+      "display_on_main": 1,
       "display_order": 0,
       "added_date": "2026-11-28",
       "archived_date": null,
@@ -498,7 +498,7 @@
       "key_takeaway": "AI uplift inside labs may be accelerating ML research enough that data tooling, monitoring, and evaluation infrastructure become the highest-leverage beneficiaries.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-24",
       "archived_date": null,
