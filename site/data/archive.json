@@ -34,6 +34,39 @@
       ]
     },
     {
+      "id": 750,
+      "title": "Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
+      "source_type": "podcast",
+      "source_name": "Monetary Matters with Jack Farley",
+      "source_date": "2026-11-29",
+      "summary": "Felix Zulauf argues the AI/semiconductor-led market boom is late-cycle and driven by earnings cyclicality rather than a durable structural re-rating. He says technology earnings growth around one hundred percent and margins around 60% are unsustainable, and that the current weakness reflects a liquidation and positioning unwind rather than a fundamental revaluation alone.\n\nHe gave explicit downside targets for the current correction: S&P 500 target range 6900 to 7100 and Nasdaq below 26,000, with a recovery attempt that could reach 8500 before a much larger \u201cpanic decline\u201d from a spring high into late 2027. He also said aggressive investors have already unloaded tech heavily, which should help produce a Q1 rebound as they are forced back into performance-heavy exposure.\n\nHe framed the market as already tightening via the 2-year at 480 or something above 480, with Fed funds at 4, so he thinks the long end offers the best fixed-income opportunity.\n\nHe was similarly constructive on gold after its liquidation-driven setback, saying the move lower is being caused by margin calls and leverage exits, not fundamentals. He expects stocks and gold to rally in the first quarter, while oil and inflation should cool next year if Middle East escalation is avoided; he also expects the dollar to weaken, the yen to strengthen, and copper to have topped.\n\nOverall, the episode is a tactical recovery call inside a broader late-cycle bearish macro view: rally first, then reduce equity exposure, because he expects a far more severe decline later in 2027.",
+      "key_takeaway": "Zulauf\u2019s key call is a tactical Q1 rebound in tech, gold, and bonds inside a broader late-cycle setup that he expects to unwind into a much larger 2027 panic.",
+      "tickers_mentioned": [
+        "NVDA"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-11-29",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 739,
+      "notable_quotes": [
+        {
+          "speaker": "Felix Zulough",
+          "quote": "Right now you have the S&P technology sector. X the six big companies. Having earnings growth of about one hundred percent, the little bit over one hundred percent, the last 12 months and you have a net profit margin of about 60%."
+        },
+        {
+          "speaker": "Felix Zulough",
+          "quote": "I called for a top in bond yields a few weeks ago when we were in my target range of 5 and the quarter to 5 and the half percent for 10 year treasuries and I said we have about 200 basis points on the downside for the next 12 months"
+        },
+        {
+          "speaker": "Felix Zulough",
+          "quote": "Now we are undershooting that and we are undershooting it not for fundamental reasons. We are undershooting it because there is liquidation pressure in the market. There are margin calls and the leverage guys have to get out of their positions"
+        }
+      ]
+    },
+    {
       "id": 748,
       "title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
       "source_type": "podcast",
@@ -269,7 +302,7 @@
       "key_takeaway": "Dalio\u2019s main claim is that robust investing and decision-making require written principles, causal understanding, timing backtests, and diversification across roughly 15 uncorrelated return streams.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-25",
       "archived_date": null,
@@ -17810,6 +17843,24 @@
       "last_mentioned_speaker": "Joy-Jow (one guest: Joy-Jow)"
     },
     {
+      "id": 365,
+      "term": "Second derivative",
+      "description": "Baker uses this to describe the pace of change in AI capex returns and market expectations, rather than the absolute level of spending. He says semiconductor cycle turning points often happen when that second derivative peaks.",
+      "first_detected_date": "2026-11-23",
+      "last_mentioned_date": "2026-11-29",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If the second derivative is still improving, semis may have more room to run; if it peaks, the cycle may be nearing a valuation turn.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 719,
+      "first_detected_speaker": "Gavin Baker",
+      "last_mentioned_episode_id": 739,
+      "last_mentioned_speaker": "Felix Zulough"
+    },
+    {
       "id": 356,
       "term": "export controls",
       "description": "Government restrictions on the transfer of advanced technology, especially chips and related hardware, to China. Carson Block argues they are strategically important and should be enforced more aggressively.",
@@ -17869,7 +17920,7 @@
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
       "last_mentioned_date": "2026-11-29",
-      "mention_count": 40,
+      "mention_count": 41,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -17878,8 +17929,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 738,
-      "last_mentioned_speaker": "Mayhul Nariowala"
+      "last_mentioned_episode_id": 739,
+      "last_mentioned_speaker": "Felix Zulough"
     },
     {
       "id": 342,
@@ -19578,8 +19629,8 @@
       "term": "AI Boom",
       "description": "A period characterized by rapid technological advancement, significant investment, and widespread adoption of artificial intelligence, leading to substantial economic growth and wealth creation.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 27,
+      "last_mentioned_date": "2026-11-29",
+      "mention_count": 28,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This era presents unparalleled opportunities for investors to back innovative startups and capitalize on transformative industry shifts.",
@@ -19588,8 +19639,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 320,
       "first_detected_speaker": "Liaquat Ahamed",
-      "last_mentioned_episode_id": 736,
-      "last_mentioned_speaker": "Gabe Greenberg"
+      "last_mentioned_episode_id": 739,
+      "last_mentioned_speaker": "Felix Zulough"
     },
     {
       "id": 279,
@@ -19614,8 +19665,8 @@
       "term": "Hyperscalers",
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
-      "last_mentioned_date": "2026-11-25",
-      "mention_count": 85,
+      "last_mentioned_date": "2026-11-29",
+      "mention_count": 86,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -19624,8 +19675,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 728,
-      "last_mentioned_speaker": "Daniel Lacalle"
+      "last_mentioned_episode_id": 739,
+      "last_mentioned_speaker": "Felix Zulough"
     },
     {
       "id": 256,
@@ -19650,8 +19701,8 @@
       "term": "Electrification",
       "description": "The process of converting systems or industries to use electricity as the primary power source.",
       "first_detected_date": "2026-06-18",
-      "last_mentioned_date": "2026-11-19",
-      "mention_count": 11,
+      "last_mentioned_date": "2026-11-29",
+      "mention_count": 12,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on companies involved in the electrification of the grid and power generation, as demand for electricity is projected to increase.",
@@ -19660,8 +19711,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 297,
       "first_detected_speaker": "Chris Semenuk",
-      "last_mentioned_episode_id": 701,
-      "last_mentioned_speaker": "Ole Hansen"
+      "last_mentioned_episode_id": 739,
+      "last_mentioned_speaker": "Felix Zulough"
     },
     {
       "id": 258,

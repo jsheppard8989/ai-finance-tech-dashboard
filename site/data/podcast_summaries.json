@@ -1,5 +1,24 @@
 [
   {
+    "id": 739,
+    "podcast_name": "Monetary Matters with Jack Farley",
+    "episode_title": "Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
+    "episode_date": "2026-11-29",
+    "summary": "Felix Zulauf argues the AI/semiconductor-led market boom is late-cycle and driven by earnings cyclicality rather than a durable structural re-rating. He says technology earnings growth around one hundred percent and margins around 60% are unsustainable, and that the current weakness reflects a liquidation and positioning unwind rather than a fundamental revaluation alone.\n\nHe gave explicit downside targets for the current correction: S&P 500 target range 6900 to 7100 and Nasdaq below 26,000, with a recovery attempt that could reach 8500 before a much larger \u201cpanic decline\u201d from a spring high into late 2027. He also said aggressive investors have already unloaded tech heavily, which should help produce a Q1 rebound as they are forced back into performance-heavy exposure.\n\nHe framed the market as already tightening via the 2-year at 480 or something above 480, with Fed funds at 4, so he thinks the long end offers the best fixed-income opportunity.\n\nHe was similarly constructive on gold after its liquidation-driven setback, saying the move lower is being caused by margin calls and leverage exits, not fundamentals. He expects stocks and gold to rally in the first quarter, while oil and inflation should cool next year if Middle East escalation is avoided; he also expects the dollar to weaken, the yen to strengthen, and copper to have topped.\n\nOverall, the episode is a tactical recovery call inside a broader late-cycle bearish macro view: rally first, then reduce equity exposure, because he expects a far more severe decline later in 2027.",
+    "key_takeaways": [
+      "Felix Zulough says the S&P 500 target range for the current decline is 6900 to 7100, with the Nasdaq below 26,000.",
+      "Felix Zulough says technology earnings growth around one hundred percent and net margins around 60% are unsustainable and describe an earnings bubble.",
+      "Felix Zulough says a recovery could carry the S&P to 8500 before a major panic decline from a spring high into late 2027.",
+      "Felix Zulough says gold is being hit by liquidation pressure and margin calls, and he expects gold to rally in the first quarter.",
+      "Felix Zulough says oil will probably hit $60 or so next year if escalation is avoided, and swing between $60 and $110 over two years.",
+      "Felix Zulough says the dollar should weaken and the Japanese yen should strengthen, with the euro, Swiss franc, and Singapore dollar preferred versus the USD."
+    ],
+    "investment_thesis": "Zulauf\u2019s key call is a tactical Q1 rebound in tech, gold, and bonds inside a broader late-cycle setup that he expects to unwind into a much larger 2027 panic.",
+    "key_tickers": [
+      "NVDA"
+    ]
+  },
+  {
     "id": 738,
     "podcast_name": "The a16z Show",
     "episode_title": "Why the Road to Rosie Starts With a Vacuum | Matic",
