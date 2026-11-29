@@ -1,5 +1,23 @@
 [
   {
+    "id": 738,
+    "podcast_name": "The a16z Show",
+    "episode_title": "Why the Road to Rosie Starts With a Vacuum | Matic",
+    "episode_date": "2026-11-29",
+    "summary": "The episode centers on Maddox\u2019s view that home robotics should start with one reliable job, not a general-purpose humanoid. Mayhul Nariowala argues the company began by solving floor cleaning, then building trust through reliability, perception, and repeated real-world performance before expanding into broader household tasks.\n\nA major technical theme is that robotics is far harder than software, especially in messy home environments where failures are difficult to diagnose. Mayhul says Maddox spent about three and a half years reaching \u201cfive nines\u201d of SLAM accuracy and claims the company is among the only ones with such precise mapping. He also emphasizes that all processing happens locally on the robot, with no cloud, as part of the security and product design.\n\nThe business side focuses on real-world scale and data. The host notes Maddox has raised over $60 million, while Mayhul says the company has data from over 16,000 homes, produces about 200 robots per day when running smoothly, and has grown from 9 employees in early 2020 to more than 200. Pricing is framed around roughly $2,000 or less, with earlier iterations around $1,000 to $1,500, to make the device more like consumer electronics than a luxury purchase.\n\nThe roadmap is explicitly phased: trusted floor cleaner first, then trusted organizer, then trusted housekeeper. Mayhul contrasts Maddox\u2019s vision-first approach with older robots like iRobot, arguing those products were built before modern computer vision and could not see homes in full 3D. The episode\u2019s broader thesis is that reliability, on-device intelligence, and household data are the path to durable adoption.",
+    "key_takeaways": [
+      "Mayhul Nariowala says Maddox chose floor cleaning first because the path to a useful home robot starts with one reliable job, not a humanoid that tries to do everything.",
+      "Mayhul Nariowala says robotics is far harder than software, and home robotics is especially difficult because failures happen in messy, unstructured environments.",
+      "Mayhul Nariowala says Maddox took about three and a half years to reach five nines of SLAM accuracy, and claims the company is probably the only one with such accurate SLAM.",
+      "Mayhul Nariowala says Maddox processes everything locally on the robot with no cloud, making on-device AI a core part of the product and security design.",
+      "Mayhul Nariowala says Maddox uses real-world data from over 16,000 homes and does not believe simulated data alone is enough for home-robot robustness.",
+      "one host says Maddox has raised over $60 million, and the discussion frames the company as already scaling manufacturing and adoption.",
+      "Mayhul Nariowala says the roadmap is phased into trusted floor cleaner, trusted organizer, and trusted housekeeper rather than a single general-purpose robot launch."
+    ],
+    "investment_thesis": "Maddox\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
+    "key_tickers": null
+  },
+  {
     "id": 737,
     "podcast_name": "Moonshots with Peter Diamandis",
     "episode_title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
