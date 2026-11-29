@@ -48,6 +48,7 @@ CT = ZoneInfo("America/Chicago")
 DEFAULT_REPO = Path("/workspace/ai-finance-tech-dashboard")
 WORK_ROOT = Path("/workspace/scoreboard-refresh")
 SB_PATH = "site/data/scoreboard.json"
+DIV_PATH = "pipeline/data/strc_dividend_schedule.json"
 VOLATILE_KEYS = {"generated_at_ct", "generated_at_label"}
 
 
@@ -105,6 +106,16 @@ def main(argv: list[str] | None = None) -> int:
     try:
         sb_file = wt / SB_PATH
         before = json.loads(sb_file.read_text(encoding="utf-8")) if sb_file.is_file() else {}
+        div_file = wt / DIV_PATH
+        div_before = div_file.read_text(encoding="utf-8") if div_file.is_file() else ""
+        # STRC dividend declarations (SEC EDGAR 8-Ks). Never fatal: on a fetch failure the stored
+        # schedule is used and accrual stops at the last declared record date.
+        upd = run([sys.executable, "pipeline/strc_dividends.py", "update"], cwd=wt, check=False)
+        div_log = upd.stdout + upd.stderr
+        print(div_log)
+        with (WORK_ROOT / "strc_dividends.log").open("a", encoding="utf-8") as f:
+            f.write(f"--- {now.isoformat(timespec='seconds')} exit {upd.returncode}\n{div_log}\n")
+        div_changed = (div_file.read_text(encoding="utf-8") if div_file.is_file() else "") != div_before
         build = run([sys.executable, "pipeline/build_scoreboard.py", "--book", str(book_path),
                      "--quotes-dir", str(args.quotes_dir), "--live-quotes", str(norm_path),
                      "--held-log", str(WORK_ROOT / "held.log"), "--now", now.isoformat(), "--strict"],
@@ -119,12 +130,13 @@ def main(argv: list[str] | None = None) -> int:
         if verify.returncode != 0:
             return 2
         after = json.loads(sb_file.read_text(encoding="utf-8"))
-        if before and _stable(before) == _stable(after):
+        if before and _stable(before) == _stable(after) and not div_changed:
             print("No scoreboard change; nothing to commit.")
             return 0
         rec, bk = after["record"], after["book"]
         msg = (f"Scoreboard refresh {ts} CT (box, read-only Robinhood quotes): "
-               f"open {rec['open_pnl']:+,.2f}, book ${bk['book_value']:,.2f}, mark as of {rec['open_mark_label']}")
+               f"open {rec['open_pnl']:+,.2f}, book ${bk['book_value']:,.2f}, mark as of {rec['open_mark_label']}"
+               + (f", STRC dividends paid ${bk['dividends_paid']:,.2f}" if "dividends_paid" in bk else ""))
         if args.mode == "dry-run":
             print("DRY RUN: " + msg)
             return 0
@@ -133,7 +145,9 @@ def main(argv: list[str] | None = None) -> int:
         else:
             branch = f"data/scoreboard-{ts}"
         run(["git", "checkout", "-q", "-B", branch], cwd=wt)
-        run(["git", "add", SB_PATH], cwd=wt)
+        run(["git", "add", "-f", SB_PATH], cwd=wt)
+        if div_file.is_file():
+            run(["git", "add", DIV_PATH], cwd=wt)
         run(["git", "commit", "-q", "-m", msg], cwd=wt)
         run(["git", "push", "-q", "origin", f"HEAD:{branch}"], cwd=wt)
         if args.mode == "preview":

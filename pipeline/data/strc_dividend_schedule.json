@@ -1,0 +1,1038 @@
+{
+  "security": "STRC",
+  "name": "Strategy Variable Rate Series A Perpetual Stretch Preferred Stock",
+  "issuer_cik": "1050446",
+  "about": "Declared STRC daily dividends: one row per record date with the issuer's payment date, cash per share and annual rate, and where each row was read. Written by pipeline/strc_dividends.py; never filled in by hand or extrapolated.",
+  "rows": [
+    {
+      "record_date": "2026-11-01",
+      "payment_date": "2026-11-02",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-02",
+      "payment_date": "2026-11-03",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-03",
+      "payment_date": "2026-11-04",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-04",
+      "payment_date": "2026-11-05",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-05",
+      "payment_date": "2026-11-06",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-06",
+      "payment_date": "2026-11-09",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-07",
+      "payment_date": "2026-11-09",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-08",
+      "payment_date": "2026-11-09",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-09",
+      "payment_date": "2026-11-10",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-10",
+      "payment_date": "2026-11-12",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-11",
+      "payment_date": "2026-11-12",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-12",
+      "payment_date": "2026-11-13",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-13",
+      "payment_date": "2026-11-16",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-14",
+      "payment_date": "2026-11-16",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-15",
+      "payment_date": "2026-11-16",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-16",
+      "payment_date": "2026-11-17",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-17",
+      "payment_date": "2026-11-18",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-18",
+      "payment_date": "2026-11-19",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-19",
+      "payment_date": "2026-11-20",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-20",
+      "payment_date": "2026-11-23",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-21",
+      "payment_date": "2026-11-23",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-22",
+      "payment_date": "2026-11-23",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-23",
+      "payment_date": "2026-11-24",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-24",
+      "payment_date": "2026-11-25",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-25",
+      "payment_date": "2026-11-27",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-26",
+      "payment_date": "2026-11-27",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-27",
+      "payment_date": "2026-11-30",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-28",
+      "payment_date": "2026-11-30",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-29",
+      "payment_date": "2026-11-30",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-11-30",
+      "payment_date": "2026-12-01",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "issuer_page",
+          "url": "https://www.strategy.com/strc/dividends",
+          "read_at_ct": "2026-11-29T17:12-06:00"
+        },
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526423400/mstr-20261015.htm",
+          "filed": "2026-10-16",
+          "accession": "0001193125-26-423400"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-01",
+      "payment_date": "2026-12-02",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-02",
+      "payment_date": "2026-12-03",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-03",
+      "payment_date": "2026-12-04",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-04",
+      "payment_date": "2026-12-07",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-05",
+      "payment_date": "2026-12-07",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-06",
+      "payment_date": "2026-12-07",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-07",
+      "payment_date": "2026-12-08",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-08",
+      "payment_date": "2026-12-09",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-09",
+      "payment_date": "2026-12-10",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-10",
+      "payment_date": "2026-12-11",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-11",
+      "payment_date": "2026-12-14",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-12",
+      "payment_date": "2026-12-14",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-13",
+      "payment_date": "2026-12-14",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-14",
+      "payment_date": "2026-12-15",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-15",
+      "payment_date": "2026-12-16",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-16",
+      "payment_date": "2026-12-17",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-17",
+      "payment_date": "2026-12-18",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-18",
+      "payment_date": "2026-12-21",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-19",
+      "payment_date": "2026-12-21",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-20",
+      "payment_date": "2026-12-21",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-21",
+      "payment_date": "2026-12-22",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-22",
+      "payment_date": "2026-12-23",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-23",
+      "payment_date": "2026-12-24",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-24",
+      "payment_date": "2026-12-28",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-25",
+      "payment_date": "2026-12-28",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-26",
+      "payment_date": "2026-12-28",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-27",
+      "payment_date": "2026-12-28",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-28",
+      "payment_date": "2026-12-29",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-29",
+      "payment_date": "2026-12-30",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-30",
+      "payment_date": "2026-12-31",
+      "per_share": 0.03,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    },
+    {
+      "record_date": "2026-12-31",
+      "payment_date": "2027-01-04",
+      "per_share": 0.04,
+      "rate_pct": 12.0,
+      "sources": [
+        {
+          "type": "sec_8k",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/mstr-20261116.htm",
+          "filed": "2026-11-16",
+          "accession": "0001193125-26-462151"
+        }
+      ]
+    }
+  ],
+  "checked_filings": {
+    "0001193125-26-470961": "no STRC daily table",
+    "0001193125-26-462151": "31 STRC record dates 2026-12-01..2026-12-31",
+    "0001193125-26-452693": "no STRC daily table",
+    "0001193125-26-442707": "no STRC daily table",
+    "0001193125-26-437776": "no STRC daily table",
+    "0001050446-26-000047": "no STRC daily table",
+    "0001193125-26-435451": "no STRC daily table",
+    "0001193125-26-431146": "no STRC daily table",
+    "0001193125-26-424688": "no STRC daily table",
+    "0001193125-26-423400": "30 STRC record dates 2026-11-01..2026-11-30",
+    "0001193125-26-419726": "no STRC daily table",
+    "0001193125-26-413164": "no STRC daily table",
+    "0001193125-26-409863": "no STRC daily table",
+    "0001193125-26-403417": "no STRC daily table",
+    "0001193125-26-401636": "no STRC daily table",
+    "0001193125-26-396093": "no STRC daily table",
+    "0001193125-26-389858": "no STRC daily table",
+    "0001193125-26-384402": "no STRC daily table",
+    "0001193125-26-377583": "no STRC daily table",
+    "0001193125-26-375463": "no STRC daily table",
+    "0001193125-26-361845": "no STRC daily table",
+    "0001193125-26-353240": "no STRC daily table",
+    "0001193125-26-341297": "no STRC daily table",
+    "0001193125-26-329565": "no STRC daily table"
+  }
+}
