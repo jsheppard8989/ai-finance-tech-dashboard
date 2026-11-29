@@ -1,5 +1,25 @@
 [
   {
+    "id": 737,
+    "podcast_name": "Moonshots with Peter Diamandis",
+    "episode_title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
+    "episode_date": "2026-11-28",
+    "summary": "The episode argues that longevity therapeutics could become an even bigger economic opportunity than AI, using GLP-1 and AI revenue/loss comparisons to frame how large the market may become. The hosts and David Sinclair contrast companies like Lilly, Anthropic, and OpenAI with the potential scale of anti-aging drugs, while Sinclair argues that age-related disease is a solvable problem rather than a biological destiny.\n\nSinclair explains his information-theory-of-aging thesis: aging is driven by loss of epigenetic information, and cells can be pushed back toward a younger state by restoring a reset program. He says his team has seen encouraging early human safety signals with ER100, a gene therapy aimed at retinal ganglion cells, but he is careful to frame it as a safety trial and not proof of efficacy. He also discusses SL100, a pill/drink-style program built from three molecules, saying it has produced strong rejuvenation signals in mice and could be line-of-sight for humans next year.\n\nA major theme is that AI will accelerate this field by improving clocks, screening molecules, and optimizing interventions much faster than traditional timelines. Sinclair and the hosts repeatedly stress that the bottleneck is not just molecule discovery, but validation, safety prediction, and regulatory cadence, though better AI tools could still cut years off the process. The episode also touches on reprogramming as a possible route to cancer treatment and memory restoration in dementia models.\n\nThe discussion broadens into the social and funding implications of longevity. Sinclair argues that public and private support, including Friends of Sinclair Lab, can let experiments start immediately instead of waiting through long grant cycles, and he says the broader impact of successful rejuvenation would reshape fear, ethics, and attitudes toward death. The hosts also raise contrarian questions about where the epigenetic \u201cbackup copy\u201d lives and whether it may be something other than DNA.",
+    "key_takeaways": [
+      "One host argues longevity could become a larger business than AI by comparing GLP-1 economics with AI revenue and losses.",
+      "David Sinclair says aging is not a fixed biological law and frames it as loss of epigenetic information that can be reset.",
+      "One host says ER100 showed visual improvement in at least two patients, but the point of the study was safety rather than efficacy.",
+      "David Sinclair says SL100 produced strong rejuvenation results in mice and that the molecules could go into humans next year.",
+      "One host says AI can compress longevity research timelines by improving clocks, intervention design, and screening at much faster speeds.",
+      "David Sinclair says his lab went from a three to four million dollar annual budget to zero, then started the next experiment literally the next day through nonprofit funding.",
+      "One host raises the possibility that the epigenetic backup copy may not be DNA and could involve another information medium."
+    ],
+    "investment_thesis": "Longevity may become a much larger market than AI if epigenetic reprogramming therapies translate from early human safety signals and mouse rejuvenation into scalable treatments.",
+    "key_tickers": [
+      "LLY"
+    ]
+  },
+  {
     "id": 736,
     "podcast_name": "Latent Space: The AI Engineer Podcast",
     "episode_title": "Inside the AI Training Data Market \u2014 Gabe Greenberg, G2i",
