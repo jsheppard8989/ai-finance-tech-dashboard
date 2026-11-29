@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "paper_only": true,
-  "generated_at_ct": "2026-11-27T11:40:42-06:00",
-  "generated_at_label": "Fri Nov 27, 11:40 AM CT",
+  "generated_at_ct": "2026-11-29T17:18:03-06:00",
+  "generated_at_label": "Sun Nov 29, 5:18 PM CT",
   "book_as_of_ct": "2026-11-23T09:17:00-06:00",
   "reset_date": "2026-11-15",
   "fill_rule": "Buys fill at ask - (ask - bid)/3 and sells at bid + (ask - bid)/3. Open trades are marked on the closing side of the same rule.",
@@ -29,11 +29,14 @@
   },
   "book": {
     "starting_cash": 100000.0,
-    "cash": 353.98,
+    "cash": 619.63,
+    "cash_before_dividends": 353.98,
+    "dividends_paid": 265.65,
+    "dividends_pending": 80.5,
     "open_value": 96695.02,
-    "book_value": 97049.0,
-    "total_pnl": -2951.0,
-    "total_return_pct": -2.95,
+    "book_value": 97314.65,
+    "total_pnl": -2685.35,
+    "total_return_pct": -2.69,
     "trades_pnl": -2790.0,
     "park_pnl": -161.0
   },
@@ -91,7 +94,7 @@
             "quote_time_ct": "2026-11-27T11:40:33-06:00",
             "quote_label": "Fri Nov 27, 11:40 AM CT",
             "fill": 99.136667,
-            "source": "Robinhood get_equity_quotes (read-only)",
+            "source": "three-a-day read, 2026-11-27.csv",
             "math": "99.13 + (99.15 - 99.13)/3 = 99.1367"
           }
         ],
@@ -99,7 +102,180 @@
         "pnl_math": "$79,805.02 - $79,966.02 = -$161.00; -0.20% of $79,966.02 max loss"
       }
     },
-    "park_rule": "Cash parked in STRC between official trades. It is sold only when a new approved trade needs more than the cash on hand, in the 9:00 to 11:00 AM CT window, or when we decide to flatten it."
+    "park_rule": "Cash parked in STRC between official trades. It is sold only when a new approved trade needs more than the cash on hand, in the 9:00 to 11:00 AM CT window, or when we decide to flatten it.",
+    "dividends": {
+      "ticker": "STRC",
+      "paid_total": 265.65,
+      "cash_credit": 265.65,
+      "pending_total": 80.5,
+      "paid_through": "2026-11-27",
+      "paid_through_label": "Fri Nov 27",
+      "first_record_date": "2026-11-17",
+      "last_record_date": "2026-11-29",
+      "rate_pct": 12.0,
+      "rows": [
+        {
+          "record_date": "2026-11-17",
+          "record_label": "Tue Nov 17",
+          "payment_date": "2026-11-18",
+          "payment_label": "Wed Nov 18",
+          "shares": 805,
+          "per_share": 0.03,
+          "rate_pct": 12.0,
+          "amount": 24.15,
+          "status": "paid",
+          "in_book_cash": false
+        },
+        {
+          "record_date": "2026-11-18",
+          "record_label": "Wed Nov 18",
+          "payment_date": "2026-11-19",
+          "payment_label": "Thu Nov 19",
+          "shares": 805,
+          "per_share": 0.04,
+          "rate_pct": 12.0,
+          "amount": 32.2,
+          "status": "paid",
+          "in_book_cash": false
+        },
+        {
+          "record_date": "2026-11-19",
+          "record_label": "Thu Nov 19",
+          "payment_date": "2026-11-20",
+          "payment_label": "Fri Nov 20",
+          "shares": 805,
+          "per_share": 0.03,
+          "rate_pct": 12.0,
+          "amount": 24.15,
+          "status": "paid",
+          "in_book_cash": false
+        },
+        {
+          "record_date": "2026-11-20",
+          "record_label": "Fri Nov 20",
+          "payment_date": "2026-11-23",
+          "payment_label": "Mon Nov 23",
+          "shares": 805,
+          "per_share": 0.03,
+          "rate_pct": 12.0,
+          "amount": 24.15,
+          "status": "paid",
+          "in_book_cash": false
+        },
+        {
+          "record_date": "2026-11-21",
+          "record_label": "Sat Nov 21",
+          "payment_date": "2026-11-23",
+          "payment_label": "Mon Nov 23",
+          "shares": 805,
+          "per_share": 0.04,
+          "rate_pct": 12.0,
+          "amount": 32.2,
+          "status": "paid",
+          "in_book_cash": false
+        },
+        {
+          "record_date": "2026-11-22",
+          "record_label": "Sun Nov 22",
+          "payment_date": "2026-11-23",
+          "payment_label": "Mon Nov 23",
+          "shares": 805,
+          "per_share": 0.03,
+          "rate_pct": 12.0,
+          "amount": 24.15,
+          "status": "paid",
+          "in_book_cash": false
+        },
+        {
+          "record_date": "2026-11-23",
+          "record_label": "Mon Nov 23",
+          "payment_date": "2026-11-24",
+          "payment_label": "Tue Nov 24",
+          "shares": 805,
+          "per_share": 0.03,
+          "rate_pct": 12.0,
+          "amount": 24.15,
+          "status": "paid",
+          "in_book_cash": false
+        },
+        {
+          "record_date": "2026-11-24",
+          "record_label": "Tue Nov 24",
+          "payment_date": "2026-11-25",
+          "payment_label": "Wed Nov 25",
+          "shares": 805,
+          "per_share": 0.04,
+          "rate_pct": 12.0,
+          "amount": 32.2,
+          "status": "paid",
+          "in_book_cash": false
+        },
+        {
+          "record_date": "2026-11-25",
+          "record_label": "Wed Nov 25",
+          "payment_date": "2026-11-27",
+          "payment_label": "Fri Nov 27",
+          "shares": 805,
+          "per_share": 0.03,
+          "rate_pct": 12.0,
+          "amount": 24.15,
+          "status": "paid",
+          "in_book_cash": false
+        },
+        {
+          "record_date": "2026-11-26",
+          "record_label": "Thu Nov 26",
+          "payment_date": "2026-11-27",
+          "payment_label": "Fri Nov 27",
+          "shares": 805,
+          "per_share": 0.03,
+          "rate_pct": 12.0,
+          "amount": 24.15,
+          "status": "paid",
+          "in_book_cash": false
+        },
+        {
+          "record_date": "2026-11-27",
+          "record_label": "Fri Nov 27",
+          "payment_date": "2026-11-30",
+          "payment_label": "Mon Nov 30",
+          "shares": 805,
+          "per_share": 0.04,
+          "rate_pct": 12.0,
+          "amount": 32.2,
+          "status": "pending",
+          "in_book_cash": false
+        },
+        {
+          "record_date": "2026-11-28",
+          "record_label": "Sat Nov 28",
+          "payment_date": "2026-11-30",
+          "payment_label": "Mon Nov 30",
+          "shares": 805,
+          "per_share": 0.03,
+          "rate_pct": 12.0,
+          "amount": 24.15,
+          "status": "pending",
+          "in_book_cash": false
+        },
+        {
+          "record_date": "2026-11-29",
+          "record_label": "Sun Nov 29",
+          "payment_date": "2026-11-30",
+          "payment_label": "Mon Nov 30",
+          "shares": 805,
+          "per_share": 0.03,
+          "rate_pct": 12.0,
+          "amount": 24.15,
+          "status": "pending",
+          "in_book_cash": false
+        }
+      ],
+      "gap": null,
+      "label": "STRC dividends to cash",
+      "rule": "STRC pays a dividend for every calendar day (12.00%/yr, as declared by Strategy), paid the next business day. Shares count for a record date if held at the start of that day and at 5:00 PM ET; cash is credited on the payment date and stays in the cash sleeve.",
+      "source": "Strategy Inc 8-K dividend declarations on SEC EDGAR and strategy.com/strc/dividends (pipeline/data/strc_dividend_schedule.json)."
+    }
   },
   "open": [
     {
@@ -165,7 +341,7 @@
               "quote_label": "Fri Nov 27, 11:40 AM CT",
               "fill": 1.403333,
               "math": "1.39 + (1.43 - 1.39)/3 = 1.4033",
-              "source": "Robinhood get_option_quotes (read-only)"
+              "source": "three-a-day read, 2026-11-27.csv"
             },
             {
               "leg": "88C",
@@ -176,7 +352,7 @@
               "quote_label": "Fri Nov 27, 11:40 AM CT",
               "fill": 0.126667,
               "math": "0.13 - (0.13 - 0.12)/3 = 0.1267",
-              "source": "Robinhood get_option_quotes (read-only)"
+              "source": "three-a-day read, 2026-11-27.csv"
             }
           ],
           "math": "(1.4033 - 0.1267) × 90 × 100 = $11,490.00 (rounded)",
@@ -247,7 +423,7 @@
               "quote_label": "Fri Nov 27, 11:40 AM CT",
               "fill": 13.816667,
               "math": "13.60 + (14.25 - 13.60)/3 = 13.8167",
-              "source": "Robinhood get_option_quotes (read-only)"
+              "source": "three-a-day read, 2026-11-27.csv"
             },
             {
               "leg": "340C",
@@ -258,7 +434,7 @@
               "quote_label": "Fri Nov 27, 11:40 AM CT",
               "fill": 4.816667,
               "math": "4.90 - (4.90 - 4.65)/3 = 4.8167",
-              "source": "Robinhood get_option_quotes (read-only)"
+              "source": "three-a-day read, 2026-11-27.csv"
             }
           ],
           "math": "(13.8167 - 4.8167) × 6 × 100 = $5,400.00",
@@ -671,7 +847,7 @@
   "equity_curve": {
     "base_date": "2026-11-13",
     "base_spy_close": 754.37,
-    "note": "Book: $100,000 paper book since the Nov 15 reset, including the STRC cash park, valued at each session's last complete quote read with the closing-side fill rule. SPY: $100,000 at the Nov 13 official close, valued at each official daily close.",
+    "note": "Book: $100,000 paper book since the Nov 15 reset, including the STRC cash park, valued at each session's last complete quote read with the closing-side fill rule, plus STRC dividends paid by that date. SPY: $100,000 at the Nov 13 official close, valued at each official daily close.",
     "points": [
       {
         "date": "2026-11-15",
@@ -701,7 +877,7 @@
         "date": "2026-11-18",
         "label": "Nov 18",
         "read_label": "Wed Nov 18, 2:56 PM CT",
-        "book_value": 97212.01,
+        "book_value": 97236.16,
         "spy_close": 730.2,
         "spy_value": 96796.0
       },
@@ -709,7 +885,7 @@
         "date": "2026-11-19",
         "label": "Nov 19",
         "read_label": "Thu Nov 19, 3:00 PM CT",
-        "book_value": 96044.76,
+        "book_value": 96101.11,
         "spy_close": 715.87,
         "spy_value": 94896.4
       },
@@ -717,7 +893,7 @@
         "date": "2026-11-20",
         "label": "Nov 20",
         "read_label": "Fri Nov 20, 3:01 PM CT",
-        "book_value": 93684.65,
+        "book_value": 93765.15,
         "spy_close": 689.81,
         "spy_value": 91441.87
       },
@@ -725,7 +901,7 @@
         "date": "2026-11-23",
         "label": "Nov 23",
         "read_label": "Mon Nov 23, 2:59 PM CT",
-        "book_value": 100181.81,
+        "book_value": 100342.81,
         "spy_close": 722.29,
         "spy_value": 95747.44
       },
@@ -733,7 +909,7 @@
         "date": "2026-11-24",
         "label": "Nov 24",
         "read_label": "Tue Nov 24, 2:59 PM CT",
-        "book_value": 97786.63,
+        "book_value": 97971.78,
         "spy_close": 718.78,
         "spy_value": 95282.16
       }
