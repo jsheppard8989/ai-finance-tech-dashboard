@@ -6,8 +6,8 @@
       "source_type": "podcast",
       "source_name": "The a16z Show",
       "source_date": "2026-11-29",
-      "summary": "The episode centers on Maddox\u2019s view that home robotics should start with one reliable job, not a general-purpose humanoid. Mayhul Nariowala argues the company began by solving floor cleaning, then building trust through reliability, perception, and repeated real-world performance before expanding into broader household tasks.\n\nA major technical theme is that robotics is far harder than software, especially in messy home environments where failures are difficult to diagnose. Mayhul says Maddox spent about three and a half years reaching \u201cfive nines\u201d of SLAM accuracy and claims the company is among the only ones with such precise mapping. He also emphasizes that all processing happens locally on the robot, with no cloud, as part of the security and product design.\n\nThe business side focuses on real-world scale and data. The host notes Maddox has raised over $60 million, while Mayhul says the company has data from over 16,000 homes, produces about 200 robots per day when running smoothly, and has grown from 9 employees in early 2020 to more than 200. Pricing is framed around roughly $2,000 or less, with earlier iterations around $1,000 to $1,500, to make the device more like consumer electronics than a luxury purchase.\n\nThe roadmap is explicitly phased: trusted floor cleaner first, then trusted organizer, then trusted housekeeper. Mayhul contrasts Maddox\u2019s vision-first approach with older robots like iRobot, arguing those products were built before modern computer vision and could not see homes in full 3D. The episode\u2019s broader thesis is that reliability, on-device intelligence, and household data are the path to durable adoption.",
-      "key_takeaway": "Maddox\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
+      "summary": "The episode centers on Matic\u2019s view that home robotics should start with one reliable job, not a general-purpose humanoid. Mehul Nariyawala argues the company began by solving floor cleaning, then building trust through reliability, perception, and repeated real-world performance before expanding into broader household tasks.\n\nA major technical theme is that robotics is far harder than software, especially in messy home environments where failures are difficult to diagnose. Mehul says Matic spent about three and a half years reaching \u201cfive nines\u201d of SLAM accuracy and claims the company is among the only ones with such precise mapping. He also emphasizes that all processing happens locally on the robot, with no cloud, as part of the security and product design.\n\nThe business side focuses on real-world scale and data. The host notes Matic has raised over $60 million, while Mehul says the company has data from over 16,000 homes, produces about 200 robots per day when running smoothly, and has grown from 9 employees in early 2020 to more than 200. Pricing is framed around roughly $2,000 or less, with earlier iterations around $1,000 to $1,500, to make the device more like consumer electronics than a luxury purchase.\n\nThe roadmap is explicitly phased: trusted floor cleaner first, then trusted organizer, then trusted housekeeper. Mehul contrasts Matic\u2019s vision-first approach with older robots like iRobot, arguing those products were built before modern computer vision and could not see homes in full 3D. The episode\u2019s broader thesis is that reliability, on-device intelligence, and household data are the path to durable adoption.",
+      "key_takeaway": "Matic\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
       "tickers_mentioned": [
         "IRBT"
       ],
@@ -20,15 +20,15 @@
       "podcast_episode_id": 738,
       "notable_quotes": [
         {
-          "speaker": "Mayhul Nariowala (co-founder and president, Maddox)",
+          "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
           "quote": "It took us about three and a half years to get to a point where it's has a five nines of accuracy."
         },
         {
-          "speaker": "Mayhul Nariowala (co-founder and president, Maddox)",
+          "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
           "quote": "Everything just processed locally on this machine."
         },
         {
-          "speaker": "Mayhul Nariowala (co-founder and president, Maddox)",
+          "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
           "quote": "If hardware is 10x harder than software, I think robotics is 100x harder."
         }
       ]
@@ -53,15 +53,15 @@
       "podcast_episode_id": 739,
       "notable_quotes": [
         {
-          "speaker": "Felix Zulough",
+          "speaker": "Felix Zulauf",
           "quote": "Right now you have the S&P technology sector. X the six big companies. Having earnings growth of about one hundred percent, the little bit over one hundred percent, the last 12 months and you have a net profit margin of about 60%."
         },
         {
-          "speaker": "Felix Zulough",
+          "speaker": "Felix Zulauf",
           "quote": "I called for a top in bond yields a few weeks ago when we were in my target range of 5 and the quarter to 5 and the half percent for 10 year treasuries and I said we have about 200 basis points on the downside for the next 12 months"
         },
         {
-          "speaker": "Felix Zulough",
+          "speaker": "Felix Zulauf",
           "quote": "Now we are undershooting that and we are undershooting it not for fundamental reasons. We are undershooting it because there is liquidation pressure in the market. There are margin calls and the leverage guys have to get out of their positions"
         }
       ]
@@ -17858,7 +17858,7 @@
       "first_detected_episode_id": 719,
       "first_detected_speaker": "Gavin Baker",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough"
+      "last_mentioned_speaker": "Felix Zulauf"
     },
     {
       "id": 356,
@@ -17930,7 +17930,7 @@
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough"
+      "last_mentioned_speaker": "Felix Zulauf"
     },
     {
       "id": 342,
@@ -18578,7 +18578,7 @@
       "first_detected_episode_id": 592,
       "first_detected_speaker": "Karan Singhal",
       "last_mentioned_episode_id": 738,
-      "last_mentioned_speaker": "Mayhul Nariowala"
+      "last_mentioned_speaker": "Mehul Nariyawala"
     },
     {
       "id": 314,
@@ -19640,7 +19640,7 @@
       "first_detected_episode_id": 320,
       "first_detected_speaker": "Liaquat Ahamed",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough"
+      "last_mentioned_speaker": "Felix Zulauf"
     },
     {
       "id": 279,
@@ -19676,7 +19676,7 @@
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough"
+      "last_mentioned_speaker": "Felix Zulauf"
     },
     {
       "id": 256,
@@ -19712,7 +19712,7 @@
       "first_detected_episode_id": 297,
       "first_detected_speaker": "Chris Semenuk",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough"
+      "last_mentioned_speaker": "Felix Zulauf"
     },
     {
       "id": 258,
