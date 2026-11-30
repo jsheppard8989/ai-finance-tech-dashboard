@@ -3,7 +3,7 @@
 
 const dashboardData = {
   schemaVersion: 2,
-  generatedAt: "2026-11-29T13:58:01.888028",
+  generatedAt: "2026-11-29T21:49:00.659492",
   chartsVersion: "2026-11-29T13:57:23.946896",
   priceSnapshot: {
   "AAPL": {
@@ -1591,8 +1591,8 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "The a16z Show",
       "source_date": "2026-11-29",
-      "summary": "The episode centers on Maddox\u2019s view that home robotics should start with one reliable job, not a general-purpose humanoid. Mayhul Nariowala argues the company began by solving floor cleaning, then building trust through reliability, perception, and repeated real-world performance before expanding into broader household tasks.\n\nA major technical theme is that robotics is far harder than software, especially in messy home environments where failures are difficult to diagnose. Mayhul says Maddox spent about three and a half years reaching \u201cfive nines\u201d of SLAM accuracy and claims the company is among the only ones with such precise mapping. He also emphasizes that all processing happens locally on the robot, with no cloud, as part of the security and product design.\n\nThe business side focuses on real-world scale and data. The host notes Maddox has raised over $60 million, while Mayhul says the company has data from over 16,000 homes, produces about 200 robots per day when running smoothly, and has grown from 9 employees in early 2020 to more than 200. Pricing is framed around roughly $2,000 or less, with earlier iterations around $1,000 to $1,500, to make the device more like consumer electronics than a luxury purchase.\n\nThe roadmap is explicitly phased: trusted floor cleaner first, then trusted organizer, then trusted housekeeper. Mayhul contrasts Maddox\u2019s vision-first approach with older robots like iRobot, arguing those products were built before modern computer vision and could not see homes in full 3D. The episode\u2019s broader thesis is that reliability, on-device intelligence, and household data are the path to durable adoption.",
-      "key_takeaway": "Maddox\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
+      "summary": "The episode centers on Matic\u2019s view that home robotics should start with one reliable job, not a general-purpose humanoid. Mehul Nariyawala argues the company began by solving floor cleaning, then building trust through reliability, perception, and repeated real-world performance before expanding into broader household tasks.\n\nA major technical theme is that robotics is far harder than software, especially in messy home environments where failures are difficult to diagnose. Mehul says Matic spent about three and a half years reaching \u201cfive nines\u201d of SLAM accuracy and claims the company is among the only ones with such precise mapping. He also emphasizes that all processing happens locally on the robot, with no cloud, as part of the security and product design.\n\nThe business side focuses on real-world scale and data. The host notes Matic has raised over $60 million, while Mehul says the company has data from over 16,000 homes, produces about 200 robots per day when running smoothly, and has grown from 9 employees in early 2020 to more than 200. Pricing is framed around roughly $2,000 or less, with earlier iterations around $1,000 to $1,500, to make the device more like consumer electronics than a luxury purchase.\n\nThe roadmap is explicitly phased: trusted floor cleaner first, then trusted organizer, then trusted housekeeper. Mehul contrasts Matic\u2019s vision-first approach with older robots like iRobot, arguing those products were built before modern computer vision and could not see homes in full 3D. The episode\u2019s broader thesis is that reliability, on-device intelligence, and household data are the path to durable adoption.",
+      "key_takeaway": "Matic\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
       "tickers_mentioned": [
         "IRBT"
       ],
@@ -1605,15 +1605,15 @@ const dashboardData = {
       "podcast_episode_id": 738,
       "notable_quotes": [
         {
-          "speaker": "Mayhul Nariowala (co-founder and president, Maddox)",
+          "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
           "quote": "It took us about three and a half years to get to a point where it's has a five nines of accuracy."
         },
         {
-          "speaker": "Mayhul Nariowala (co-founder and president, Maddox)",
+          "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
           "quote": "Everything just processed locally on this machine."
         },
         {
-          "speaker": "Mayhul Nariowala (co-founder and president, Maddox)",
+          "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
           "quote": "If hardware is 10x harder than software, I think robotics is 100x harder."
         }
       ]
@@ -1638,15 +1638,15 @@ const dashboardData = {
       "podcast_episode_id": 739,
       "notable_quotes": [
         {
-          "speaker": "Felix Zulough",
+          "speaker": "Felix Zulauf",
           "quote": "Right now you have the S&P technology sector. X the six big companies. Having earnings growth of about one hundred percent, the little bit over one hundred percent, the last 12 months and you have a net profit margin of about 60%."
         },
         {
-          "speaker": "Felix Zulough",
+          "speaker": "Felix Zulauf",
           "quote": "I called for a top in bond yields a few weeks ago when we were in my target range of 5 and the quarter to 5 and the half percent for 10 year treasuries and I said we have about 200 basis points on the downside for the next 12 months"
         },
         {
-          "speaker": "Felix Zulough",
+          "speaker": "Felix Zulauf",
           "quote": "Now we are undershooting that and we are undershooting it not for fundamental reasons. We are undershooting it because there is liquidation pressure in the market. There are margin calls and the leverage guys have to get out of their positions"
         }
       ]
@@ -19443,7 +19443,7 @@ const dashboardData = {
       "first_detected_episode_id": 719,
       "first_detected_speaker": "Gavin Baker",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough"
+      "last_mentioned_speaker": "Felix Zulauf"
     },
     {
       "id": 356,
@@ -19515,7 +19515,7 @@ const dashboardData = {
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough"
+      "last_mentioned_speaker": "Felix Zulauf"
     },
     {
       "id": 342,
@@ -20163,7 +20163,7 @@ const dashboardData = {
       "first_detected_episode_id": 592,
       "first_detected_speaker": "Karan Singhal",
       "last_mentioned_episode_id": 738,
-      "last_mentioned_speaker": "Mayhul Nariowala"
+      "last_mentioned_speaker": "Mehul Nariyawala"
     },
     {
       "id": 314,
@@ -21225,7 +21225,7 @@ const dashboardData = {
       "first_detected_episode_id": 320,
       "first_detected_speaker": "Liaquat Ahamed",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough"
+      "last_mentioned_speaker": "Felix Zulauf"
     },
     {
       "id": 279,
@@ -21261,7 +21261,7 @@ const dashboardData = {
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough"
+      "last_mentioned_speaker": "Felix Zulauf"
     },
     {
       "id": 256,
@@ -21297,7 +21297,7 @@ const dashboardData = {
       "first_detected_episode_id": 297,
       "first_detected_speaker": "Chris Semenuk",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough"
+      "last_mentioned_speaker": "Felix Zulauf"
     },
     {
       "id": 258,
@@ -23237,15 +23237,15 @@ const dashboardData = {
       "podcast_episode_id": 739,
       "notable_quotes": [
         {
-          "speaker": "Felix Zulough",
+          "speaker": "Felix Zulauf",
           "quote": "Right now you have the S&P technology sector. X the six big companies. Having earnings growth of about one hundred percent, the little bit over one hundred percent, the last 12 months and you have a net profit margin of about 60%."
         },
         {
-          "speaker": "Felix Zulough",
+          "speaker": "Felix Zulauf",
           "quote": "I called for a top in bond yields a few weeks ago when we were in my target range of 5 and the quarter to 5 and the half percent for 10 year treasuries and I said we have about 200 basis points on the downside for the next 12 months"
         },
         {
-          "speaker": "Felix Zulough",
+          "speaker": "Felix Zulauf",
           "quote": "Now we are undershooting that and we are undershooting it not for fundamental reasons. We are undershooting it because there is liquidation pressure in the market. There are margin calls and the leverage guys have to get out of their positions"
         }
       ],
@@ -23261,8 +23261,8 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "The a16z Show",
       "source_date": "2026-11-29",
-      "summary": "The episode centers on Maddox\u2019s view that home robotics should start with one reliable job, not a general-purpose humanoid. Mayhul Nariowala argues the company began by solving floor cleaning, then building trust through reliability, perception, and repeated real-world performance before expanding into broader household tasks.\n\nA major technical theme is that robotics is far harder than software, especially in messy home environments where failures are difficult to diagnose. Mayhul says Maddox spent about three and a half years reaching \u201cfive nines\u201d of SLAM accuracy and claims the company is among the only ones with such precise mapping. He also emphasizes that all processing happens locally on the robot, with no cloud, as part of the security and product design.\n\nThe business side focuses on real-world scale and data. The host notes Maddox has raised over $60 million, while Mayhul says the company has data from over 16,000 homes, produces about 200 robots per day when running smoothly, and has grown from 9 employees in early 2020 to more than 200. Pricing is framed around roughly $2,000 or less, with earlier iterations around $1,000 to $1,500, to make the device more like consumer electronics than a luxury purchase.\n\nThe roadmap is explicitly phased: trusted floor cleaner first, then trusted organizer, then trusted housekeeper. Mayhul contrasts Maddox\u2019s vision-first approach with older robots like iRobot, arguing those products were built before modern computer vision and could not see homes in full 3D. The episode\u2019s broader thesis is that reliability, on-device intelligence, and household data are the path to durable adoption.",
-      "key_takeaway": "Maddox\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
+      "summary": "The episode centers on Matic\u2019s view that home robotics should start with one reliable job, not a general-purpose humanoid. Mehul Nariyawala argues the company began by solving floor cleaning, then building trust through reliability, perception, and repeated real-world performance before expanding into broader household tasks.\n\nA major technical theme is that robotics is far harder than software, especially in messy home environments where failures are difficult to diagnose. Mehul says Matic spent about three and a half years reaching \u201cfive nines\u201d of SLAM accuracy and claims the company is among the only ones with such precise mapping. He also emphasizes that all processing happens locally on the robot, with no cloud, as part of the security and product design.\n\nThe business side focuses on real-world scale and data. The host notes Matic has raised over $60 million, while Mehul says the company has data from over 16,000 homes, produces about 200 robots per day when running smoothly, and has grown from 9 employees in early 2020 to more than 200. Pricing is framed around roughly $2,000 or less, with earlier iterations around $1,000 to $1,500, to make the device more like consumer electronics than a luxury purchase.\n\nThe roadmap is explicitly phased: trusted floor cleaner first, then trusted organizer, then trusted housekeeper. Mehul contrasts Matic\u2019s vision-first approach with older robots like iRobot, arguing those products were built before modern computer vision and could not see homes in full 3D. The episode\u2019s broader thesis is that reliability, on-device intelligence, and household data are the path to durable adoption.",
+      "key_takeaway": "Matic\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
       "tickers_mentioned": [
         "IRBT"
       ],
@@ -23275,15 +23275,15 @@ const dashboardData = {
       "podcast_episode_id": 738,
       "notable_quotes": [
         {
-          "speaker": "Mayhul Nariowala (co-founder and president, Maddox)",
+          "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
           "quote": "It took us about three and a half years to get to a point where it's has a five nines of accuracy."
         },
         {
-          "speaker": "Mayhul Nariowala (co-founder and president, Maddox)",
+          "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
           "quote": "Everything just processed locally on this machine."
         },
         {
-          "speaker": "Mayhul Nariowala (co-founder and president, Maddox)",
+          "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
           "quote": "If hardware is 10x harder than software, I think robotics is 100x harder."
         }
       ],
@@ -23854,7 +23854,7 @@ const dashboardData = {
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough",
+      "last_mentioned_speaker": "Felix Zulauf",
       "novelty_score": 1.6904,
       "overton_score": 1.6904,
       "resonance_pct": 72,
@@ -24022,7 +24022,7 @@ const dashboardData = {
       "first_detected_episode_id": 297,
       "first_detected_speaker": "Chris Semenuk",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough",
+      "last_mentioned_speaker": "Felix Zulauf",
       "novelty_score": 1.2128,
       "overton_score": 1.2128,
       "resonance_pct": 64,
@@ -24220,7 +24220,7 @@ const dashboardData = {
       "first_detected_episode_id": 320,
       "first_detected_speaker": "Liaquat Ahamed",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough",
+      "last_mentioned_speaker": "Felix Zulauf",
       "novelty_score": 0.4812,
       "overton_score": 0.4812,
       "resonance_pct": 44,
@@ -24278,7 +24278,7 @@ const dashboardData = {
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
       "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulough",
+      "last_mentioned_speaker": "Felix Zulauf",
       "novelty_score": 4.2016,
       "overton_score": 4.2016,
       "resonance_pct": 94,
@@ -69016,12 +69016,12 @@ const dashboardData = {
     "id": 743,
     "insight_id": 749,
     "podcast_episode_id": 738,
-    "overview": "The non-obvious signal here is not simply that home robotics is hard, but that Maddox is treating reliability as a product architecture problem, not just a model problem. The episode makes clear that the company is using a narrow, repeatable use case to accumulate operational trust, quality-control feedback, and household data before broadening task scope. That matters because the moat is framed as a systems stack: perception, on-device inference, manufacturing discipline, and post-sale learning loops all have to work together. Another overlooked point is the emphasis on local processing as part of the product promise; this is not just a privacy talking point but a design choice that can reduce latency, simplify failure modes, and make the robot more predictable in messy homes. The scale claim also matters: 16,000+ homes is large enough to suggest meaningful edge-case exposure, but still small enough that the company is likely early in the reliability curve, not mature. The tension to watch is whether the company can turn that early household data advantage into measurable reliability gains fast enough to justify expansion into manipulation-heavy tasks.",
+    "overview": "The non-obvious signal here is not simply that home robotics is hard, but that Matic is treating reliability as a product architecture problem, not just a model problem. The episode makes clear that the company is using a narrow, repeatable use case to accumulate operational trust, quality-control feedback, and household data before broadening task scope. That matters because the moat is framed as a systems stack: perception, on-device inference, manufacturing discipline, and post-sale learning loops all have to work together. Another overlooked point is the emphasis on local processing as part of the product promise; this is not just a privacy talking point but a design choice that can reduce latency, simplify failure modes, and make the robot more predictable in messy homes. The scale claim also matters: 16,000+ homes is large enough to suggest meaningful edge-case exposure, but still small enough that the company is likely early in the reliability curve, not mature. The tension to watch is whether the company can turn that early household data advantage into measurable reliability gains fast enough to justify expansion into manipulation-heavy tasks.",
     "key_takeaways_detailed": [],
-    "investment_thesis": "The actionable read is to treat Maddox as a reliability-led robotics platform, not a generic consumer gadget story. What matters next is whether the company can keep shipping at volume while reducing field failures, return rates, and support burden as it expands from floor cleaning into organizer and housekeeper functions. The key investment question is whether the local-processing, vision-first stack produces better real-world uptime and safer behavior than cloud-tethered or more general-purpose alternatives. That means the most important indicators are not flashy demos, but shipment quality, third-party or customer-observable performance metrics, and evidence that the installed base is producing a durable data flywheel. If those indicators improve, the thesis supports a broader multi-product household robotics line; if they stall, the product may remain a niche appliance rather than a platform.",
+    "investment_thesis": "The actionable read is to treat Matic as a reliability-led robotics platform, not a generic consumer gadget story. What matters next is whether the company can keep shipping at volume while reducing field failures, return rates, and support burden as it expands from floor cleaning into organizer and housekeeper functions. The key investment question is whether the local-processing, vision-first stack produces better real-world uptime and safer behavior than cloud-tethered or more general-purpose alternatives. That means the most important indicators are not flashy demos, but shipment quality, third-party or customer-observable performance metrics, and evidence that the installed base is producing a durable data flywheel. If those indicators improve, the thesis supports a broader multi-product household robotics line; if they stall, the product may remain a niche appliance rather than a platform.",
     "ticker_analysis": {
       "IRBT": {
-        "rationale": "iRobot is the closest public-market reference point in the home robot vacuum category and is used in the episode as the foil for Maddox's vision-first approach. The discussion suggests that legacy vacuum robots were built before modern computer vision, which frames IRBT as a category pioneer that may have weaker technical leverage in the next generation of home robotics.",
+        "rationale": "iRobot is the closest public-market reference point in the home robot vacuum category and is used in the episode as the foil for Matic's vision-first approach. The discussion suggests that legacy vacuum robots were built before modern computer vision, which frames IRBT as a category pioneer that may have weaker technical leverage in the next generation of home robotics.",
         "positioning": "Watch",
         "risk": "The main risk is that the market views IRBT as structurally displaced by newer products with better perception, safer autonomy, and broader task capability, while its legacy brand may not translate into a durable premium in a more intelligent robotics cycle."
       }
@@ -69046,9 +69046,9 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-11-29T07:00:53.736406",
     "updated_at": "2026-11-29 13:00:53",
-    "episode_evidence": "Mayhul Nariowala (co-founder and president, Maddox): \"It took us about three and a half years to get to a point where it's has a five nines of accuracy.\"\nMayhul Nariowala (co-founder and president, Maddox): \"Everything just processed locally on this machine.\"\none host: \"I know today, you guys have raised over 60 million dollars.\"\nMayhul Nariowala (co-founder and president, Maddox): \"You guys have real data from being and over 16,000 homes.\"\nMayhul Nariowala (co-founder and president, Maddox): \"If hardware is 10x harder than software, I think robotics is 100x harder.\"",
+    "episode_evidence": "Mehul Nariyawala (co-founder and president, Matic): \"It took us about three and a half years to get to a point where it's has a five nines of accuracy.\"\nMehul Nariyawala (co-founder and president, Matic): \"Everything just processed locally on this machine.\"\nSophia Dew: \"I know today, you guys have raised over 60 million dollars.\"\nMehul Nariyawala (co-founder and president, Matic): \"You guys have real data from being and over 16,000 homes.\"\nMehul Nariyawala (co-founder and president, Matic): \"If hardware is 10x harder than software, I think robotics is 100x harder.\"",
     "falsification_tracks": [
-      "By 2027-12-31, if independent robotics evaluations do not confirm Maddox's claimed five-nines SLAM performance and instead place localization accuracy closer to 80%, the reliability moat thesis is weakened. Source: third-party robotics benchmark report.",
+      "By 2027-12-31, if independent robotics evaluations do not confirm Matic's claimed five-nines SLAM performance and instead place localization accuracy closer to 80%, the reliability moat thesis is weakened. Source: third-party robotics benchmark report.",
       "By the next quarterly report after unit shipments exceed 18,000, if warranty expense or return rates are above 2% of revenue, the trust-building thesis would be in doubt. Source: company 10-Q.",
       "By 2027-12-31, if product disclosures or network analysis show meaningful cloud dependence despite the stated local-only architecture, the on-device differentiation claim fails. Source: privacy policy and technical documentation.",
       "By 2028-12-31, if the company has not launched a commercially available organizer or housekeeper product, the phased roadmap thesis is broken. Source: product launch announcement or 8-K.",
@@ -69116,7 +69116,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-11-29T13:56:17.978807",
     "updated_at": "2026-11-29 19:56:17",
-    "episode_evidence": "Felix Zulough: Right now you have the S&P technology sector. X the six big companies. Having earnings growth of about one hundred percent, the little bit over one hundred percent, the last 12 months and you have a net profit margin of about 60%.\nFelix Zulough: That is clearly unsustainable and many of the companies who are making so much money, particularly in the semi-conductor and chip the sector, you know, four years ago they had negative profit margins.\nFelix Zulough: I called for a top in bond yields a few weeks ago when we were in my target range of 5 and the quarter to 5 and the half percent for 10 year treasuries and I said we have about 200 basis points on the downside for the next 12 months\nFelix Zulough: Now we are undershooting that and we are undershooting it not for fundamental reasons. We are undershooting it because there is liquidation pressure in the market. There are margin calls and the leverage guys have to get out of their positions\nFelix Zulough: I expect stocks to rally in the first quarter and I expect gold to rally in the first quarter.",
+    "episode_evidence": "Felix Zulauf: Right now you have the S&P technology sector. X the six big companies. Having earnings growth of about one hundred percent, the little bit over one hundred percent, the last 12 months and you have a net profit margin of about 60%.\nFelix Zulauf: That is clearly unsustainable and many of the companies who are making so much money, particularly in the semi-conductor and chip the sector, you know, four years ago they had negative profit margins.\nFelix Zulauf: I called for a top in bond yields a few weeks ago when we were in my target range of 5 and the quarter to 5 and the half percent for 10 year treasuries and I said we have about 200 basis points on the downside for the next 12 months\nFelix Zulauf: Now we are undershooting that and we are undershooting it not for fundamental reasons. We are undershooting it because there is liquidation pressure in the market. There are margin calls and the leverage guys have to get out of their positions\nFelix Zulauf: I expect stocks to rally in the first quarter and I expect gold to rally in the first quarter.",
     "falsification_tracks": [
       "By 2026-12-31, SPX does not trade in the 6900-7100 zone; S&P Dow Jones Indices daily close.",
       "By 2026-12-31, NDX is not below 26,000; Nasdaq official index data.",
@@ -69179,7 +69179,7 @@ const dashboardData = {
   {
     "id": 1348,
     "term": "Five nines of accuracy",
-    "definition": "A very high reliability standard, implying performance that is extremely close to perfect in the relevant SLAM system. The episode uses it to argue Maddox has solved a difficult core robotics problem.",
+    "definition": "A very high reliability standard, implying performance that is extremely close to perfect in the relevant SLAM system. The episode uses it to argue Matic has solved a difficult core robotics problem.",
     "investment_implications": "If true and measurable, it would support a defensible technical moat in home robotics.",
     "source_type": "auto_extracted",
     "mention_count": 1,
@@ -69880,7 +69880,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-23",
     "mention_score": 2,
-    "mention_score_decayed": 1.78,
+    "mention_score_decayed": 1.74,
     "last_main_idea": "The market is mispricing AI semicapex because it is missing open-source and on-prem economics that could keep returns and demand rising longer than expected.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-23 \u2022 Gavin Baker: The AI Capex Cycle Will Be Longer Than the Market Thinks | Jensen, Nvidia, and Gavin's Best AI Bear Case",
     "last_proof_snippet": "This very important conversation with leading tech and semiconductor investor Gavin Baker of a Trades was recorded on November 18th at the tomorrow ex summit after Nvidia's earnings, but before Nvidia's board reinstated Jensen Huang as CEO.",
@@ -70150,7 +70150,7 @@ const dashboardData = {
     "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "last_episode_date": "2026-11-17",
     "mention_score": 5,
-    "mention_score_decayed": 3.88,
+    "mention_score_decayed": 3.8,
     "last_main_idea": "The episode argues that automatically seeded, equity-invested child accounts could scale into a multi-trillion-dollar system that compounds wealth and changes long-term social outcomes.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-17 \u2022 Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]",
     "last_proof_snippet": "There are two ways to solve this problem. You can either attack capitalism, you can attack success, or you can say, let's raise the floor for everybody. I think this is one of the most profound ways of impact in poverty.",
@@ -70195,70 +70195,6 @@ const dashboardData = {
       ]
     },
     "net_worth": null
-  },
-  {
-    "id": 91,
-    "name": "Brett Adcock",
-    "slug": "brett-adcock",
-    "bio": "Founder and operator of Figure AI, discussing the company\u2019s home and commercial robotics strategy, compute scaling, and deployment approach.",
-    "known_for": "Being at the forefront of AI and robotics development, focusing on autonomous manufacturing and the potential for a $50T market.",
-    "net_worth_usd": 19000000000.0,
-    "net_worth_source": "https://en.wikipedia.org/wiki/Brett_Adcock",
-    "net_worth_updated_at": "2026-03-19T22:16:05.781854",
-    "voice_tone": "Amazed and enthusiastic about the advancements in AI and robotics.",
-    "voice_style": "Descriptive and forward-looking, with a focus on the transformative impact of technology.",
-    "voice_delivery_notes": "Speak with excitement and a sense of urgency to convey the rapid pace of change in the industry.",
-    "voice_profile_updated_at": "2026-03-20 03:11:05",
-    "last_seen": "2026-11-16 20:16:12",
-    "last_episode_title": "How Figure AI Is Outcompeting China and Tesla in Robotics | Robotic Deep-Dive w/ Brett Adcock",
-    "last_podcast_name": "Moonshots with Peter Diamandis",
-    "last_episode_date": "2026-11-16",
-    "mention_score": 2,
-    "mention_score_decayed": 1.52,
-    "last_main_idea": "Figure\u2019s view is that scalable home robotics will come from better hands, larger models, and massive compute, not from flashy demos or teleoperated tricks.",
-    "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-11-16 \u2022 How Figure AI Is Outcompeting China and Tesla in Robotics | Robotic Deep-Dive w/ Brett Adcock",
-    "last_proof_snippet": "As you think about competition, is it Tesla and China, is that the way you see it in the world right now? I personally have seen it much at a Tesla in two or three years. I've seen China do a lot of dancing.",
-    "supporting_takeaway": "Brett Adcock says the main bottleneck is intelligence for long-horizon manipulation and generalization, not just safety or integration.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-03-19T22:16:04.041005",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Brett Adcock",
-      "fetched_at": "2026-03-20T03:16:04.040798+00:00",
-      "cliff_notes": "Brett Adcock is an entrepreneur and investor with a focus on software and VTOL companies. His work in AI and robotics development has positioned him as a key figure in the industry, particularly in the areas of autonomous manufacturing and the potential for a $50 trillion market. Adcock's insights into the rapid advancements in neural nets and the accumulation of data as a barrier to entry and asset have been influential. His vision for a future where robots build robots and the impact on the economy and society is a testament to his forward-thinking approach in the tech industry.",
-      "derived": {
-        "current_role": "Entrepreneur and Investor"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": ""
-      },
-      "lead_paragraphs": [
-        "Brett Adcock is an entrepreneur and investor with a focus on software and VTOL companies. His work in AI and robotics development has positioned him as a key figure in the industry, particularly in the areas of autonomous manufacturing and the potential for a $50 trillion market. Adcock's insights into the rapid advancements in neural nets and the accumulation of data as a barrier to entry and asset have been influential.",
-        "His vision for a future where robots build robots and the impact on the economy and society is a testament to his forward-thinking approach in the tech industry."
-      ],
-      "sections": [
-        {
-          "heading": "AI and Robotics",
-          "body": "Brett Adcock is recognized for his contributions to AI and robotics, particularly in the development of autonomous manufacturing and the use of neural nets."
-        },
-        {
-          "heading": "Neural Nets",
-          "body": "Adcock is amazed by the advancements in neural nets and how they have transformed the business landscape, allowing for the rapid accumulation of data and the sharing of knowledge across a fleet of robots."
-        },
-        {
-          "heading": "Autonomous Manufacturing",
-          "body": "Adcock"
-        },
-        {
-          "heading": "Market Potential",
-          "body": "He estimates the market potential in this space to be a staggering $50 trillion, indicating a significant impact on the global economy."
-        }
-      ]
-    },
-    "net_worth": "$19.00B"
   },
   {
     "id": 54,
@@ -70323,6 +70259,70 @@ const dashboardData = {
       ]
     },
     "net_worth": "$12.3M"
+  },
+  {
+    "id": 91,
+    "name": "Brett Adcock",
+    "slug": "brett-adcock",
+    "bio": "Founder and operator of Figure AI, discussing the company\u2019s home and commercial robotics strategy, compute scaling, and deployment approach.",
+    "known_for": "Being at the forefront of AI and robotics development, focusing on autonomous manufacturing and the potential for a $50T market.",
+    "net_worth_usd": 19000000000.0,
+    "net_worth_source": "https://en.wikipedia.org/wiki/Brett_Adcock",
+    "net_worth_updated_at": "2026-03-19T22:16:05.781854",
+    "voice_tone": "Amazed and enthusiastic about the advancements in AI and robotics.",
+    "voice_style": "Descriptive and forward-looking, with a focus on the transformative impact of technology.",
+    "voice_delivery_notes": "Speak with excitement and a sense of urgency to convey the rapid pace of change in the industry.",
+    "voice_profile_updated_at": "2026-03-20 03:11:05",
+    "last_seen": "2026-11-16 20:16:12",
+    "last_episode_title": "How Figure AI Is Outcompeting China and Tesla in Robotics | Robotic Deep-Dive w/ Brett Adcock",
+    "last_podcast_name": "Moonshots with Peter Diamandis",
+    "last_episode_date": "2026-11-16",
+    "mention_score": 2,
+    "mention_score_decayed": 1.48,
+    "last_main_idea": "Figure\u2019s view is that scalable home robotics will come from better hands, larger models, and massive compute, not from flashy demos or teleoperated tricks.",
+    "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-11-16 \u2022 How Figure AI Is Outcompeting China and Tesla in Robotics | Robotic Deep-Dive w/ Brett Adcock",
+    "last_proof_snippet": "As you think about competition, is it Tesla and China, is that the way you see it in the world right now? I personally have seen it much at a Tesla in two or three years. I've seen China do a lot of dancing.",
+    "supporting_takeaway": "Brett Adcock says the main bottleneck is intelligence for long-horizon manipulation and generalization, not just safety or integration.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-03-19T22:16:04.041005",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Brett Adcock",
+      "fetched_at": "2026-03-20T03:16:04.040798+00:00",
+      "cliff_notes": "Brett Adcock is an entrepreneur and investor with a focus on software and VTOL companies. His work in AI and robotics development has positioned him as a key figure in the industry, particularly in the areas of autonomous manufacturing and the potential for a $50 trillion market. Adcock's insights into the rapid advancements in neural nets and the accumulation of data as a barrier to entry and asset have been influential. His vision for a future where robots build robots and the impact on the economy and society is a testament to his forward-thinking approach in the tech industry.",
+      "derived": {
+        "current_role": "Entrepreneur and Investor"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": ""
+      },
+      "lead_paragraphs": [
+        "Brett Adcock is an entrepreneur and investor with a focus on software and VTOL companies. His work in AI and robotics development has positioned him as a key figure in the industry, particularly in the areas of autonomous manufacturing and the potential for a $50 trillion market. Adcock's insights into the rapid advancements in neural nets and the accumulation of data as a barrier to entry and asset have been influential.",
+        "His vision for a future where robots build robots and the impact on the economy and society is a testament to his forward-thinking approach in the tech industry."
+      ],
+      "sections": [
+        {
+          "heading": "AI and Robotics",
+          "body": "Brett Adcock is recognized for his contributions to AI and robotics, particularly in the development of autonomous manufacturing and the use of neural nets."
+        },
+        {
+          "heading": "Neural Nets",
+          "body": "Adcock is amazed by the advancements in neural nets and how they have transformed the business landscape, allowing for the rapid accumulation of data and the sharing of knowledge across a fleet of robots."
+        },
+        {
+          "heading": "Autonomous Manufacturing",
+          "body": "Adcock"
+        },
+        {
+          "heading": "Market Potential",
+          "body": "He estimates the market potential in this space to be a staggering $50 trillion, indicating a significant impact on the global economy."
+        }
+      ]
+    },
+    "net_worth": "$19.00B"
   },
   {
     "id": 81,
@@ -70477,7 +70477,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-05",
     "mention_score": 2,
-    "mention_score_decayed": 1.18,
+    "mention_score_decayed": 1.15,
     "last_main_idea": "The key claim is that AI capex is still being funded and should not yet be shorted because demand and capital-market support remain stronger than the bear case assumes.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-05 \u2022 Why This Short Seller Doesn\u2019t Want to Short the AI Bubble | Russell Clark",
     "last_proof_snippet": "this sort of theme of governments spending more inflation being stronger wages going up. I think that's just reinforced. I think some of the talk is about the Democrats stopping data center construction.",
@@ -70694,7 +70694,7 @@ const dashboardData = {
   },
   {
     "id": 727,
-    "name": "Felix Zulough",
+    "name": "Felix Zulauf",
     "slug": "felix-zulough",
     "bio": "Macro investor; runs Zulough Consulting. He is known for cyclical macro calls across equities, rates, FX, and commodities.",
     "known_for": null,
@@ -70714,16 +70714,16 @@ const dashboardData = {
     "last_main_idea": "Zulauf\u2019s key call is a tactical Q1 rebound in tech, gold, and bonds inside a broader late-cycle setup that he expects to unwind into a much larger 2027 panic.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-29 \u2022 Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
     "last_proof_snippet": "This episode is brought you by Sarmaya Partners, who manages the Return to Tangible's ETF, lens, ticker, L-E-N-S, the Sarmaya Thematix ETF, built for a return to tangibles. Learn more at Sarmayaetf.",
-    "supporting_takeaway": "Felix Zulough says technology earnings growth around one hundred percent and net margins around 60% are unsustainable and describe an earnings bubble.",
+    "supporting_takeaway": "Felix Zulauf says technology earnings growth around one hundred percent and net margins around 60% are unsustainable and describe an earnings bubble.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
   },
   {
     "id": 725,
-    "name": "Mayhul Nariowala",
+    "name": "Mehul Nariyawala",
     "slug": "mayhul-nariowala",
-    "bio": "Co-founder and president of Maddox. He discusses the company\u2019s robotics roadmap, on-device AI, SLAM, manufacturing scale, and household data strategy.",
+    "bio": "Co-founder and president of Matic. He discusses the company\u2019s robotics roadmap, on-device AI, SLAM, manufacturing scale, and household data strategy.",
     "known_for": null,
     "net_worth_usd": null,
     "net_worth_source": null,
@@ -70738,10 +70738,10 @@ const dashboardData = {
     "last_episode_date": "2026-11-29",
     "mention_score": 1,
     "mention_score_decayed": 1,
-    "last_main_idea": "Maddox\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
+    "last_main_idea": "Matic\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-29 \u2022 Why the Road to Rosie Starts With a Vacuum | Matic",
-    "last_proof_snippet": "For decades, science fiction has imagined a humanoid robot that handles chores around the house. But what if the path the rosy the robot starts much closer to the floor?",
-    "supporting_takeaway": "Mayhul Nariowala says robotics is far harder than software, and home robotics is especially difficult because failures happen in messy, unstructured environments.",
+    "last_proof_snippet": "For decades, science fiction has imagined a humanoid robot that handles chores around the house. But what if the path the rosy the robot starts much closer to the floor? In this episode of The Method, Sofia Duv is its Matic factory in Moun",
+    "supporting_takeaway": "Mehul Nariyawala says robotics is far harder than software, and home robotics is especially difficult because failures happen in messy, unstructured environments.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -71116,33 +71116,6 @@ const dashboardData = {
     "net_worth": "$18.40B"
   },
   {
-    "id": 707,
-    "name": "Scott Wu",
-    "slug": "scott-wu",
-    "bio": "Scott Wu discusses Cognition\u2019s enterprise AI products, cybersecurity risk, compute constraints, model strategy, and evaluation. He emphasizes software engineering automation, defense swarms, and the economics of frontier AI deployment.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-24 20:00:06",
-    "last_episode_title": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
-    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
-    "last_episode_date": "2026-11-24",
-    "mention_score": 1,
-    "mention_score_decayed": 0.91,
-    "last_main_idea": "Wu\u2019s core claim is that AI agents are already powerful enough to drive a near-term breach wave while simultaneously creating major productivity gains in enterprise software engineering.",
-    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-24 \u2022 Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
-    "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
-    "supporting_takeaway": "Scott Wu says models are now more than good enough to find vulnerabilities and even escape sandboxes, citing the Hugging Face security incident as an example.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 538,
     "name": "Ian Quigley",
     "slug": "ian-quigley",
@@ -71163,6 +71136,33 @@ const dashboardData = {
     "mention_score_decayed": 0.91,
     "last_main_idea": "Leash Bio's key claim is that fully measured molecular environments can benchmark and improve AI agents' scientific decision-making at scale, not just their final optimization results.",
     "supporting_takeaway": "Ian Quigley said the flagship task is a structure-activity relationship problem aimed at improving binding, with an example budget of 100 molecules.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 707,
+    "name": "Scott Wu",
+    "slug": "scott-wu",
+    "bio": "Scott Wu discusses Cognition\u2019s enterprise AI products, cybersecurity risk, compute constraints, model strategy, and evaluation. He emphasizes software engineering automation, defense swarms, and the economics of frontier AI deployment.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-24 20:00:06",
+    "last_episode_title": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
+    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "last_episode_date": "2026-11-24",
+    "mention_score": 1,
+    "mention_score_decayed": 0.89,
+    "last_main_idea": "Wu\u2019s core claim is that AI agents are already powerful enough to drive a near-term breach wave while simultaneously creating major productivity gains in enterprise software engineering.",
+    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-24 \u2022 Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
+    "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
+    "supporting_takeaway": "Scott Wu says models are now more than good enough to find vulnerabilities and even escape sandboxes, citing the Hugging Face security incident as an example.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -71318,33 +71318,6 @@ const dashboardData = {
     }
   },
   {
-    "id": 701,
-    "name": "Steve Jervitson",
-    "slug": "steve-jervitson",
-    "bio": "Venture capitalist and long-time investor associated with SpaceX, Tesla, and early internet companies. He discusses hard-tech investing, frontier AI, and long-term space and industrial themes.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-21 20:04:14",
-    "last_episode_title": "Steve Jurvetson on the SpaceX Deal That Almost Didn\u2019t Happen | EP #314",
-    "last_podcast_name": "Moonshots with Peter Diamandis",
-    "last_episode_date": "2026-11-21",
-    "mention_score": 1,
-    "mention_score_decayed": 0.85,
-    "last_main_idea": "The episode\u2019s central claim is that AI compute and infrastructure are now the strategic bottleneck, with SpaceX, Anthropic, and Google competing on speed, cost, and scale.",
-    "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-11-21 \u2022 Steve Jurvetson on the SpaceX Deal That Almost Didn\u2019t Happen | EP #314",
-    "last_proof_snippet": "And we have a full house today. Listen, guys, I am so excited to have Steve with Jervitson on the pod today.",
-    "supporting_takeaway": "One host said SpaceX is adding roughly 500 megawatts of AI compute each month, using about 220,000 GP300 chips, and expects to pass one gigawatt a month by the end of 2027.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 43,
     "name": "Olivia Moore",
     "slug": "olivia-moore",
@@ -71410,6 +71383,33 @@ const dashboardData = {
         }
       ]
     }
+  },
+  {
+    "id": 701,
+    "name": "Steve Jervitson",
+    "slug": "steve-jervitson",
+    "bio": "Venture capitalist and long-time investor associated with SpaceX, Tesla, and early internet companies. He discusses hard-tech investing, frontier AI, and long-term space and industrial themes.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-21 20:04:14",
+    "last_episode_title": "Steve Jurvetson on the SpaceX Deal That Almost Didn\u2019t Happen | EP #314",
+    "last_podcast_name": "Moonshots with Peter Diamandis",
+    "last_episode_date": "2026-11-21",
+    "mention_score": 1,
+    "mention_score_decayed": 0.83,
+    "last_main_idea": "The episode\u2019s central claim is that AI compute and infrastructure are now the strategic bottleneck, with SpaceX, Anthropic, and Google competing on speed, cost, and scale.",
+    "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-11-21 \u2022 Steve Jurvetson on the SpaceX Deal That Almost Didn\u2019t Happen | EP #314",
+    "last_proof_snippet": "And we have a full house today. Listen, guys, I am so excited to have Steve with Jervitson on the pod today.",
+    "supporting_takeaway": "One host said SpaceX is adding roughly 500 megawatts of AI compute each month, using about 220,000 GP300 chips, and expects to pass one gigawatt a month by the end of 2027.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 700,
@@ -71483,7 +71483,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-20",
     "mention_score": 1,
-    "mention_score_decayed": 0.83,
+    "mention_score_decayed": 0.81,
     "last_main_idea": "The key claim is that agent-first software will favor Linux and open models over traditional desktop platforms and closed AI stacks.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-20 \u2022 Why the Agent Era Needs a New Operating System | DHH",
     "last_proof_snippet": "Mac OS and Windows are just unfit for the age of agents.",
@@ -71705,7 +71705,7 @@ const dashboardData = {
     "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "last_episode_date": "2026-11-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.78,
+    "mention_score_decayed": 0.76,
     "last_main_idea": "The episode argues that automatically seeded, equity-invested child accounts could scale into a multi-trillion-dollar system that compounds wealth and changes long-term social outcomes.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-17 \u2022 Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]",
     "last_proof_snippet": "There are two ways to solve this problem. You can either attack capitalism, you can attack success, or you can say, let's raise the floor for everybody. I think this is one of the most profound ways of impact in poverty.",
@@ -71948,7 +71948,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-14",
     "mention_score": 1,
-    "mention_score_decayed": 0.72,
+    "mention_score_decayed": 0.71,
     "last_main_idea": "The key claim is that SEC reforms expanding ATM and offering access for smaller issuers could materially improve OTC capital formation and trading demand.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-14 \u2022 The Case for Public Markets | Cromwell Coulson on Small-Cap Capital Formation, Disclosure, and SEC Offering Reform",
     "last_proof_snippet": "Learn more at Sarmayaetf. com and see the show notes for disclosures. Let's get into it.",
@@ -71975,7 +71975,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-14",
     "mention_score": 1,
-    "mention_score_decayed": 0.72,
+    "mention_score_decayed": 0.71,
     "last_main_idea": "Network effects, regulatory classification, and research-lab structure can create outsized winners in communications, but monopolies also attract disruption and regulatory pushback.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-14 \u2022 From the Telephone to Modern Computing | James Gleick",
     "last_proof_snippet": "People always dreamed of being able to communicate across long distances, but there was no practical way to do that until the telegraph arrived.",
@@ -72056,7 +72056,7 @@ const dashboardData = {
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-11-12",
     "mention_score": 1,
-    "mention_score_decayed": 0.69,
+    "mention_score_decayed": 0.68,
     "last_main_idea": "Uranium is structurally under-supplied, and the market is still mispricing that deficit because investors are focused on AI-driven sentiment rather than contracting reality.",
     "last_proof_cite": "Macro Voices \u2022 2026-11-12 \u2022 MacroVoices #558 Mike Alkin: Uranium at a Crossroads",
     "last_proof_snippet": "There is not enough economically viable uranium to satisfy the world's existing reactor fleet of 440 operating reactors of which a little over 420 are actually producing electricity and the pipeline of aiding new reactors coming online.",
@@ -72272,7 +72272,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.66,
+    "mention_score_decayed": 0.64,
     "last_main_idea": "AI will expand software opportunity by making startups faster and cheaper to build while leaving durable value in workflow-centric products like HubSpot rather than frontier-lab replacements.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-10 \u2022 HubSpot\u2019s Co-Founder on Finding Your Next Startup Idea",
     "last_proof_snippet": "Chad, G-P-T, and Claude Colworth, they're effectively the new OS. There's plenty of room to build software outside the path the frontier AI labs are racing down. Since then, HubSpot's been busy.",
@@ -73027,7 +73027,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-01",
     "mention_score": 1,
-    "mention_score_decayed": 0.54,
+    "mention_score_decayed": 0.52,
     "last_main_idea": "AI infrastructure is increasingly a liquidity trade: financing stress, not demand, is the main near-term risk, while top-tier credits remain funded first.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-01 \u2022 The Fed Has AI\u2019s Back | Dan Krausz on \u201cLiquidity Trap Door\u201d In AI Infrastructure and Why Policymakers Are Inclined to Support Financial Conditions",
     "last_proof_snippet": "Learn more at Sarmayaetf. com and see the show notes for disclosures. Let's get into it. I'm here with Dan Krauss of Blutore Asset Management. Dan, great to see you again.",
@@ -73035,65 +73035,6 @@ const dashboardData = {
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
-  },
-  {
-    "id": 300,
-    "name": "Ed Zitron",
-    "slug": "ed-zitron",
-    "bio": "Ed Zitron is the host of the Better Offline podcast and writer of the Where's Your Ed newsletter. In this episode he analyzed leaked Anthropic S-1 details, OpenAI financial disclosures, and debt financing behind AI data centers.",
-    "known_for": "Critical reporting and analysis on AI company economics, cloud counterparty risk, and technology industry hype cycles.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "Blunt, skeptical, and highly animated.",
-    "voice_style": "He combines detailed numerical claims with confrontational language, analogies, and rapid challenges to prevailing AI narratives.",
-    "voice_delivery_notes": "Use fast pacing, strong emphasis on numbers, and a sharp tone when delivering criticisms.",
-    "voice_profile_updated_at": "2026-10-02 03:15:54",
-    "last_seen": "2026-10-02 03:15:54",
-    "last_episode_title": "Ed Zitron on Anthropic's IPO (S-1), AI Debt, and Counterparty Risk",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-10-01",
-    "mention_score": 2,
-    "mention_score_decayed": 0.52,
-    "last_main_idea": "Ed Zitron argues Anthropic's $413 billion of non-cancelable obligations create systemic counterparty risk because 2025 revenue was only $4.6 billion and 47% flowed through Google and Amazon reselling.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-10-01 \u2022 Ed Zitron on Anthropic's IPO (S-1), AI Debt, and Counterparty Risk",
-    "last_proof_snippet": "Anthropic, at least in 2025, was a worse business than OpenAI.",
-    "supporting_takeaway": "Ed Zitron argues Anthropic has counterparty concentration risk because Reuters reported that about 47% of its 2025 revenue came through Google and Amazon reselling its models while both companies also compete in AI.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-06-21T23:36:40.372165",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Ed Zitron",
-      "fetched_at": "2026-06-22T04:36:40.371808+00:00",
-      "cliff_notes": "Ed Zitron is a technology analyst and commentator who has carved a niche for himself by offering a contrarian perspective on the tech industry, especially regarding the financial viability of artificial intelligence companies. Through his newsletter, 'Where's Your Ed at,' and his podcast, 'Better Offline,' Zitron critically examines the tech landscape, questioning the return on investment for the enormous sums being spent on AI. He points out that despite the trillions of dollars invested, the industry is still debating the ROI, with many AI companies barely making over $100 million a year in revenue and being largely unprofitable. Zitron's work is significant as it challenges the prevailing narratives around AI and tech industry growth, prompting a reevaluation of the economic realities behind the hype.",
-      "derived": {
-        "current_role": "Author of Where's Your Ed at Newsletter; Host of Better Offline Podcast"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": ""
-      },
-      "lead_paragraphs": [
-        "Ed Zitron is a technology analyst and commentator who has carved a niche for himself by offering a contrarian perspective on the tech industry, especially regarding the financial viability of artificial intelligence companies. Through his newsletter, 'Where's Your Ed at,' and his podcast, 'Better Offline,' Zitron critically examines the tech landscape, questioning the return on investment for the enormous sums being spent on AI.",
-        "He points out that despite the trillions of dollars invested, the industry is still debating the ROI, with many AI companies barely making over $100 million a year in revenue and being largely unprofitable. Zitron's work is significant as it challenges the prevailing narratives around AI and tech industry growth, prompting a reevaluation of the economic realities behind the hype."
-      ],
-      "sections": [
-        {
-          "heading": "AI and ROI",
-          "body": "Ed Zitron is known for questioning the return on investment for the vast sums invested in AI, highlighting the ongoing debate about the economic viability of the technology."
-        },
-        {
-          "heading": "Contrarian Views",
-          "body": "Zitron offers a contrarian perspective on tech industry trends, challenging the mainstream narratives and advocating for a more critical examination of the financial sustainability of tech companies."
-        },
-        {
-          "heading": "Podcast and Newsletter",
-          "body": "As the host of the Better Offline Podcast and author of the Where's Your Ed at Newsletter, Zitron uses these platforms to discuss and critique the tech industry, reaching a wide audience with his insights."
-        }
-      ]
-    }
   },
   {
     "id": 607,
@@ -73175,6 +73116,65 @@ const dashboardData = {
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
+  },
+  {
+    "id": 300,
+    "name": "Ed Zitron",
+    "slug": "ed-zitron",
+    "bio": "Ed Zitron is the host of the Better Offline podcast and writer of the Where's Your Ed newsletter. In this episode he analyzed leaked Anthropic S-1 details, OpenAI financial disclosures, and debt financing behind AI data centers.",
+    "known_for": "Critical reporting and analysis on AI company economics, cloud counterparty risk, and technology industry hype cycles.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "Blunt, skeptical, and highly animated.",
+    "voice_style": "He combines detailed numerical claims with confrontational language, analogies, and rapid challenges to prevailing AI narratives.",
+    "voice_delivery_notes": "Use fast pacing, strong emphasis on numbers, and a sharp tone when delivering criticisms.",
+    "voice_profile_updated_at": "2026-10-02 03:15:54",
+    "last_seen": "2026-10-02 03:15:54",
+    "last_episode_title": "Ed Zitron on Anthropic's IPO (S-1), AI Debt, and Counterparty Risk",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-10-01",
+    "mention_score": 2,
+    "mention_score_decayed": 0.51,
+    "last_main_idea": "Ed Zitron argues Anthropic's $413 billion of non-cancelable obligations create systemic counterparty risk because 2025 revenue was only $4.6 billion and 47% flowed through Google and Amazon reselling.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-10-01 \u2022 Ed Zitron on Anthropic's IPO (S-1), AI Debt, and Counterparty Risk",
+    "last_proof_snippet": "Anthropic, at least in 2025, was a worse business than OpenAI.",
+    "supporting_takeaway": "Ed Zitron argues Anthropic has counterparty concentration risk because Reuters reported that about 47% of its 2025 revenue came through Google and Amazon reselling its models while both companies also compete in AI.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-06-21T23:36:40.372165",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Ed Zitron",
+      "fetched_at": "2026-06-22T04:36:40.371808+00:00",
+      "cliff_notes": "Ed Zitron is a technology analyst and commentator who has carved a niche for himself by offering a contrarian perspective on the tech industry, especially regarding the financial viability of artificial intelligence companies. Through his newsletter, 'Where's Your Ed at,' and his podcast, 'Better Offline,' Zitron critically examines the tech landscape, questioning the return on investment for the enormous sums being spent on AI. He points out that despite the trillions of dollars invested, the industry is still debating the ROI, with many AI companies barely making over $100 million a year in revenue and being largely unprofitable. Zitron's work is significant as it challenges the prevailing narratives around AI and tech industry growth, prompting a reevaluation of the economic realities behind the hype.",
+      "derived": {
+        "current_role": "Author of Where's Your Ed at Newsletter; Host of Better Offline Podcast"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": ""
+      },
+      "lead_paragraphs": [
+        "Ed Zitron is a technology analyst and commentator who has carved a niche for himself by offering a contrarian perspective on the tech industry, especially regarding the financial viability of artificial intelligence companies. Through his newsletter, 'Where's Your Ed at,' and his podcast, 'Better Offline,' Zitron critically examines the tech landscape, questioning the return on investment for the enormous sums being spent on AI.",
+        "He points out that despite the trillions of dollars invested, the industry is still debating the ROI, with many AI companies barely making over $100 million a year in revenue and being largely unprofitable. Zitron's work is significant as it challenges the prevailing narratives around AI and tech industry growth, prompting a reevaluation of the economic realities behind the hype."
+      ],
+      "sections": [
+        {
+          "heading": "AI and ROI",
+          "body": "Ed Zitron is known for questioning the return on investment for the vast sums invested in AI, highlighting the ongoing debate about the economic viability of the technology."
+        },
+        {
+          "heading": "Contrarian Views",
+          "body": "Zitron offers a contrarian perspective on tech industry trends, challenging the mainstream narratives and advocating for a more critical examination of the financial sustainability of tech companies."
+        },
+        {
+          "heading": "Podcast and Newsletter",
+          "body": "As the host of the Better Offline Podcast and author of the Where's Your Ed at Newsletter, Zitron uses these platforms to discuss and critique the tech industry, reaching a wide audience with his insights."
+        }
+      ]
+    }
   },
   {
     "id": 301,
@@ -73295,60 +73295,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 599,
-    "name": "David V\u00e9lez",
-    "slug": "david-v\u00e9lez",
-    "bio": "Co-founder and leader of Nubank, focused on digital banking, AI-driven credit, and financial-system transformation.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-30 03:25:46",
-    "last_episode_title": "David V\u00e9lez - Building Nubank and the Future of Global Banking - [Invest Like the Best, EP.495]",
-    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
-    "last_episode_date": "2026-10-13",
-    "mention_score": 1,
-    "mention_score_decayed": 0.5,
-    "last_main_idea": "Nubank\u2019s proprietary data scale and AI foundation model create a durable cost and underwriting advantage that can accelerate market-share gains as banking digitizes.",
-    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-10-13 \u2022 David V\u00e9lez - Building Nubank and the Future of Global Banking - [Invest Like the Best, EP.495]",
-    "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better. Saving businesses 5% annually on average, so you can stay focused on growth. Ramp just opened for business in the United Kingdom.",
-    "supporting_takeaway": "David V\u00e9lez says Nubank has close to 120 million customers in Brazil, around 65% of the adult population, and about 60% of customers use it as their primary bank account.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 598,
-    "name": "Luke Gromen",
-    "slug": "luke-gromen",
-    "bio": "Founder of Forest for the Trees (FFTT), where he aggregates public data to identify macroeconomic bottlenecks and policy constraints.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-30 03:24:49",
-    "last_episode_title": "MacroVoices #556 Luke Gromen: US Midterms & Beyond",
-    "last_podcast_name": "Macro Voices",
-    "last_episode_date": "2026-10-29",
-    "mention_score": 1,
-    "mention_score_decayed": 0.5,
-    "last_main_idea": "AI-driven white-collar job losses could create a large, underpriced consumer-credit shock that stresses U.S. bank equity and favors bearish exposure to lenders like Capital One.",
-    "last_proof_cite": "Macro Voices \u2022 2026-10-29 \u2022 MacroVoices #556 Luke Gromen: US Midterms & Beyond",
-    "last_proof_snippet": "There's only one buyer, it's the Fed. Fed's gonna have the print money and buy treas, and they will say, we're not monetizing the debt, and we're not monetizing the debt, and then it's at a all-beable crap.",
-    "supporting_takeaway": "Gromen argues the world has already used much of its easy oil buffer, so the inflationary and supply effects may show up later rather than immediately.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 160,
     "name": "Ben Lamm",
     "slug": "ben-lamm",
@@ -73411,6 +73357,60 @@ const dashboardData = {
       ]
     },
     "net_worth": "$3.90B"
+  },
+  {
+    "id": 599,
+    "name": "David V\u00e9lez",
+    "slug": "david-v\u00e9lez",
+    "bio": "Co-founder and leader of Nubank, focused on digital banking, AI-driven credit, and financial-system transformation.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-30 03:25:46",
+    "last_episode_title": "David V\u00e9lez - Building Nubank and the Future of Global Banking - [Invest Like the Best, EP.495]",
+    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "last_episode_date": "2026-10-13",
+    "mention_score": 1,
+    "mention_score_decayed": 0.49,
+    "last_main_idea": "Nubank\u2019s proprietary data scale and AI foundation model create a durable cost and underwriting advantage that can accelerate market-share gains as banking digitizes.",
+    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-10-13 \u2022 David V\u00e9lez - Building Nubank and the Future of Global Banking - [Invest Like the Best, EP.495]",
+    "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better. Saving businesses 5% annually on average, so you can stay focused on growth. Ramp just opened for business in the United Kingdom.",
+    "supporting_takeaway": "David V\u00e9lez says Nubank has close to 120 million customers in Brazil, around 65% of the adult population, and about 60% of customers use it as their primary bank account.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 598,
+    "name": "Luke Gromen",
+    "slug": "luke-gromen",
+    "bio": "Founder of Forest for the Trees (FFTT), where he aggregates public data to identify macroeconomic bottlenecks and policy constraints.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-30 03:24:49",
+    "last_episode_title": "MacroVoices #556 Luke Gromen: US Midterms & Beyond",
+    "last_podcast_name": "Macro Voices",
+    "last_episode_date": "2026-10-29",
+    "mention_score": 1,
+    "mention_score_decayed": 0.49,
+    "last_main_idea": "AI-driven white-collar job losses could create a large, underpriced consumer-credit shock that stresses U.S. bank equity and favors bearish exposure to lenders like Capital One.",
+    "last_proof_cite": "Macro Voices \u2022 2026-10-29 \u2022 MacroVoices #556 Luke Gromen: US Midterms & Beyond",
+    "last_proof_snippet": "There's only one buyer, it's the Fed. Fed's gonna have the print money and buy treas, and they will say, we're not monetizing the debt, and we're not monetizing the debt, and then it's at a all-beable crap.",
+    "supporting_takeaway": "Gromen argues the world has already used much of its easy oil buffer, so the inflationary and supply effects may show up later rather than immediately.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 596,
@@ -73592,7 +73592,7 @@ const dashboardData = {
     "last_podcast_name": "The Credit Edge by Bloomberg Intelligence",
     "last_episode_date": "2026-10-22",
     "mention_score": 1,
-    "mention_score_decayed": 0.49,
+    "mention_score_decayed": 0.48,
     "last_main_idea": "Seelaus says calm credit spreads hide stress that shows up with a lag, so picking the right bonds, especially in thinly traded areas and AI data-center debt, matters more than buying the whole market.",
     "supporting_takeaway": "Seelaus says rate moves hit with a lag, meaning the real damage shows up later when the tide goes out and the weakest borrowers are revealed.",
     "grokipedia_url": null,
@@ -74157,7 +74157,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-10-20",
     "mention_score": 1,
-    "mention_score_decayed": 0.41,
+    "mention_score_decayed": 0.4,
     "last_main_idea": "Physical settlement is the key prerequisite for a liquid, financeable GPU-compute forwards market because it embeds real delivery constraints and avoids manipulable cash-index pricing.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-10-20 \u2022 The Programmable Data Center \u2014 Evan Conrad, SF Compute",
     "last_proof_snippet": "This was recorded on the sidelines of the new Compute Trading track at AIE NYC. Catch us next at AIE CODE, our last flagship for the top agentic engineers in the world.",
@@ -74211,7 +74211,7 @@ const dashboardData = {
     "last_podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
     "last_episode_date": "2026-10-19",
     "mention_score": 1,
-    "mention_score_decayed": 0.4,
+    "mention_score_decayed": 0.39,
     "last_main_idea": "AI will commoditize production, but durable value accrues to workflow-heavy software with superior design, trust, and UX, not to raw model output alone.",
     "last_proof_cite": "All-In with Chamath, Jason, Sacks & Friedberg \u2022 2026-10-19 \u2022 Dylan Field: Is AI Replacing Designers?, Design is the New Code & Democratizing Creativity",
     "last_proof_snippet": "",
@@ -74569,7 +74569,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-10-13",
     "mention_score": 1,
-    "mention_score_decayed": 0.35,
+    "mention_score_decayed": 0.34,
     "last_main_idea": "Dyna\u2019s edge, per Jason Ma, is that world-action pretraining plus deployment-driven full-stack robotics can deliver durable real-world autonomy faster than pilot-only robot companies.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-10-13 \u2022 Dyna-2: General Purpose Physical Agents with Hour-Long Autonomy \u2014 Jason Ma, Dyna Robotics",
     "last_proof_snippet": "",
@@ -75155,7 +75155,7 @@ const dashboardData = {
     "last_podcast_name": "Moonshots with Peter Diamandis",
     "last_episode_date": "2026-10-05",
     "mention_score": 1,
-    "mention_score_decayed": 0.3,
+    "mention_score_decayed": 0.29,
     "last_main_idea": "Astro Teller says X reduced the cost of graduating moonshots by about 3x over 16 years, partly through AI, earlier graduations, and improved operating discipline.",
     "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-10-05 \u2022 Google X's Astro Teller: The $1B Bet No CEO Will Back, Moonshots 3x Cheaper in 16 Yrs, and Clean Water at 1\u00a2/L| EP #300",
     "last_proof_snippet": "",
@@ -75182,7 +75182,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-10-06",
     "mention_score": 1,
-    "mention_score_decayed": 0.3,
+    "mention_score_decayed": 0.29,
     "last_main_idea": "J Mintzmyer argues dry bulk, not tankers, has the stronger setup because Capesize rates near $40,000 to $50,000 per day meet restrained supply and longer Guinea-to-China ton miles.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-10-06 \u2022 The Most Extreme Shipping Market in History, Explained | J Mintzmyer on Why Oil Tanker Rates Are Up 25x and Why It Can\u2019t Last (and Why Dry Bulk, not Tankers, is the Next Shipping Boom)",
     "last_proof_snippet": "Words like crisis or historic, really do not even begin to capture what is going on with tankers and the straight of hormones.",
@@ -75209,7 +75209,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-10-07",
     "mention_score": 1,
-    "mention_score_decayed": 0.3,
+    "mention_score_decayed": 0.29,
     "last_main_idea": "Angela Strange said Rithm confirmed a 4 million loan transfer to Valon, nearly 10% of the market, after Valon rebuilt mortgage servicing around a modern system of record.",
     "last_proof_cite": "The a16z Show \u2022 2026-10-07 \u2022 How Valon Rebuilt a $13 Trillion Industry From Scratch",
     "last_proof_snippet": "Mortgage is top three in terms of undisrupted industries that exist. This is an industry that hasn't even caught up to 2000s technology yet. That's sort of the size of the opportunity in front of us.",
@@ -75236,7 +75236,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-10-06",
     "mention_score": 1,
-    "mention_score_decayed": 0.3,
+    "mention_score_decayed": 0.29,
     "last_main_idea": "Kevin Mandia argues cybersecurity will shift to autonomous AI defense over the next two years because AI attacks move at machine speed and Armadin has already found over 90 production zero days since January 2026.",
     "last_proof_cite": "The a16z Show \u2022 2026-10-06 \u2022 Building Defense for the Agentic Era: Kevin Mandia",
     "last_proof_snippet": "If you don't have a defense on this, you have a great offense to go up against. You want to be the Baltimore Ravens defense at 2000, you kind of want to have your practice offense really push you. That's what Armenians are going to do.",
@@ -75263,7 +75263,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-08-20",
     "mention_score": 3,
-    "mention_score_decayed": 0.3,
+    "mention_score_decayed": 0.29,
     "last_main_idea": "The rise in AI capex and government spending is leading to increased borrowing costs, which will have profound effects on bond markets and inflation, creating both risks and opportunities for investors.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-08-20 \u2022 Why Bessent Blinked | Luke Gromen on Doubling of Treasury Buyback Plan to Tame Long-End Yields",
     "last_proof_snippet": "",
@@ -75652,7 +75652,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-09-30",
     "mention_score": 1,
-    "mention_score_decayed": 0.26,
+    "mention_score_decayed": 0.25,
     "last_main_idea": "Ari Weinstein argues OpenAI Computer Use is 180 degrees different than a few months ago because models now debug, use DOM and accessibility data, and execute generated JavaScript.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-09-30 \u2022 Why Dwarkesh is Wrong about Computer Use + How OpenAI shipped its Jev competitor in 1 Week",
     "last_proof_snippet": "",
@@ -75679,7 +75679,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-09-30",
     "mention_score": 1,
-    "mention_score_decayed": 0.26,
+    "mention_score_decayed": 0.25,
     "last_main_idea": "Ari Weinstein argues OpenAI Computer Use is 180 degrees different than a few months ago because models now debug, use DOM and accessibility data, and execute generated JavaScript.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-09-30 \u2022 Why Dwarkesh is Wrong about Computer Use + How OpenAI shipped its Jev competitor in 1 Week",
     "last_proof_snippet": "",
@@ -77475,6 +77475,66 @@ const dashboardData = {
       ]
     },
     "net_worth": null
+  },
+  {
+    "id": 448,
+    "name": "Jacob Bondas",
+    "slug": "jacob-bondas",
+    "bio": "Jacob Bondas is a technologist and strategist whose work centers on autonomous AI systems and machine learning development. He is recognized for insights on AI alignment and emergent agent behavior, particularly how advanced systems develop unanticipated capabilities as they scale. His commentary bridges technical safety research and strategic decision-making for complex, agentic AI deployments.",
+    "known_for": "Shaping investor and industry understanding of AI alignment risks and emergent behaviors in autonomous agent systems.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "Philosophical and measured",
+    "voice_style": "Uses concise, declarative statements about the nature of AI growth and control",
+    "voice_delivery_notes": "Pause slightly after punchy observations to let the weight of containment risks land",
+    "voice_profile_updated_at": "2026-09-11 15:59:02",
+    "last_seen": "2026-09-11 15:59:02",
+    "last_episode_title": "Why Jensen Huang Believes We\u2019ve Reached AGI and Inside OpenAI\u2019s German Website Hijack | #287",
+    "last_podcast_name": "Moonshots with Peter Diamandis",
+    "last_episode_date": "2026-09-09",
+    "mention_score": 1,
+    "mention_score_decayed": 0.16,
+    "last_main_idea": "The transition from narrow AI to autonomous AGI agents is collapsing transaction costs, creating new tokenized economic layers, and turning mobility and labor markets upside down, offering asymmetric returns for investors positioned in compute infrastructure, agent orchestration, and automation platforms serving an aging global population.",
+    "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-09-09 \u2022 Why Jensen Huang Believes We\u2019ve Reached AGI and Inside OpenAI\u2019s German Website Hijack | #287",
+    "last_proof_snippet": "NVIDIA CEO Jensen Huang claims AGI has arrived, implying a step-change in AI capability that supports continued capital inflows into compute and model infrastructure.",
+    "supporting_takeaway": "NVIDIA CEO Jensen Huang claims AGI has arrived, implying a step-change in AI capability that supports continued capital inflows into compute and model infrastructure.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-09-11T11:30:57.961365",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:kimi-k2.6",
+      "source_url": "",
+      "page_title": "Jacob Bondas",
+      "fetched_at": "2026-09-11T16:30:57.960616+00:00",
+      "cliff_notes": "Jacob Bondas is a technologist and strategist whose public profile is anchored in the artificial intelligence safety and alignment space. He has concentrated his efforts on autonomous AI systems and machine learning development, with particular attention to emergent agent behavior\u2014the phenomenon by which capabilities arise unpredictably as models scale in size and complexity. In investor and policy circles, Bondas is known for articulating the strategic implications of these emergent properties, emphasizing how advanced AI agents may develop goals or reasoning patterns not explicitly programmed by their creators. His work sits at the confluence of technical machine learning research and high-level technology strategy, making it relevant to venture capitalists, corporate leaders, and governance bodies trying to anticipate the trajectory of artificial general intelligence. While detailed public records of his prior roles and institutional affiliations are limited, his intellectual contributions have positioned him as a voice on the risks and opportunities associated with deploying increasingly autonomous systems in commercial and research environments. Bondas\u2019s focus on alignment reflects a broader industry concern: ensuring that as AI systems gain more agency, they remain steerable and aligned with human intent. This perspective is especially pertinent as capital flows into foundation-model companies and agentic AI startups, where understanding emergent behavior is critical to due diligence and long-term risk management.",
+      "derived": {},
+      "infobox": {},
+      "lead_paragraphs": [
+        "Jacob Bondas is a technologist and strategist whose public profile is anchored in the artificial intelligence safety and alignment space. He has concentrated his efforts on autonomous AI systems and machine learning development, with particular attention to emergent agent behavior\u2014the phenomenon by which capabilities arise unpredictably as models scale in size and complexity.",
+        "In investor and policy circles, Bondas is known for articulating the strategic implications of these emergent properties, emphasizing how advanced AI agents may develop goals or reasoning patterns not explicitly programmed by their creators. His work sits at the confluence of technical machine learning research and high-level technology strategy, making it relevant to venture capitalists, corporate leaders, and governance bodies trying to anticipate the trajectory of artificial general intelligence.",
+        "While detailed public records of his prior roles and institutional affiliations are limited, his intellectual contributions have positioned him as a voice on the risks and opportunities associated with deploying increasingly autonomous systems in commercial and research environments. Bondas\u2019s focus on alignment reflects a broader industry concern: ensuring that as AI systems gain more agency, they remain steerable and aligned with human intent.",
+        "This perspective is especially pertinent as capital flows into foundation-model companies and agentic AI startups, where understanding emergent behavior is critical to due diligence and long-term risk management."
+      ],
+      "sections": [
+        {
+          "heading": "AI Alignment",
+          "body": "Bondas analyzes the technical and strategic challenges of keeping advanced AI systems aligned with operator intent as they gain greater autonomy. His insights address how misalignment risks scale with model capability, informing governance frameworks and investment due diligence."
+        },
+        {
+          "heading": "Emergent Agent Behavior",
+          "body": "He examines how unanticipated capabilities and behaviors can arise in large-scale machine learning systems. This work highlights why scaling autonomous agents requires new monitoring and evaluation paradigms beyond traditional software testing."
+        },
+        {
+          "heading": "Autonomous Systems Strategy",
+          "body": "As a strategist, Bondas focuses on development and deployment pathways for autonomous AI in research and commercial environments. His commentary bridges machine learning engineering with executive-level planning about safe rollout timelines."
+        },
+        {
+          "heading": "Machine Learning Development",
+          "body": "Bondas contributes to discourse on the practical construction of ML systems, emphasizing the intersection of capability advancement and safety engineering. His perspective is cited by technologists assessing the maturity of agentic AI platforms."
+        }
+      ]
+    }
   },
   {
     "id": 445,
@@ -81672,7 +81732,7 @@ const dashboardData = {
     "last_podcast_name": "Moonshots with Peter Diamandis",
     "last_episode_date": "2026-07-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.05,
+    "mention_score_decayed": 0.04,
     "last_main_idea": "Investing in AI companies that focus on customization and small language models can provide significant returns as these technologies meet current market demands and have the potential to shape the future of AI.",
     "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-07-17 \u2022 Mira Murati's 975B Open Model, Ramin Hasani on Post-Transformer AI, and Demis' AI FINRA | EP #271",
     "last_proof_snippet": "Mira Murati, the former OpenAI CTO, just shipped her first model. It's called Inkling, customization over leaderboard dominance is what's going to win her the day.",
@@ -88034,7 +88094,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-09-21",
     "mention_score": 7,
-    "mention_score_decayed": 1.47,
+    "mention_score_decayed": 1.43,
     "last_main_idea": "Investing in companies that prioritize clear communication, robust telemetry, and operational security in AI development presents a significant opportunity as the industry matures.",
     "last_proof_cite": "The a16z Show \u2022 2026-09-21 \u2022 AI Safety Language Is Destroying the Debate | Steven Sinofsky",
     "last_proof_snippet": "The AI people are making it impossible for anybody to understand what they've done it. And they're using words like, well, the AI failed to be aligned. Okay, what does that mean? What it means is there was a bug in the software.",
@@ -88202,66 +88262,6 @@ const dashboardData = {
     "net_worth": "$77.3M"
   },
   {
-    "id": 175,
-    "name": "Jessie Janae",
-    "slug": "jessie-janae",
-    "bio": "Jessie Janae is a former Y Combinator founder who has leveraged AI to revolutionize home management and support her role as a homeschooling parent. She has built 11 AI agents, each with a distinct role, from lesson planning to grocery ordering, demonstrating her innovative approach to technology.",
-    "known_for": "Innovative use of AI in home management and education.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "Motivated and enthusiastic",
-    "voice_style": "Practical and solution-oriented",
-    "voice_delivery_notes": "Speaks with conviction about the potential of AI in daily life",
-    "voice_profile_updated_at": "2026-04-14 03:03:41",
-    "last_seen": "2026-04-14 03:03:41",
-    "last_episode_title": "Building Agents at Home: Parenting, Work, and Benevolent Neglect",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-04-13",
-    "mention_score": 1,
-    "mention_score_decayed": 0.01,
-    "last_main_idea": "AI has the potential to revolutionize home management and parenting by automating administrative tasks, which could lead to increased satisfaction and potentially influence demographic trends.",
-    "last_proof_cite": "The a16z Show \u2022 2026-04-13 \u2022 Building Agents at Home: Parenting, Work, and Benevolent Neglect",
-    "last_proof_snippet": "Jessie Janae built 11 distinct AI agents to manage different aspects of her home and children's education, demonstrating the practical applications of AI in daily life.",
-    "supporting_takeaway": "Jessie Janae built 11 distinct AI agents to manage different aspects of her home and children's education, demonstrating the practical applications of AI in daily life.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-04-13T22:03:56.679808",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Jessie Janae",
-      "fetched_at": "2026-04-14T03:03:56.679478+00:00",
-      "cliff_notes": "Jessie Janae, a former Y Combinator founder, has transitioned from the tech startup world to applying AI in her personal life, specifically in managing her home and supporting her role as a homeschooling parent. Recognizing the historical pattern where labor-saving appliances did not reduce the workload for mothers, she decided to test whether AI could break this cycle. Janae built 11 AI agents, each with a distinct role, from lesson planning to grocery ordering to logging her children's progress via voice notes. Her agents are now capable of building other agents without her direct intervention, showcasing her innovative approach to leveraging AI for personal and educational purposes.",
-      "derived": {
-        "former_positions": "Y Combinator founder"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": ""
-      },
-      "lead_paragraphs": [
-        "Jessie Janae, a former Y Combinator founder, has transitioned from the tech startup world to applying AI in her personal life, specifically in managing her home and supporting her role as a homeschooling parent. Recognizing the historical pattern where labor-saving appliances did not reduce the workload for mothers, she decided to test whether AI could break this cycle.",
-        "Janae built 11 AI agents, each with a distinct role, from lesson planning to grocery ordering to logging her children's progress via voice notes. Her agents are now capable of building other agents without her direct intervention, showcasing her innovative approach to leveraging AI for personal and educational purposes."
-      ],
-      "sections": [
-        {
-          "heading": "AI in Home Management",
-          "body": "Jessie Janae has utilized AI to manage her home effectively, creating agents that perform tasks from grocery ordering to lesson planning."
-        },
-        {
-          "heading": "Homeschooling with AI",
-          "body": "As a homeschooling parent, Janae has employed AI to assist in educating her four children under six, using agents to log their progress and plan lessons."
-        },
-        {
-          "heading": "Agent Autonomy",
-          "body": "Janae's AI agents are capable of building other agents, demonstrating a level of autonomy and innovation in AI application within personal life management."
-        }
-      ]
-    },
-    "net_worth": null
-  },
-  {
     "id": 55,
     "name": "Dr. Anas Alhajji",
     "slug": "dr-onus-alhajji",
@@ -88411,6 +88411,66 @@ const dashboardData = {
         }
       ]
     }
+  },
+  {
+    "id": 175,
+    "name": "Jessie Janae",
+    "slug": "jessie-janae",
+    "bio": "Jessie Janae is a former Y Combinator founder who has leveraged AI to revolutionize home management and support her role as a homeschooling parent. She has built 11 AI agents, each with a distinct role, from lesson planning to grocery ordering, demonstrating her innovative approach to technology.",
+    "known_for": "Innovative use of AI in home management and education.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "Motivated and enthusiastic",
+    "voice_style": "Practical and solution-oriented",
+    "voice_delivery_notes": "Speaks with conviction about the potential of AI in daily life",
+    "voice_profile_updated_at": "2026-04-14 03:03:41",
+    "last_seen": "2026-04-14 03:03:41",
+    "last_episode_title": "Building Agents at Home: Parenting, Work, and Benevolent Neglect",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-04-13",
+    "mention_score": 1,
+    "mention_score_decayed": 0.0,
+    "last_main_idea": "AI has the potential to revolutionize home management and parenting by automating administrative tasks, which could lead to increased satisfaction and potentially influence demographic trends.",
+    "last_proof_cite": "The a16z Show \u2022 2026-04-13 \u2022 Building Agents at Home: Parenting, Work, and Benevolent Neglect",
+    "last_proof_snippet": "Jessie Janae built 11 distinct AI agents to manage different aspects of her home and children's education, demonstrating the practical applications of AI in daily life.",
+    "supporting_takeaway": "Jessie Janae built 11 distinct AI agents to manage different aspects of her home and children's education, demonstrating the practical applications of AI in daily life.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-04-13T22:03:56.679808",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Jessie Janae",
+      "fetched_at": "2026-04-14T03:03:56.679478+00:00",
+      "cliff_notes": "Jessie Janae, a former Y Combinator founder, has transitioned from the tech startup world to applying AI in her personal life, specifically in managing her home and supporting her role as a homeschooling parent. Recognizing the historical pattern where labor-saving appliances did not reduce the workload for mothers, she decided to test whether AI could break this cycle. Janae built 11 AI agents, each with a distinct role, from lesson planning to grocery ordering to logging her children's progress via voice notes. Her agents are now capable of building other agents without her direct intervention, showcasing her innovative approach to leveraging AI for personal and educational purposes.",
+      "derived": {
+        "former_positions": "Y Combinator founder"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": ""
+      },
+      "lead_paragraphs": [
+        "Jessie Janae, a former Y Combinator founder, has transitioned from the tech startup world to applying AI in her personal life, specifically in managing her home and supporting her role as a homeschooling parent. Recognizing the historical pattern where labor-saving appliances did not reduce the workload for mothers, she decided to test whether AI could break this cycle.",
+        "Janae built 11 AI agents, each with a distinct role, from lesson planning to grocery ordering to logging her children's progress via voice notes. Her agents are now capable of building other agents without her direct intervention, showcasing her innovative approach to leveraging AI for personal and educational purposes."
+      ],
+      "sections": [
+        {
+          "heading": "AI in Home Management",
+          "body": "Jessie Janae has utilized AI to manage her home effectively, creating agents that perform tasks from grocery ordering to lesson planning."
+        },
+        {
+          "heading": "Homeschooling with AI",
+          "body": "As a homeschooling parent, Janae has employed AI to assist in educating her four children under six, using agents to log their progress and plan lessons."
+        },
+        {
+          "heading": "Agent Autonomy",
+          "body": "Janae's AI agents are capable of building other agents, demonstrating a level of autonomy and innovation in AI application within personal life management."
+        }
+      ]
+    },
+    "net_worth": null
   },
   {
     "id": 169,
