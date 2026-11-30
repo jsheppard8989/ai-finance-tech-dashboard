@@ -496,10 +496,22 @@ def _open_row(pos: dict[str, Any], quotes: dict[str, Any], saved_legs: list[dict
 
 
 # --------------------------------------------------------------------------- closed rows
+def is_park_sale(pos: dict[str, Any]) -> bool:
+    """A partial (or full) sale of cash-park shares: a closed row, but not a call, so it stays
+    out of the W/L record. Its realized dollars still count in the book."""
+    if pos.get("park_sale") is not None:
+        return bool(pos.get("park_sale"))
+    return (str(pos.get("structure") or "").lower().startswith("partial sale")
+            or str(pos.get("id") or "").startswith("strc-park-sale"))
+
+
 def _closed_max_loss(pos: dict[str, Any]) -> tuple[float, str]:
     pid = str(pos.get("id") or "")
     if pos.get("max_loss") is not None:
         return r2(pos["max_loss"]), "book max loss"
+    if is_park_sale(pos):
+        # Long shares can lose at most what was paid for them: the cost basis of the shares sold.
+        return r2(pos["cost"]), "cost basis of the shares sold"
     if pid == "lrcx-put":
         credit = r2(sell_fill(5.00, 6.70) * 100.0)
         return r2(LRCX_STRIKE * 100.0 - credit), f"$21,000.00 collateral - {money(credit)} credit"
@@ -548,6 +560,12 @@ def _closed_audit(pos: dict[str, Any]) -> tuple[dict[str, Any], list[str]]:
             apply_leg_math(legs)
             math = format_option_product(fills, spec["contracts"], total)
         audit["entry"] = {"at_label": spec["at"], "source": spec["source"], "legs": legs, "math": math}
+    elif is_park_sale(pos) and pos.get("shares") and pos.get("entry_fill"):
+        sh, ef = int(pos["shares"]), float(pos["entry_fill"])
+        if abs(r2(sh * ef) - cost) > TOL:
+            errs.append(f"{pid}: {sh} × entry fill {ef} = {r2(sh * ef)}, book cost {cost}")
+        audit["entry"] = {"at_label": fmt_date(pos.get("opened"), True), "source": "Robinhood read-only quote",
+                          "legs": [], "math": f"{sh} shares × ${ef:.6f} = {money(cost)} cost basis (original park fill)"}
     else:
         audit["entry"] = {"at_label": fmt_date(pos.get("opened"), True), "source": "modeled fill",
                           "legs": [], "math": f"Cost {money(cost)}. The book records this entry as a modeled fill without leg bid/ask."}
@@ -594,6 +612,20 @@ def _closed_audit(pos: dict[str, Any]) -> tuple[dict[str, Any], list[str]]:
         buyback = format_single_fill_product(LRCX_BUYBACK, 100.0, total, leading="$")
         audit["exit"] = {"at_label": "Nov 5, 2026 (stop)", "source": "owner-stated paper fill", "legs": [],
                          "math": f"Bought back at {buyback}; $556.67 credit - $1,600.00 = {money(realized) if realized >= 0 else '-' + money(-realized)}"}
+    elif is_park_sale(pos) and pos.get("shares") and pos.get("bid") is not None and pos.get("ask") is not None:
+        sh, bid, ask = int(pos["shares"]), float(pos["bid"]), float(pos["ask"])
+        f = sell_fill(bid, ask)
+        if pos.get("fill") is not None and abs(float(pos["fill"]) - round(f, 6)) > 1e-6:
+            errs.append(f"{pid}: fill {pos['fill']} != bid + (ask-bid)/3 = {round(f, 6)}")
+        total = r2(sh * f)
+        if abs(total - exit_val) > TOL:
+            errs.append(f"{pid}: {sh} × {round(f, 6)} = {total}, book exit {exit_val}")
+        at = pq.parse_ct_timestamp(pos.get("closed_at_ct")) if pos.get("closed_at_ct") else None
+        audit["exit"] = {"at_label": pq.format_ct_label(at) if at else fmt_date(pos.get("closed"), True),
+                         "source": "Robinhood read-only quote",
+                         "legs": [{"leg": "STRC shares", "side": "sell", "bid": bid, "ask": ask, "fill": round(f, 6)}],
+                         "math": f"{sh} shares × ${f:.2f} = {money(total)}" if abs(f - round(f, 2)) < 1e-9
+                         else f"{sh} shares × ${f:.6f} = {money(total)}"}
     else:
         audit["exit"] = {"at_label": fmt_date(pos.get("closed"), True), "source": str(pos.get("price_type") or ""),
                          "legs": [], "math": f"Exit value {money(exit_val)} ({pos.get('price_type')})."}
@@ -626,6 +658,7 @@ def _closed_row(pos: dict[str, Any]) -> tuple[dict[str, Any] | None, list[str]]:
         "owner": pos.get("owner"),
         "structure": str(pos.get("structure") or "").replace(" x", " ×"),
         "pre_reset": closed_iso <= RESET_DATE,
+        "is_park_sale": is_park_sale(pos),
         "opened": str(pos.get("opened") or ""),
         "opened_label": fmt_date(pos.get("opened")),
         "closed": closed_iso,
@@ -646,6 +679,18 @@ def _closed_row(pos: dict[str, Any]) -> tuple[dict[str, Any] | None, list[str]]:
 
 
 # --------------------------------------------------------------------------- curve
+def _as_of_park_sales(pos: dict[str, Any], park_sales: list[dict[str, Any]], read_ts: datetime) -> dict[str, Any]:
+    """The park as it stood at read_ts: shares and cost sold later are added back."""
+    later = [c for c in park_sales if str(c.get("ticker") or "").upper() == str(pos.get("ticker") or "").upper()
+             and pos.get("shares") and pq.parse_ct_timestamp(c["closed_at_ct"]) > read_ts]
+    if not later:
+        return pos
+    p = dict(pos)
+    p["shares"] = int(pos["shares"]) + sum(int(c["shares"]) for c in later)
+    p["cost"] = r2(float(pos["cost"]) + sum(float(c["cost"]) for c in later))
+    return p
+
+
 def build_equity_curve(
     book: dict[str, Any],
     history: list[dict[str, Any]],
@@ -658,6 +703,7 @@ def build_equity_curve(
     start_cash = float((book.get("book") or {}).get("starting_cash") or 100000.0)
     base = spy_closes.get(BENCHMARK_BASE_DATE)
     positions = [p for p in book.get("open") or []]
+    park_sales = [c for c in book.get("closed") or [] if is_park_sale(c) and c.get("closed_at_ct")]
     by_read: dict[str, list[dict[str, Any]]] = {}
     for rec in history:
         key = rec.get("read_time_ct") or rec.get("quote_time_ct")
@@ -685,7 +731,11 @@ def build_equity_curve(
                 quotes["equity"][r["symbol"]] = r
         held = [p for p in positions if pq.parse_ct_timestamp(p.get("opened_at_ct")) and
                 pq.parse_ct_timestamp(p.get("opened_at_ct")) <= read_ts]
+        held = [_as_of_park_sales(p, park_sales, read_ts) for p in held]
         cash = start_cash - sum(float(p["cost"]) for p in held)
+        # Park sales already done by this read: their realized dollars sit in cash.
+        cash += sum(float(c["realized"]) for c in park_sales
+                    if pq.parse_ct_timestamp(c["closed_at_ct"]) <= read_ts)
         cash += sum(r["amount"] for r in dividend_rows or []
                     if not r.get("in_book_cash") and r["payment_date"] <= d.isoformat())
         value = cash
@@ -760,17 +810,18 @@ def build_scoreboard(
         (park_rows if row["is_cash_park"] else open_rows).append(row)
     open_rows.sort(key=lambda r: r["opened"], reverse=True)
 
-    closed_rows = []
+    closed_rows, park_sale_rows = [], []
     for pos in book.get("closed") or []:
         row, errs = _closed_row(pos)
         errs += _scan_wording(row, pos.get("id", "?")) if row else []
         if errs or row is None:
             held.append({"id": str(pos.get("id")), "ticker": str(pos.get("ticker")), "reason": "; ".join(errs)})
             continue
-        closed_rows.append(row)
+        (park_sale_rows if row["is_park_sale"] else closed_rows).append(row)
     closed_rows.sort(key=lambda r: (r["closed"], r["opened"]), reverse=True)
+    park_sale_rows.sort(key=lambda r: r["closed"], reverse=True)
 
-    # ---- record (official trades only; the park is excluded)
+    # ---- record (official trades only; the park and its sales are excluded)
     wins = [r for r in closed_rows if r["pnl"] > 0]
     losses = [r for r in closed_rows if r["pnl"] <= 0]
     realized = r2(sum(r["pnl"] for r in closed_rows))
@@ -789,12 +840,15 @@ def build_scoreboard(
     book_cash = r2(meta.get("cash") or 0.0)
     div_credit = r2(dividends["cash_credit"]) if dividends else 0.0
     cash = r2(book_cash + div_credit)
-    post_reset_realized = r2(sum(r["pnl"] for r in closed_rows if not r["pre_reset"]))
+    trades_realized = r2(sum(r["pnl"] for r in closed_rows if not r["pre_reset"]))
+    park_realized = r2(sum(r["pnl"] for r in park_sale_rows))
+    post_reset_realized = r2(trades_realized + park_realized)
     all_open = open_rows + park_rows
     open_value = r2(sum(r["value"] for r in all_open))
     open_cost = r2(sum(r["cost"] for r in all_open))
     book_value = r2(cash + open_value)
-    park_pnl = r2(sum(r["pnl"] for r in park_rows))
+    park_unrealized = r2(sum(r["pnl"] for r in park_rows))
+    park_pnl = r2(park_unrealized + park_realized)
     total_pnl = r2(book_value - start_cash)
 
     # ---- tie-outs against the book (only meaningful when nothing was held)
@@ -818,6 +872,12 @@ def build_scoreboard(
     cash_park = park_rows[0] if park_rows else None
     if cash_park is not None and dividends is not None:
         cash_park["dividends"] = sd.describe(dividends)
+    if cash_park is not None and park_sale_rows:
+        cash_park["sales"] = park_sale_rows
+        cash_park["realized"] = park_realized
+    elif park_sale_rows:
+        held.append({"id": park_sale_rows[0]["id"], "ticker": park_sale_rows[0]["ticker"],
+                     "reason": "park sale with no cash park row to attach it to"})
 
     scoreboard = {
         "schema_version": SCHEMA_VERSION,
@@ -852,8 +912,10 @@ def build_scoreboard(
             "book_value": book_value,
             "total_pnl": total_pnl,
             "total_return_pct": pct(total_pnl, start_cash),
-            "trades_pnl": r2(open_pnl + post_reset_realized),
+            "trades_pnl": r2(open_pnl + trades_realized),
             "park_pnl": park_pnl,
+            "park_unrealized": park_unrealized,
+            "park_realized": park_realized,
         },
         "cash_park": cash_park,
         "open": open_rows,
@@ -872,11 +934,16 @@ def verify_existing_scoreboard(sb: dict[str, Any], book: dict[str, Any]) -> list
     errs = _scan_wording(sb, "scoreboard")
     closed_book = {str(p.get("id")): p for p in book.get("closed") or []}
     open_book = {str(p.get("id")): p for p in book.get("open") or []}
-    ids = {r["id"] for r in sb.get("closed") or []}
+    sales = list((sb.get("cash_park") or {}).get("sales") or [])
+    ids = {r["id"] for r in (sb.get("closed") or []) + sales}
     missing = set(closed_book) - ids
     if missing:
         errs.append(f"closed trades missing from scoreboard: {sorted(missing)}")
-    for r in sb.get("closed") or []:
+    if any(r.get("is_park_sale") for r in sb.get("closed") or []):
+        errs.append("a park sale is in the trade record")
+    if sales and abs((sb.get("cash_park") or {}).get("realized", 0) - sum(r["pnl"] for r in sales)) > TOL:
+        errs.append("park realized != sum of park sales")
+    for r in (sb.get("closed") or []) + sales:
         p = closed_book.get(r["id"])
         if not p:
             errs.append(f"{r['id']}: not in book")

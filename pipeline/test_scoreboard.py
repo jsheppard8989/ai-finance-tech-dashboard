@@ -313,7 +313,77 @@ def test_requests_are_read_only(book, saved):
 def test_committed_scoreboard_ties_to_book(book):
     sb = json.loads((SITE / "data" / "scoreboard.json").read_text())
     assert sb["schema_version"] == 2
+    if sb.get("book_as_of_ct") != book.get("as_of_ct"):
+        # Built from a newer box-only book: tie it to that book when this box has it.
+        live = Path("/workspace/cos/paper_book") / (str(sb.get("book_as_of_ct"))[:10] + "_book.json")
+        if not live.is_file():
+            pytest.skip(f"committed scoreboard is from book {sb.get('book_as_of_ct')}, not the fixture")
+        book = json.loads(live.read_text())
     assert bs.verify_existing_scoreboard(sb, book) == []
+
+
+def _sold_book(book):
+    """Fixture book after the Nov 30 paper sale of 140 of 805 STRC park shares."""
+    b = copy.deepcopy(book)
+    park = next(p for p in b["open"] if p["id"] == "strc-park")
+    park["shares"] = 665
+    park["cost"] = park["max_loss"] = park["value_at_entry"] = 66058.89
+    park["shares_changed_at_ct"] = "2026-11-30T09:38:19-06:00"
+    b["book"]["cash"] = 14162.18
+    b["closed"].append({
+        "id": "strc-park-sale-2026-11-30", "ticker": "STRC",
+        "structure": "Partial sale: 140 of 805 shares of the cash park",
+        "opened": "2026-11-16", "closed": "2026-11-30", "closed_at_ct": "2026-11-30T09:38:19-06:00",
+        "shares": 140, "entry_fill": 99.336667, "bid": 98.59, "ask": 98.71, "fill": 98.63,
+        "cost": 13907.13, "exit_value": 13808.20, "realized": -98.93,
+        "exit": "Sold 140 shares at bid + (ask - bid)/3 to free up cash",
+        "price_type": "read-only Robinhood quote, bid + 1/3 spread"})
+    return b
+
+
+def test_partial_park_sale_books_realized_outside_record(book, saved):
+    before, _ = _build(book, saved)
+    b = _sold_book(book)
+    sb, held = _build(b, saved)
+    assert held == []
+    # The W/L record does not move: a cash park sale is not a call.
+    for k in ("closed_count", "wins", "losses", "realized_pnl", "win_rate_pct"):
+        assert sb["record"][k] == before["record"][k]
+    assert all(r["id"] != "strc-park-sale-2026-11-30" for r in sb["closed"])
+    sale = sb["cash_park"]["sales"][0]
+    assert sale["is_park_sale"] and sale["pnl"] == pytest.approx(-98.93)
+    assert sale["max_loss"] == pytest.approx(13907.13)
+    assert sale["audit"]["exit"]["math"] == "140 shares × $98.63 = $13,808.20"
+    assert sb["cash_park"]["realized"] == pytest.approx(-98.93)
+    bk = sb["book"]
+    assert bk["park_realized"] == pytest.approx(-98.93)
+    assert bk["park_pnl"] == pytest.approx(bk["park_unrealized"] - 98.93)
+    assert bk["trades_pnl"] == pytest.approx(before["book"]["trades_pnl"])
+    assert bk["trades_pnl"] + bk["park_pnl"] == pytest.approx(bk["total_pnl"])
+    # Tie-out: cash + open cost = $100,000 + realized since the reset.
+    assert 14162.18 + 66058.89 + 13200.00 + 6480.00 == pytest.approx(100000.00 - 98.93)
+    assert bs.verify_existing_scoreboard(sb, b) == []
+
+
+def test_partial_park_sale_curve_is_unchanged_before_the_sale(book, saved):
+    before, _ = _build(book, saved)
+    after, _ = _build(_sold_book(book), saved)
+    assert after["equity_curve"]["points"] == before["equity_curve"]["points"]
+
+
+def test_partial_park_sale_bad_fill_is_held(book, saved):
+    b = _sold_book(book)
+    b["closed"][-1]["exit_value"] = 13900.00
+    b["closed"][-1]["realized"] = -7.13
+    _, held = _build(b, saved)
+    assert any(h["id"] == "strc-park-sale-2026-11-30" for h in held)
+
+
+def test_partial_park_sale_book_tie_out_catches_wrong_cash(book, saved):
+    b = _sold_book(book)
+    b["book"]["cash"] = 14162.18 + 346.15  # dividends must stay out of book cash
+    _, held = _build(b, saved)
+    assert any(h["id"] == "_book" for h in held)
 
 
 def test_trades_page():
