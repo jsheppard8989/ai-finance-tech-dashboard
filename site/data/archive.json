@@ -1,6 +1,73 @@
 {
   "insights": [
     {
+      "id": 751,
+      "title": "Credit Executives Warn AI Discipline is Critical",
+      "source_type": "podcast",
+      "source_name": "The Credit Edge by Bloomberg Intelligence",
+      "source_date": "2026-11-30",
+      "summary": "The episode is a broad Credit Edge special from Bloomberg\u2019s Global Credit Forum in London, with guests focusing on how lenders and allocators are approaching AI financing, leveraged credit, private credit, and regulation. Across the discussions, the recurring message is discipline: speakers repeatedly say AI-related capital spending is real but the return on investment and payback timing are not yet proven, so underwriting should stay selective and grounded in fundamentals.\n\nEddie O\u2019Neill of KKR says the market is not yet seeing broad job losses in unemployment data and frames AI more as augmentation than outright replacement so far. He also says loans are generally not the right tool for financing data centers in the construction phase, because most CLOs cannot do project finance, which underscores his caution around structure and timing.\n\nMichela Bariletti of Standard Life similarly pushes a case-by-case underwriting approach, distinguishing between lending to hyperscalers and lending to data centers, and emphasizing that not all data centers are the same. Andrew Liao of HID Capital says his platform has been able to raise financing when needed and that they have raised over a billion euros, suggesting capital can still be available for the right projects even if the market narrative is noisy.\n\nHe argues that this supply could create opportunities for active managers, but also says next year\u2019s technical picture may be challenged if issuance keeps coming. Elsewhere, Matt Theodorakis and Matt Harvey describe the Bank of England\u2019s private credit work as pragmatic and system-focused, while Sebastian Pirro argues against retroactive Swiss AT1 changes and Victoria Chant highlights growth in Blackstone\u2019s direct lending and corporate solutions activity.",
+      "key_takeaway": "AI-related credit can be investable, but the episode\u2019s central claim is that lenders should stay highly selective because ROI, refinancing risk, and project-specific downside are not yet proven out.",
+      "tickers_mentioned": [
+        "KKR",
+        "JPM",
+        "BLK",
+        "UBS"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-11-30",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 741,
+      "notable_quotes": [
+        {
+          "speaker": "Eddie O\u2019Neill (KKR)",
+          "quote": "When we look at companies, the kind of predictions of widespread job losses, I mean, you're not seeing that in unemployment numbers."
+        },
+        {
+          "speaker": "Iain Stealey (JPMorgan Asset Management)",
+          "quote": "Last year, we were 130, 140 billion globally. This year, we're pushing on 400 billion when you include all the data centres as well."
+        },
+        {
+          "speaker": "Sebastian Pirro (Algebras)",
+          "quote": "What is completely against was to make these changes retroactive to current perpetual instruments."
+        }
+      ]
+    },
+    {
+      "id": 752,
+      "title": "What Actually Makes a Startup Defensible? | Andrey Fradkin",
+      "source_type": "podcast",
+      "source_name": "The a16z Show",
+      "source_date": "2026-11-30",
+      "summary": "The episode contrasts startup talk about defensibility with how economists think about competition, asking when network effects, marketplaces, platforms, and data actually create durable advantage. Andrey Fradkin argues that founders often overuse the language of \u201cnetwork effects\u201d and treat feedback loops as moats when they are not necessarily the same thing.\n\nFradkin\u2019s core definition is that network effects exist when changes in the number or types of users change the product\u2019s value, and that can be positive or negative. He uses Facebook as the classic positive case, while Clubhouse is presented as a case where negative dynamics eventually outweighed the positive ones and usage faded after a COVID burst.\n\nHe also says founders often make the mistake of assuming \u201cmagical network effects\u201d will appear at scale, then spend heavily on acquisition even though users can leave before the network effect materializes. By contrast, he says marketplaces and communication networks are the cleaner, more useful frameworks; outside those categories, the term is often misapplied. He also emphasizes that pricing power and switching costs can explain defensibility in companies like Workday without needing classic user-user network effects.\n\nThe conversation extends to platforms and data. Fradkin argues AWS did not \u201ckill\u201d infrastructure companies; instead, it became a host for differentiated complementors. He also says Meta\u2019s ad-targeting improvements have had a tremendous impact, but warns against assuming data or algorithmic improvement automatically equals a moat. The episode closes with a caution that in fast-growing or newly created markets, especially foundation-model markets, defensibility analysis can be too early and too predictive-sounding for a landscape that is still being formed.",
+      "key_takeaway": "Defensibility is real when user interactions, marketplace frictions, or switching costs actually change value and pricing power; buzzwords and early-stage moats are often overstated.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-11-30",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 740,
+      "notable_quotes": [
+        {
+          "speaker": "Dr. Andrey Fradkin",
+          "quote": "a mistake that founders make is they assume that at scale they're going to get magical network effects and then they spend a ton of money on user acquisition and users generally can leave."
+        },
+        {
+          "speaker": "Dr. Andrey Fradkin",
+          "quote": "a classic example could be Facebook, Facebook would be useless if you're the only person on Facebook and Facebook is very useful if all your friends are on Facebook"
+        },
+        {
+          "speaker": "Dr. Andrey Fradkin",
+          "quote": "we've passed on so many companies that were great companies, because we were worried about defense today."
+        }
+      ]
+    },
+    {
       "id": 749,
       "title": "Why the Road to Rosie Starts With a Vacuum | Matic",
       "source_type": "podcast",
@@ -338,7 +405,7 @@
         "META"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-25",
       "archived_date": null,
@@ -371,7 +438,7 @@
         "NVDA"
       ],
       "sentiment": "bullish",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-25",
       "archived_date": null,
@@ -17919,8 +17986,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-11-29",
-      "mention_count": 41,
+      "last_mentioned_date": "2026-11-30",
+      "mention_count": 42,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -17929,8 +17996,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulauf"
+      "last_mentioned_episode_id": 740,
+      "last_mentioned_speaker": "Andrey Fradkin"
     },
     {
       "id": 342,
@@ -18025,20 +18092,20 @@
     {
       "id": 361,
       "term": "Network effects",
-      "description": "A product becomes more valuable as more users join and connect to it. In the episode, the telephone's value grows nonlinearly as the network expands.",
+      "description": "A product becomes more or less valuable as the number or types of users change. The episode emphasizes that these effects can be positive or negative and are not the same thing as a generic feedback loop.",
       "first_detected_date": "2026-11-14",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-11-30",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
-      "investment_implications": "Important for evaluating platform and infrastructure businesses where adoption scale can create compounding advantages.",
+      "investment_implications": "This helps distinguish real moats from slogans and improves underwriting of pricing power and retention.",
       "display_on_main": 0,
       "archived_date": null,
       "archived_reason": null,
       "first_detected_episode_id": 681,
       "first_detected_speaker": "James Gleick",
-      "last_mentioned_episode_id": 733,
-      "last_mentioned_speaker": "Sean Rad"
+      "last_mentioned_episode_id": 740,
+      "last_mentioned_speaker": "Dr. Andrey Fradkin"
     },
     {
       "id": 347,
@@ -18081,8 +18148,8 @@
       "term": "Dispersion",
       "description": "The degree to which individual stocks move differently from one another; high dispersion means low correlation and more idiosyncratic behavior.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-11-15",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-11-30",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High dispersion changes the payoff profile for structured products and can make index-level hedging less effective.",
@@ -18091,8 +18158,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 684,
-      "last_mentioned_speaker": "Jan van Eck"
+      "last_mentioned_episode_id": 741,
+      "last_mentioned_speaker": null
     },
     {
       "id": 351,
@@ -18117,8 +18184,8 @@
       "term": "Skew",
       "description": "The pricing imbalance between downside puts and upside calls in options markets.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-11-25",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-11-30",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High skew can make downside protection expensive and shape which option structures are attractive.",
@@ -18127,8 +18194,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 727,
-      "last_mentioned_speaker": "Robert Cohen"
+      "last_mentioned_episode_id": 741,
+      "last_mentioned_speaker": null
     },
     {
       "id": 334,
@@ -19485,8 +19552,8 @@
       "term": "Dana",
       "description": "A platform developed by Applied Intuition for designing and developing autonomous systems, aiming to simplify the process and make it more accessible.",
       "first_detected_date": "2026-07-21",
-      "last_mentioned_date": "2026-11-15",
-      "mention_count": 5,
+      "last_mentioned_date": "2026-11-30",
+      "mention_count": 6,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Platforms like Dana could lower the barrier to entry for developing autonomous systems, potentially sparking innovation and growth in the sector.",
@@ -19495,8 +19562,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 359,
       "first_detected_speaker": "Casser, Eunice, Peter Ludwig",
-      "last_mentioned_episode_id": 684,
-      "last_mentioned_speaker": "Jan van Eck"
+      "last_mentioned_episode_id": 741,
+      "last_mentioned_speaker": null
     },
     {
       "id": 262,
@@ -19665,8 +19732,8 @@
       "term": "Hyperscalers",
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
-      "last_mentioned_date": "2026-11-29",
-      "mention_count": 86,
+      "last_mentioned_date": "2026-11-30",
+      "mention_count": 87,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -19675,8 +19742,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulauf"
+      "last_mentioned_episode_id": 741,
+      "last_mentioned_speaker": null
     },
     {
       "id": 256,
@@ -19827,8 +19894,8 @@
       "term": "AI CapEx",
       "description": "Capital spending on AI infrastructure such as chips, servers, and data centers. In the episode, it is treated as a powerful investment cycle rather than an automatic bubble.",
       "first_detected_date": "2026-06-08",
-      "last_mentioned_date": "2026-11-25",
-      "mention_count": 41,
+      "last_mentioned_date": "2026-11-30",
+      "mention_count": 42,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "The key question is which companies convert spending into strong returns on capital versus weak or negative returns.",
@@ -19837,8 +19904,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 271,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 728,
-      "last_mentioned_speaker": "Daniel Lacalle"
+      "last_mentioned_episode_id": 741,
+      "last_mentioned_speaker": null
     },
     {
       "id": 234,
@@ -20169,8 +20236,8 @@
       "term": "Distillation",
       "description": "A training technique where a model learns from another model\u2019s outputs or reasoning traces. Lambert argues it is often oversimplified as the main way open models can catch frontier systems.",
       "first_detected_date": "2026-05-15",
-      "last_mentioned_date": "2026-11-21",
-      "mention_count": 73,
+      "last_mentioned_date": "2026-11-30",
+      "mention_count": 74,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If distillation is less effective than assumed, open-model catch-up may take longer and favor integrated frontier labs over open ecosystems.",
@@ -20179,8 +20246,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 221,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 713,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 740,
+      "last_mentioned_speaker": "Andrey Fradkin"
     },
     {
       "id": 174,

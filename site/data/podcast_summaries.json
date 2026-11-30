@@ -1,5 +1,40 @@
 [
   {
+    "id": 741,
+    "podcast_name": "The Credit Edge by Bloomberg Intelligence",
+    "episode_title": "Credit Executives Warn AI Discipline is Critical",
+    "episode_date": "2026-11-30",
+    "summary": "The episode is a broad Credit Edge special from Bloomberg\u2019s Global Credit Forum in London, with guests focusing on how lenders and allocators are approaching AI financing, leveraged credit, private credit, and regulation. Across the discussions, the recurring message is discipline: speakers repeatedly say AI-related capital spending is real but the return on investment and payback timing are not yet proven, so underwriting should stay selective and grounded in fundamentals.\n\nEddie O\u2019Neill of KKR says the market is not yet seeing broad job losses in unemployment data and frames AI more as augmentation than outright replacement so far. He also says loans are generally not the right tool for financing data centers in the construction phase, because most CLOs cannot do project finance, which underscores his caution around structure and timing.\n\nMichela Bariletti of Standard Life similarly pushes a case-by-case underwriting approach, distinguishing between lending to hyperscalers and lending to data centers, and emphasizing that not all data centers are the same. Andrew Liao of HID Capital says his platform has been able to raise financing when needed and that they have raised over a billion euros, suggesting capital can still be available for the right projects even if the market narrative is noisy.\n\nHe argues that this supply could create opportunities for active managers, but also says next year\u2019s technical picture may be challenged if issuance keeps coming. Elsewhere, Matt Theodorakis and Matt Harvey describe the Bank of England\u2019s private credit work as pragmatic and system-focused, while Sebastian Pirro argues against retroactive Swiss AT1 changes and Victoria Chant highlights growth in Blackstone\u2019s direct lending and corporate solutions activity.",
+    "key_takeaways": [
+      "Eddie O\u2019Neill says AI financing payback is still unproven, so lenders need discipline on position sizing and structure.",
+      "Eddie O\u2019Neill says widespread AI job losses are not showing up in unemployment numbers yet, and the dynamic looks more like augmentation than replacement.",
+      "Michela Bariletti says lenders should compare hyperscaler risk with data center risk rather than treat AI infrastructure as one uniform trade.",
+      "Andrew Liao says Polar has been able to raise financing when needed and that his team has raised over a billion euros.",
+      "Iain Stealey says the technical picture next year may stay challenged if AI-related issuance keeps growing, even if fundamentals remain sound.",
+      "Sebastian Pirro says retroactive changes to existing perpetual instruments are unacceptable in the Swiss AT1 debate."
+    ],
+    "investment_thesis": "AI-related credit can be investable, but the episode\u2019s central claim is that lenders should stay highly selective because ROI, refinancing risk, and project-specific downside are not yet proven out.",
+    "key_tickers": null
+  },
+  {
+    "id": 740,
+    "podcast_name": "The a16z Show",
+    "episode_title": "What Actually Makes a Startup Defensible? | Andrey Fradkin",
+    "episode_date": "2026-11-30",
+    "summary": "The episode contrasts startup talk about defensibility with how economists think about competition, asking when network effects, marketplaces, platforms, and data actually create durable advantage. Andrey Fradkin argues that founders often overuse the language of \u201cnetwork effects\u201d and treat feedback loops as moats when they are not necessarily the same thing.\n\nFradkin\u2019s core definition is that network effects exist when changes in the number or types of users change the product\u2019s value, and that can be positive or negative. He uses Facebook as the classic positive case, while Clubhouse is presented as a case where negative dynamics eventually outweighed the positive ones and usage faded after a COVID burst.\n\nHe also says founders often make the mistake of assuming \u201cmagical network effects\u201d will appear at scale, then spend heavily on acquisition even though users can leave before the network effect materializes. By contrast, he says marketplaces and communication networks are the cleaner, more useful frameworks; outside those categories, the term is often misapplied. He also emphasizes that pricing power and switching costs can explain defensibility in companies like Workday without needing classic user-user network effects.\n\nThe conversation extends to platforms and data. Fradkin argues AWS did not \u201ckill\u201d infrastructure companies; instead, it became a host for differentiated complementors. He also says Meta\u2019s ad-targeting improvements have had a tremendous impact, but warns against assuming data or algorithmic improvement automatically equals a moat. The episode closes with a caution that in fast-growing or newly created markets, especially foundation-model markets, defensibility analysis can be too early and too predictive-sounding for a landscape that is still being formed.",
+    "key_takeaways": [
+      "Dr. Andrey Fradkin says a mistake founders make is assuming scale will automatically produce network effects, then spending heavily on acquisition even though users can leave.",
+      "Dr. Andrey Fradkin defines network effects as situations where changes in the number and types of users change product value, including both positive and negative effects.",
+      "Dr. Andrey Fradkin says Facebook is a classic positive network effect example because it is useless if you are alone and very useful when your friends are there.",
+      "Dr. Andrey Fradkin says Clubhouse is an example where negative network effects eventually outweighed the positive ones after a COVID-era burst of usage.",
+      "Dr. Andrey Fradkin says marketplaces and communication networks are the most useful canonical frameworks, while many other uses of \u201cnetwork effects\u201d are sloppy or overstated.",
+      "Dr. Andrey Fradkin says Workday\u2019s advantage can be explained by go-to-market strength, embedding, and switching costs rather than classic network effects.",
+      "Dr. Andrey Fradkin says investors can miss great companies if they worry about defensibility too early in fast-growing or newly created markets, because the business model and competition are still forming."
+    ],
+    "investment_thesis": "Defensibility is real when user interactions, marketplace frictions, or switching costs actually change value and pricing power; buzzwords and early-stage moats are often overstated.",
+    "key_tickers": null
+  },
+  {
     "id": 739,
     "podcast_name": "Monetary Matters with Jack Farley",
     "episode_title": "Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
