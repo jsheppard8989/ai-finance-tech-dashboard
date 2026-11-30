@@ -69326,6 +69326,86 @@ const dashboardData = {
     "source_name": "The a16z Show",
     "source_date": "2026-11-30",
     "key_tickers": []
+  },
+  "682": {
+    "id": 747,
+    "insight_id": 682,
+    "podcast_episode_id": 671,
+    "overview": "The deeper point is that Pamphilon is not calling for a classic macro credit bust. He is describing a financing-structure problem: expensive money, weak covenants, and a large bunch of loans coming due, colliding with capital structures built in 2020\u201321. The stress he highlights is the loan market, more in the US than in Europe, with a large refinancing cohort of about $300 billion due over 2027 and 2028 and a lot of software concentration. He also points to amended-and-extend deals (loans that get their due dates pushed out rather than paid off), drop-downs (assets moved so new borrowing can jump ahead of existing lenders), and other liability-management exercises that can leave unsecured or junior creditors crammed down or structurally subordinated. That is why his default-cycle view is shallow rather than apocalyptic: he says the public high-yield market in 2026 is about 55%, or close to 60%, in BB-rated bonds, so he and his team did not put the peak up at something like 800 basis points; he frames a nearer-term, now-to-six-months peak in the region of 450 basis points. The benchmark issue then becomes practical, not philosophical: portfolios that follow the index closely may be forced to absorb more Treasuries and more tech supply just as both require more credit selection.",
+    "key_takeaways_detailed": [],
+    "investment_thesis": "If Pamphilon is directionally right, the next 12\u201318 months favor portfolios that follow the index less closely: senior, high-quality mortgage-backed securities, and carefully chosen shorter asset-backed deals, rather than a broad basket of AI-linked corporate bonds. This is not simply an anti-AI call; it is a funding-quality call, where debt-funded capital spending, weak covenants, and refinancing access matter more than near-term demand for computing power. It would be proved by a rising AI share of the investment-grade index, more amended-and-extend deals, drop-downs and other liability-management exercises, and wider spreads on unsecured tech debt. It would be disproved if equity and operating cash flow fund most of the capital spending, the 2027\u201328 loan refinancings are handled without a wave of those liability-management exercises, and unsecured AI credit does not show lasting stress.",
+    "ticker_analysis": {
+      "NVDA": {
+        "rationale": "Nvidia is the cleanest liquid equity ticker for the upstream AI buildout because Pamphilon places it at the top of the chain and says about half its revenue comes from hyperscalers.",
+        "positioning": "",
+        "risk": ""
+      },
+      "ORCL": {
+        "rationale": "Oracle is the cleanest public proxy for a possible drop from investment grade to junk, because Pamphilon cites it as BBB-minus with about $120 billion of investment-grade debt.",
+        "positioning": "",
+        "risk": ""
+      },
+      "CRWV": {
+        "rationale": "CoreWeave is a direct public proxy for refinancing risk among newer AI cloud borrowers, because its senior unsecured yield was cited at 15.5%, a level Pamphilon says does not feel sustainable.",
+        "positioning": "",
+        "risk": ""
+      },
+      "META": {
+        "rationale": "Meta is a useful counterexample because Pamphilon called its fresh equity funding somewhat reassuring for creditors, versus capital spending funded more and more by expensive debt.",
+        "positioning": "",
+        "risk": ""
+      },
+      "GOOGL": {
+        "rationale": "Alphabet is a useful equity-funding example because Pamphilon pointed to its $85 billion stock issue earlier this year in June as the kind of better-capitalized funding he wants to see for creditors.",
+        "positioning": "",
+        "risk": ""
+      },
+      "INTC": {
+        "rationale": "Intel is the other equity-funding example he cited, an issue of $20 billion or so, alongside Alphabet and Meta, as a healthier middle ground than capital spending funded more and more by expensive debt.",
+        "positioning": "",
+        "risk": ""
+      }
+    },
+    "positioning_guidance": "",
+    "risk_factors": [],
+    "contrarian_signals": [],
+    "catalysts": [
+      "Already happened, not an upcoming event \u2014 Ross Pamphilon (guest), not James Crombie or Tolu Alamutu: \"Alphabet issued $ 85 billion of stock earlier this year in June, and we had an issue from Intel of $ 20 billion or so.\" He cited these, along with Meta's fresh equity, as the kind of equity funding he wants to see instead of more expensive debt.",
+      "Through 2027, watch whether hyperscaler bond issuance roughly doubles from the about $230 billion Pamphilon cited, as he said that is what would double next year. Bloomberg new-issue data through Dec 31, 2027.",
+      "Watch whether Oracle issues equity to underpin its BBB ratings, as Pamphilon said he wants, or whether its BBB-minus, about $120 billion investment-grade stack comes under downgrade pressure."
+    ],
+    "related_insights": null,
+    "audio_timestamp_start": null,
+    "audio_timestamp_end": null,
+    "transcript_excerpt": null,
+    "created_at": "2026-11-30T10:20:31.628023",
+    "updated_at": "2026-11-30 16:20:31",
+    "episode_evidence": "- Ross Pamphilon: \"Covenants largely went out the window many, many years ago in the sort of publicly performing credit markets.\"\n- Ross Pamphilon: \"So we don't see an earnings recession, but we see more of a financing recession.\"\n- Ross Pamphilon: \"The properties tend to have a lot of equity by virtue of the price rises that we've seen, and there's a bit of a reluctance to refinance.\"",
+    "falsification_tracks": [
+      "Our test, not a figure he gave: by Dec 31, 2027, AI-related issuers remain under 13% of the US investment-grade index Pamphilon cited (he put that share at around 12% and said it would rise), in Bloomberg index constituent data.",
+      "Our test, not a figure he gave: by Dec 31, 2027, cumulative 2027 hyperscaler gross bond issuance is below $150 billion in Bloomberg new-issue data (he said hyperscalers have issued about $230 billion and that this is what would double next year).",
+      "Our test, not a figure he gave: in Oracle's FY2027 10-K, filed by Jun 30, 2027, net debt stays below 3.5 times adjusted earnings (EBITDA), and both S&P Global Ratings and Moody's keep Oracle at investment grade (he called Oracle a possible weak link at BBB-minus, with about $120 billion of investment-grade debt, and said a drop to junk could be 6% to 8% of the high-yield market).",
+      "Our test, not a figure he gave: by Dec 31, 2027, the US leveraged-loan default rate, including distressed exchanges, stays below 3.0%, and the software-sector rate stays below 4.0%, in the Morningstar LSTA US Leveraged Loan Index (he did not give these levels; he said most of the pain would be in the US loan market, especially software, and that Fitch's private-credit loan default rates were already up to 6.3%).",
+      "Our test, not a figure he gave: by Jun 30, 2027, CoreWeave senior unsecured notes trade below an 8.0% yield for 30 consecutive trading days in Bloomberg TRACE data (he cited yields of 15.5% for senior unsecured and said they do not feel sustainable)."
+    ],
+    "schema_version": 2,
+    "model_used": "gpt-5.5",
+    "input_tokens": 13248,
+    "output_tokens": 3441,
+    "cost_usd": 0.16947,
+    "attempt_count": 1,
+    "generation_mode": "legacy",
+    "insight_title": "AI Blitz and US Borrowing Binge Are Disrupting Debt Benchmarks",
+    "source_name": "The Credit Edge by Bloomberg Intelligence",
+    "source_date": "2026-10-29",
+    "key_tickers": [
+      "NVDA",
+      "MSFT",
+      "ORCL",
+      "GOOGL",
+      "META",
+      "INTC"
+    ]
   }
 },
   suggestedTerms: [
