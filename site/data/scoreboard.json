@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "paper_only": true,
-  "generated_at_ct": "2026-11-30T08:39:32-06:00",
-  "generated_at_label": "Mon Nov 30, 8:39 AM CT",
-  "book_as_of_ct": "2026-11-23T09:17:00-06:00",
+  "generated_at_ct": "2026-11-30T09:44:57-06:00",
+  "generated_at_label": "Mon Nov 30, 9:44 AM CT",
+  "book_as_of_ct": "2026-11-30T09:46:00-06:00",
   "reset_date": "2026-11-15",
   "fill_rule": "Buys fill at ask - (ask - bid)/3 and sells at bid + (ask - bid)/3. Open trades are marked on the closing side of the same rule.",
   "stale_rule": "A mark turns red once a regular session newer than the mark's has closed with no newer quote: NYSE trading days only (weekends and full holidays skipped), closes at 3:15 PM CT for options and 3:00 PM CT for shares, 12:15 / 12:00 PM CT on half days.",
@@ -29,16 +29,18 @@
   },
   "book": {
     "starting_cash": 100000.0,
-    "cash": 700.13,
-    "cash_before_dividends": 353.98,
+    "cash": 14512.53,
+    "cash_before_dividends": 14166.38,
     "dividends_paid": 346.15,
     "dividends_pending": 0.0,
-    "open_value": 97257.42,
-    "book_value": 97957.55,
-    "total_pnl": -2042.45,
-    "total_return_pct": -2.04,
+    "open_value": 83318.9,
+    "book_value": 97831.43,
+    "total_pnl": -2168.57,
+    "total_return_pct": -2.17,
     "trades_pnl": -1970.0,
-    "park_pnl": -418.6
+    "park_pnl": -544.72,
+    "park_unrealized": -449.99,
+    "park_realized": -94.73
   },
   "cash_park": {
     "id": "strc-park",
@@ -50,19 +52,19 @@
     "opened_label": "Nov 16",
     "expiry": null,
     "expiry_label": "",
-    "entry_text": "805 sh at $99.3367 (rounded)",
-    "cost": 79966.02,
-    "max_loss": 79966.02,
+    "entry_text": "665 sh at $99.3367 (rounded)",
+    "cost": 66058.89,
+    "max_loss": 66058.89,
     "max_gain": null,
     "breakeven": null,
     "wrong_if": null,
-    "mark_text": "$98.8167 (rounded)",
-    "mark_per_unit": 98.816667,
-    "value": 79547.42,
-    "pnl": -418.6,
-    "pnl_pct_max_loss": -0.52,
-    "mark_time_ct": "2026-11-30T08:39:29-06:00",
-    "mark_label": "Mon Nov 30, 8:39 AM CT",
+    "mark_text": "$98.66",
+    "mark_per_unit": 98.66,
+    "value": 65608.9,
+    "pnl": -449.99,
+    "pnl_pct_max_loss": -0.68,
+    "mark_time_ct": "2026-11-30T09:44:48-06:00",
+    "mark_label": "Mon Nov 30, 9:44 AM CT",
     "stale_after_ct": "2026-12-01T15:00:00-06:00",
     "stale_after_label": "Tue Dec 1, 3:00 PM CT",
     "is_stale": false,
@@ -81,7 +83,7 @@
             "math": "99.35 - (99.35 - 99.31)/3 = 99.3367"
           }
         ],
-        "math": "805 sh × 99.3367 = $79,966.02 (rounded)",
+        "math": "665 sh × 99.3367 = $66,058.88 (rounded)",
         "source": "Robinhood read-only quote"
       },
       "mark": {
@@ -89,17 +91,17 @@
           {
             "leg": "STRC shares",
             "side": "sell to close",
-            "bid": 98.8,
-            "ask": 98.85,
-            "quote_time_ct": "2026-11-30T08:39:29-06:00",
-            "quote_label": "Mon Nov 30, 8:39 AM CT",
-            "fill": 98.816667,
+            "bid": 98.62,
+            "ask": 98.74,
+            "quote_time_ct": "2026-11-30T09:44:48-06:00",
+            "quote_label": "Mon Nov 30, 9:44 AM CT",
+            "fill": 98.66,
             "source": "Robinhood get_equity_quotes (read-only)",
-            "math": "98.80 + (98.85 - 98.80)/3 = 98.8167"
+            "math": "98.62 + (98.74 - 98.62)/3 = 98.66"
           }
         ],
-        "math": "805 sh × 98.8167 = $79,547.42 (rounded)",
-        "pnl_math": "$79,547.42 - $79,966.02 = -$418.60; -0.52% of $79,966.02 max loss"
+        "math": "665 sh × 98.66 = $65,608.90",
+        "pnl_math": "$65,608.90 - $66,058.89 = -$449.99; -0.68% of $66,058.89 max loss"
       }
     },
     "park_rule": "Cash parked in STRC between official trades. It is sold only when a new approved trade needs more than the cash on hand, in the 9:00 to 11:00 AM CT window, or when we decide to flatten it.",
@@ -275,7 +277,55 @@
       "label": "STRC dividends to cash",
       "rule": "STRC pays a dividend for every calendar day (12.00%/yr, as declared by Strategy), paid the next business day. Shares count for a record date if held at the start of that day and at 5:00 PM ET; cash is credited on the payment date and stays in the cash sleeve.",
       "source": "Strategy Inc 8-K dividend declarations on SEC EDGAR and strategy.com/strc/dividends (pipeline/data/strc_dividend_schedule.json)."
-    }
+    },
+    "sales": [
+      {
+        "id": "strc-park-sale-2026-11-30",
+        "ticker": "STRC",
+        "owner": null,
+        "structure": "Partial sale: 140 of 805 shares of the cash park",
+        "pre_reset": false,
+        "is_park_sale": true,
+        "opened": "2026-11-16",
+        "opened_label": "Nov 16",
+        "closed": "2026-11-30",
+        "closed_label": "Nov 30",
+        "status_label": "Closed",
+        "how_closed": "Sold 140 shares at 98.66 = bid 98.62 + (ask 98.74 - bid 98.62)/3 to free up cash (Jared, 2026-11-29)",
+        "exit_basis": "read-only Robinhood quote, bid + 1/3 spread",
+        "owner_stated": false,
+        "cost": 13907.13,
+        "max_loss": 13907.13,
+        "max_loss_basis": "cost basis of the shares sold",
+        "exit_value": 13812.4,
+        "pnl": -94.73,
+        "pnl_pct_max_loss": -0.68,
+        "writeup_url": null,
+        "audit": {
+          "entry": {
+            "at_label": "Nov 16, 2026",
+            "source": "Robinhood read-only quote",
+            "legs": [],
+            "math": "140 shares × $99.336667 = $13,907.13 cost basis (original park fill)"
+          },
+          "exit": {
+            "at_label": "Mon Nov 30, 9:44 AM CT",
+            "source": "Robinhood read-only quote",
+            "legs": [
+              {
+                "leg": "STRC shares",
+                "side": "sell",
+                "bid": 98.62,
+                "ask": 98.74,
+                "fill": 98.66
+              }
+            ],
+            "math": "140 shares × $98.66 = $13,812.40"
+          }
+        }
+      }
+    ],
+    "realized": -94.73
   },
   "open": [
     {
@@ -341,7 +391,7 @@
               "quote_label": "Mon Nov 30, 8:39 AM CT",
               "fill": 1.34,
               "math": "1.33 + (1.36 - 1.33)/3 = 1.34",
-              "source": "Robinhood get_option_quotes (read-only)"
+              "source": "three-a-day read, 2026-11-30.csv"
             },
             {
               "leg": "88C",
@@ -352,7 +402,7 @@
               "quote_label": "Mon Nov 30, 8:39 AM CT",
               "fill": 0.116667,
               "math": "0.12 - (0.12 - 0.11)/3 = 0.1167",
-              "source": "Robinhood get_option_quotes (read-only)"
+              "source": "three-a-day read, 2026-11-30.csv"
             }
           ],
           "math": "(1.34 - 0.1167) × 90 × 100 = $11,010.00 (rounded)",
@@ -423,7 +473,7 @@
               "quote_label": "Mon Nov 30, 8:39 AM CT",
               "fill": 17.233333,
               "math": "17.10 + (17.50 - 17.10)/3 = 17.2333",
-              "source": "Robinhood get_option_quotes (read-only)"
+              "source": "three-a-day read, 2026-11-30.csv"
             },
             {
               "leg": "340C",
@@ -434,7 +484,7 @@
               "quote_label": "Mon Nov 30, 8:39 AM CT",
               "fill": 6.066667,
               "math": "6.40 - (6.40 - 5.40)/3 = 6.0667",
-              "source": "Robinhood get_option_quotes (read-only)"
+              "source": "three-a-day read, 2026-11-30.csv"
             }
           ],
           "math": "(17.2333 - 6.0667) × 6 × 100 = $6,700.00 (rounded)",
@@ -450,6 +500,7 @@
       "owner": null,
       "structure": "Call debit spread 860/900 ×1",
       "pre_reset": true,
+      "is_park_sale": false,
       "opened": "2026-11-05",
       "opened_label": "Nov 5",
       "closed": "2026-11-13",
@@ -520,6 +571,7 @@
       "owner": null,
       "structure": "Put debit spread 43/37 ×7",
       "pre_reset": true,
+      "is_park_sale": false,
       "opened": "2026-10-29",
       "opened_label": "Oct 29",
       "closed": "2026-11-13",
@@ -556,6 +608,7 @@
       "owner": null,
       "structure": "Put debit spread 3.00/2.50 ×60",
       "pre_reset": true,
+      "is_park_sale": false,
       "opened": "2026-10-29",
       "opened_label": "Oct 29",
       "closed": "2026-11-13",
@@ -592,6 +645,7 @@
       "owner": null,
       "structure": "Put debit spread 40/30 ×5",
       "pre_reset": true,
+      "is_park_sale": false,
       "opened": "2026-10-29",
       "opened_label": "Oct 29",
       "closed": "2026-11-13",
@@ -662,6 +716,7 @@
       "owner": null,
       "structure": "Put debit spread 700/500 ×1",
       "pre_reset": true,
+      "is_park_sale": false,
       "opened": "2026-10-29",
       "opened_label": "Oct 29",
       "closed": "2026-11-13",
@@ -732,6 +787,7 @@
       "owner": null,
       "structure": "5-stock long basket, $1,000 each",
       "pre_reset": true,
+      "is_park_sale": false,
       "opened": "2026-09-18",
       "opened_label": "Sep 18",
       "closed": "2026-11-09",
@@ -768,6 +824,7 @@
       "owner": null,
       "structure": "Call debit spread 260/290 ×1",
       "pre_reset": true,
+      "is_park_sale": false,
       "opened": "2026-11-02",
       "opened_label": "Nov 2",
       "closed": "2026-11-05",
@@ -804,6 +861,7 @@
       "owner": null,
       "structure": "Short put 210 ×1 (cash-secured $21,000)",
       "pre_reset": true,
+      "is_park_sale": false,
       "opened": "2026-11-02",
       "opened_label": "Nov 2",
       "closed": "2026-11-05",
