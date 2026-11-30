@@ -212,6 +212,14 @@
       (v.gap ? ' ' + esc(v.gap.note) : '') + '</div></details>';
   }
 
+  function parkSalesHtml(sales) {
+    if (!sales || !sales.length) return '';
+    return sales.map(function (r) {
+      return '<div class="sb-asof">Sold ' + esc(r.closed_label) + ': ' + esc(r.audit && r.audit.exit ? r.audit.exit.math : '') +
+        ', cost ' + money(r.cost) + ', realized <span class="' + cls(r.pnl) + '">' + smoney(r.pnl) + '</span>.</div>';
+    }).join('');
+  }
+
   function parkHtml(d) {
     var p = d.cash_park, b = d.book;
     if (!p) return '';
@@ -219,11 +227,13 @@
       unitPrice(p.entry_text) + ' (' + money(p.cost) + ') \u00b7 mark ' + unitPrice(p.mark_text) + ' = ' + money(p.value) + ' \u00b7 <span class="' + cls(p.pnl) + '">' +
       smoney(p.pnl) + ' (' + spct(p.pnl_pct_max_loss, 2) + ' of cost)</span></div>' +
       '<div class="sb-asof">' + asOf(p.mark_label, p.stale_after_ct, p.is_stale, p.stale_after_label) + '</div>' +
-      dividendsHtml(p.dividends) +
-      '<div class="sb-park-r">' + esc(p.park_rule || '') + ' It is left out of the trade record above.</div></div>' +
+      dividendsHtml(p.dividends) + parkSalesHtml(p.sales) +
+      '<div class="sb-park-r">' + esc(p.park_rule || '') + ' It is left out of the trade record above' +
+      (p.sales && p.sales.length ? ', and so are its sales' : '') + '.</div></div>' +
       '<p class="sb-bookline">$100,000 paper book since the Nov 15 reset: <b>' + money(b.book_value) + '</b> (' +
       '<span class="' + cls(b.total_pnl) + '">' + smoney(b.total_pnl) + ', ' + spct(b.total_return_pct, 2) + '</span>) = ' +
       'open trades ' + smoney(b.trades_pnl) + ', cash park ' + smoney(b.park_pnl) +
+      (b.park_realized ? ' (' + smoney(b.park_realized) + ' realized on shares sold)' : '') +
       (b.dividends_paid != null ? ', STRC dividends ' + smoney(b.dividends_paid) : '') +
       ', cash ' + money(b.cash) + (b.dividends_paid ? ' (dividends included)' : '') + '.</p>';
   }
