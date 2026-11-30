@@ -2021,6 +2021,32 @@
     "key_tickers": null
   },
   {
+    "id": 671,
+    "podcast_name": "The Credit Edge by Bloomberg Intelligence",
+    "episode_title": "AI Blitz and US Borrowing Binge Are Disrupting Debt Benchmarks",
+    "episode_date": "2026-10-29",
+    "summary": "Ross Pamphilon frames sustainability in credit as issuer-level risk management, not a branding exercise. His core question is whether an issuer\u2019s cash flows are durable enough to repay debt, and he says Impax rarely even uses the word ESG internally. He argues this lens helps avoid blowups from weak governance, fraud, or poor oversight, and can also surface selective opportunities.\n\nHe says today\u2019s credit market has been \u201crebased\u201d by inflation and large fiscal deficits, making the 2010\u20132020 era a poor reference point. One key implication is benchmark distortion: US Treasuries have grown from roughly 20\u201330% of the US aggregate benchmark 10\u201315 years ago to near 50% today, which he says increases the need for spread diversification.\n\nOn AI, he is constructive on select names and structures but underweight the broad complex. He cites about $700 billion of AI-related issuance across global credit markets, roughly $230 billion from hyperscalers, and says about 12% of the US investment-grade index is now AI-related, with around 4% just hyperscalers. He warns that the buildout brings concentration risk, weak-link risk, off-balance-sheet complexity, and potential saturation.\n\nPamphilon points to Oracle as a possible weak link, citing about $120 billion of IG-rated debt and saying a downgrade to junk would be meaningful for high yield because it could represent 6\u20138% of that market. He also says CoreWeave\u2019s 15.5% senior unsecured yield does not look sustainable, and discusses the possibility that financing stress arrives within 12\u201318 months as a financing-led cycle rather than an earnings recession.\n\nWhere he sees opportunity is in selective securitized credit and higher-quality pockets of the capital structure. He highlights non-QM and jumbo MBS, AAA MBS, and selected single-A data-center ABS, while noting that better-capitalized equity funding from names like Meta, Alphabet, and Intel could be healthier for creditors than aggressive debt-funded capex.",
+    "key_takeaways": [
+      "Ross Pamphilon says Impax uses sustainability mainly as a credit-risk lens to judge whether an issuer\u2019s cash flows are durable enough to repay debt.",
+      "Pamphilon argues the credit regime has been \u201crebased\u201d by inflation and fiscal deficits, so pre-2020 spread and rate regimes are no longer the right benchmark.",
+      "He says US Treasuries have risen to about 50% of the US aggregate benchmark from roughly 20\u201330% a decade ago, creating concentration risk in benchmark-driven portfolios.",
+      "Pamphilon says about 12% of the US investment-grade index is now AI-related and roughly 4% is hyperscalers.",
+      "He says there is close to $700 billion of AI-related issuance across global credit markets, about $230 billion from hyperscalers, and he expects hyperscaler issuance to double next year.",
+      "He identifies Oracle as a possible weak link, citing around $120 billion of IG-rated debt and warning that a downgrade to junk would be a major high-yield event.",
+      "He says CoreWeave\u2019s 15.5% senior unsecured yield \u201cdoes not feel sustainable.\u201d",
+      "He says the best opportunities are selective: securitized credit, selected ABS, and specific AI-adjacent deals where capital structure and sponsorship reduce downside risk."
+    ],
+    "investment_thesis": "AI credit is selectively investable, but broad exposure is risky because the buildout is increasingly concentrated, expensive, and vulnerable to financing-cycle stress.",
+    "key_tickers": [
+      "NVDA",
+      "MSFT",
+      "ORCL",
+      "GOOGL",
+      "META",
+      "INTC"
+    ]
+  },
+  {
     "id": 628,
     "podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
     "episode_title": "WHOOP CEO, Will Ahmed: 50B Hours of Health Data, a 4 Million Member Data Moat, & the FDA Fight",

@@ -1,6 +1,6 @@
 [
   {
-    "id": 128493,
+    "id": 128586,
     "name": "Andrey Fradkin",
     "slug": "andrey-fradkin",
     "bio": null,
@@ -12,7 +12,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128494,
+    "id": 128587,
     "name": "Ray Dalio (2019)",
     "slug": "ray-dalio-2019",
     "bio": null,
@@ -24,7 +24,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128495,
+    "id": 128588,
     "name": "Jennifer Bailey (2024)",
     "slug": "jennifer-bailey-2024",
     "bio": null,
@@ -36,7 +36,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128496,
+    "id": 128589,
     "name": "OpenAI Life Sciences",
     "slug": "openai-life-sciences",
     "bio": null,
@@ -48,7 +48,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128497,
+    "id": 128590,
     "name": "Gavin Baker",
     "slug": "gavin-baker",
     "bio": null,
@@ -60,7 +60,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128498,
+    "id": 128591,
     "name": "Carson Block",
     "slug": "carson-block",
     "bio": "Carson Block is the founder of Muddy Waters Research, a short seller known for exposing accounting frauds in global equities.",
@@ -72,7 +72,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128500,
+    "id": 128593,
     "name": "Nick Bostrom",
     "slug": "nick-bostrom",
     "bio": null,
@@ -84,7 +84,7 @@
     "appearance_count": 2
   },
   {
-    "id": 128499,
+    "id": 128592,
     "name": "Rick Rule",
     "slug": "rick-rule",
     "bio": null,
@@ -96,7 +96,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128501,
+    "id": 128594,
     "name": "David Shapiro",
     "slug": "david-shapiro",
     "bio": null,
@@ -108,7 +108,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128502,
+    "id": 128595,
     "name": "Recursive Self-Improvement",
     "slug": "recursive-self-improvement",
     "bio": null,
@@ -120,7 +120,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128503,
+    "id": 128596,
     "name": "Keller Cliffton",
     "slug": "keller-cliffton",
     "bio": null,
@@ -132,7 +132,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128504,
+    "id": 128597,
     "name": "James Gleick",
     "slug": "james-gleick",
     "bio": null,
@@ -144,7 +144,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128505,
+    "id": 128598,
     "name": "Zach Reitano",
     "slug": "zach-reitano",
     "bio": null,
@@ -156,7 +156,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128506,
+    "id": 128599,
     "name": "Mike Volpi",
     "slug": "mike-volpi",
     "bio": null,
@@ -168,7 +168,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128507,
+    "id": 128600,
     "name": "David Orr",
     "slug": "david-orr",
     "bio": null,
@@ -180,7 +180,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128508,
+    "id": 128601,
     "name": "Justin Mares",
     "slug": "justin-mares",
     "bio": null,
@@ -192,7 +192,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128509,
+    "id": 128602,
     "name": "Jamin Ball",
     "slug": "deep-dive",
     "bio": null,
@@ -204,7 +204,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128510,
+    "id": 128603,
     "name": "John Somorjai",
     "slug": "john-somorjai",
     "bio": null,
@@ -216,7 +216,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128511,
+    "id": 128604,
     "name": "Russell Clark",
     "slug": "russell-clark",
     "bio": null,
@@ -228,7 +228,7 @@
     "appearance_count": 2
   },
   {
-    "id": 128512,
+    "id": 128605,
     "name": "Josh Gruenstein",
     "slug": "josh-gruenstein",
     "bio": null,
@@ -240,7 +240,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128513,
+    "id": 128606,
     "name": "Luca Ferrari",
     "slug": "luca-ferrari",
     "bio": null,
@@ -252,7 +252,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128514,
+    "id": 128607,
     "name": "David Booth & Dhruv Gupta",
     "slug": "david-booth--dhruv-gupta",
     "bio": null,
@@ -264,7 +264,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128515,
+    "id": 128608,
     "name": "Cliff Sosin",
     "slug": "cliff-sosin",
     "bio": null,
@@ -276,7 +276,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128516,
+    "id": 128609,
     "name": "Adit Abraham",
     "slug": "adit-abraham",
     "bio": null,
@@ -288,7 +288,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128517,
+    "id": 128610,
     "name": "Karan Singhal",
     "slug": "karan-singhal",
     "bio": null,
@@ -300,7 +300,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128518,
+    "id": 128611,
     "name": "Evan Conrad",
     "slug": "evan-conrad",
     "bio": null,
@@ -312,7 +312,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128519,
+    "id": 128612,
     "name": "Christina Cacioppo",
     "slug": "christina-cacioppo",
     "bio": null,
@@ -324,7 +324,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128520,
+    "id": 128613,
     "name": "Jean-Denis Greze",
     "slug": "jean-denigrez",
     "bio": null,
@@ -336,7 +336,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128521,
+    "id": 128614,
     "name": "Mario Martone",
     "slug": "mario-martone",
     "bio": null,
@@ -348,7 +348,7 @@
     "appearance_count": 1
   },
   {
-    "id": 128522,
+    "id": 128615,
     "name": "Jim Bianco",
     "slug": "jim-bianco",
     "bio": null,
