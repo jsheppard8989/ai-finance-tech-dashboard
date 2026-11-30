@@ -35,6 +35,19 @@ def test_power_one_disclaimer_banned_words_internal_text():
     assert "860/950" not in s and "$950" not in text
 
 
+def test_power_lead_favors_running_plants_after_q3():
+    s = _src()
+    text = _text(s)
+    assert "Updated Nov 30, 2026" in text
+    assert "cleanest name" not in text.lower()
+    assert "we favor the owners of grid-connected plants that are already running, Vistra (VST) and Constellation (CEG)" in text
+    assert "equipment seller" in text.lower()
+    assert "58 of its 122 GW are slot reservations" in text
+    assert "Nov 15 book reset" in text
+    # Ric's Nov 23 update is named in the note; it is not yet a live URL
+    assert "Ready megawatts, sold forward" in text
+
+
 def test_power_style_gate_clean():
     from site_text_sanitize import style_gate_hits
     assert not style_gate_hits(_text(_src()))
