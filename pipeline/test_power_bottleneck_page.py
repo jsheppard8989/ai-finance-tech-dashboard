@@ -35,17 +35,22 @@ def test_power_one_disclaimer_banned_words_internal_text():
     assert "860/950" not in s and "$950" not in text
 
 
-def test_power_lead_favors_running_plants_after_q3():
+def test_power_page_frozen_to_nov5_with_under_review_line():
     s = _src()
     text = _text(s)
     assert "Updated Nov 30, 2026" in text
-    assert "cleanest name" not in text.lower()
-    assert "we favor the owners of grid-connected plants that are already running, Vistra (VST) and Constellation (CEG)" in text
-    assert "equipment seller" in text.lower()
-    assert "58 of its 122 GW are slot reservations" in text
-    assert "Nov 15 book reset" in text
-    # Ric's Nov 23 update is named in the note; it is not yet a live URL
-    assert "Ready megawatts, sold forward" in text
+    assert "this view is under review after the third-quarter prints" in text
+    assert "The GE Vernova paper trade was closed in the Nov 15 book reset" in text
+    # Original Nov 5 lead (first publish 02d1cfe0 / #755; Nov 5 EOD e77a622 / #767)
+    assert "we favor the companies that get paid on every new megawatt" in text
+    assert "GE Vernova as the cleanest name" in text
+    assert "We test the view with a paper Jan 15, 2027 $860/$900 call debit spread" in text
+    # #992 rewritten lead must be gone
+    assert "we favor the owners of grid-connected plants that are already running, Vistra (VST) and Constellation (CEG)" not in text
+    assert "Ready megawatts, sold forward" not in text
+    # Original Nov 5 "what would change our opinion" list
+    assert "About Mon Nov 16, 2026" in text
+    assert "not yet confirmed by the company" in text
 
 
 def test_power_style_gate_clean():

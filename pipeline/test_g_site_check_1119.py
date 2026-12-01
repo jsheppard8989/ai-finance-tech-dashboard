@@ -96,4 +96,8 @@ def test_static_pages():
     assert "<h2>What happened</h2>" in l and "<td>Nov 17</td>" not in l
     assert "point to slower AI data center buying. That would weaken" not in l
     pw = (SITE / "power-bottleneck.html").read_text(encoding="utf-8")
-    assert "ER27-531-000" in pw and "About Mon Nov 16, 2026" not in pw
+    # Nov 30 freeze restored the Nov 5 WWCWO list (includes "About Mon Nov 16, 2026")
+    # and dropped the later ER27-531 source line. The under-review note is required.
+    assert "this view is under review after the third-quarter prints" in pw
+    assert "About Mon Nov 16, 2026" in pw
+    assert "GE Vernova as the cleanest name" in pw

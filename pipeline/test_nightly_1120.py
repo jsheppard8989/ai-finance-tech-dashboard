@@ -85,7 +85,12 @@ def test_junk_net_worths_blanked():
         assert not r.get("net_worth") and not r.get("net_worth_usd") and not r.get("net_worth_source")
 
 
-def test_power_bottleneck_q3_past_tense():
+def test_power_bottleneck_frozen_to_nov5():
+    # Nov 30 freeze: restore the Nov 5 published text (original lead + WWCWO list)
+    # plus one under-review line. The Nov 19/20 past-tense Q3 rewrite is no longer live.
     h = (Path(__file__).resolve().parent.parent / "site" / "power-bottleneck.html").read_text(encoding="utf-8")
-    assert "Vistra reported third-quarter 2026 results" in h and "expected Nov 9" not in h
-    assert "not yet confirmed by the company)" not in h
+    assert "this view is under review after the third-quarter prints" in h
+    assert "GE Vernova as the cleanest name" in h
+    assert "not yet confirmed by the company)" in h
+    assert "About Mon Nov 16, 2026" in h
+    assert "Vistra reported third-quarter 2026 results" not in h
