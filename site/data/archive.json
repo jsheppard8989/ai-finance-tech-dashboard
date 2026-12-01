@@ -1,6 +1,40 @@
 {
   "insights": [
     {
+      "id": 753,
+      "title": "What Happens When Making the Game Becomes the Game? | Spawn",
+      "source_type": "podcast",
+      "source_name": "The a16z Show",
+      "source_date": "2026-12-01",
+      "summary": "Jacob Sansbury pitches Spawn as a place where making a game becomes part of playing it: creators can change worlds, rules, and mechanics in conversation with an AI agent while they are actively in the game. He says this collapses the old build-test loop from days or weeks into \u201cfive or ten minutes,\u201d and argues that tighter iteration is what will make future games deeper and more personal.\n\nHe also frames a broader labor shift inside Spawn itself. Sansbury says agents already handle engineering, support, scheduling, finance, and operations, and that over the next few years, starting in 2024, agents will go from doing almost nothing to almost everything. Humans, in his view, matter most for choosing which problems are worth solving, while agents handle the execution.\n\nA major part of the episode is about quality control and scale. Sansbury says Spawn uses recorded product decisions as context for agents, that agents review each other\u2019s changes, and that bad changes are reverted rather than debated. He says the reversion rate is less than one percent of all changes, suggesting a highly automated development and governance process.\n\nHe also makes large performance claims about Spawn\u2019s engine, saying it is about 7 million lines of code total, roughly 100 times faster than one baseline he names, and 900 times faster than another. He frames that performance, plus one-click publishing and cross-device support, as part of why Spawn can enable what he calls the first \u201csuperhuman games\u201d next year.",
+      "key_takeaway": "Spawn\u2019s core claim is that minutes-scale creation loops plus agent-run operations can make multiplayer game creation dramatically faster and more scalable than traditional tooling.",
+      "tickers_mentioned": [
+        "SPAWN",
+        "UNITY"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-01",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 743,
+      "notable_quotes": [
+        {
+          "speaker": "Jacob Sansbury",
+          "quote": "So having her in the world with you as you're playing the game and being able to experience what she's creating gives you this feedback loop that is basically frictionless."
+        },
+        {
+          "speaker": "Jacob Sansbury",
+          "quote": "That whole feedback loop is collapsed in five or ten minutes."
+        },
+        {
+          "speaker": "Jacob Sansbury",
+          "quote": "over the next few years and starting back and 2024, my view is that basically agents would go from doing almost nothing to almost everything."
+        }
+      ]
+    },
+    {
       "id": 751,
       "title": "Credit Executives Warn AI Discipline is Critical",
       "source_type": "podcast",
@@ -465,7 +499,7 @@
         "FIG"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-25",
       "archived_date": null,
@@ -18120,6 +18154,24 @@
       "last_mentioned_speaker": "Robert Cohen"
     },
     {
+      "id": 366,
+      "term": "Savi",
+      "description": "An embodied in-game agent described as being able to handle bug reports, modify the game live, and move players across a shared multiplayer community.",
+      "first_detected_date": "2026-11-12",
+      "last_mentioned_date": "2026-12-01",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Represents a possible next-generation distribution and creator-platform layer for AI-native games.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 674,
+      "first_detected_speaker": "Anish Acharya, Jonathan Lai",
+      "last_mentioned_episode_id": 743,
+      "last_mentioned_speaker": "Jacob Sansbury"
+    },
+    {
       "id": 344,
       "term": "MCP",
       "description": "Model Context Protocol, which Rocha describes as an increasingly important integration surface for AI agents and B2B software workflows. He says official vendor-maintained MCP integrations can influence buyer decisions.",
@@ -19258,8 +19310,8 @@
       "term": "Loops",
       "description": "An operational framework where AI systems handle repetitive tasks in cascading scopes, from individual personal workflows up to large parts of an entire company, freeing humans for strategic and intuitive work.",
       "first_detected_date": "2026-09-12",
-      "last_mentioned_date": "2026-11-20",
-      "mention_count": 35,
+      "last_mentioned_date": "2026-12-01",
+      "mention_count": 36,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Companies architected around loops may achieve superior capital efficiency and scalability by compressing operational overhead into automated cycles.",
@@ -19268,8 +19320,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 473,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 709,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 743,
+      "last_mentioned_speaker": "Jacob Sansbury"
     },
     {
       "id": 284,
@@ -19330,8 +19382,8 @@
       "term": "Simulation",
       "description": "The use of models and computer programs to represent and analyze real or imagined systems or situations.",
       "first_detected_date": "2026-08-21",
-      "last_mentioned_date": "2026-11-28",
-      "mention_count": 51,
+      "last_mentioned_date": "2026-12-01",
+      "mention_count": 52,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Simulation technology can provide significant insights for decision-making, making investments in this area potentially valuable.",
@@ -19340,8 +19392,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 420,
       "first_detected_speaker": "June",
-      "last_mentioned_episode_id": 737,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 743,
+      "last_mentioned_speaker": "Jacob Sansbury"
     },
     {
       "id": 272,
@@ -20122,8 +20174,8 @@
       "term": "Dyson Swarm",
       "description": "A hypothetical megastructure of numerous small satellites surrounding a star to capture its energy output, discussed here as a future AI-enabled energy breakthrough.",
       "first_detected_date": "2026-05-23",
-      "last_mentioned_date": "2026-11-26",
-      "mention_count": 38,
+      "last_mentioned_date": "2026-12-01",
+      "mention_count": 39,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Long-term exposure to space tech, advanced energy infrastructure, and AI-driven applied physics could position investors ahead of secular shifts in global energy production.",
@@ -20132,8 +20184,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 236,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 732,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 743,
+      "last_mentioned_speaker": "Jacob Sansbury"
     },
     {
       "id": 113,
