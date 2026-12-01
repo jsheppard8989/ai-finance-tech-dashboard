@@ -8,6 +8,38 @@
       "reason": "blocked by provider content filter since 2026-08-23 (3 retries)",
       "approved_by": "Wendy (CoS) 2026-10-28",
       "undo": "remove this entry"
+    },
+    {
+      "insight_id": 721,
+      "podcast_episode_id": 710,
+      "title": "Are We Cooking!? What Should Dems Do Next + Jensen's Affair",
+      "reason": "Wendy closed Nov 24; stay off the site (ChinaTalk; Nov 24 draft failed extraction quote check)",
+      "approved_by": "Wendy (CoS) 2026-11-30",
+      "undo": "remove this entry"
+    },
+    {
+      "insight_id": 725,
+      "podcast_episode_id": 714,
+      "title": "Roasting China's AI Industry (中文版)",
+      "reason": "Wendy closed Nov 24; stay off the site (ChinaTalk; no satire version, validator not loosened)",
+      "approved_by": "Wendy (CoS) 2026-11-30",
+      "undo": "remove this entry"
+    },
+    {
+      "insight_id": 731,
+      "podcast_episode_id": 720,
+      "title": "Emergency Pod: Jensen Back",
+      "reason": "Wendy closed Nov 24; stay off the site (ChinaTalk; Nov 24 draft failed structural speaker-quote check)",
+      "approved_by": "Wendy (CoS) 2026-11-30",
+      "undo": "remove this entry"
+    },
+    {
+      "insight_id": 744,
+      "podcast_episode_id": 734,
+      "title": "WarTalk: Why China Lost the Gunpowder Age",
+      "reason": "blocked by provider content check, 3 retries (ChinaTalk history episode); Wendy skip Nov 30, same treatment as 714",
+      "approved_by": "Wendy (CoS) 2026-11-30",
+      "undo": "remove this entry"
     }
   ]
 }
