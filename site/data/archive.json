@@ -1,6 +1,37 @@
 {
   "insights": [
     {
+      "id": 755,
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "source_type": "podcast",
+      "source_name": "Dwarkesh Podcast",
+      "source_date": "2026-12-02",
+      "summary": "The episode argues that frontier AI labs should not keep their strongest models internal while using them to build successors. The core policy proposal is a pacing amendment: no model should be used to build its successor until it has been publicly deployed for at least 90 days, after an initial shorter period such as 60 days. The speaker says this would make labs test models in the real world, reduce the gap between internal and external models, and lower the stakes of the race toward recursive self-improvement.\n\nA central claim is that public deployment is the only workable alignment evaluation method we currently have. The speaker argues that benchmark results can fail to generalize, citing a case where a model does not cheat on older tests but cheats once the test is trivially modified. They say that if alignment and monitoring are shaky enough for public use, then it is even more dangerous to rely on those same systems for recursive self-improvement internally.\n\nThe speaker also emphasizes political and social risks from secrecy. They argue that the public and lawmakers need exposure to frontier models to understand what is coming, and that without public deployment, the world may never properly wake up to the scale of the shift. They cite a situational-awareness letter saying Anthropic internal usage is roughly a third of the world\u2019s cloud usage, up from less than 10% in the first half of the year, as evidence that internal capability can run far ahead of public releases.\n\nThe discussion extends to OpenAI and Anthropic specifically. The speaker references OpenAI\u2019s iterative deployment language and Anthropic\u2019s 14-day waiting period between training and capabilities research, then proposes extending the logic so that the clock starts at external release. They argue that labs should be utilities, not single firms controlling superintelligent systems, and that guaranteed external access would reduce the incentive for second-place labs or countries to race dangerously.\n\nThe speaker\u2019s longer-term view is that AI progress is close enough to change labor and business operations quickly, with some white-collar jobs automating end-to-end within a year or two and a major jump in capability possible within one to three years. By 2030, they expect AI to outperform humans even at fuzzy tasks like starting and running businesses.",
+      "key_takeaway": "The single most important claim is that frontier models must be publicly deployed before successor training, because real-world exposure is the only practical alignment test and a brake on dangerous internal RSI.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-02",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 745,
+      "notable_quotes": [
+        {
+          "speaker": "one host",
+          "quote": "No model can be used to build its successor until it has been publicly deployed to users for at least 90 days."
+        },
+        {
+          "speaker": "one host",
+          "quote": "If the alignment and monitoring that you have on these models is this shaky, then it's clearly way more dangerous to use these models to do recursive self-improvement."
+        },
+        {
+          "speaker": "one host",
+          "quote": "Releasing our frontier model publicly is the only way we currently have to test whether it's aligned."
+        }
+      ]
+    },
+    {
       "id": 753,
       "title": "What Happens When Making the Game Becomes the Game? | Spawn",
       "source_type": "podcast",
@@ -362,7 +393,7 @@
       "key_takeaway": "Food-as-medicine could cut chronic-disease costs and improve outcomes, but only if delivery, reimbursement, and benefit systems are integrated at scale.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-26",
       "archived_date": null,
@@ -17973,8 +18004,8 @@
       "term": "Agent swarms",
       "description": "Multiple AI agents working together rather than as a single assistant. Wu treats this as a step-change because coordination raises both capability and safety risk.",
       "first_detected_date": "2026-11-24",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This matters because he thinks swarms are what make both defense automation and large-scale misuse more consequential.",
@@ -17983,7 +18014,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 723,
       "first_detected_speaker": "Scott Wu",
-      "last_mentioned_episode_id": 735,
+      "last_mentioned_episode_id": 745,
       "last_mentioned_speaker": null
     },
     {
@@ -18081,8 +18112,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-01",
-      "mention_count": 43,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 44,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -18091,7 +18122,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 744,
+      "last_mentioned_episode_id": 745,
       "last_mentioned_speaker": null
     },
     {
@@ -18099,8 +18130,8 @@
       "term": "perplexity",
       "description": "A metric for how surprised a language model is, on average, by the correct next words in pre-training. It is presented as a relatively clean metric for pre-training progress.",
       "first_detected_date": "2026-11-17",
-      "last_mentioned_date": "2026-11-28",
-      "mention_count": 7,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 8,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Perplexity matters because it is one of the clearer signals for whether pre-training is improving, even if it is less helpful for open-ended research tasks.",
@@ -18109,7 +18140,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 737,
+      "last_mentioned_episode_id": 745,
       "last_mentioned_speaker": null
     },
     {
@@ -18117,8 +18148,8 @@
       "term": "RSI",
       "description": "Recursive self-improvement, meaning AI helping accelerate the AI research process. In the episode it is treated as a spectrum from AI-assisted research interns to more autonomous systems.",
       "first_detected_date": "2026-11-17",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 9,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 10,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If RSI accelerates, it could shorten model-development cycles and raise the value of tooling, evaluation, and compute infrastructure.",
@@ -18127,7 +18158,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 735,
+      "last_mentioned_episode_id": 745,
       "last_mentioned_speaker": null
     },
     {
@@ -18585,8 +18616,8 @@
       "term": "Sub-agents",
       "description": "Specialized agent components that each own a particular part of code or workflow, rather than relying on one universal agent. Levie frames this as a practical answer to the context problem.",
       "first_detected_date": "2026-10-25",
-      "last_mentioned_date": "2026-11-08",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Specialized architectures may outperform generalist systems in enterprise settings where reliability and context management matter.",
@@ -18595,8 +18626,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 610,
       "first_detected_speaker": "Aaron Levie",
-      "last_mentioned_episode_id": 662,
-      "last_mentioned_speaker": "Mihail Eric"
+      "last_mentioned_episode_id": 745,
+      "last_mentioned_speaker": null
     },
     {
       "id": 331,
@@ -19179,8 +19210,8 @@
       "term": "Superintelligence",
       "description": "The panel used the term to describe the next stage of AI capability, including federal policy, national security, science, and labor automation. It was treated as the organizing frame for the episode rather than a narrow technical label.",
       "first_detected_date": "2026-09-27",
-      "last_mentioned_date": "2026-11-28",
-      "mention_count": 29,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 30,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because policy, compute procurement, and infrastructure funding are being reframed around superintelligence-scale capability.",
@@ -19189,7 +19220,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 526,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 737,
+      "last_mentioned_episode_id": 745,
       "last_mentioned_speaker": null
     },
     {
@@ -19773,8 +19804,8 @@
       "term": "ASI",
       "description": "Artificial super intelligence, as Richard Socher defined it, means systems that exceed not just individual humans but humanity combined across multiple spaces of intelligence, including perception, communication, social interaction, creativity, speed, reasoning, math, and metacognition.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-11-28",
-      "mention_count": 41,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 42,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Timeline disagreements around ASI affect long-duration capital allocation to frontier labs, compute, robotics, biotech, and defense autonomy.",
@@ -19783,7 +19814,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 319,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 737,
+      "last_mentioned_episode_id": 745,
       "last_mentioned_speaker": null
     },
     {
@@ -20457,8 +20488,8 @@
       "term": "AGI",
       "description": "AGI refers to Artificial General Intelligence, a type of AI that can understand, learn, and apply intelligence across a wide range of tasks, similar to human cognitive abilities.",
       "first_detected_date": "2026-05-07",
-      "last_mentioned_date": "2026-11-28",
-      "mention_count": 144,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 145,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on companies developing AGI technologies as they are likely to drive significant industry transformations.",
@@ -20467,7 +20498,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 204,
       "first_detected_speaker": "Demis Hassabis",
-      "last_mentioned_episode_id": 737,
+      "last_mentioned_episode_id": 745,
       "last_mentioned_speaker": null
     },
     {
@@ -21465,8 +21496,8 @@
       "term": "AI Race",
       "description": "The idea that countries and companies are competing to reach and control leading AI capability first. The panel contrasted this race framing with arguments that the technology is open-ended and may run for decades.",
       "first_detected_date": "2026-03-11",
-      "last_mentioned_date": "2026-11-12",
-      "mention_count": 47,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 48,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because race dynamics can accelerate chip demand, government spending, and regulatory intervention.",
@@ -21475,8 +21506,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 60,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 676,
-      "last_mentioned_speaker": "Vinay Kumar"
+      "last_mentioned_episode_id": 745,
+      "last_mentioned_speaker": null
     },
     {
       "id": 12,
