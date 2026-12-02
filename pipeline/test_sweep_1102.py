@@ -1,6 +1,6 @@
 """Nov 2 2026 daily site check (cos/sweep_1102/daily_check_fixes.md): Dhruv Gupta name fix, ticker
 cleanups on cards 644/646/647, Gemini 4 Carbon + plain-language wording on 647, 'eval' on 645,
-dc-buildout CoreWeave date + Dominion update, qqq-filter CRSP gloss. Durable via summary_overrides.json;
+qqq-filter CRSP gloss. Durable via summary_overrides.json;
 quotes untouched, scoped, idempotent."""
 import copy
 import json
@@ -68,20 +68,6 @@ def test_site_files_fixed():
     js = (SITE / "data/data.js").read_text()
     assert js.count("Dhruv Gupta") >= 10 and "Gemini for carbon" in js  # quotes kept
     assert '"MUSES"' not in js and '"ARCA"' not in js
-
-
-def test_dc_buildout_coreweave_and_dominion():
-    t = (SITE / "dc-buildout.html").read_text()
-    new = "results set for Tue Nov 10 after the close (5 PM ET / 4 PM CT), announced Oct 27, 2026"
-    assert t.count(new) >= 3
-    assert "<tr><td>Tue Nov 10 (after close)</td><td>CoreWeave Q3" in t
-    assert "checked Oct 18" not in t and "10-Q due ~Nov 9" not in t and "By about Nov 9" not in t
-    assert "we'll re-check" not in t and "Update Oct 30" not in t
-    assert ("Update Nov 2: we still have not found Dominion's revised policy. The SCC opened Case No. "
-            "PUR-2026-00131 on Aug 25, 2026 to receive it") in t
-    assert "https://www.scc.virginia.gov/docketsearch/DOCS/8%237%2501!.PDF" in t
-    # calendar stays in date order: Nov 10 row after Nov 6, before Nov 16
-    assert t.index("<tr><td>Fri Nov 6 (call") < t.index("<tr><td>Tue Nov 10 (after close)") < t.index("<tr><td>Mon Nov 16")
 
 
 def test_qqq_crsp_gloss():

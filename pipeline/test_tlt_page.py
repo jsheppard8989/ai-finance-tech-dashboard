@@ -49,7 +49,6 @@ def test_tlt_page_nav_and_writeup_link():
     for page in (
         "index.html",
         "healthcare.html",
-        "dc-buildout.html",
         "compute-thesis.html",
         "mu-memory-cycle.html",
         "qqq-filter.html",

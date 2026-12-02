@@ -25,10 +25,6 @@ PAGES = {
         "Short host + two pundit voices on this week's contract (ElevenLabs).",
         "website",
     ),
-    "dc-buildout.html": (
-        "Who gets paid when the industry spends hundreds of billions on AI data centers, and who carries the risk if it overbuilds.",
-        "article",
-    ),
     "compute-thesis.html": (
         "Which AI compute builders turn the shortage into profit before supply catches up or their money runs out: a three-part scorecard on contracts, cash and chip life. Jared Sheppard, AI and Finance.",
         "article",

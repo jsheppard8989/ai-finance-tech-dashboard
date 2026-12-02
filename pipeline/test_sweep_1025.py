@@ -70,9 +70,3 @@ def test_site_data_has_no_old_forms():
                 "Poladian", "Daria Amade", "Basman", "Anankumar", '"VNR"', '"VERN"', "simple-wrapper vulnerability"):
         assert bad not in text, bad
     assert "the episode with Lassie's co-founders".lower() in text.lower()
-
-
-def test_dc_buildout_capex_and_passed_pjm_row():
-    html = (SITE / "dc-buildout.html").read_text(encoding="utf-8")
-    assert "2026 capex (capital spending) guide" in html
-    assert "PJM members' meeting (held; outcome not yet reviewed)" not in html
