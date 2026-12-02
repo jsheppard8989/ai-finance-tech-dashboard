@@ -63,13 +63,11 @@ def test_every_page_has_both_menu_hooks_and_noscript_fallbacks():
         assert 'href="mu-memory-cycle.html">Micron and the Memory Cycle</a>' in html, page.name
         assert 'href="tlt-call-spread.html">TLT Jan 15, 2027 81/88 call spread ×90</a>' in html, page.name
         assert 'href="googl-call-spread.html">GOOGL Mar 19, 2027 300/340 call spread ×6</a>' in html, page.name
-        # DC Buildout stays live but out of the nav (Oct 23 / Nov 23 pull).
-        if page.name != "dc-buildout.html":
-            assert "dc-buildout.html" not in html, page.name
+        # DC Buildout was unpublished Dec 1, 2026; it must not appear in any page or menu.
+        assert "dc-buildout.html" not in html, page.name
         research_ns = html.split("data-research-menu", 1)[1].split("</noscript>", 1)[0]
         trades_ns = html.split("data-trades-menu", 1)[1].split("</noscript>", 1)[0] if "data-trades-menu" in html else ""
-        if page.name != "dc-buildout.html":
-            assert "dc-buildout.html" not in research_ns, page.name
+        assert "dc-buildout.html" not in research_ns, page.name
         assert "dc-buildout.html" not in trades_ns, page.name
         # Debates stays out of the first menu slot.
         nav = html.split('<nav class="site-nav"', 1)[1].split("</nav>", 1)[0]

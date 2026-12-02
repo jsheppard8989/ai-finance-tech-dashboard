@@ -1,4 +1,4 @@
-"""Oct 25 2026 sweep round 2 (cos/sweep_1025/fixes_round2.md): names, dc-buildout cleanup,
+"""Oct 25 2026 sweep round 2 (cos/sweep_1025/fixes_round2.md): names,
 and forward-curve placeholders kept out of published data."""
 import json, re, subprocess
 from pathlib import Path
@@ -58,22 +58,6 @@ def test_site_data_has_no_old_forms():
         for bad in ("Sam Elan", "Brain Professor", "rain professor", "RJHONICY", "Brinkett", "Stine Pella",
                     "Caterpillar and Vernova"):
             assert bad not in text, (f, bad)
-
-
-def test_dc_buildout_cleanup():
-    html = (SITE / "dc-buildout.html").read_text(encoding="utf-8")
-    assert "not yet reviewed" not in html
-    assert "PJM filed its revised emergency power-buying plan with federal regulators on Thu Oct 29 (docket ER27-330-000)" in html
-    assert "falling to $2.27 by Jun 2027" not in html and "expected to fall that fast" not in html
-    assert "Kalshi" not in html and "aicomputetracker.com" not in html
-    # Round 2b fallback: Ornn link, no Ornn index number
-    assert ("We'll check our view against Ornn's H100 spot index, a daily measure of what it costs to rent an "
-            "NVIDIA H100 chip right now.") in html
-    assert "https://data.ornn.com/markets/h100-sxm" in html and "$3.03" not in html
-    assert "<p>Our view (opinion): H100 rents could fall through 2027 as newer Blackwell chips add supply." in html
-    for line in html.splitlines():
-        if "Ornn" in line:
-            assert not re.search(r"\b(bet|bets|betting|thin)\b", line, re.I), line
 
 
 def test_compute_thesis_forward_chart_removed_and_renumbered():

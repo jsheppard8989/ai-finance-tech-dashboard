@@ -28,7 +28,6 @@ ALWAYS_PAGES = [
     "googl-call-spread.html",
 ]
 SKIP_PAGES = [
-    "dc-buildout.html",  # live but out of nav (WIP hold)
     "archive.html",
     "debait.html",
 ]
