@@ -1,7 +1,7 @@
 {
-  "last_pipeline_run": "2026-12-02T12:03:42.934219",
+  "last_pipeline_run": "2026-12-02T13:39:51.251564",
   "last_steps": {
-    "podcasts_analyzed": 0,
+    "podcasts_analyzed": 1,
     "overton_terms": 218,
     "pundits": 491
   },
@@ -12,11 +12,11 @@
   },
   "counts": {
     "ticker_mentions": 314,
-    "podcast_episodes": 713,
+    "podcast_episodes": 714,
     "newsletters": 7,
     "daily_scores": 249,
     "overton_terms_total": 218,
-    "latest_insights_total": 726,
+    "latest_insights_total": 727,
     "today_mentions": {}
   }
 }

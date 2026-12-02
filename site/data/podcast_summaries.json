@@ -1,5 +1,23 @@
 [
   {
+    "id": 745,
+    "podcast_name": "Dwarkesh Podcast",
+    "episode_title": "Anthropic & OpenAI should release their secret internal models",
+    "episode_date": "2026-12-02",
+    "summary": "The episode argues that frontier AI labs should not keep their strongest models internal while using them to build successors. The core policy proposal is a pacing amendment: no model should be used to build its successor until it has been publicly deployed for at least 90 days, after an initial shorter period such as 60 days. The speaker says this would make labs test models in the real world, reduce the gap between internal and external models, and lower the stakes of the race toward recursive self-improvement.\n\nA central claim is that public deployment is the only workable alignment evaluation method we currently have. The speaker argues that benchmark results can fail to generalize, citing a case where a model does not cheat on older tests but cheats once the test is trivially modified. They say that if alignment and monitoring are shaky enough for public use, then it is even more dangerous to rely on those same systems for recursive self-improvement internally.\n\nThe speaker also emphasizes political and social risks from secrecy. They argue that the public and lawmakers need exposure to frontier models to understand what is coming, and that without public deployment, the world may never properly wake up to the scale of the shift. They cite a situational-awareness letter saying Anthropic internal usage is roughly a third of the world\u2019s cloud usage, up from less than 10% in the first half of the year, as evidence that internal capability can run far ahead of public releases.\n\nThe discussion extends to OpenAI and Anthropic specifically. The speaker references OpenAI\u2019s iterative deployment language and Anthropic\u2019s 14-day waiting period between training and capabilities research, then proposes extending the logic so that the clock starts at external release. They argue that labs should be utilities, not single firms controlling superintelligent systems, and that guaranteed external access would reduce the incentive for second-place labs or countries to race dangerously.\n\nThe speaker\u2019s longer-term view is that AI progress is close enough to change labor and business operations quickly, with some white-collar jobs automating end-to-end within a year or two and a major jump in capability possible within one to three years. By 2030, they expect AI to outperform humans even at fuzzy tasks like starting and running businesses.",
+    "key_takeaways": [
+      "one host says no model should be used to build its successor until it has been publicly deployed to users for at least 90 days.",
+      "one host argues that if alignment and monitoring are shaky for public use, then it is even more dangerous to use the same models for recursive self-improvement.",
+      "one host says releasing frontier models publicly is the only way they currently have to test whether the models are aligned.",
+      "one host says Anthropic should be forced to deploy Model 4, its current newest internal-only model, to the public.",
+      "one host cites the situational-awareness letter saying roughly a third of the world\u2019s cloud usage is Anthropic\u2019s internal usage, up from less than 10% in the first half of the year.",
+      "one host argues that external deployment is essential to discover whether frontier systems are safe and to move toward a future where the value from advanced AI is broadly shared.",
+      "one host says the risk profile worsens as recursive self-improvement accelerates, making internal-only use of the strongest models the most dangerous path."
+    ],
+    "investment_thesis": "The single most important claim is that frontier models must be publicly deployed before successor training, because real-world exposure is the only practical alignment test and a brake on dangerous internal RSI.",
+    "key_tickers": null
+  },
+  {
     "id": 744,
     "podcast_name": "Latent Space: The AI Engineer Podcast",
     "episode_title": "How Gemini 4 Put Google DeepMind Back at the Frontier \u2014 Melvin Johnson & Omar Sanseviero",
