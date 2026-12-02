@@ -798,7 +798,7 @@
         dateEl.textContent = genAt === '—' ? '' : ` · ${genAt}`;
 
         const prompt = contract && contract.prompt ? String(contract.prompt).trim() : '';
-        qEl.textContent = prompt || 'No contract yet. Run pipeline/debate_weekly.py on Friday (after export).';
+        qEl.textContent = prompt || 'No contract is posted for this week yet. Please check back later.';
 
         const noteWrap = document.getElementById('editorial-note');
         const noteText = document.getElementById('editorial-note-text');
@@ -861,18 +861,18 @@
             });
             if (mismatch.length) {
               warnEl.style.display = 'block';
-              warnEl.textContent = 'Warning: weekly pundit audio does not match this contract (still the prior topic). Run debate_weekly.py --audio-only to regenerate MP3.';
+              warnEl.textContent = 'Warning: this week\'s audio still belongs to the prior topic, so it is turned off here.';
               if (audioEl) audioEl.controls = false;
             } else if (audioMeta.prompt_hash && contract.prompt_hash && audioMeta.prompt_hash !== contract.prompt_hash) {
               warnEl.style.display = 'block';
-              warnEl.textContent = 'Warning: audio was generated for a different contract prompt. Regenerate with debate_weekly.py --audio-only.';
+              warnEl.textContent = 'Warning: the audio does not match this week\'s question, so it is turned off here.';
               if (audioEl) audioEl.controls = false;
             } else if (audioEl) {
               audioEl.controls = true;
             }
           } else if (contract && (!audioMeta || !audioMeta.debater_a)) {
             warnEl.style.display = 'block';
-            warnEl.textContent = 'Warning: no debate_audio_meta.json found, so we cannot verify that the audio matches this week\'s debaters.';
+            warnEl.textContent = 'Warning: we couldn\'t confirm that this audio matches this week\'s debaters.';
             if (audioEl) audioEl.controls = false;
           } else if (audioEl) {
             audioEl.controls = true;
@@ -959,7 +959,7 @@
         if (!pYes && filtered[0]) pYes = filtered[0];
         if (!pNo && filtered[1]) pNo = filtered[1];
         if (!pYes && !pNo) {
-          colsEl.innerHTML = '<p style="color:#9ca3af; font-size:0.85rem;">Run <code>debate_weekly.py</code> after pundit export—the contract lists this week’s debaters.</p>';
+          colsEl.innerHTML = '<p style="color:#9ca3af; font-size:0.85rem;">This week\'s debate lineup isn\'t posted yet. Please check back later.</p>';
         } else {
           colsEl.innerHTML =
             punditCardHtml(pYes || punditStub('Yes side'), 'yes', aLabel) +
@@ -970,7 +970,7 @@
         } catch (e) {
           const qEl = document.getElementById('debate-question');
           if (qEl && (!qEl.textContent || /loading debate topic/i.test(qEl.textContent))) {
-            qEl.textContent = 'Debate page failed to fully initialize. Refresh once; if this persists, run pipeline export and redeploy site assets.';
+            qEl.textContent = 'This page didn\'t finish loading. Refresh once, and if that doesn\'t help, try again later.';
           }
           try { console.error('debait init failed', e); } catch (_) {}
         }
