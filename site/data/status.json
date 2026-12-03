@@ -1,14 +1,14 @@
 {
-  "last_pipeline_run": "2026-12-02T13:39:51.251564",
+  "last_pipeline_run": "2026-12-02T21:54:24.345782",
   "last_steps": {
     "podcasts_analyzed": 1,
     "overton_terms": 218,
-    "pundits": 491
+    "pundits": 492
   },
   "main_page": {
     "overton": 13,
     "insights": 12,
-    "pundits": 491
+    "pundits": 492
   },
   "counts": {
     "ticker_mentions": 314,
