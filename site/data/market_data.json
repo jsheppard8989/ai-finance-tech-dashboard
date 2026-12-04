@@ -1,6 +1,6 @@
 {
   "_comment": "First-class market data objects for the idea radar (Compute Forward spot and curve).",
-  "_updated": "2026-12-03",
+  "_updated": "2026-12-04",
   "_data_status": "live",
   "schema_version": 1,
   "data_fetch_status": {
@@ -12,14 +12,14 @@
     "_source_url": "https://gpu-index.semianalysis.com/",
     "_api_url": "https://gpu-index.semianalysis.com/api/public-data",
     "_data_type": "api_index",
-    "last_fetched": "2026-12-03T22:46:56.984862",
+    "last_fetched": "2026-12-04T04:40:18.175595",
     "h100": {
       "daily_date": "Dec 04, 2026",
       "daily_date_iso": "2026-12-04",
       "composite_index": {
-        "display": "$3.50",
+        "display": "$3.52",
         "type": "single",
-        "value": 3.5
+        "value": 3.52
       },
       "contract_period": "Nov 2026",
       "1y_contract": {
@@ -48,21 +48,21 @@
       ],
       "daily_trend": {
         "data_points": 1150,
-        "latest_value": 3.5,
+        "latest_value": 3.52,
         "latest_date": "Dec 04, 2026",
         "short_term": {
-          "change_pct": 0.9,
+          "change_pct": 1.4,
           "comparison_date": "Nov 27, 2026",
           "comparison_value": 3.47,
           "days_back": 7
         },
         "long_term": {
-          "change_pct": 3.2,
+          "change_pct": 3.8,
           "anchor_date": "Nov 04, 2026",
           "anchor_value": 3.39,
           "days_back": 30
         },
-        "change_pct": 0.9,
+        "change_pct": 1.4,
         "comparison_date": "Nov 27, 2026"
       },
       "contract_trend": {
@@ -116,17 +116,17 @@
     "b200": {
       "daily_date": "Dec 04, 2026",
       "composite_index": {
-        "display": "$6.78",
+        "display": "$6.79",
         "type": "single",
-        "value": 6.78
+        "value": 6.79
       }
     },
     "a100": {
       "daily_date": "Dec 04, 2026",
       "composite_index": {
-        "display": "$1.70",
+        "display": "$1.71",
         "type": "single",
-        "value": 1.7
+        "value": 1.71
       }
     },
     "spot_history": {
@@ -507,7 +507,7 @@
         1.69,
         1.7,
         1.7,
-        1.7
+        1.71
       ],
       "h100": [
         3.01,
@@ -692,7 +692,7 @@
         3.49,
         3.51,
         3.53,
-        3.5
+        3.52
       ],
       "b200": [
         4.72,
@@ -877,7 +877,7 @@
         6.52,
         6.62,
         6.66,
-        6.78
+        6.79
       ]
     },
     "history_summary": {
@@ -924,7 +924,7 @@
     "as_of": "2026-11-30T18:38:04.263Z",
     "unit": "USD per GPU-hour",
     "methodology": "kalshi-ladder-median-50-v2+unsmoothed-v1",
-    "last_fetched": "2026-12-03T22:46:57.169504",
+    "last_fetched": "2026-12-04T04:40:18.539084",
     "b200": {
       "points": [
         {
@@ -1165,32 +1165,32 @@
     "explanation": "demand strong for the newest chips, supply catching up on older ones.",
     "chips": {
       "b200": {
-        "spot": 6.78,
-        "spot_30d_pct": 3.2,
-        "spot_90d_pct": 22.8,
-        "forward_vs_spot_pct": 6.7,
-        "score": 10.9,
+        "spot": 6.79,
+        "spot_30d_pct": 3.3,
+        "spot_90d_pct": 23.0,
+        "forward_vs_spot_pct": 6.6,
+        "score": 11.0,
         "trend": "rising"
       },
       "h100": {
-        "spot": 3.5,
-        "spot_30d_pct": 3.2,
-        "spot_90d_pct": 8.0,
-        "forward_vs_spot_pct": -6.3,
-        "score": 1.6,
+        "spot": 3.52,
+        "spot_30d_pct": 3.8,
+        "spot_90d_pct": 8.6,
+        "forward_vs_spot_pct": -6.8,
+        "score": 1.9,
         "trend": "steady"
       },
       "a100": {
-        "spot": 1.7,
-        "spot_30d_pct": -0.6,
-        "spot_90d_pct": -6.1,
-        "forward_vs_spot_pct": -30.8,
-        "score": -12.5,
+        "spot": 1.71,
+        "spot_30d_pct": 0.0,
+        "spot_90d_pct": -5.5,
+        "forward_vs_spot_pct": -31.2,
+        "score": -12.2,
         "trend": "dropping"
       }
     },
     "rule": "mean of spot 30d %, spot 90d % and forward avg vs today %; >+3% rising, <-3% dropping, else steady",
     "as_of": "2026-12-04",
-    "generated_at": "2026-12-03T22:46:57"
+    "generated_at": "2026-12-04T04:40:18"
   }
 }
