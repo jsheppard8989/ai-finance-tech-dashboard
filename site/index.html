@@ -2678,7 +2678,8 @@
       function buildTermCard(o, isEstablished) {
         const term = esc(o.term);
         const desc = esc(o.description || o.definition || '');
-        const impl = esc(o.investment_implications || '');
+        // Auto-generated investing tips are not shown on the public home page (Jared OK 12/4).
+        const impl = '';
         const mentions = (typeof o.mention_count === 'number') ? o.mention_count : (parseInt(o.mention_count, 10) || 0);
         let rPct = (typeof o.resonance_pct === 'number') ? o.resonance_pct : (parseInt(o.resonance_pct, 10));
         if (rPct === null || isNaN(rPct)) {
