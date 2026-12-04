@@ -1,6 +1,76 @@
 {
   "insights": [
     {
+      "id": 760,
+      "title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+      "source_type": "podcast",
+      "source_name": "Invest Like the Best with Patrick O'Shaughnessy",
+      "source_date": "2026-12-03",
+      "summary": "Michael Dell says Dell has repeatedly survived technology cycles by adapting early, and he frames today\u2019s AI wave as a \u201crace with no finish line.\u201d He argues the company is reworking internal processes end to end, and that the biggest gains come not from giving people isolated AI tools, but from redesigning workflows and then using autonomous coding agents to execute them. In his example, software work that once took large teams and long cycles is now handled by four to six architects working from detailed specifications with autonomous coding agents in a couple of weeks.\n\nHe says enterprise AI adoption is still at the beginning of the S-curve, and that skepticism and excesses are normal in every major wave. Dell also argues that the main barriers are human, not technical: leaders need the courage to blow up old processes, and transformation cannot happen in silos. He says Dell\u2019s server and networking business has grown \u201cmore than a hundred percent\u201d over the last three or four quarters, reinforcing his view that AI infrastructure demand is only starting.\n\nDell describes the AI infrastructure market as a shift from early demand at AI labs and hyperscalers toward a more distributed model that also includes \u201cneocloud\u201d providers. He says this distribution will resemble electricity over time, with compute \u201ceverywhere\u201d across many providers. He also emphasizes risk factors such as capital constraints, regulation, community benefit agreements, supply-chain limitations, and safety concerns around the speed of change.\n\nThe conversation also covers Dell\u2019s go-private transaction and the later EMC deal. He says going private let Dell invest for the long term, and that within 18 months the company had paid down most debt and net debt was \u201calmost zero.\u201d On EMC, he says the acquisition was helped by EMC\u2019s 80% economic interest in VMware, which supported debt financing and reduced the equity check to $4 billion. Finally, Dell discusses SpaceX data center deployment, modular data centers that can be built in 6 months or 18 months, and Invest America, which he says could put children\u2019s accounts into the S&P 500 and lead to \u201cseveral times better\u201d life outcomes.",
+      "key_takeaway": "Dell argues that AI-driven process redesign and distributed infrastructure demand are still early, and that Dell is positioned to benefit through speed, scale, and modular deployment.",
+      "tickers_mentioned": [
+        "DELL"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-03",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 751,
+      "notable_quotes": [
+        {
+          "speaker": "Michael Dell",
+          "quote": "Now we have four to six people who are incredibly talented, world-class architects, they write an very detailed specification and they work with the autonomous coding agents and in a couple of weeks, that is an enormous change."
+        },
+        {
+          "speaker": "Michael Dell",
+          "quote": "I stood up in front of our team, and I said, we're going to have a new competitor in five years. This competitor is going to be in every business that we're in, except they're going to be faster, more innovative, lower cost, and they're going to put us out of business."
+        },
+        {
+          "speaker": "Michael Dell",
+          "quote": "Because EMC had an 80% economic interest in VMware, which was a public company in New York Stock Exchange, we could use that security to get a whole bunch of debt, and it was also one of the lower points for interest rates, and we only had to put up $4 billion in equity."
+        }
+      ]
+    },
+    {
+      "id": 761,
+      "title": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+      "source_type": "podcast",
+      "source_name": "Macro Voices",
+      "source_date": "2026-12-03",
+      "summary": "Charlie McElligott argues that the AI complex is effectively \u201ctoo big to fail,\u201d and that the policy response he calls the \u201cTrump put\u201d has stopped the immediate market bleeding and helped spark a risk-on rebound. He says the rally is real in the short run, but it does not fix the underlying financing and growth pressures tied to AI capex, electricity constraints, and wider credit spreads.\n\nHe repeatedly frames the problem as structural rather than cyclical. Charlie says the AI buildout depends on electricity \u201cthat we don't have and cannot possibly build in the time frame we need to build it,\u201d and he thinks government intervention only postpones the strain rather than removing it. He links that postponement to renewed trouble in 2027 if financing costs, issuance digestion, and credit spreads begin leaking wider again.\n\nCharlie also argues that market structure matters. He says volatility-control and target-vol strategies can amplify moves, and he interprets higher VVIX as demand for wings and wider probability distributions. He wants VIX back in the teens, while noting the front VIX future was 19 and a half at the time of speaking. He also says the market could get a near-term lift from CPI downside surprises if lower energy prices feed through.\n\nOn the trading side, Patrick Ceresna presents a defined-risk \u201csemiconductor energy barbell\u201d using SMH and XLE, with Jan. 15, 2027 puts to cap downside. The hosts also note that S&P futures were back above the 200-day moving average, while they discussed the USD around 105, Bitcoin down more than 10%, gold\u2019s recovery, and WTI bouncing near the 80 dollar zone.",
+      "key_takeaway": "Policy support may keep AI and related equities afloat for now, but Charlie McElligott says the underlying electricity and financing strain is only being postponed, not solved.",
+      "tickers_mentioned": [
+        "NVDA",
+        "AMZN",
+        "AAPL",
+        "SMH",
+        "XLE"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-03",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 750,
+      "notable_quotes": [
+        {
+          "speaker": "Charlie McElligott",
+          "quote": "So AI is too big to fail, and in that case, the intervention, the Trump put effectively that we saw last week with in video with Jensen with AI, has stopped the bleeding, yet it actually creates the conditions again to have the same problems in 2027, because it keeps squeezing more blood from the stone, the capex trickle down, the financing required, the funding pressure that creates, the tighter "
+        },
+        {
+          "speaker": "Charlie McElligott",
+          "quote": "It depends on electricity that we don't have and cannot possibly build in the time frame we need to build it. It's that simple. And so that has to get reconciled somehow, and it seems really clear, the Trump administration is saying, look, we're going to intervene, we're going, you know, the Trump put us in play that clearly is what sparked this rally that we're seeing is taking us above the 200-d"
+        },
+        {
+          "speaker": "Charlie McElligott",
+          "quote": "If you continue seeing the credit leaking wider spread widening, you know, in the cash bonds or in the, you know, CDS, then I think that is, you know, a good tell that that financing strain simply doesn't just disappear."
+        }
+      ]
+    },
+    {
       "id": 755,
       "title": "Anthropic & OpenAI should release their secret internal models",
       "source_type": "podcast",
@@ -310,7 +380,7 @@
       "key_takeaway": "Matic\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-29",
       "archived_date": null,
@@ -376,7 +446,7 @@
         "LLY"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-28",
       "archived_date": null,
@@ -18088,8 +18158,8 @@
       "term": "Feedback loop",
       "description": "The time between making a change and seeing it inside the playable game. In this episode, it refers to collapsing the old build-test cycle into minutes.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-01",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Shorter feedback loops can improve creator retention, content quality, and product velocity.",
@@ -18098,16 +18168,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 744,
-      "last_mentioned_speaker": "Jacob Sansbury"
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 377,
       "term": "AI native",
       "description": "A workflow where core company functions are carried out by agents rather than humans, including support, operations, and scheduling.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If true at scale, it could lower operating costs and increase the leverage of a small team.",
@@ -18116,8 +18186,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 747,
-      "last_mentioned_speaker": "Jacob Sansbury"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 367,
@@ -18172,6 +18242,24 @@
       "first_detected_speaker": "Robert Cohen",
       "last_mentioned_episode_id": 746,
       "last_mentioned_speaker": "Robert Cohen"
+    },
+    {
+      "id": 379,
+      "term": "air pocket",
+      "description": "A period of weaker-than-expected demand growth. Tay uses it for the possibility that enterprise AI spend growth may fall short around 2027.",
+      "first_detected_date": "2026-11-25",
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "A 2027 air pocket would mean current market expectations could still be too high, creating valuation risk for AI beneficiaries.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 730,
+      "first_detected_speaker": "Kenneth Tay",
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 360,
@@ -18268,8 +18356,8 @@
       "term": "circular financing",
       "description": "A funding pattern where capital circulates through related parties or arrangements in a way that can make demand or growth look stronger than it truly is. In the episode, it is raised as a risk to the quality of AI-sector earnings and growth.",
       "first_detected_date": "2026-11-22",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If circular financing is widespread, reported revenue growth may overstate real end demand and inflate valuations.",
@@ -18278,8 +18366,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 716,
       "first_detected_speaker": "Carson Block",
-      "last_mentioned_episode_id": 747,
-      "last_mentioned_speaker": "Carson Block"
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 348,
@@ -18322,8 +18410,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 48,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 50,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -18332,16 +18420,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 749,
-      "last_mentioned_speaker": "Claire Brown"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 342,
       "term": "perplexity",
       "description": "A metric for how surprised a language model is, on average, by the correct next words in pre-training. It is presented as a relatively clean metric for pre-training progress.",
       "first_detected_date": "2026-11-17",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 9,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 10,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Perplexity matters because it is one of the clearer signals for whether pre-training is improving, even if it is less helpful for open-ended research tasks.",
@@ -18350,8 +18438,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 747,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 343,
@@ -18430,8 +18518,8 @@
       "term": "Network effects",
       "description": "A product becomes more or less valuable as the number or types of users change. The episode emphasizes that these effects can be positive or negative and are not the same thing as a generic feedback loop.",
       "first_detected_date": "2026-11-14",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This helps distinguish real moats from slogans and improves underwriting of pricing power and retention.",
@@ -18440,8 +18528,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 681,
       "first_detected_speaker": "James Gleick",
-      "last_mentioned_episode_id": 748,
-      "last_mentioned_speaker": "David George"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 347,
@@ -18502,8 +18590,8 @@
       "term": "Dispersion",
       "description": "The degree to which individual stocks move differently from one another; high dispersion means low correlation and more idiosyncratic behavior.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-11-30",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High dispersion changes the payoff profile for structured products and can make index-level hedging less effective.",
@@ -18512,8 +18600,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 741,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 351,
@@ -18556,8 +18644,8 @@
       "term": "Gating",
       "description": "A deployment approach where human review or runtime checks intervene on high-risk model outputs before action is taken.",
       "first_detected_date": "2026-11-08",
-      "last_mentioned_date": "2026-11-09",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Important for enterprise adoption because even high benchmark scores may still be too error-prone for regulated workflows.",
@@ -18566,8 +18654,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 661,
       "first_detected_speaker": "Laks Ganapathi",
-      "last_mentioned_episode_id": 664,
-      "last_mentioned_speaker": "Labs Buy, Garrett Lord, Nishant"
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 355,
@@ -18646,8 +18734,8 @@
       "term": "Blue tsunami",
       "description": "The episode\u2019s framing for a strong Democratic election result that increases congressional leverage over foreign policy and war funding. It is used as a political regime-shift concept rather than just an election label.",
       "first_detected_date": "2026-11-05",
-      "last_mentioned_date": "2026-11-12",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Could alter energy risk premia, defense policy, and geopolitical uncertainty pricing across oil, gold, and defense-related assets.",
@@ -18656,8 +18744,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 649,
       "first_detected_speaker": "Michael Every",
-      "last_mentioned_episode_id": 675,
-      "last_mentioned_speaker": "Mike Alkin"
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 325,
@@ -18840,6 +18928,24 @@
       "last_mentioned_speaker": "Lucas (last name not provided)"
     },
     {
+      "id": 378,
+      "term": "Fed put",
+      "description": "The market belief that the Federal Reserve will ease policy to support asset prices during stress. Deluard argues this protection is largely unavailable because inflation remains too sticky.",
+      "first_detected_date": "2026-10-27",
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If the Fed cannot quickly ease, equities have less downside support and bonds may trade more on liquidity than policy rescue.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 617,
+      "first_detected_speaker": "Vincent Deluard",
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
+    },
+    {
       "id": 317,
       "term": "Sub-agents",
       "description": "Specialized agent components that each own a particular part of code or workflow, rather than relying on one universal agent. Levie frames this as a practical answer to the context problem.",
@@ -18898,8 +19004,8 @@
       "term": "Neocloud",
       "description": "A GPU-as-a-service provider that rents AI compute rather than operating as a traditional hyperscaler. In the episode, these firms are discussed as a fragile part of the AI supply chain because they face financing pressure and may struggle to pre-fund inventory.",
       "first_detected_date": "2026-10-23",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 11,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 12,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If Neoclouds consolidate or fail, GPU demand and bargaining power may shift toward hyperscalers and away from smaller rental providers.",
@@ -18908,8 +19014,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 608,
       "first_detected_speaker": "George Noble",
-      "last_mentioned_episode_id": 747,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 320,
@@ -19042,8 +19148,8 @@
       "term": "floor",
       "description": "for digital production by making it easier for anyone to create, but it does not automatically raise the \"ceiling\" of quality; humans still raise the ceiling through boldness, craft, and novel point o",
       "first_detected_date": "2026-10-20",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 37,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 38,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": null,
@@ -19052,8 +19158,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 592,
       "first_detected_speaker": "Karan Singhal",
-      "last_mentioned_episode_id": 747,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 314,
@@ -19132,8 +19238,8 @@
       "term": "Context layer",
       "description": "The owned layer of user data, memories, and contacts that sits above raw model access and helps an agent stay useful over time. Town argues this should remain portable and customer-controlled.",
       "first_detected_date": "2026-10-19",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 10,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 11,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Portability and ownership of context may determine switching costs, retention, and enterprise trust in agent software.",
@@ -19142,8 +19248,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 590,
       "first_detected_speaker": "Jean-Denis Greze",
-      "last_mentioned_episode_id": 748,
-      "last_mentioned_speaker": "David George"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 315,
@@ -19708,8 +19814,8 @@
       "term": "Loops",
       "description": "An operational framework where AI systems handle repetitive tasks in cascading scopes, from individual personal workflows up to large parts of an entire company, freeing humans for strategic and intuitive work.",
       "first_detected_date": "2026-09-12",
-      "last_mentioned_date": "2026-12-01",
-      "mention_count": 36,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 37,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Companies architected around loops may achieve superior capital efficiency and scalability by compressing operational overhead into automated cycles.",
@@ -19718,8 +19824,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 473,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 743,
-      "last_mentioned_speaker": "Jacob Sansbury"
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 284,
@@ -19780,8 +19886,8 @@
       "term": "Simulation",
       "description": "The use of models and computer programs to represent and analyze real or imagined systems or situations.",
       "first_detected_date": "2026-08-21",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 53,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 54,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Simulation technology can provide significant insights for decision-making, making investments in this area potentially valuable.",
@@ -19790,8 +19896,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 420,
       "first_detected_speaker": "June",
-      "last_mentioned_episode_id": 747,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 272,
@@ -19870,8 +19976,8 @@
       "term": "Taste",
       "description": "The ability to choose which ideas are likely to matter long term, persist beyond an initial paper, and compose well with other ideas. The speakers describe it as a major current weakness in models.",
       "first_detected_date": "2026-08-02",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 61,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 62,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Systems that improve research taste could become key enablers of automated discovery and research productivity.",
@@ -19880,8 +19986,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 380,
       "first_detected_speaker": "Ruby Thelot",
-      "last_mentioned_episode_id": 748,
-      "last_mentioned_speaker": "David George"
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 267,
@@ -20140,8 +20246,8 @@
       "term": "AI Boom",
       "description": "A period characterized by rapid technological advancement, significant investment, and widespread adoption of artificial intelligence, leading to substantial economic growth and wealth creation.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-11-29",
-      "mention_count": 28,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 30,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This era presents unparalleled opportunities for investors to back innovative startups and capitalize on transformative industry shifts.",
@@ -20150,8 +20256,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 320,
       "first_detected_speaker": "Liaquat Ahamed",
-      "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulauf"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 279,
@@ -20176,8 +20282,8 @@
       "term": "Hyperscalers",
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
-      "last_mentioned_date": "2026-11-30",
-      "mention_count": 87,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 89,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -20186,8 +20292,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 741,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 256,
@@ -20338,8 +20444,8 @@
       "term": "AI CapEx",
       "description": "Capital spending on AI infrastructure such as chips, servers, and data centers. In the episode, it is treated as a powerful investment cycle rather than an automatic bubble.",
       "first_detected_date": "2026-06-08",
-      "last_mentioned_date": "2026-11-30",
-      "mention_count": 42,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 43,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "The key question is which companies convert spending into strong returns on capital versus weak or negative returns.",
@@ -20348,8 +20454,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 271,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 741,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 234,
@@ -21598,8 +21704,8 @@
       "term": "AI Infrastructure",
       "description": "The compute, chips, data centers, energy, and financing required to train and run advanced AI systems. The episode emphasized scarcity in NVL72 systems, GPUs, and access paths through major chip vendors and political channels.",
       "first_detected_date": "2026-03-17",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 64,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 66,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because bottlenecks in compute supply can redirect value toward chip suppliers, alternative accelerators, data centers, and financing platforms.",
@@ -21608,8 +21714,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 71,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 749,
-      "last_mentioned_speaker": "Claire Brown"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 26,
@@ -21796,8 +21902,8 @@
       "term": "AI Race",
       "description": "The idea that countries and companies are competing to reach and control leading AI capability first. The panel contrasted this race framing with arguments that the technology is open-ended and may run for decades.",
       "first_detected_date": "2026-03-11",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 48,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 49,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because race dynamics can accelerate chip demand, government spending, and regulatory intervention.",
@@ -21806,8 +21912,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 60,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 745,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 12,
@@ -21868,8 +21974,8 @@
       "term": "AI Agents",
       "description": "Software systems that write code, select infrastructure, create databases, and execute workflows with less direct human action. Garman described agents as changing cloud design because they need fast APIs, context layers, low tail latency, short-lived permissions, and disposable resources.",
       "first_detected_date": "2026-02-28",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 165,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 166,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shifts value toward cloud platforms and tools that can support agent-native security, permissions, latency, and resource creation.",
@@ -21878,8 +21984,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 31,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 748,
-      "last_mentioned_speaker": "David George"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 38,

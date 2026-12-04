@@ -1,5 +1,49 @@
 [
   {
+    "id": 751,
+    "podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "episode_title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+    "episode_date": "2026-12-03",
+    "summary": "Michael Dell says Dell has repeatedly survived technology cycles by adapting early, and he frames today\u2019s AI wave as a \u201crace with no finish line.\u201d He argues the company is reworking internal processes end to end, and that the biggest gains come not from giving people isolated AI tools, but from redesigning workflows and then using autonomous coding agents to execute them. In his example, software work that once took large teams and long cycles is now handled by four to six architects working from detailed specifications with autonomous coding agents in a couple of weeks.\n\nHe says enterprise AI adoption is still at the beginning of the S-curve, and that skepticism and excesses are normal in every major wave. Dell also argues that the main barriers are human, not technical: leaders need the courage to blow up old processes, and transformation cannot happen in silos. He says Dell\u2019s server and networking business has grown \u201cmore than a hundred percent\u201d over the last three or four quarters, reinforcing his view that AI infrastructure demand is only starting.\n\nDell describes the AI infrastructure market as a shift from early demand at AI labs and hyperscalers toward a more distributed model that also includes \u201cneocloud\u201d providers. He says this distribution will resemble electricity over time, with compute \u201ceverywhere\u201d across many providers. He also emphasizes risk factors such as capital constraints, regulation, community benefit agreements, supply-chain limitations, and safety concerns around the speed of change.\n\nThe conversation also covers Dell\u2019s go-private transaction and the later EMC deal. He says going private let Dell invest for the long term, and that within 18 months the company had paid down most debt and net debt was \u201calmost zero.\u201d On EMC, he says the acquisition was helped by EMC\u2019s 80% economic interest in VMware, which supported debt financing and reduced the equity check to $4 billion. Finally, Dell discusses SpaceX data center deployment, modular data centers that can be built in 6 months or 18 months, and Invest America, which he says could put children\u2019s accounts into the S&P 500 and lead to \u201cseveral times better\u201d life outcomes.",
+    "key_takeaways": [
+      "Michael Dell says the most valuable AI shift inside enterprises is process reimagination, not giving individuals isolated AI tools.",
+      "Michael Dell says software development at Dell has moved from large teams and long schedules to four to six architects using autonomous coding agents in a couple of weeks.",
+      "Michael Dell says enterprise AI adoption is only at the beginning of the S-curve, and that skepticism and excesses are normal in every major technology cycle.",
+      "Michael Dell says the main barrier to transformation is human courage and leadership, not the technology itself.",
+      "Michael Dell says Dell\u2019s infrastructure business has grown \u201cmore than a hundred percent\u201d over the last three or four quarters, which he uses as evidence of accelerating AI demand.",
+      "Michael Dell says Dell\u2019s go-private move helped reset the company for long-term investing, and that net debt was \u201calmost zero\u201d within 18 months.",
+      "Michael Dell says EMC\u2019s 80% economic interest in VMware helped finance the EMC acquisition and limited the equity requirement to $4 billion."
+    ],
+    "investment_thesis": "Dell argues that AI-driven process redesign and distributed infrastructure demand are still early, and that Dell is positioned to benefit through speed, scale, and modular deployment.",
+    "key_tickers": [
+      "DELL"
+    ]
+  },
+  {
+    "id": 750,
+    "podcast_name": "Macro Voices",
+    "episode_title": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+    "episode_date": "2026-12-03",
+    "summary": "Charlie McElligott argues that the AI complex is effectively \u201ctoo big to fail,\u201d and that the policy response he calls the \u201cTrump put\u201d has stopped the immediate market bleeding and helped spark a risk-on rebound. He says the rally is real in the short run, but it does not fix the underlying financing and growth pressures tied to AI capex, electricity constraints, and wider credit spreads.\n\nHe repeatedly frames the problem as structural rather than cyclical. Charlie says the AI buildout depends on electricity \u201cthat we don't have and cannot possibly build in the time frame we need to build it,\u201d and he thinks government intervention only postpones the strain rather than removing it. He links that postponement to renewed trouble in 2027 if financing costs, issuance digestion, and credit spreads begin leaking wider again.\n\nCharlie also argues that market structure matters. He says volatility-control and target-vol strategies can amplify moves, and he interprets higher VVIX as demand for wings and wider probability distributions. He wants VIX back in the teens, while noting the front VIX future was 19 and a half at the time of speaking. He also says the market could get a near-term lift from CPI downside surprises if lower energy prices feed through.\n\nOn the trading side, Patrick Ceresna presents a defined-risk \u201csemiconductor energy barbell\u201d using SMH and XLE, with Jan. 15, 2027 puts to cap downside. The hosts also note that S&P futures were back above the 200-day moving average, while they discussed the USD around 105, Bitcoin down more than 10%, gold\u2019s recovery, and WTI bouncing near the 80 dollar zone.",
+    "key_takeaways": [
+      "Charlie McElligott says AI is \u201ctoo big to fail,\u201d and the intervention he calls the \u201cTrump put\u201d stopped the bleeding without resolving the underlying financing pressure.",
+      "Charlie McElligott says the electricity requirement for AI cannot be met fast enough, so the structural bottleneck remains even after the rally.",
+      "Charlie McElligott says wider cash-bond or CDS spreads would be the clearest signal that financing strain has not gone away.",
+      "Charlie McElligott says the same AI financing and growth problems could reappear in 2027 if tighter financial conditions return.",
+      "Charlie McElligott says higher VVIX reflects demand for tails or wings and implies a wider probability distribution for bigger market moves.",
+      "Patrick Ceresna says the SMH/XLE barbell uses puts to limit downside to roughly 10% on SMH and 7% on XLE before costs and dividends.",
+      "Erik Townsend says S&P futures were above the 200-day moving average for the first time in two weeks, which he treats as a technical sign of improvement."
+    ],
+    "investment_thesis": "Policy support may keep AI and related equities afloat for now, but Charlie McElligott says the underlying electricity and financing strain is only being postponed, not solved.",
+    "key_tickers": [
+      "NVDA",
+      "AMZN",
+      "AAPL",
+      "SMH",
+      "XLE"
+    ]
+  },
+  {
     "id": 749,
     "podcast_name": "Monetary Matters with Jack Farley",
     "episode_title": "The Generational Opportunity to Short Low-Quality US Stocks Isn\u2019t Over | Claire Brown",
