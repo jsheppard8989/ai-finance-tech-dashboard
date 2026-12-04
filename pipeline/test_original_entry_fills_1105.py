@@ -131,17 +131,3 @@ def test_repricing_is_idempotent_and_preserves_current_marks():
     assert d["benchmark"]["buys"][1:] == before["benchmark"]["buys"][1:]
 
 
-def test_mu_source_page_and_chart_terms_are_synchronized():
-    for path in (ROOT / "docs/research/mu/mu_page.md", ROOT / "site/mu-memory-cycle.html"):
-        text = path.read_text()
-        for old in ("$68.00", "$6,800", "$13,200", "$632", "debit at the midpoint"):
-            assert old not in text, (path, old)
-        for new in ("$74.666667", "$7,466.67", "$12,533.33", "$625.33", "$20 wide", "previous day"):
-            assert new in text, (path, new)
-        assert not re.search(r"\b(?:graded?|grading|bets?|thin)\b", text, re.I)
-        assert "zero at breakeven" in text
-        assert "at or above $700" in text
-    from PIL import Image
-    for n in (2, 3):
-        with Image.open(ROOT / f"site/charts/mu/0{n}.png") as image:
-            assert "$625.33" in image.info.get("Description", "")

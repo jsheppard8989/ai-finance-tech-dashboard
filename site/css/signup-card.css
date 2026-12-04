@@ -1,4 +1,4 @@
-/* Shared Kit signup card. Used on home and research (and later trades) pages.
+/* Shared Kit signup card. Used on home and research pages (and the retired-page stubs).
    Colors fall back to the home-page palette; research pages override via :root tokens. */
 #signup.signup-card {
   box-sizing: border-box;

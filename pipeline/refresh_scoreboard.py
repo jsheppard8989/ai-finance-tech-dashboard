@@ -62,6 +62,10 @@ def _stable(obj: dict) -> dict:
 
 
 def main(argv: list[str] | None = None) -> int:
+    # Dec 4 2026 (Jared): all trade content is off the public site, including the scoreboard.
+    # Publishing site/data/scoreboard.json again would put it back. Refuse until Jared reverses this.
+    print("scoreboard refresh retired Dec 4, 2026: the public scoreboard was removed; nothing built or pushed")
+    return 0
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--equity-json", type=Path, default=None)
     ap.add_argument("--option-json", type=Path, default=None)

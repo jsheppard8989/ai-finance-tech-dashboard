@@ -2180,7 +2180,6 @@
   <div class="container">
     <nav class="site-nav" aria-label="Site sections">
       <div class="nav-research" data-research-menu><noscript><a href="power-bottleneck.html">Who Owns the Energized Megawatt?</a> · <a href="compute-thesis.html">Who Keeps the Profit from the AI Compute Shortage</a> · <a href="healthcare.html">Healthcare Abundance</a> · <a href="qqq-filter.html">The Nasdaq-100 Is a Filter, Not a Stock Picker</a> · <a href="https://jsheppard8989.github.io/spacex-path/">SpaceX Model</a></noscript></div>
-      <div class="nav-trades" data-trades-menu><noscript><a href="trades.html">Paper-Trade Record</a> · <a href="lrcx-paid-to-wait.html">Lam Research: Paid to Wait (closed Nov 5)</a> · <a href="mu-memory-cycle.html">Micron and the Memory Cycle</a> · <a href="tlt-call-spread.html">TLT Jan 15, 2027 81/88 call spread ×90</a> · <a href="googl-call-spread.html">GOOGL Mar 19, 2027 300/340 call spread ×6</a></noscript></div>
       <a href="archive.html">Archive</a>
       <a href="debait.html" id="home-debate-listen">Long &amp; Short</a>
       <a href="https://x.com/MrsDogood1722">Follow Lance Factor (@MrsDogood1722)</a>
@@ -2264,21 +2263,13 @@
       <p class="lp-kicker">Latest piece</p>
       <h2 id="latest-piece-heading"><a href="power-bottleneck.html">Who Owns the Energized Megawatt?</a></h2>
       <p class="lp-asof">As of Nov 5, 2026, 2:35 PM CT</p>
-      <p class="lp-dek">For the next 12 to 24 months, an AI chip is only worth as much as the energized megawatt under it. We favor the companies that get paid on every new megawatt, with GE Vernova as the cleanest name.</p>
-    </section>
-    <!-- Paper-trade record summary (site/data/scoreboard.json; full record on trades.html) -->
-    <section id="scoreboard-summary" class="card" data-scoreboard="summary" aria-labelledby="scoreboard-summary-heading" style="margin: 1rem 0 1.25rem; padding: 1rem 1.15rem;">
-      <div class="sb-h">
-        <h2 id="scoreboard-summary-heading">Paper-Trade Record</h2>
-        <span class="sb-pill">PAPER ONLY</span>
-      </div>
-      <div data-sb="summary"><noscript>Turn on JavaScript to load the summary, or open <a href="trades.html">the full paper-trade record</a>.</noscript></div>
+      <p class="lp-dek">For the next 12 to 24 months, an AI chip is only worth as much as the energized megawatt under it.</p>
     </section>
 
 
     <section id="signup" class="card signup-card" aria-labelledby="signup-heading">
       <h2 id="signup-heading">Get new research by email</h2>
-      <p class="signup-dek">New pieces and trade updates. Email only, unsubscribe anytime.</p>
+      <p class="signup-dek">New research pieces. Email only, unsubscribe anytime.</p>
       <form class="signup-form" action="https://app.kit.com/forms/10236979/subscriptions" method="post" accept-charset="utf-8" data-sv-form="10236979" data-uid="7ac38e24ff">
         <label class="signup-label" for="signup-email">Email Address</label>
         <input id="signup-email" type="email" name="email_address" autocomplete="email" required>
@@ -2475,108 +2466,6 @@
       var v = Number(dashboardData.schemaVersion || 0);
       return isNaN(v) ? 0 : v;
     }
-    // Load Portfolio baskets from dashboardData.portfolio
-    async function loadPortfolio() {
-      const container = document.getElementById('portfolio-container');
-      if (!container) return;
-
-      const portfolio = (typeof dashboardData !== 'undefined' && dashboardData.portfolio) ? dashboardData.portfolio : null;
-      if (!portfolio || !portfolio.baskets || portfolio.baskets.length === 0) {
-        container.innerHTML = '<p style="color: #6b7280; font-size: 0.8rem;">Portfolio data loading...</p>';
-        return;
-      }
-
-      function esc(s) {
-        if (s == null || s === '') return '';
-        return String(s).replace(/</g, '&lt;').replace(/>/g, '&gt;');
-      }
-
-      function formatChange(val) {
-        const sign = val >= 0 ? '+' : '';
-        const color = val >= 0 ? '#22c55e' : '#ef4444';
-        return `<span style="color: ${color}; font-weight: 600;">${sign}${val.toFixed(2)}%</span>`;
-      }
-
-      let html = '';
-      for (const basket of portfolio.baskets) {
-        const title = esc(basket.title);
-        const subtitle = esc(basket.subtitle);
-        const asOfLabel = esc(basket.as_of_label);
-        const basketChange = basket.basket_change_pct || 0;
-        const basketIndex = basket.basket_index_value || 100;
-        const disclaimer = esc(basket.disclaimer);
-        // % moves are since the basket started (inception price), not daily (fetch_portfolio_prices.py).
-        const startDate = esc((basket.as_of_label || '').split(',')[0]);
-        const sinceLabel = startDate ? `since ${startDate}` : 'since start';
-        let markedLabel = '';
-        if (basket.last_updated) {
-          const md = new Date(basket.last_updated);
-          if (!isNaN(md)) markedLabel = md.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/Chicago' });
-        }
-
-        html += `
-          <div class="portfolio-basket" style="margin-bottom: 1rem;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
-              <h3 style="font-size: 1rem; color: #00d4ff; margin: 0;">${title}</h3>
-              <span style="font-size: 0.85rem; font-weight: 600;">${formatChange(basketChange)} <span style="color: #8892b0; font-weight: 400; font-size: 0.7rem;">${sinceLabel}</span></span>
-            </div>
-            <p style="color: #8892b0; font-size: 0.75rem; margin-bottom: 0.5rem;">${subtitle}</p>
-            <p style="color: #6b7280; font-size: 0.65rem; margin-bottom: 0.75rem;">Started ${esc((basket.as_of || '').slice(0, 10))} · Prices as of ${esc((basket.last_updated || (portfolio._metadata || {}).last_updated || portfolio.last_updated || '').slice(0, 10)) || 'n/a'}</p>
-            
-            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.5rem; margin-bottom: 0.75rem;">
-        `;
-
-        for (const name of (basket.names || [])) {
-          const ticker = esc(name.ticker);
-          const companyName = esc(name.name);
-          const role = esc(name.role);
-          const price = name.current_price || name.inception_price || 0;
-          const change = name.change_pct || 0;
-          const notional = name.notional || 1000;
-
-          html += `
-            <div class="portfolio-name" style="background: rgba(255,255,255,0.03); padding: 0.5rem; border-radius: 6px; border: 1px solid rgba(255,255,255,0.08);">
-              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.25rem;">
-                <span style="font-weight: 600; color: #00d4ff; font-size: 0.85rem;" onclick="showChart('${ticker}')" title="View ${ticker} chart" class="clickable-ticker">${ticker}</span>
-                <span style="font-size: 0.7rem;" title="Change ${sinceLabel}">${formatChange(change)}</span>
-              </div>
-              <div style="font-size: 0.7rem; color: #a8b2d1; margin-bottom: 0.15rem;">${companyName}</div>
-              <div style="font-size: 0.65rem; color: #6b7280;">${role}</div>
-              <div style="font-size: 0.65rem; color: #8892b0; margin-top: 0.25rem;">$${price.toFixed(2)} · $${notional.toLocaleString()}</div>
-            </div>
-          `;
-        }
-
-        html += `</div>`;
-
-        // Basket total summary
-        html += `
-          <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 0.5rem; margin-top: 0.5rem;">
-            <div style="display: flex; justify-content: space-between; font-size: 0.75rem;">
-              <span style="color: #8892b0;">$5,000 basket</span>
-              <span style="color: #a8b2d1;"><strong>Index:</strong> <span style="color: #00d4ff; font-weight: 600;">${basketIndex.toFixed(1)}</span></span>
-            </div>
-          </div>
-        `;
-
-        // Disclaimer
-        html += `
-          <div style="font-size: 0.6rem; color: #6b7280; margin-top: 0.5rem; font-style: italic;">${disclaimer}</div>
-        </div>
-        `;
-      }
-
-      container.innerHTML = html;
-
-      // Add click handler style
-      const style = document.createElement('style');
-      style.textContent = '.clickable-ticker { cursor: pointer; } .clickable-ticker:hover { text-decoration: underline; }';
-      if (!document.querySelector('style[data-portfolio]')) {
-        style.setAttribute('data-portfolio', 'true');
-        document.head.appendChild(style);
-      }
-    }
-
     // Load Overton Window from mainContent.overton (display_on_main = 1 only)
     // Now with novelty-aware ranking: newer/specific terms rank higher than saturated ones.
     // Established tier (AGI, Autonomy, etc.) shown separately in collapsible section.
@@ -4177,7 +4066,6 @@
     }
 
   </script>
-  <script src="./js/scoreboard.js"></script>
   <script src="./js/research-nav.js"></script>
   <script>
   /* Motion pass (Nov 2026): landing-light spill strength per card + reveal-on-scroll. */

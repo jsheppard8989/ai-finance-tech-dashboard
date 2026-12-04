@@ -51,9 +51,11 @@ class RedTeam1015Tests(unittest.TestCase):
         self.assertIn("resolved-yes", h)
         self.assertNotIn("After the first Friday rollover", h)
 
-    def test_basket_label_since_start(self):
+    def test_home_has_no_basket_loader(self):
+        # Dec 4 2026: the dormant basket card loader was removed with the trade content.
         h = (SITE / "index.html").read_text(encoding="utf-8")
-        self.assertIn("since ${startDate}", h)
+        self.assertNotIn("loadPortfolio", h)
+        self.assertNotIn("since ${startDate}", h)
 
 
 

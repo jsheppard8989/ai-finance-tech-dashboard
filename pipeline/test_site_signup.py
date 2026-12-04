@@ -14,19 +14,22 @@ KIT_SCRIPT = (
 CSS_HREF = "./css/signup-card.css"
 SIGNUP_COPY = "Get new research by email"
 
-# Home + in-repo Research menu pages. trades.html is required only once it exists
-# (added on the Research/Trades split branch).
+# Home + in-repo Research menu pages + the retired-page stubs (they keep the signup card).
+# Dec 4 2026: trade content left the site; the five retired trade URLs are stubs with the card.
+RETIRED_PAGES = [
+    "trades.html",
+    "googl-call-spread.html",
+    "tlt-call-spread.html",
+    "lrcx-paid-to-wait.html",
+    "mu-memory-cycle.html",
+]
 ALWAYS_PAGES = [
     "index.html",
     "power-bottleneck.html",
     "compute-thesis.html",
     "healthcare.html",
     "qqq-filter.html",
-    "lrcx-paid-to-wait.html",
-    "mu-memory-cycle.html",
-    "tlt-call-spread.html",
-    "googl-call-spread.html",
-]
+] + RETIRED_PAGES
 SKIP_PAGES = [
     "archive.html",
     "debait.html",
@@ -34,14 +37,10 @@ SKIP_PAGES = [
 
 
 def _required_pages():
-    pages = list(ALWAYS_PAGES)
-    if (SITE / "trades.html").is_file():
-        pages.append("trades.html")
+    """Every site page except archive/debait must carry the signup card."""
+    pages = sorted(p.name for p in SITE.glob("*.html") if p.name not in SKIP_PAGES)
+    assert set(pages) == set(ALWAYS_PAGES), "new site page: add it to ALWAYS_PAGES (or SKIP_PAGES)"
     return pages
-
-
-TRADES_COPY = "Trade alerts by email"
-TRADES_DEK = "Every paper trade we open or close"
 
 
 def _assert_native_kit_card(source: str, name: str) -> None:
@@ -52,13 +51,9 @@ def _assert_native_kit_card(source: str, name: str) -> None:
     assert 'name="email_address"' in source, name
     assert 'data-sv-form="10236979"' in source, name
     assert 'data-uid="7ac38e24ff"' in source, name
-    if name == "trades.html":
-        # Trades page: trade-alert copy, and every Kit form carries the "trades" tag hook.
-        assert TRADES_COPY in source and TRADES_DEK in source, name
-        assert source.count('data-kit-tag="trades"') == source.count(KIT_ACTION) == 2, name
-    else:
-        assert SIGNUP_COPY in source, name
-        assert "New pieces and trade updates. Email only, unsubscribe anytime." in source, name
+    assert SIGNUP_COPY in source, name
+    assert "New research pieces. Email only, unsubscribe anytime." in source, name
+    assert "trade" not in source.split('id="signup"', 1)[1].split("</section>", 1)[0].lower(), name
     assert KIT_SCRIPT not in source, name
     assert KIT_EMBED not in source, name
 
@@ -75,16 +70,12 @@ def test_required_pages_have_native_kit_signup():
         _assert_native_kit_card((SITE / name).read_text(encoding="utf-8"), name)
 
 
-def test_home_signup_follows_plumbing_or_scoreboard():
+def test_home_signup_follows_latest_piece():
     source = (SITE / "index.html").read_text(encoding="utf-8")
     signup_at = source.find('id="signup"')
     assert signup_at != -1
-    if 'id="scoreboard-summary"' in source:
-        assert source.find('id="scoreboard-summary"') < signup_at
-    elif 'id="latest-piece"' in source:
-        assert source.find('id="latest-piece"') < signup_at
-    else:
-        assert source.find("plumbing-widgets") < signup_at < source.find('<div class="grid">')
+    assert 'id="scoreboard-summary"' not in source
+    assert source.find('id="latest-piece"') < signup_at < source.find('<div class="grid">')
 
 
 def test_research_signup_sits_at_end_of_the_piece():

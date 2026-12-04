@@ -74,30 +74,22 @@ def test_card_704_quote_2_dropped():
     assert len(qs) == 1 and "secure private" not in json.dumps(qs)
 
 
-def test_portfolio_exit_datajs_only():
-    raw = (SITE / "data" / "portfolio.json").read_text(encoding="utf-8")
-    pf = json.loads(raw)
-    out = export_data._apply_portfolio_exit_overrides(copy.deepcopy(pf))
-    names = out["baskets"][0]["names"]
-    assert len(names) == 5
-    for n in names:
-        assert n["exit"] == "Hims & Hers Q3 report, Nov 9: 2.788M subscribers, below 2.891M; basket closed"
-    # frozen record untouched
-    assert (SITE / "data" / "portfolio.json").read_text(encoding="utf-8") == raw
-    assert "expected Nov 9" in raw
+def test_portfolio_record_retired_and_export_tolerates_absence():
+    # Dec 4 2026: the basket record left the public site with the rest of the trade content.
+    assert not (SITE / "data" / "portfolio.json").exists()
+    assert export_data._apply_portfolio_exit_overrides({}) == {}
 
 
 def test_static_pages():
     h = (SITE / "healthcare.html").read_text(encoding="utf-8")
-    assert "recorded in our private trade archive" in h and "Trap Map archive" not in h
+    assert "basket" not in h.lower() and "Trap Map archive" not in h
     d = (SITE / "debait.html").read_text(encoding="utf-8")
     assert "No new contract this week" not in d
     l = (SITE / "lrcx-paid-to-wait.html").read_text(encoding="utf-8")
-    assert "<h2>What happened</h2>" in l and "<td>Nov 17</td>" not in l
-    assert "point to slower AI data center buying. That would weaken" not in l
+    assert "This page has been retired" in l  # trade write-up removed Dec 4, 2026
     pw = (SITE / "power-bottleneck.html").read_text(encoding="utf-8")
     # Nov 30 freeze restored the Nov 5 WWCWO list (includes "About Mon Nov 16, 2026")
     # and dropped the later ER27-531 source line. The under-review note is required.
     assert "this view is under review after the third-quarter prints" in pw
     assert "About Mon Nov 16, 2026" in pw
-    assert "GE Vernova as the cleanest name" in pw
+    assert "GE Vernova as the cleanest name" not in pw  # ticker pick removed Dec 4, 2026

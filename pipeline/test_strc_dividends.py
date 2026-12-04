@@ -268,11 +268,3 @@ def test_dividends_already_in_book_cash_are_not_added_again():
     assert sb["book"]["cash"] == round(353.98 + 265.65, 2)
 
 
-def test_committed_scoreboard_dividend_line_ties():
-    sb = json.loads((HERE.parent / "site" / "data" / "scoreboard.json").read_text())
-    d = (sb.get("cash_park") or {}).get("dividends")
-    if not d:
-        pytest.skip("committed scoreboard predates the dividend line (the next data refresh adds it)")
-    assert abs(sb["book"]["cash"] - sb["book"]["cash_before_dividends"] - sb["book"]["dividends_paid"]) < 0.02
-    assert len({r["record_date"] for r in d["rows"]}) == len(d["rows"])
-    assert abs(d["paid_total"] - sum(r["amount"] for r in d["rows"] if r["status"] == "paid")) < 0.02
