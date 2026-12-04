@@ -119,13 +119,10 @@ def check_repository_absence(repo: Path) -> list[str]:
 def check_retirement(site: Path, pipeline: Path = PIPELINE, baselines: dict | None = None) -> list[str]:
     """Public-only, offline guard. Never read or fetch the private historical records."""
     errors = check_locator(pipeline) + check_public_absence(site) + check_repository_absence(pipeline.parent)
-    try:
-        locator = json.loads((pipeline / "trap_map_archive_locator.json").read_text(encoding="utf-8"))
-        digest = hashlib.sha256((site / "data/portfolio.json").read_bytes()).hexdigest()
-        if digest != locator["public_historical_portfolio_sha256"]:
-            errors.append("Public portfolio.json differs from the frozen historical basket record")
-    except (OSError, ValueError, KeyError, TypeError) as exc:
-        errors.append(f"Frozen public historical record/locator missing or invalid: {exc}")
+    # Dec 4 2026: all trade content left the public site, including the frozen basket record.
+    # The sha256 pinned in the locator now refers to the private archive copy only.
+    if (site / "data/portfolio.json").exists():
+        errors.append("Retired public portfolio.json basket record must not be published")
     return errors
 
 

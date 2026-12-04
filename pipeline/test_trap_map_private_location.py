@@ -56,7 +56,6 @@ def public_checkout(tmp_path):
     (site / "data").mkdir(parents=True)
     for name in ("TRAP_MAP_RETIREMENT.md", "trap_map_archive_locator.json"):
         shutil.copyfile(ROOT / "pipeline" / name, pipeline / name)
-    shutil.copyfile(ROOT / "site/data/portfolio.json", site / "data/portfolio.json")
     return repo, pipeline, site
 
 

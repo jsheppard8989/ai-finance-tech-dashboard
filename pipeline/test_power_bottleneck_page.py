@@ -1,4 +1,4 @@
-"""Checks for site/power-bottleneck.html (power research + GEV paper trade, Nov 5, 2026)."""
+"""Checks for site/power-bottleneck.html (power research; the GEV paper-trade call-out was removed Dec 4, 2026)."""
 import re
 import sys
 from pathlib import Path
@@ -26,7 +26,7 @@ def test_power_one_disclaimer_banned_words_internal_text():
     s = _src()
     text = _text(s)
     assert s.count("<strong>Disclaimer:</strong>") == 1
-    assert "including its paper trades" in s
+    assert "including its paper trades" not in s
     assert text.lower().count("not investment advice") == 1
     assert not re.search(r"\b(b[e]ts?|b[e]tting|thin)\b", text, re.I)
     assert not re.search(r"\b(JG|Scout|Tony|Wendy|TODO|TBD|DRAFT)\b|placeholder|/workspace|approved by|back office|\.csv\b", s)
@@ -40,11 +40,12 @@ def test_power_page_frozen_to_nov5_with_under_review_line():
     text = _text(s)
     assert "Updated Nov 30, 2026" in text
     assert "this view is under review after the third-quarter prints" in text
-    assert "The GE Vernova paper trade was closed in the Nov 15 book reset" in text
-    # Original Nov 5 lead (first publish 02d1cfe0 / #755; Nov 5 EOD e77a622 / #767)
-    assert "we favor the companies that get paid on every new megawatt" in text
-    assert "GE Vernova as the cleanest name" in text
-    assert "We test the view with a paper Jan 15, 2027 $860/$900 call debit spread" in text
+    # Dec 4 2026: trade call-outs and the ticker pick are gone; the research lead stays.
+    assert "paper trade" not in text.lower()
+    assert "we favor the companies that get paid on every new megawatt" not in text
+    assert "GE Vernova as the cleanest name" not in text
+    assert "an AI chip is only worth as much as the energized megawatt" in text
+    assert "We test the view with a paper" not in text
     # #992 rewritten lead must be gone
     assert "we favor the owners of grid-connected plants that are already running, Vistra (VST) and Constellation (CEG)" not in text
     assert "Ready megawatts, sold forward" not in text
@@ -58,11 +59,12 @@ def test_power_style_gate_clean():
     assert not style_gate_hits(_text(_src()))
 
 
-def test_power_paper_trade_numbers():
-    t = " ".join(_text(_section(_src(), "Paper trade")).split())
-    for fig in ("$860", "$900", "$46.00", "$31.80", "$14.20", "$1,420", "$2,580", "$874.20", "$776.49", "Jan 15, 2027"):
-        assert fig in t, fig
-    assert "no stop or target" in t.lower() or "Held to the Jan 15" in t
+def test_power_page_has_no_trade_section_or_figures():
+    s = _src()
+    t = " ".join(_text(s).split())
+    assert "<h2>Paper trade</h2>" not in s
+    for fig in ("$860", "$900", "$46.00", "$31.80", "$14.20", "$1,420", "$2,580", "$874.20", "$776.49", "call debit spread", "Max loss", "Max gain", "option chain"):
+        assert fig not in t, fig
 
 
 def test_power_forward_lists_only_future_events():
@@ -81,5 +83,5 @@ def test_power_charts_nav_and_links():
         assert 'href="charts/power/%s"' % name in s
         assert (SITE / "charts" / "power" / name).is_file(), name
     assert "label: '%s', href: 'power-bottleneck.html'" % TITLE in (SITE / "js" / "research-nav.js").read_text(encoding="utf-8")
-    for page in ("index.html", "healthcare.html", "compute-thesis.html", "mu-memory-cycle.html", "qqq-filter.html", "lrcx-paid-to-wait.html", "power-bottleneck.html", "archive.html", "debait.html", "tlt-call-spread.html", "googl-call-spread.html"):
+    for page in ("index.html", "healthcare.html", "compute-thesis.html", "qqq-filter.html", "power-bottleneck.html", "archive.html", "debait.html"):
         assert '<a href="power-bottleneck.html">%s</a>' % TITLE in (SITE / page).read_text(encoding="utf-8"), page

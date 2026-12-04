@@ -17,12 +17,12 @@ def _text(s):
     return re.sub(r"<script.*?</script>|<style.*?</style>|<[^>]+>", " ", s, flags=re.S)
 
 
-def test_healthcare_one_disclaimer_mentions_paper_trades():
+def test_healthcare_one_disclaimer():
     s = _src()
     text = _text(s)
     assert s.count("<strong>Disclaimer:</strong>") == 1
     assert text.lower().count("not investment advice") == 1
-    assert "including its paper trades" in text
+    assert "including its paper trades" not in text
 
 
 def test_healthcare_banned_words_and_internal_text():
@@ -39,13 +39,15 @@ def test_healthcare_style_gate_clean():
     assert not style_gate_hits(_text(_src()))
 
 
-def test_healthcare_view_basket_and_names():
+def test_healthcare_view_and_names_without_trade_content():
     t = " ".join(_text(_src()).split()).replace("&amp;", "&")
     assert "Our view (opinion)" in t and t.lower().count("opinion") == 1
-    assert "long paper basket" in t or "long stock basket" in t
-    assert "2.788 million" in t and "closed" in t.lower()
-    for p in ("$28.09", "$3.33", "$77.97", "$183.10", "$102.20", "The historical rhyme", "Upside versus downside", "What would change our mind"):
+    assert "2.788 million" in t
+    for p in ("The historical rhyme", "Who fills each part of the idea", "Risks", "What would change our mind"):
         assert p in t, p
+    # Dec 4 2026: the paper basket, entry prices, exit line and basket-value arithmetic left the page.
+    for gone in ("basket", "paper", "$28.09", "$3.33", "$77.97", "$183.10", "$102.20", "exit line", "portfolio", "Upside versus downside"):
+        assert gone not in t, gone
     for n in ("Hims & Hers", "GoodRx", "Tempus AI", "Guardant Health", "Abbott"):
         assert n in t, n
     # research piece, not a trade write-up (the shared site nav links trade write-ups; check the piece itself)
@@ -57,8 +59,11 @@ def test_healthcare_charts_and_nav():
     s = _src()
     assert "data-research-menu" in s and "./js/research-nav.js" in s
     assert "<title>Healthcare Abundance</title>" in s and "<h1>Healthcare Abundance</h1>" in s
-    for n in (1, 2, 3, 4):
+    # Dec 4 2026: the basket-vs-S&P chart (01.png) was removed; the remaining three show as charts 1 to 3.
+    for shown, n in ((1, 4), (2, 2), (3, 3)):
+        assert 'id="chart-%d"' % shown in s, shown
         assert re.search(r'<a class="chart-full" href="charts/healthcare/0%d\.png" data-lightbox[^>]*>\s*<img src="charts/healthcare/0%d\.png"' % (n, n), s), n
         assert (SITE / "charts" / "healthcare" / ("0%d.png" % n)).is_file(), n
-    assert s.count('<p class="cnote">Source:') == 4
+    assert not (SITE / "charts" / "healthcare" / "01.png").exists()
+    assert s.count('<p class="cnote">Source:') == 3
     assert re.search(r'<p class="asof"[^>]*>As of ', s)

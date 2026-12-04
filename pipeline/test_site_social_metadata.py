@@ -33,32 +33,12 @@ PAGES = {
         "As new treatments become plentiful, the money in medicine moves to whoever owns the patient's path to care: finding the right person, testing them, fitting the treatment, getting it filled and keeping them on it.",
         "article",
     ),
-    "lrcx-paid-to-wait.html": (
-        "Lam Research: Paid to Wait on the Memory Build-Out",
-        "article",
-    ),
-    "mu-memory-cycle.html": (
-        "Micron, the US memory-chip maker, closed at $934.27 on Oct 29, 2026 (FACT, Yahoo).",
-        "article",
-    ),
     "power-bottleneck.html": (
         "For the next 12 to 24 months, an AI chip is only worth as much as the energized megawatt under it.",
         "article",
     ),
     "qqq-filter.html": (
         "Why owning the sieve beats guessing the gold nugget",
-        "article",
-    ),
-    "trades.html": (
-        "Every paper trade we have closed and every one still open, with timed marks, P&L as a percent of max loss, and the fill math behind each number.",
-        "website",
-    ),
-    "tlt-call-spread.html": (
-        "TLT Jan 15, 2027 81/88 call spread ×90, opened Mon Nov 23, 2026",
-        "article",
-    ),
-    "googl-call-spread.html": (
-        "GOOGL Mar 19, 2027 300/340 call spread ×6, opened Fri Nov 20, 2026",
         "article",
     ),
 }
@@ -71,7 +51,9 @@ def _content(source: str, selector: str) -> str:
 
 
 def test_every_site_page_has_static_social_metadata_and_ordered_nav():
-    assert {p.name for p in SITE.glob("*.html")} == set(PAGES)
+    # Retired trade URLs are noindex stubs with no social metadata (covered in test_site_research_nav).
+    retired = {"trades.html", "googl-call-spread.html", "tlt-call-spread.html", "lrcx-paid-to-wait.html", "mu-memory-cycle.html"}
+    assert {p.name for p in SITE.glob("*.html")} - retired == set(PAGES)
     for filename, (description, og_type) in PAGES.items():
         source = (SITE / filename).read_text(encoding="utf-8")
         title = _content(source, r"<title>(.*?)</title>")
@@ -103,8 +85,8 @@ def test_every_site_page_has_static_social_metadata_and_ordered_nav():
             ("https://x.com/MrsDogood1722", "Follow Lance Factor (@MrsDogood1722)"),
         ]
         assert top_level == expected
-        assert nav.index("data-research-menu") < nav.index("data-trades-menu")
-        assert nav.index("data-trades-menu") < nav.index('href="archive.html"')
+        assert "data-trades-menu" not in nav
+        assert nav.index("data-research-menu") < nav.index('href="archive.html"')
         assert nav.index("data-research-menu") < nav.index('href="debait.html"')
         if filename == "index.html":
             assert 'href="debait.html" id="home-debate-listen"' in nav
@@ -117,7 +99,7 @@ def test_research_shell_and_generator_refresh_social_text(tmp_path):
         'meta name="description"',
         'meta property="og:title"',
         'meta name="twitter:title"',
-        "Follow @MrsDogood1722",
+        "Follow Lance Factor (@MrsDogood1722)",
     ):
         assert marker in source
 

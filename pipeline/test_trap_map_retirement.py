@@ -83,7 +83,6 @@ def public_fixture(tmp_path):
     pipeline.mkdir()
     for name in ("TRAP_MAP_RETIREMENT.md", "trap_map_archive_locator.json"):
         shutil.copyfile(ROOT / "pipeline" / name, pipeline / name)
-    shutil.copyfile(ROOT / "site/data/portfolio.json", site / "data/portfolio.json")
     return site, pipeline
 
 
@@ -110,39 +109,38 @@ def test_retired_price_cli_cannot_refresh_the_snapshot():
             prices.main()
 
 
-def test_public_essays_are_historical_paper_only_not_live_marks():
-    for name in ("mu-memory-cycle.html", "healthcare.html", "power-bottleneck.html", "lrcx-paid-to-wait.html"):
+def test_public_essays_carry_no_trade_content():
+    """Dec 4 2026: all trade content left the public site (Jared), including the old basket record."""
+    for name in ("healthcare.html", "power-bottleneck.html"):
         text = (ROOT / "site" / name).read_text()
-        assert "Historical research expression" in text, name
-        assert "paper-only" in text, name
-        assert "not a current position" in text, name
+        assert "Historical research expression" not in text, name
+        assert "paper-only" not in text and "paper basket" not in text, name
+        assert "data/portfolio.json" not in text, name
         assert "Current market values are tracked" not in text, name
         assert "our paper book" not in text, name
         assert "<h2>What we hold</h2>" not in text, name
-    healthcare = (ROOT / "site/healthcare.html").read_text()
-    assert "data/portfolio.json" in healthcare
-    assert "frozen historical record" in healthcare
-    assert "basket was worth" not in healthcare
+    assert not (ROOT / "site/data/portfolio.json").exists()
+    for name in ("mu-memory-cycle.html", "lrcx-paid-to-wait.html"):
+        text = (ROOT / "site" / name).read_text()
+        assert "This page has been retired" in text and "paper-only" not in text, name
 
 
-def test_portfolio_record_is_frozen_without_changing_its_bytes():
+def test_portfolio_record_stays_retired_from_the_public_site():
     import fetch_portfolio_prices as prices
     path = ROOT / "site/data/portfolio.json"
-    before = path.read_bytes()
-    with mock.patch.object(prices, "fetch_yahoo_price", side_effect=AssertionError("frozen record must not reprice")):
+    assert not path.exists()
+    with mock.patch.object(prices, "fetch_yahoo_price", side_effect=AssertionError("retired record must not reprice")):
         assert prices.update_portfolio() is True
+    assert not path.exists()
     locator = json.loads((ROOT / "pipeline/trap_map_archive_locator.json").read_text())
-    assert path.read_bytes() == before
-    assert hashlib.sha256(before).hexdigest() == locator["public_historical_portfolio_sha256"]
+    assert len(locator["public_historical_portfolio_sha256"]) == 64  # now points at the private archive copy
     source = (ROOT / "pipeline/auto_pipeline.py").read_text()
     assert 'run_script("Fetch Portfolio Prices", "fetch_portfolio_prices.py"' not in source
 
 
-def test_public_basket_cannot_silently_resume_live_marks(tmp_path):
+def test_public_basket_record_cannot_be_republished(tmp_path):
     from trap_map_archive import check_retirement
     site, pipeline = public_fixture(tmp_path)
     assert check_retirement(site, pipeline) == []
-    d = json.loads((site / "data/portfolio.json").read_text())
-    d["baskets"][0]["basket_current_value"] = 999999
-    (site / "data/portfolio.json").write_text(json.dumps(d))
-    assert any("frozen historical basket" in error for error in check_retirement(site, pipeline))
+    (site / "data/portfolio.json").write_text(json.dumps({"baskets": []}))
+    assert any("must not be published" in error for error in check_retirement(site, pipeline))

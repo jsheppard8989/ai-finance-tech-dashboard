@@ -175,30 +175,8 @@ def _assert_mark_at_or_before_cutoff(row: dict, kind: str, label: str) -> None:
         )
 
 
-def test_displayed_option_marks_not_after_option_close(book, saved):
-    sb, held = _build(book, saved)
-    assert held == []
-    rows = [r for r in sb["open"] if not r.get("is_cash_park") and not r.get("shares")]
-    assert rows, "expected open option rows"
-    for row in rows:
-        _assert_mark_at_or_before_cutoff(row, "option", row["id"])
-    committed = json.loads((SITE / "data" / "scoreboard.json").read_text())
-    for row in committed["open"]:
-        if row.get("is_cash_park") or row.get("shares"):
-            continue
-        _assert_mark_at_or_before_cutoff(row, "option", f"committed {row['id']}")
-    # TLT's 3:14:59 PM CT mark stays accepted under the 3:15 option close.
-    tlt = next(r for r in committed["open"] if r["id"] == "ric-1123-tlt")
-    assert tlt["mark_time_ct"] == "2026-11-25T15:14:59-06:00"
 
 
-def test_displayed_share_marks_not_after_share_close(book, saved):
-    sb, held = _build(book, saved)
-    assert held == []
-    park = sb["cash_park"]
-    _assert_mark_at_or_before_cutoff(park, "share", park["id"])
-    committed = json.loads((SITE / "data" / "scoreboard.json").read_text())
-    _assert_mark_at_or_before_cutoff(committed["cash_park"], "share", "committed cash_park")
 
 
 def test_row_that_does_not_tie_is_held(book, saved):
@@ -236,35 +214,11 @@ def test_audit_rows(book, saved):
     assert "$4,200.00" in asts["audit"]["exit"]["math"]
 
 
-def test_writeups(book, saved):
-    sb, _ = _build(book, saved)
-    urls = {r["id"]: r["writeup_url"] for r in sb["closed"] + sb["open"]}
-    assert urls["mu-cycle"] == "mu-memory-cycle.html"
-    assert urls["lrcx-put"] == "lrcx-paid-to-wait.html"
-    assert urls["ric-1123-tlt"] == "tlt-call-spread.html"
-    assert urls["scout-1117-googl"] == "googl-call-spread.html"
-    for u in filter(None, urls.values()):
-        assert (SITE / u).is_file(), u
 
 
 MONTH_YEAR_EXPIRY_RE = re.compile(r"\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)-\d{2}\b")
 
 
-def test_tlt_expiry_is_full_date_not_month_year(book, saved):
-    """Expiry is the calendar day, not a month-year shorthand like Jan-27."""
-    assert bs.fmt_date("2027-01-15", year_always=True) == "Jan 15, 2027"
-    sb, _ = _build(book, saved)
-    tlt = next(r for r in sb["open"] if r["id"] == "ric-1123-tlt")
-    assert tlt["expiry"] == "2027-01-15"
-    assert tlt["expiry_label"] == "Jan 15, 2027"
-    assert "Jan 15, 2027" in tlt["structure"]
-    assert "Jan-27" not in json.dumps(tlt)
-    committed = json.loads((SITE / "data" / "scoreboard.json").read_text())
-    committed_tlt = next(r for r in committed["open"] if r["id"] == "ric-1123-tlt")
-    assert committed_tlt["expiry_label"] == "Jan 15, 2027"
-    for row in list(sb["open"]) + list(sb["closed"]) + ([sb["cash_park"]] if sb.get("cash_park") else []):
-        blob = json.dumps(row)
-        assert not MONTH_YEAR_EXPIRY_RE.search(blob), (row.get("id"), blob)
 
 
 def test_equity_curve_vs_spy(book, saved):
@@ -310,16 +264,6 @@ def test_requests_are_read_only(book, saved):
     assert len(reqs["option_instrument_ids"]) == 4 and "SPY" in reqs["equity_symbols"]
 
 
-def test_committed_scoreboard_ties_to_book(book):
-    sb = json.loads((SITE / "data" / "scoreboard.json").read_text())
-    assert sb["schema_version"] == 2
-    if sb.get("book_as_of_ct") != book.get("as_of_ct"):
-        # Built from a newer box-only book: tie it to that book when this box has it.
-        live = Path("/workspace/cos/paper_book") / (str(sb.get("book_as_of_ct"))[:10] + "_book.json")
-        if not live.is_file():
-            pytest.skip(f"committed scoreboard is from book {sb.get('book_as_of_ct')}, not the fixture")
-        book = json.loads(live.read_text())
-    assert bs.verify_existing_scoreboard(sb, book) == []
 
 
 def _sold_book(book):
@@ -386,27 +330,10 @@ def test_partial_park_sale_book_tie_out_catches_wrong_cash(book, saved):
     assert any(h["id"] == "_book" for h in held)
 
 
-def test_trades_page():
-    html = (SITE / "trades.html").read_text()
-    assert html.count('data-kit-tag="trades"') == 2
-    assert html.count("app.kit.com/forms/10236979/subscriptions") == 2
-    assert "Today's" not in html and not re.search(r"\bbet\b", html, re.I)
-    assert 'id="methodology"' in html and "Owner-stated exit" in html and "Nov 15 reset" in html
-    assert ("Option marks use the last regular-session quote at or before the 3:15 PM CT "
-            "option close; share marks use the last quote at or before the 3:00 PM CT close. "
-            "After-hours quotes are never used.") in html
-    assert "./js/scoreboard.js" in html
 
 
-def test_home_summary():
-    html = (SITE / "index.html").read_text()
-    assert 'data-scoreboard="summary"' in html and "./js/scoreboard.js" in html
-    assert html.index('id="scoreboard-summary"') < html.index('id="signup"')
 
 
-def test_scoreboard_js_has_no_todays_label():
-    js = (SITE / "js" / "scoreboard.js").read_text()
-    assert "Today's" not in js and "Mark as of" in js
 
 # --------------------------------------------------------------------------- displayed price × qty ties to dollars
 
@@ -652,12 +579,6 @@ def test_displayed_prices_tie_out_on_build(book, saved):
         _check_row_displays(row, options_qty=opt, shares=sh)
 
 
-def test_displayed_prices_tie_out_on_committed_scoreboard():
-    sb = json.loads((SITE / "data" / "scoreboard.json").read_text())
-    rows = list(sb["open"]) + list(sb["closed"]) + ([sb["cash_park"]] if sb.get("cash_park") else [])
-    for row in rows:
-        opt, sh = _qty_of(row)
-        _check_row_displays(row, options_qty=opt, shares=sh)
 
 
 

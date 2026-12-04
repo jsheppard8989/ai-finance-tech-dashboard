@@ -234,12 +234,9 @@ class Stale(unittest.TestCase):
         finally:
             s.close()
 
-    def test_shipped_portfolio_has_exit_fields(self):
-        pf = json.loads((REPO / "site" / "data" / "portfolio.json").read_text())
-        for b in pf["baskets"]:
-            for n in b["names"]:
-                for k in ("exit", "exit_date", "expiry"):
-                    self.assertIn(k, n)
+    def test_portfolio_record_is_not_shipped(self):
+        # Dec 4 2026: all trade content, including the old basket record, is off the public site.
+        self.assertFalse((REPO / "site" / "data" / "portfolio.json").exists())
 
     def test_price_update_keeps_exit_fields(self):
         import fetch_portfolio_prices as fpp
