@@ -71,6 +71,39 @@
       ]
     },
     {
+      "id": 762,
+      "title": "Distress Slaps European Investors in Face, Says Pearlstone\u2019s Green",
+      "source_type": "podcast",
+      "source_name": "The Credit Edge by Bloomberg Intelligence",
+      "source_date": "2026-12-03",
+      "summary": "Ivelina Green says European credit is under pressure from weaker fundamentals, poor liquidity, political turmoil, and a surge in AI issuance, and she thinks the distress cycle has already begun. She argues that price discovery broke down in triple-C credit, with cash prices falling without a clean rebound, and that this is more dangerous than a quick sell-off followed by recovery.\n\nGreen says the market is missing how much stress is being hidden by private-credit structures. In her view, PIK and amendment-heavy deals can disguise defaults, so reported default rates understate the real problem. She also says the current cycle looks different because weakness is spreading beyond CCC into single-B names, which she believes are a bigger downgrade risk than the headlines suggest.\n\nShe raises a broader macro warning as well, saying another European sovereign crisis is plausible and could be more dangerous if the core, not the periphery, comes under pressure. She links that concern to France, Germany, and longer-term European growth weakness, and says Europe could struggle for 5 to 10 years if those forces persist.\n\nOn positioning, Green says Pearlstone Alternative is focused on distressed secondary purchases, then working with sponsors on soft restructurings that combine creditor haircuts and sponsor equity injections. She says the special situations opportunity set is smaller than many think because talent has moved toward direct lending, and the binding constraint is finding enough buyers willing to step in when assets keep falling.",
+      "key_takeaway": "European credit distress is deepening beyond CCCs, and hidden defaults plus weak liquidity may create mispriced opportunities in distressed debt.",
+      "tickers_mentioned": [
+        "GS"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-03",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 752,
+      "notable_quotes": [
+        {
+          "speaker": "Ivelina Green",
+          "quote": "In a functioning market, what you should have seen down three points, down two points, down five points until you get to a clearing level. as opposed to, hey, I'm at par, oh no, now I'm 73 and there is no news out."
+        },
+        {
+          "speaker": "Ivelina Green",
+          "quote": "A lot of these PIX deals are simply hiding defaults, i.e. like what you effectively end up having is like you have again a loan, which was paying, you know, 7% coupon."
+        },
+        {
+          "speaker": "Ivelina Green",
+          "quote": "I think the ultimate benchmark is U.S. Treasuries. You can just buy U.S. Treasuries, you know, at 5.5%. Then why would you be buying, you know, like, tricky European high-yield situations at 7%?"
+        }
+      ]
+    },
+    {
       "id": 755,
       "title": "Anthropic & OpenAI should release their secret internal models",
       "source_type": "podcast",
@@ -413,7 +446,7 @@
         "NVDA"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-29",
       "archived_date": null,
@@ -18411,7 +18444,7 @@
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
       "last_mentioned_date": "2026-12-03",
-      "mention_count": 50,
+      "mention_count": 51,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -18420,8 +18453,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 751,
-      "last_mentioned_speaker": "Michael Dell"
+      "last_mentioned_episode_id": 752,
+      "last_mentioned_speaker": "Ivelina Green"
     },
     {
       "id": 342,
@@ -18591,7 +18624,7 @@
       "description": "The degree to which individual stocks move differently from one another; high dispersion means low correlation and more idiosyncratic behavior.",
       "first_detected_date": "2026-11-09",
       "last_mentioned_date": "2026-12-03",
-      "mention_count": 5,
+      "mention_count": 6,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High dispersion changes the payoff profile for structured products and can make index-level hedging less effective.",
@@ -18600,8 +18633,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 750,
-      "last_mentioned_speaker": "Charlie McElligott"
+      "last_mentioned_episode_id": 752,
+      "last_mentioned_speaker": "Ivelina Green"
     },
     {
       "id": 351,
@@ -20283,7 +20316,7 @@
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
       "last_mentioned_date": "2026-12-03",
-      "mention_count": 89,
+      "mention_count": 90,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -20292,8 +20325,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 751,
-      "last_mentioned_speaker": "Michael Dell"
+      "last_mentioned_episode_id": 752,
+      "last_mentioned_speaker": "Ivelina Green"
     },
     {
       "id": 256,
@@ -21705,7 +21738,7 @@
       "description": "The compute, chips, data centers, energy, and financing required to train and run advanced AI systems. The episode emphasized scarcity in NVL72 systems, GPUs, and access paths through major chip vendors and political channels.",
       "first_detected_date": "2026-03-17",
       "last_mentioned_date": "2026-12-03",
-      "mention_count": 66,
+      "mention_count": 67,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because bottlenecks in compute supply can redirect value toward chip suppliers, alternative accelerators, data centers, and financing platforms.",
@@ -21714,8 +21747,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 71,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 751,
-      "last_mentioned_speaker": "Michael Dell"
+      "last_mentioned_episode_id": 752,
+      "last_mentioned_speaker": "Ivelina Green"
     },
     {
       "id": 26,

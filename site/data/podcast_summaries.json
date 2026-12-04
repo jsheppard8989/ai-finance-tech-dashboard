@@ -1,5 +1,23 @@
 [
   {
+    "id": 752,
+    "podcast_name": "The Credit Edge by Bloomberg Intelligence",
+    "episode_title": "Distress Slaps European Investors in Face, Says Pearlstone\u2019s Green",
+    "episode_date": "2026-12-03",
+    "summary": "Ivelina Green says European credit is under pressure from weaker fundamentals, poor liquidity, political turmoil, and a surge in AI issuance, and she thinks the distress cycle has already begun. She argues that price discovery broke down in triple-C credit, with cash prices falling without a clean rebound, and that this is more dangerous than a quick sell-off followed by recovery.\n\nGreen says the market is missing how much stress is being hidden by private-credit structures. In her view, PIK and amendment-heavy deals can disguise defaults, so reported default rates understate the real problem. She also says the current cycle looks different because weakness is spreading beyond CCC into single-B names, which she believes are a bigger downgrade risk than the headlines suggest.\n\nShe raises a broader macro warning as well, saying another European sovereign crisis is plausible and could be more dangerous if the core, not the periphery, comes under pressure. She links that concern to France, Germany, and longer-term European growth weakness, and says Europe could struggle for 5 to 10 years if those forces persist.\n\nOn positioning, Green says Pearlstone Alternative is focused on distressed secondary purchases, then working with sponsors on soft restructurings that combine creditor haircuts and sponsor equity injections. She says the special situations opportunity set is smaller than many think because talent has moved toward direct lending, and the binding constraint is finding enough buyers willing to step in when assets keep falling.",
+    "key_takeaways": [
+      "Ivelina Green says European credit is being hit by rates, illiquidity, political stress, and AI issuance at the same time, and she believes that combination has already started a distress cycle.",
+      "Ivelina Green says triple-C prices suffered a technical breakdown and the lack of a rebound in cash prices is more dangerous than a quick recovery after a 15-day sell-off.",
+      "Ivelina Green says PIK and amendment-driven structures can hide defaults, so standard default-rate statistics may understate the real level of credit stress.",
+      "Ivelina Green says the bigger concern is not only CCCs but also single-B issuers, which she thinks face meaningful downgrade risk.",
+      "Ivelina Green says a European sovereign debt crisis could return in a more dangerous form if core countries such as France and Germany are drawn into the stress.",
+      "Ivelina Green says Pearlstone Alternative is making money this year because of cautious underwriting and minimal leverage, and she expects a strong 2027 base.",
+      "Ivelina Green says the special situations market is less crowded than it looks because talent has shifted to direct lending and private credit, leaving fewer buyers for distressed assets."
+    ],
+    "investment_thesis": "European credit distress is deepening beyond CCCs, and hidden defaults plus weak liquidity may create mispriced opportunities in distressed debt.",
+    "key_tickers": null
+  },
+  {
     "id": 751,
     "podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "episode_title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
