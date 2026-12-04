@@ -8,7 +8,8 @@ Pass 2 (gpt-5.4-mini): Synthesize REAL ALPHA brief from extraction only (never s
 Feature flag: ANALYZER_MODE=two_pass (default: legacy)
 
 Waste guards:
-- Cache by episode_id + transcript sha256
+- Cache by episode_id + transcript sha256 only (no prompt version). Do not add a
+  prompt version to the key: that would invalidate the cache and regenerate old episodes.
 - Stop batch on 429/insufficient_quota with single notification
 - Log usage tokens per call
 """
@@ -87,7 +88,7 @@ The JSON should contain:
       "ticker": "TICK",
       "claim": "What the speaker claims about this company",
       "evidence": "Supporting evidence from transcript",
-      "key_quotes": [{"speaker": "Full Name, 'X (quoted by Y)', 'X (clip)', or 'one host'", "quote": "Verbatim quote about this company, full sentence", "cue": "transcript words that identify the speaker"}],
+      "key_quotes": [{"speaker": "Full Name, 'X (quoted by Y)', 'X (clip)', or '' if the speaker is unclear (never 'one host')", "quote": "Verbatim quote about this company, full sentence", "cue": "transcript words that identify the speaker"}],
       "falsification": "What would prove this claim wrong, with date/condition if stated"
     }
   ],
@@ -108,8 +109,9 @@ The JSON should contain:
 _EXTRACTION_PROMPT_SUFFIX_TEMPLATE = """
 
 SPEAKER ATTRIBUTION RULES:
-- For high_value_quotes, attribute each quote to the named speaker ONLY when the transcript gives a cue (see below); otherwise use "one host" / "a panelist".
-- Use the KNOWN SPEAKERS / SHOW ROSTER spellings above when the speaker is identifiable.
+- For high_value_quotes, name the speaker using the show-notes guest list and the cue rules below. Never write "one host". If the speaker is unclear, leave speaker as "" (neutral, no quote label).
+- Credit a solo essay or monologue's author by name.
+- Use the KNOWN SPEAKERS / SHOW ROSTER spellings above when the speaker is identifiable. Prefer official-bio and show-notes spellings over ASR.
 - For guests, include: {"name": "Full Name", "role": "guest", "bio": "Brief bio if mentioned", "intro_cue": "transcript words that introduce them live"}
 - For hosts, include: {"name": "Full Name", "role": "host"}
 
@@ -226,9 +228,9 @@ SITE_CONTRACT_PROMPT = """
 Based on the podcast extraction data below, produce a JSON object with these site-contract fields.
 
 RULES:
-- For notable_quotes: Select the 3 MOST INSIGHTFUL quotes from high_value_quotes — those with specific claims, numbers, or contrarian views. Do NOT just pick the first 3. Keep them verbatim with the speaker label EXACTLY as the extraction gives it (including "(clip)", "(quoted by ...)" or "one host"). NEVER attribute a host's words to the guest.
+- For notable_quotes: Select the 3 MOST INSIGHTFUL quotes from high_value_quotes — those with specific claims, numbers, or contrarian views. Do NOT just pick the first 3. Keep them verbatim with the speaker label EXACTLY as the extraction gives it (including "(clip)" or "(quoted by ...)"). NEVER attribute a host's words to the guest. Never write "one host". If the extraction gives no speaker, use neutral wording with no quote label (leave speaker as "").
 - Use the extraction's guests and hosts fields for those fields. Never list clip voices, quoted people or people only mentioned as guests.
-- SPEAKERS IN SUMMARY AND key_takeaways: name a person only when the extraction attributes that claim or quote to them. Never move a claim from one person to another, never credit the person who asked the question, and keep each side of a disagreement with its own speaker. If the extraction says "one host" or gives no speaker, write "one host" / "the hosts". A host relaying someone else's words or view: write "X raises Y's warning" or "X, quoting Y, said", not "X argues".
+- SPEAKERS IN SUMMARY AND key_takeaways: name the speaker for every claim and quote, using the extraction's guests and hosts and the show-notes guest list. Never move a claim from one person to another, never credit the person who asked the question, and keep each side of a disagreement with its own speaker. Never write "one host". If the extraction gives no speaker, use neutral wording with no quote label. Credit a solo essay or monologue's author by name. Keep figures and nouns exactly as in the source. Write complete sentences; do not truncate a sentence. A host relaying someone else's words or view: write "X raises Y's warning" or "X, quoting Y, said", not "X argues".
 __HYPOTHETICAL_RULES__
 __OUR_VOICE_WORDING_RULES__- For sentiment, default to "neutral". Use bullish/bearish ONLY when the speaker explicitly states a direction.
 - For key_tickers and ticker_mentions: ONLY include a ticker when the speaker ACTUALLY DISCUSSED that company with investment-relevant substance (claims, numbers, catalysts, risks) as shown in the extraction's companies_and_assets, major_claims, investment_ideas, or risks. Do NOT invent "comparison points" or add tickers the speaker never discussed. If unsure, omit.
@@ -237,7 +239,7 @@ __OUR_VOICE_WORDING_RULES__- For sentiment, default to "neutral". Use bullish/be
 Return ONLY this JSON object:
 {
   "summary": "3-5 paragraph recap of the actual argument, numbers, dates, disagreements, predictions",
-  "key_takeaways": ["5-7 bullets, each one specific claim, credited to the speaker the extraction names for it (else 'one host')"],
+  "key_takeaways": ["5-7 bullets, each one specific claim, credited to the speaker the extraction names for it; if the speaker is unclear, use neutral wording with no quote label"],
   "investment_thesis": "ONE sentence under 40 words stating the episode's single most important specific claim",
   "sentiment": "neutral|bullish|bearish",
   "notable_quotes": [{"speaker": "Speaker label exactly as in the extraction", "quote": "Verbatim 15-60 words, the 3 most insightful"}],
@@ -546,7 +548,11 @@ def build_extraction_prompt(
 
 
 class TwoPassAnalyzerCache:
-    """SQLite-backed cache for extraction results by episode_id + transcript sha256."""
+    """SQLite-backed cache for extraction results by episode_id + transcript sha256.
+
+    The key is only those two fields. Do not add a prompt version: a key change
+    would miss existing rows and re-analyze (regenerate) cached old episodes.
+    """
     
     def __init__(self, db_path: Path = DB_PATH):
         self.db_path = db_path

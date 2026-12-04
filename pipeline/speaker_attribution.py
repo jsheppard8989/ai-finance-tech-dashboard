@@ -126,7 +126,10 @@ def episode_roster(podcast_name: str, show_notes: str = "") -> List[str]:
 # ---------------------------------------------------------------------------
 
 SPEAKER_ATTRIBUTION_RULES = """SPEAKER ATTRIBUTION (the transcript has NO speaker labels):
-- Name a speaker ONLY when the transcript gives a cue: the person introduces themself, another speaker
+- Name the speaker for every claim and quote, using the show-notes guest list. Never write "one host".
+  If the speaker is unclear, use neutral wording with no quote label. A wrong name is worse than no name.
+- Credit a solo essay or monologue's author by name.
+- Name a speaker from a cue when the person introduces themself, another speaker
   addresses them by name right before they answer ("Chamath, you're close to this..." means the NEXT
   turn is Chamath, not the asker), or the host's intro says who is about to speak.
 - When a host asks a named co-host a question, the answer belongs to THAT co-host.
@@ -134,7 +137,6 @@ SPEAKER_ATTRIBUTION_RULES = """SPEAKER ATTRIBUTION (the transcript has NO speake
   On All-In that is Jason Calacanis unless the text says otherwise.
 - The person who ASKS a question is not the person who answers it.
 - If two speakers disagree, keep each view with its own speaker. Never merge or swap sides.
-- If you have no cue, write "one host" / "a panelist" / "the hosts". A wrong name is worse than no name.
 - For every named claim in key_takeaways and every notable quote, add "cue": the short transcript words
   that identify the speaker. (This field is for checking only and is not published.)
 """
@@ -177,17 +179,19 @@ EMERGING_TERM_SPEAKER_FIELD = (
 # Truncate RSS show notes before they go into a prompt (feed descriptions can be long).
 SHOW_NOTES_PROMPT_CHARS = 3000
 
-TITLE_AND_NOTES_NAME_RULES = """NAME SPELLING (episode title and show notes):
-- Copy guest, host and company names exactly as spelled in the episode title and show notes.
-- Prefer those spellings over the transcript's automatic speech recognition (ASR).
-- Name each speaker when the title, show notes, or transcript make clear who it is, rather than writing "one host".
-- Never invent a name that is not supported by the title, show notes, or transcript.
+TITLE_AND_NOTES_NAME_RULES = """NAME SPELLING AND ATTRIBUTION (episode title, show notes, and official bios):
+- Name the speaker for every claim and quote, using the show-notes guest list. Never write "one host". If the speaker is unclear, use neutral wording with no quote label.
+- Credit a solo essay or monologue's author by name.
+- Check every person and firm name against the show notes or official bio, never the ASR spelling. Copy guest, host and company names exactly as spelled in the episode title and show notes. Prefer those spellings over the transcript's automatic speech recognition (ASR).
+- Keep figures and nouns exactly as in the source. Do not swap a word for a similar-sounding one (for example, do not write "cloud" when the source said "Claude").
+- Write complete sentences. Do not truncate a sentence.
+- Never invent a name that is not supported by the title, show notes, official bio, or transcript.
 """
 
 # Deep dives must keep extraction quote labels, including generic "one host" lines.
 DEEPDIVE_TITLE_AND_NOTES_NAME_RULES = """NAME SPELLING (episode title and show notes):
-- In overview, investment thesis, and other prose, copy person and company names exactly as spelled in the episode title and show notes. Prefer those spellings over ASR variants in the extraction.
-- Never invent a name that is not supported by the title, show notes, or extraction.
+- In overview, investment thesis, and other prose, copy person and company names exactly as spelled in the episode title and show notes or official bio. Prefer those spellings over ASR variants in the extraction. Keep figures and nouns exactly as in the source. Write complete sentences; do not truncate a sentence.
+- Never invent a name that is not supported by the title, show notes, official bio, or extraction.
 - Quote speaker labels must still match the extraction exactly, including "one host" and other generic labels.
 """
 

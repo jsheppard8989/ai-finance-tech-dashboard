@@ -83,7 +83,9 @@ class TestRoster:
         assert "Only special episodes have a guest" in prompt
         assert "addresses them by name right before they answer" in prompt
         assert "When a host asks a named co-host a question, the answer belongs to THAT co-host." in prompt
-        assert 'write "one host"' in prompt
+        assert 'Never write "one host"' in prompt
+        assert 'If the speaker is unclear, use neutral wording with no quote label' in prompt
+        assert 'write "one host" / "a panelist"' not in prompt
 
     def test_cleanup_sets_fixed_roster_and_moves_regulars_out_of_guests(self):
         analysis = {"guests": [{"name": "David Sacks", "role": "guest", "intro_cue": "x"}],
