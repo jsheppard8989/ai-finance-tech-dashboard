@@ -7,8 +7,15 @@ PAGE = SITE / "tlt-call-spread.html"
 NOTE = Path("/workspace/cos/trade_notes/TLT_2026-11-23.md")
 TITLE = "TLT Jan 15, 2027 81/88 call spread ×90, opened Mon Nov 23, 2026"
 NAV_LABEL = "TLT Jan 15, 2027 81/88 call spread ×90"
-PUBLIC_OWNER = "Owner: Ric Rations · Id: RIC-1123-TLT · Paper only · Booked Nov 23, 2026, 9:15 AM CT"
+PUBLIC_OWNER = "Owner: Ric Santori · Id: RIC-1123-TLT · Paper only · Booked Nov 23, 2026, 9:15 AM CT"
 PUBLIC_SOURCES = "Sources: entry quotes taken Nov 23, 2026, 9:16 AM CT (Robinhood, read-only); fills per the scoreboard fill rule."
+# Public-page wording (G sweep 2026-12-03 A4). The private note keeps the earlier phrasing.
+PUBLIC_SWAPS = (
+    ("That's under the $20,000 cap.", "That's under our $20,000 limit per trade."),
+    ("The 81 long strike sits at the money", "The 81 call we bought was right at TLT's price at entry"),
+    ("Both legs passed the liquidity bar, at 1.8% and 6.1% of mid.", "Both options were easy enough to trade: the buy-sell gap was 1.8% and 6.1% of the midpoint."),
+    ("Early-assignment risk on the short 88 call is low.", "The chance we are made to deliver TLT early on the 88 call we sold is low."),
+)
 
 
 def _src():
@@ -34,6 +41,8 @@ def test_tlt_page_copies_the_note_verbatim():
             expected = PUBLIC_OWNER
         elif expected.startswith("Sources:"):
             expected = PUBLIC_SOURCES
+        for src, dst in PUBLIC_SWAPS:
+            expected = expected.replace(src, dst)
         assert expected in page_text, expected
     assert "/workspace" not in src and "paper_book" not in src
     assert f"<title>{TITLE}</title>" in src
