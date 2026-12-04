@@ -107,14 +107,14 @@
         <dd>No real money and no orders. Robinhood is used only to read quotes.</dd>
         <dt>Fill rule</dt>
         <dd>A buy fills at the ask minus a third of the bid-ask spread; a sell fills at the bid plus a third. Entries use the quote read at the time of the trade.</dd>
-        <dt>Marks</dt>
+        <dt>Current values (marks)</dt>
         <dd>Open trades are valued at what they would fetch if closed, using the same rule on the closing side, from regular-session quotes only. Each mark shows its time and turns red once a regular session newer than the mark's has closed with no newer quote. Only NYSE trading days count: weekends and market holidays are skipped, and on half days the close is 12:00 PM CT for shares and 12:15 PM CT for options. Option marks use the last regular-session quote at or before the 3:15 PM CT option close; share marks use the last quote at or before the 3:00 PM CT close. After-hours quotes are never used.</dd>
         <dt>% of max loss</dt>
         <dd>Every row shows P&amp;L as a percent of the trade's max loss, the most it could lose. For debit spreads and stock baskets that is the amount paid. For the LRCX short put it is the $21,000 cash set aside minus the $556.67 credit, or $20,443.33. The headline average is the simple average of those percents across closed trades.</dd>
         <dt>The Nov 15 reset</dt>
         <dd>On Nov 15, 2026 the three trades still open (TSAT, MU and GEV) were closed at the Fri Nov 13, 2:59:59 PM CT bid and ask, and a new $100,000 paper book started. Every trade from before the reset stays in the closed record.</dd>
         <dt>Official trades vs the cash park</dt>
-        <dd>The book takes at most one official trade a week, approved before it is booked. Cash waiting for the next trade sits in STRC preferred shares. That park is shown on its own line and is left out of the win and loss counts, the realized P&amp;L and the averages.</dd>
+        <dd>The book takes at most one official trade a week, approved before it is booked. Cash waiting for the next trade is held in STRC, a dividend-paying preferred stock issued by Strategy Inc. We call this the cash park. It is shown on its own line and is left out of the win and loss counts, the realized P&amp;L and the averages.</dd>
         <dt>Owner-stated exit</dt>
         <dd>The LRCX put was bought back at $16.00 on Nov 5. That price was stated by the trade's owner, not computed from a recorded quote.</dd>
         <dt>Older entries</dt>
@@ -126,6 +126,7 @@
   </div>
   <footer>
     Paper only. Fills and marks use the one-third-of-the-spread rule described above. This page is not investment advice.
+    <p>This page, including its paper trades, is for informational and educational purposes only. It is not investment advice, a solicitation, or a recommendation to buy, sell, or hold any security. Investing involves risk, including the possible loss of principal. Past performance is not indicative of future results. Do your own research and, if needed, consult a qualified advisor.</p>
   </footer>
   <script src="./js/scoreboard.js"></script>
   <script src="./js/research-nav.js"></script>
