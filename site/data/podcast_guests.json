@@ -1,6 +1,30 @@
 [
   {
-    "id": 129702,
+    "id": 129889,
+    "name": "David George",
+    "slug": "david-george",
+    "bio": null,
+    "known_for": null,
+    "last_main_idea": "David George argues that AI winners will be the products with clear pull, proactive workflows, and durable usage, while market mispricing still creates opportunity for growth investors.",
+    "last_episode_title": "David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]",
+    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "last_episode_date": "2026-12-02",
+    "appearance_count": 1
+  },
+  {
+    "id": 129890,
+    "name": "Claire Brown",
+    "slug": "claire-brown",
+    "bio": null,
+    "known_for": null,
+    "last_main_idea": "Claire Brown thinks the best trade is to short low-quality US equities because factor volatility, AI-driven crowding, and coming equity issuance are setting up a rotation away from speculative mania.",
+    "last_episode_title": "The Generational Opportunity to Short Low-Quality US Stocks Isn\u2019t Over | Claire Brown",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-12-02",
+    "appearance_count": 1
+  },
+  {
+    "id": 129891,
     "name": "Andrey Fradkin",
     "slug": "andrey-fradkin",
     "bio": null,
@@ -12,7 +36,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129703,
+    "id": 129892,
     "name": "Ray Dalio (2019)",
     "slug": "ray-dalio-2019",
     "bio": null,
@@ -24,7 +48,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129704,
+    "id": 129893,
     "name": "Jennifer Bailey (2024)",
     "slug": "jennifer-bailey-2024",
     "bio": null,
@@ -36,7 +60,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129705,
+    "id": 129894,
     "name": "OpenAI Life Sciences",
     "slug": "openai-life-sciences",
     "bio": null,
@@ -48,7 +72,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129706,
+    "id": 129895,
     "name": "Gavin Baker",
     "slug": "gavin-baker",
     "bio": null,
@@ -60,7 +84,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129707,
+    "id": 129896,
     "name": "Carson Block",
     "slug": "carson-block",
     "bio": "Carson Block is the founder of Muddy Waters Research, a short seller known for exposing accounting frauds in global equities.",
@@ -72,7 +96,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129709,
+    "id": 129898,
     "name": "Nick Bostrom",
     "slug": "nick-bostrom",
     "bio": null,
@@ -84,7 +108,7 @@
     "appearance_count": 2
   },
   {
-    "id": 129708,
+    "id": 129897,
     "name": "Rick Rule",
     "slug": "rick-rule",
     "bio": null,
@@ -96,7 +120,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129710,
+    "id": 129899,
     "name": "David Shapiro",
     "slug": "david-shapiro",
     "bio": null,
@@ -108,7 +132,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129711,
+    "id": 129900,
     "name": "Recursive Self-Improvement",
     "slug": "recursive-self-improvement",
     "bio": null,
@@ -120,7 +144,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129712,
+    "id": 129901,
     "name": "Keller Cliffton",
     "slug": "keller-cliffton",
     "bio": null,
@@ -132,7 +156,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129713,
+    "id": 129902,
     "name": "James Gleick",
     "slug": "james-gleick",
     "bio": null,
@@ -144,7 +168,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129714,
+    "id": 129903,
     "name": "Zach Reitano",
     "slug": "zach-reitano",
     "bio": null,
@@ -156,7 +180,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129715,
+    "id": 129904,
     "name": "Mike Volpi",
     "slug": "mike-volpi",
     "bio": null,
@@ -168,7 +192,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129716,
+    "id": 129905,
     "name": "David Orr",
     "slug": "david-orr",
     "bio": null,
@@ -180,7 +204,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129717,
+    "id": 129906,
     "name": "Justin Mares",
     "slug": "justin-mares",
     "bio": null,
@@ -192,7 +216,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129718,
+    "id": 129907,
     "name": "Jamin Ball",
     "slug": "deep-dive",
     "bio": null,
@@ -204,7 +228,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129719,
+    "id": 129908,
     "name": "John Somorjai",
     "slug": "john-somorjai",
     "bio": null,
@@ -216,7 +240,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129720,
+    "id": 129909,
     "name": "Russell Clark",
     "slug": "russell-clark",
     "bio": null,
@@ -228,7 +252,7 @@
     "appearance_count": 2
   },
   {
-    "id": 129721,
+    "id": 129910,
     "name": "Josh Gruenstein",
     "slug": "josh-gruenstein",
     "bio": null,
@@ -240,7 +264,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129722,
+    "id": 129911,
     "name": "Luca Ferrari",
     "slug": "luca-ferrari",
     "bio": null,
@@ -252,7 +276,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129723,
+    "id": 129912,
     "name": "David Booth & Dhruv Gupta",
     "slug": "david-booth--dhruv-gupta",
     "bio": null,
@@ -264,7 +288,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129724,
+    "id": 129913,
     "name": "Cliff Sosin",
     "slug": "cliff-sosin",
     "bio": null,
@@ -276,7 +300,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129725,
+    "id": 129914,
     "name": "Adit Abraham",
     "slug": "adit-abraham",
     "bio": null,
@@ -288,7 +312,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129726,
+    "id": 129915,
     "name": "Karan Singhal",
     "slug": "karan-singhal",
     "bio": null,
@@ -300,7 +324,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129727,
+    "id": 129916,
     "name": "Evan Conrad",
     "slug": "evan-conrad",
     "bio": null,
@@ -312,7 +336,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129728,
+    "id": 129917,
     "name": "Christina Cacioppo",
     "slug": "christina-cacioppo",
     "bio": null,
@@ -324,7 +348,7 @@
     "appearance_count": 1
   },
   {
-    "id": 129729,
+    "id": 129918,
     "name": "Jean-Denis Greze",
     "slug": "jean-denigrez",
     "bio": null,
@@ -333,30 +357,6 @@
     "last_episode_title": "Why a $1M Startup Wasn't Worth Building in the Age of AI",
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-10-19",
-    "appearance_count": 1
-  },
-  {
-    "id": 129730,
-    "name": "Mario Martone",
-    "slug": "mario-martone",
-    "bio": null,
-    "known_for": null,
-    "last_main_idea": "Mario Martone says 90% accuracy is not acceptable in housing and healthcare because at millions of conversations the failure count becomes too large.",
-    "last_episode_title": "Why Real-World AI Is Harder Than the Benchmark | EliseAI\u2019s Mario Martone",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-10-18",
-    "appearance_count": 1
-  },
-  {
-    "id": 129731,
-    "name": "Jim Bianco",
-    "slug": "jim-bianco",
-    "bio": null,
-    "known_for": null,
-    "last_main_idea": "Bianco\u2019s core claim is that long-duration (prices move more when rates change) Treasuries are attractive again because yields are now near fair value for a 5% to 6% nominal-growth economy with sticky 3% inflation.",
-    "last_episode_title": "Jim Bianco: Why I\u2019m Finally Buying Bonds After Six Years",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-10-18",
     "appearance_count": 1
   }
 ]

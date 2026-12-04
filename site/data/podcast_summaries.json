@@ -1,5 +1,83 @@
 [
   {
+    "id": 749,
+    "podcast_name": "Monetary Matters with Jack Farley",
+    "episode_title": "The Generational Opportunity to Short Low-Quality US Stocks Isn\u2019t Over | Claire Brown",
+    "episode_date": "2026-12-02",
+    "summary": "Claire Brown argues that 2026 has seen unusually violent factor volatility, which she compares to the August 2007 quant crisis and describes as unique in her experience since starting Aristides Capital in 2008. She says that environment has created a generational opportunity to short low-quality US equities, especially names with weak predictable revenue growth, weak margins and balance sheets, frequent dilution, and managements that make implausible promises.\n\nBrown says the market is being shaped by speculation, meme dynamics, and AI-enabled crowding. She cites Robinhood\u2019s retail influence, including a claim that it had about 7% of all individual equity options last year, and says AI tools have compressed some quant projects from 2-4 weeks to about 30 minutes, making alpha decay faster as more participants find the same signals.\n\nShe expects upcoming mega-IPOs and related issuance, including SpaceX, Anthropic, and OpenAI, plus later unlocks, to increase net equity issuance in Q1 and Q2 2027 and help end the speculative mania. She also says Tesla remains a short for her, while a rumored SpaceX-Tesla announcement could create a pop that would be a good time to short both names. Brown emphasizes that she has reduced position sizes and leverage because headline-driven \u201ctape bombs\u201d can cause sudden dislocations.\n\nOn the long side, Brown is constructive on Alphabet and Amazon, which she calls \u201cboring\u201d quality names with reasonable valuations and data-center or AI infrastructure exposure. She says those names offer a better risk-reward than crowded speculative trades, even if AI margins and competition create ongoing pressure elsewhere in the market.",
+    "key_takeaways": [
+      "Claire Brown says 2026 factor volatility has been as violent as the August 2007 quant crisis and is unlike anything she has seen since starting the fund in 2008.",
+      "Claire Brown says the core short idea is to target low-quality US equities with poor predictable revenue growth, weak margins and balance sheets, frequent dilution, and unreliable management.",
+      "Claire Brown says AI tools have compressed some quant research cycles from 2-4 weeks to about 30 minutes, which accelerates crowding and edge decay.",
+      "Claire Brown says Robinhood had about 7% of all individual equity options last year, which she uses as evidence of the scale of retail speculation.",
+      "Claire Brown says a wave of mega-IPOs and later unlocks could drive more net equity issuance in Q1 and Q2 2027 and help end the speculative mania.",
+      "Claire Brown says she is short Tesla, and she thinks a SpaceX-Tesla announcement could create a temporary pop that would be a better moment to short both names.",
+      "Claire Brown says Alphabet and Amazon are attractive long ideas because they are \u201cboring\u201d quality names with reasonable valuations and AI or data-center exposure."
+    ],
+    "investment_thesis": "Claire Brown thinks the best trade is to short low-quality US equities because factor volatility, AI-driven crowding, and coming equity issuance are setting up a rotation away from speculative mania.",
+    "key_tickers": [
+      "TSLA",
+      "GOOGL",
+      "AMZN",
+      "NVDA",
+      "HOOD"
+    ]
+  },
+  {
+    "id": 748,
+    "podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "episode_title": "David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]",
+    "episode_date": "2026-12-02",
+    "summary": "David George says a16z Growth is built to win competitive deals through a decentralized, single-trigger decision process, deep founder relationships, and a culture he describes as \u201cYankees-level.\u201d He argues the firm intentionally avoids committee politics and even keeps reserves small or zero on large investments to prevent lazy decision-making. He also says growth investing has shifted because private markets are more crowded, so the edge comes from understanding product quality, founder quality, and what the market will eventually reward.\n\nA large part of the discussion is about AI. George says he does not think chat will be the dominant consumer interface for AI; instead, he expects proactive systems with memory and multimodal capabilities. He points to ChatGPT\u2019s rapid scale-up and says consumer AI has not yet found its dominant form. He also argues that most of the value created by technology may flow to end users rather than vendors, which is why market size and monetization assumptions need to be questioned carefully.\n\nOn business models, he says the clearest enterprise AI opportunities are customer support and coding, while other categories are less developed. He is skeptical of treating gross margins as the main filter because inference costs should fall over time and because usage growth matters more when a product has real pull. He also says the AI model layer may end up more like cloud\u2014multiple durable players\u2014rather than a single winner-take-all outcome.\n\nHe uses Waymo as a long-duration example: a16z first invested in 2020, then wrote another check at the end of 2024 after cars were on the road. He says Waymo in San Francisco is more visible than many people realize, estimating about 400 cars on the road. That example supports his broader view that some technologies take years to work, but once they do, consumer adoption can accelerate quickly.",
+    "key_takeaways": [
+      "David George says a16z Growth uses a single-trigger decision process instead of a traditional committee structure, and that this is meant to improve speed and rigor.",
+      "David George says the firm wins growth deals through years of relationship building, not just by showing up at the end of a financing process.",
+      "David George says he does not think the future of AI interaction will be chat-based; he expects a shift toward proactive, memory-driven, multimodal systems.",
+      "David George says the clearest enterprise AI business models are customer support and coding, while many other enterprise categories still have uncertain pricing and economics.",
+      "David George says the AI model layer is more likely to look like cloud than aircraft manufacturing, meaning several players can capture meaningful value.",
+      "David George says gross margins on early AI products should not be judged by old SaaS benchmarks because usage is rising and inference costs are expected to fall.",
+      "David George says Waymo illustrates how a long technical effort can look uncertain for years and then become a visible consumer product quickly once it works."
+    ],
+    "investment_thesis": "David George argues that AI winners will be the products with clear pull, proactive workflows, and durable usage, while market mispricing still creates opportunity for growth investors.",
+    "key_tickers": null
+  },
+  {
+    "id": 747,
+    "podcast_name": "Moonshots with Peter Diamandis",
+    "episode_title": "Can AI Hack Everything? Inside Cybersecurity\u2019s COVID Moment | EP #318",
+    "episode_date": "2026-12-02",
+    "summary": "The episode centers on a cybersecurity and frontier-AI inflection point: the panel reacts to reports that an unreleased Anthropic model could crack 2048-bit encryption, while stressing that the immediate practical payoff may still be unclear. They frame this as a broader \"cybersecurity COVID moment,\" where offensive capability can scale faster than old defenses, making continuously adaptive security architectures more important than static ones. The discussion also raises the possibility that frontier labs are holding back unannounced advances and that some vulnerabilities may be softened or delayed in disclosure until they become practically exploitable.\n\nA second thread is governance and pacing. The panel discusses Anthropic-style slowdown, inspection, and coordination proposals, but argues that governments cannot reliably control global innovation speed. In their view, the more realistic response is to harden systems, rotate defenses, and assume that AI will change the offense-defense balance. They also talk about how centralized databases, internal codebases, and vendor dependencies could become more exposed if difficult math problems become easy for attackers.\n\nThe episode then shifts to a large-scale space-compute vision, with FCC authorization framed as enabling SpaceX to build a million-satellite \"Dyson Swarm\" and reach Kardashev level two by 2040. One host walks through the scale math: each satellite at roughly two to three tons, Starship carrying about 100 tons, around 30 to 40 satellites per launch, and 25,000 to 45,000 total launches over 14 years. The panel highlights both the energy/compute upside and the systemic risks, especially debris and anti-satellite sabotage.\n\nFinally, the episode turns to \"cooked physics/biology\" themes. A formal Lean proof is presented as collapsing some of the usual axiom burden in quantum mechanics and special relativity, and Google's Cell Gemma is described as an open cell foundation model that could accelerate drug discovery through large-scale simulation. The panel treats this as evidence for a coming \"golden age of biology\" if simulation-to-lab validation continues to improve.",
+    "key_takeaways": [
+      "One host said the internet \"lost its mind\" after claims that an unreleased Anthropic model cracked 2048-bit encryption, but the practical reward/use may still be limited.",
+      "One host argued that frontier labs are likely sitting on advances they are not publicly announcing, so the visible capability gap may understate the real one.",
+      "One host framed cybersecurity as a \"COVID moment,\" arguing that AI-driven offense is about to scale and that defenses must rotate and adapt continuously.",
+      "One host said it is a bad time for centralized databases if a previously hard math problem becomes easy, because a centralized store of truth could become a prime target.",
+      "One host said the FCC authorized SpaceX to launch a million starmined data centers and described it as official U.S. policy to build a Dyson Swarm and reach Kardashev level two by 2040.",
+      "One host laid out the launch math: roughly 30 to 40 satellites per launch, 25,000 to 45,000 total launches over 14 years, with five launches per day at the start and 20 per day toward the end.",
+      "One host said Google's Cell Gemma ran a million-plus simulations across nearly 20,000 human genes and 15,000 small molecules to prioritize candidate drugs, supporting a faster drug-discovery loop."
+    ],
+    "investment_thesis": "AI-driven offense, cryptography risk, and continuous defensive adaptation will make cybersecurity the near-term priority while frontier compute and biology platforms expand.",
+    "key_tickers": null
+  },
+  {
+    "id": 746,
+    "podcast_name": "The a16z Show",
+    "episode_title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+    "episode_date": "2026-12-02",
+    "summary": "The episode argues that recent AI-related cryptography results, including Anthropic\u2019s lattice work, should not be read as proof that cryptography is being broken in practice. Anne Neuberger says the result is theoretical, requires a quantum computer that does not yet exist, and uses much larger key sizes than currently deployed systems.\n\nA central theme is that the real risk is not sudden cryptographic collapse but faster vulnerability discovery paired with slow real-world migration. The panel repeatedly returns to \u201ccrypto agility\u201d: knowing what cryptography is in use, stress-testing how quickly it can be replaced, and planning transitions before pressure builds. They emphasize that this is especially important for high-blast-radius systems like software updates and military communications.\n\nIan Miers pushes the idea that cryptography is not just math in the abstract; it is tested empirically and judged by whether attacks become infeasible at real parameter sizes. He uses the factoring example to show how attack cost changes dramatically as inputs grow, and argues that practical security depends on these concrete constraints, not just theoretical possibility.\n\nThe conversation also covers quantum timelines at a high level, with Anne Neuberger giving an early-2030s rough window for concerns around relevant quantum capabilities. The panel highlights the difficulty of upgrading legacy systems, hardware security modules, secure elements, satellites, and PKI ecosystems, and warns that panic-driven migrations can cause outages if organizations do not plan carefully.",
+    "key_takeaways": [
+      "Anne Neuberger says Anthropic\u2019s lattice result is a theoretical attack, not a practical break of deployed cryptography, because it requires a quantum computer that does not yet exist and larger key sizes than are in use.",
+      "Anne Neuberger / Justin Thaler / Ian Miers argue the bigger issue is faster AI-assisted vulnerability discovery, so organizations need crypto agility rather than panic.",
+      "Ian Miers says cryptography is not purely abstract math; its security depends on how attack cost scales in real practice, illustrated by the huge gap between small and large factoring problems.",
+      "Anne Neuberger says quantum-capable systems relevant to these concerns are likely in the early 2030s, framing the issue as urgent but not immediate.",
+      "Anne Neuberger and Ian Miers say many organizations lack basic cryptographic inventory and face long upgrade bottlenecks from hardware, HSMs, and PKI coordination.",
+      "Anne Neuberger says the dangerous failure mode is panic under time pressure, which can cause crashes or outages during rushed migrations.",
+      "Anne Neuberger says frontier labs create an information vacuum because only they can test current cryptography directly, which fuels rumors until public results clarify the picture."
+    ],
+    "investment_thesis": "The episode\u2019s core claim is that AI is more likely to accelerate cryptographic vulnerability discovery than to imminently break deployed cryptography, making crypto agility the urgent priority.",
+    "key_tickers": null
+  },
+  {
     "id": 745,
     "podcast_name": "Dwarkesh Podcast",
     "episode_title": "Anthropic & OpenAI should release their secret internal models",
