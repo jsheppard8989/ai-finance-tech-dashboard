@@ -7,7 +7,7 @@ PAGE = SITE / "tlt-call-spread.html"
 NOTE = Path("/workspace/cos/trade_notes/TLT_2026-11-23.md")
 TITLE = "TLT Jan 15, 2027 81/88 call spread ×90, opened Mon Nov 23, 2026"
 NAV_LABEL = "TLT Jan 15, 2027 81/88 call spread ×90"
-PUBLIC_OWNER = "Owner: Ric Rations · Id: RIC-1123-TLT · Paper only · Booked Nov 23, 2026, 9:15 AM CT"
+PUBLIC_OWNER = "Owner: Ric Santori · Id: RIC-1123-TLT · Paper only · Booked Nov 23, 2026, 9:15 AM CT"
 PUBLIC_SOURCES = "Sources: entry quotes taken Nov 23, 2026, 9:16 AM CT (Robinhood, read-only); fills per the scoreboard fill rule."
 
 

@@ -100,7 +100,7 @@ def test_every_site_page_has_static_social_metadata_and_ordered_nav():
             *(([("index.html", "Home")]) if filename != "index.html" else []),
             ("archive.html", "Archive"),
             ("debait.html", "Long & Short"),
-            ("https://x.com/MrsDogood1722", "Follow @MrsDogood1722"),
+            ("https://x.com/MrsDogood1722", "Follow Lance Factor (@MrsDogood1722)"),
         ]
         assert top_level == expected
         assert nav.index("data-research-menu") < nav.index("data-trades-menu")
