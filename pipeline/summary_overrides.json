@@ -5640,7 +5640,7 @@
     }
   ],
   "pundit_overrides": [
-    {"id": 732, "_note": "Dec 2 2026 (Tony nightly, G request): pundit name Andrew Liao -> Andrew Liau (H.I.G. Capital, hig.com/team/andrew-liau); slug andrew-liao unchanged. Also applied in the DB.", "set": {"name": "Andrew Liau"}},
+    {"id": 732, "_note": "Dec 2 2026 (Tony nightly, G request; Dec 3 adds bio HID Capital -> H.I.G. Capital): pundit name Andrew Liao -> Andrew Liau (H.I.G. Capital, hig.com/team/andrew-liau); slug andrew-liao unchanged. Also applied in the DB.", "set": {"name": "Andrew Liau"}, "replacements": [["HID Capital", "H.I.G. Capital"]]},
     {
       "id": 183,
       "_note": "Oct 20 2026 G(ai)ndolf whole-site sweep: Aaron Levie is Box co-founder/CEO, not an a16z partner",
