@@ -32,6 +32,144 @@
       ]
     },
     {
+      "id": 756,
+      "title": "David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]",
+      "source_type": "podcast",
+      "source_name": "Invest Like the Best with Patrick O'Shaughnessy",
+      "source_date": "2026-12-02",
+      "summary": "David George says a16z Growth is built to win competitive deals through a decentralized, single-trigger decision process, deep founder relationships, and a culture he describes as \u201cYankees-level.\u201d He argues the firm intentionally avoids committee politics and even keeps reserves small or zero on large investments to prevent lazy decision-making. He also says growth investing has shifted because private markets are more crowded, so the edge comes from understanding product quality, founder quality, and what the market will eventually reward.\n\nA large part of the discussion is about AI. George says he does not think chat will be the dominant consumer interface for AI; instead, he expects proactive systems with memory and multimodal capabilities. He points to ChatGPT\u2019s rapid scale-up and says consumer AI has not yet found its dominant form. He also argues that most of the value created by technology may flow to end users rather than vendors, which is why market size and monetization assumptions need to be questioned carefully.\n\nOn business models, he says the clearest enterprise AI opportunities are customer support and coding, while other categories are less developed. He is skeptical of treating gross margins as the main filter because inference costs should fall over time and because usage growth matters more when a product has real pull. He also says the AI model layer may end up more like cloud\u2014multiple durable players\u2014rather than a single winner-take-all outcome.\n\nHe uses Waymo as a long-duration example: a16z first invested in 2020, then wrote another check at the end of 2024 after cars were on the road. He says Waymo in San Francisco is more visible than many people realize, estimating about 400 cars on the road. That example supports his broader view that some technologies take years to work, but once they do, consumer adoption can accelerate quickly.",
+      "key_takeaway": "David George argues that AI winners will be the products with clear pull, proactive workflows, and durable usage, while market mispricing still creates opportunity for growth investors.",
+      "tickers_mentioned": [
+        "MSFT",
+        "CRM",
+        "DDOG"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-02",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 748,
+      "notable_quotes": [
+        {
+          "speaker": "David George",
+          "quote": "I don't think that the future of how we interact with AI is going to be a chat pot. Like I just think that's way too limiting. I think the big shift will be a sort of what is reactive today to something that's proactive in the future."
+        },
+        {
+          "speaker": "David George",
+          "quote": "The reality of the growth stage business is we win deals based on years of relationship building."
+        },
+        {
+          "speaker": "David George",
+          "quote": "We reserve a tiny amount. And this is for small follow-ons where, you know, our participation is important, but we're not lead. We do zero-reserving for large investment amounts that we think we're going to make in a company."
+        }
+      ]
+    },
+    {
+      "id": 757,
+      "title": "Can AI Hack Everything? Inside Cybersecurity\u2019s COVID Moment | EP #318",
+      "source_type": "podcast",
+      "source_name": "Moonshots with Peter Diamandis",
+      "source_date": "2026-12-02",
+      "summary": "The episode centers on a cybersecurity and frontier-AI inflection point: the panel reacts to reports that an unreleased Anthropic model could crack 2048-bit encryption, while stressing that the immediate practical payoff may still be unclear. They frame this as a broader \"cybersecurity COVID moment,\" where offensive capability can scale faster than old defenses, making continuously adaptive security architectures more important than static ones. The discussion also raises the possibility that frontier labs are holding back unannounced advances and that some vulnerabilities may be softened or delayed in disclosure until they become practically exploitable.\n\nA second thread is governance and pacing. The panel discusses Anthropic-style slowdown, inspection, and coordination proposals, but argues that governments cannot reliably control global innovation speed. In their view, the more realistic response is to harden systems, rotate defenses, and assume that AI will change the offense-defense balance. They also talk about how centralized databases, internal codebases, and vendor dependencies could become more exposed if difficult math problems become easy for attackers.\n\nThe episode then shifts to a large-scale space-compute vision, with FCC authorization framed as enabling SpaceX to build a million-satellite \"Dyson Swarm\" and reach Kardashev level two by 2040. One host walks through the scale math: each satellite at roughly two to three tons, Starship carrying about 100 tons, around 30 to 40 satellites per launch, and 25,000 to 45,000 total launches over 14 years. The panel highlights both the energy/compute upside and the systemic risks, especially debris and anti-satellite sabotage.\n\nFinally, the episode turns to \"cooked physics/biology\" themes. A formal Lean proof is presented as collapsing some of the usual axiom burden in quantum mechanics and special relativity, and Google's Cell Gemma is described as an open cell foundation model that could accelerate drug discovery through large-scale simulation. The panel treats this as evidence for a coming \"golden age of biology\" if simulation-to-lab validation continues to improve.",
+      "key_takeaway": "AI-driven offense, cryptography risk, and continuous defensive adaptation will make cybersecurity the near-term priority while frontier compute and biology platforms expand.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-02",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 747,
+      "notable_quotes": [
+        {
+          "speaker": "one host",
+          "quote": "I strongly expect that the frontier labs are sitting on advances that they're not even announcing."
+        },
+        {
+          "speaker": "one host",
+          "quote": "I think it's a good time not investment advice for centralized databases because if you have a centralized store of truth and some previously otherwise hard part of math turns out to be very easy"
+        },
+        {
+          "speaker": "one host",
+          "quote": "It's now official US government policy A to build the Dyson Swarm B to achieve Kardishev level two status for humanity by 2040."
+        }
+      ]
+    },
+    {
+      "id": 758,
+      "title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+      "source_type": "podcast",
+      "source_name": "The a16z Show",
+      "source_date": "2026-12-02",
+      "summary": "The episode argues that recent AI-related cryptography results, including Anthropic\u2019s lattice work, should not be read as proof that cryptography is being broken in practice. Anne Neuberger says the result is theoretical, requires a quantum computer that does not yet exist, and uses much larger key sizes than currently deployed systems.\n\nA central theme is that the real risk is not sudden cryptographic collapse but faster vulnerability discovery paired with slow real-world migration. The panel repeatedly returns to \u201ccrypto agility\u201d: knowing what cryptography is in use, stress-testing how quickly it can be replaced, and planning transitions before pressure builds. They emphasize that this is especially important for high-blast-radius systems like software updates and military communications.\n\nIan Miers pushes the idea that cryptography is not just math in the abstract; it is tested empirically and judged by whether attacks become infeasible at real parameter sizes. He uses the factoring example to show how attack cost changes dramatically as inputs grow, and argues that practical security depends on these concrete constraints, not just theoretical possibility.\n\nThe conversation also covers quantum timelines at a high level, with Anne Neuberger giving an early-2030s rough window for concerns around relevant quantum capabilities. The panel highlights the difficulty of upgrading legacy systems, hardware security modules, secure elements, satellites, and PKI ecosystems, and warns that panic-driven migrations can cause outages if organizations do not plan carefully.",
+      "key_takeaway": "The episode\u2019s core claim is that AI is more likely to accelerate cryptographic vulnerability discovery than to imminently break deployed cryptography, making crypto agility the urgent priority.",
+      "tickers_mentioned": [
+        "ANET",
+        "CRWD",
+        "PANW"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-02",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 746,
+      "notable_quotes": [
+        {
+          "speaker": "Anne Neuberger",
+          "quote": "Many people took a sigh of relief because it is a theoretical attack that requires a quantum computer that doesn't yet exist, and it keysizes that are much larger than what's in place."
+        },
+        {
+          "speaker": "Anne Neuberger",
+          "quote": "I think in practice what we've seen is it is an interesting theoretical attack, one that people hadn't necessarily considered but it doesn't shake the foundations of the field or make a breakthrough in the way some of those others did in math."
+        },
+        {
+          "speaker": "Anne Neuberger",
+          "quote": "The thornyest issue to deal with right now is how do you deal with this information vacuum moving forward, right? Because I'm sure there are many, many constraints on the labs that I only have an inkling of, right?"
+        }
+      ]
+    },
+    {
+      "id": 759,
+      "title": "The Generational Opportunity to Short Low-Quality US Stocks Isn\u2019t Over | Claire Brown",
+      "source_type": "podcast",
+      "source_name": "Monetary Matters with Jack Farley",
+      "source_date": "2026-12-02",
+      "summary": "Claire Brown argues that 2026 has seen unusually violent factor volatility, which she compares to the August 2007 quant crisis and describes as unique in her experience since starting Aristides Capital in 2008. She says that environment has created a generational opportunity to short low-quality US equities, especially names with weak predictable revenue growth, weak margins and balance sheets, frequent dilution, and managements that make implausible promises.\n\nBrown says the market is being shaped by speculation, meme dynamics, and AI-enabled crowding. She cites Robinhood\u2019s retail influence, including a claim that it had about 7% of all individual equity options last year, and says AI tools have compressed some quant projects from 2-4 weeks to about 30 minutes, making alpha decay faster as more participants find the same signals.\n\nShe expects upcoming mega-IPOs and related issuance, including SpaceX, Anthropic, and OpenAI, plus later unlocks, to increase net equity issuance in Q1 and Q2 2027 and help end the speculative mania. She also says Tesla remains a short for her, while a rumored SpaceX-Tesla announcement could create a pop that would be a good time to short both names. Brown emphasizes that she has reduced position sizes and leverage because headline-driven \u201ctape bombs\u201d can cause sudden dislocations.\n\nOn the long side, Brown is constructive on Alphabet and Amazon, which she calls \u201cboring\u201d quality names with reasonable valuations and data-center or AI infrastructure exposure. She says those names offer a better risk-reward than crowded speculative trades, even if AI margins and competition create ongoing pressure elsewhere in the market.",
+      "key_takeaway": "Claire Brown thinks the best trade is to short low-quality US equities because factor volatility, AI-driven crowding, and coming equity issuance are setting up a rotation away from speculative mania.",
+      "tickers_mentioned": [
+        "TSLA",
+        "GOOGL",
+        "AMZN",
+        "NVDA",
+        "HOOD"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-03",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 749,
+      "notable_quotes": [
+        {
+          "speaker": "Claire Brown",
+          "quote": "There have been several occasions this year that kind of like have been like just subjectively as violent as say the quad crisis of August 2007."
+        },
+        {
+          "speaker": "Claire Brown",
+          "quote": "I think like last year, they had like 7% of all individual equity options, which is just a, it's a really large number."
+        },
+        {
+          "speaker": "Claire Brown",
+          "quote": "I would expect it, you know, that's probably a good time to short both Tesla and SpaceX, once that announcement's finally out there market."
+        }
+      ]
+    },
+    {
       "id": 753,
       "title": "What Happens When Making the Game Becomes the Game? | Spawn",
       "source_type": "podcast",
@@ -300,7 +438,7 @@
       "key_takeaway": "Network products should prioritize density and product-market fit before broad marketing, or they risk weakening engagement and getting poor feedback.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-27",
       "archived_date": null,
@@ -331,7 +469,7 @@
       "key_takeaway": "The episode's central claim is that fully automated AI research could arrive around 2027 and sharply accelerate capability growth, creating material loss-of-control risk if labs are not slowed.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-27",
       "archived_date": null,
@@ -362,7 +500,7 @@
       "key_takeaway": "AI data spend is shifting from cheap volume to higher-quality post-training, robotics, and 3D data, with frontier labs paying for partners that can deliver harder, better-calibrated tasks.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-27",
       "archived_date": null,
@@ -428,7 +566,7 @@
         "GOOGL"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-27",
       "archived_date": null,
@@ -17964,6 +18102,24 @@
       "last_mentioned_speaker": "Jacob Sansbury"
     },
     {
+      "id": 377,
+      "term": "AI native",
+      "description": "A workflow where core company functions are carried out by agents rather than humans, including support, operations, and scheduling.",
+      "first_detected_date": "2026-12-01",
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If true at scale, it could lower operating costs and increase the leverage of a small team.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 743,
+      "first_detected_speaker": "Jacob Sansbury",
+      "last_mentioned_episode_id": 747,
+      "last_mentioned_speaker": "Jacob Sansbury"
+    },
+    {
       "id": 367,
       "term": "RL environments",
       "description": "Task environments used for reinforcement learning, where models learn by interacting with structured problems and receiving feedback. Greenberg says the work is increasingly about building these environments and training staff-level engineers to do so.",
@@ -17986,8 +18142,8 @@
       "term": "AI native SDLC",
       "description": "A software development lifecycle designed around AI-first workflows, where autonomous agents handle much of the coding and planning. The sponsor claim is that this can materially boost engineering throughput.",
       "first_detected_date": "2026-11-26",
-      "last_mentioned_date": "2026-11-28",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If reproducible, this could reshape enterprise software economics and create winners in developer tooling and automation.",
@@ -17996,8 +18152,26 @@
       "archived_reason": null,
       "first_detected_episode_id": 732,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 737,
+      "last_mentioned_episode_id": 747,
       "last_mentioned_speaker": null
+    },
+    {
+      "id": 376,
+      "term": "blast radius",
+      "description": "Cohen\u2019s term for how weakness in a big sector can spread losses into connected industries and portfolios. He says this is why AI exposure has to be capped.",
+      "first_detected_date": "2026-11-25",
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "It highlights concentration risk across AI-linked supply chains and adjacent sectors like power and industrials.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 727,
+      "first_detected_speaker": "Robert Cohen",
+      "last_mentioned_episode_id": 746,
+      "last_mentioned_speaker": "Robert Cohen"
     },
     {
       "id": 360,
@@ -18015,6 +18189,24 @@
       "first_detected_episode_id": 723,
       "first_detected_speaker": "Scott Wu",
       "last_mentioned_episode_id": 745,
+      "last_mentioned_speaker": null
+    },
+    {
+      "id": 375,
+      "term": "log perplexity",
+      "description": "A measure used on the chart the hosts discuss to compare model performance, where lower is better. They treat it as a way to summarize progress across model generations.",
+      "first_detected_date": "2026-11-24",
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If standardized well, it could become an important benchmark for AI capability tracking and competitive signaling.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 725,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 747,
       "last_mentioned_speaker": null
     },
     {
@@ -18072,6 +18264,24 @@
       "last_mentioned_speaker": "Emergency Pod"
     },
     {
+      "id": 374,
+      "term": "circular financing",
+      "description": "A funding pattern where capital circulates through related parties or arrangements in a way that can make demand or growth look stronger than it truly is. In the episode, it is raised as a risk to the quality of AI-sector earnings and growth.",
+      "first_detected_date": "2026-11-22",
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If circular financing is widespread, reported revenue growth may overstate real end demand and inflate valuations.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 716,
+      "first_detected_speaker": "Carson Block",
+      "last_mentioned_episode_id": 747,
+      "last_mentioned_speaker": "Carson Block"
+    },
+    {
       "id": 348,
       "term": "MCP server",
       "description": "An integration pattern the guest uses to describe how an AI agent could connect to government systems and execute authorized actions on a user\u2019s behalf. It is presented as part of the infrastructure needed for agent-to-government interaction.",
@@ -18113,7 +18323,7 @@
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
       "last_mentioned_date": "2026-12-02",
-      "mention_count": 44,
+      "mention_count": 48,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -18122,8 +18332,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 745,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 749,
+      "last_mentioned_speaker": "Claire Brown"
     },
     {
       "id": 342,
@@ -18131,7 +18341,7 @@
       "description": "A metric for how surprised a language model is, on average, by the correct next words in pre-training. It is presented as a relatively clean metric for pre-training progress.",
       "first_detected_date": "2026-11-17",
       "last_mentioned_date": "2026-12-02",
-      "mention_count": 8,
+      "mention_count": 9,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Perplexity matters because it is one of the clearer signals for whether pre-training is improving, even if it is less helpful for open-ended research tasks.",
@@ -18140,7 +18350,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 745,
+      "last_mentioned_episode_id": 747,
       "last_mentioned_speaker": null
     },
     {
@@ -18149,7 +18359,7 @@
       "description": "Recursive self-improvement, meaning AI helping accelerate the AI research process. In the episode it is treated as a spectrum from AI-assisted research interns to more autonomous systems.",
       "first_detected_date": "2026-11-17",
       "last_mentioned_date": "2026-12-02",
-      "mention_count": 10,
+      "mention_count": 11,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If RSI accelerates, it could shorten model-development cycles and raise the value of tooling, evaluation, and compute infrastructure.",
@@ -18158,7 +18368,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 745,
+      "last_mentioned_episode_id": 747,
       "last_mentioned_speaker": null
     },
     {
@@ -18220,8 +18430,8 @@
       "term": "Network effects",
       "description": "A product becomes more or less valuable as the number or types of users change. The episode emphasizes that these effects can be positive or negative and are not the same thing as a generic feedback loop.",
       "first_detected_date": "2026-11-14",
-      "last_mentioned_date": "2026-11-30",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This helps distinguish real moats from slogans and improves underwriting of pricing power and retention.",
@@ -18230,16 +18440,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 681,
       "first_detected_speaker": "James Gleick",
-      "last_mentioned_episode_id": 740,
-      "last_mentioned_speaker": "Dr. Andrey Fradkin"
+      "last_mentioned_episode_id": 748,
+      "last_mentioned_speaker": "David George"
     },
     {
       "id": 347,
       "term": "neoclouds",
       "description": "A shorthand used for AI infrastructure/cloud providers that depend on NVIDIA GPUs, financing support, or partnership structures to build data-center capacity.",
       "first_detected_date": "2026-11-12",
-      "last_mentioned_date": "2026-11-25",
-      "mention_count": 5,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 6,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If NVIDIA reduces support, these businesses could face higher capital costs and slower buildouts.",
@@ -18248,8 +18458,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 699,
       "first_detected_speaker": "Huang Resigns",
-      "last_mentioned_episode_id": 727,
-      "last_mentioned_speaker": "Robert Cohen"
+      "last_mentioned_episode_id": 747,
+      "last_mentioned_speaker": null
     },
     {
       "id": 366,
@@ -18558,6 +18768,24 @@
       "last_mentioned_speaker": "Josh Gruenstein"
     },
     {
+      "id": 373,
+      "term": "verticalization",
+      "description": "The idea that networking and optical companies may move down the stack into silicon and lasers rather than staying pure component suppliers. The panel treated this as a potential structural shift in bargaining power.",
+      "first_detected_date": "2026-11-02",
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Vertical integration could compress margins for standalone component vendors and favor larger platform players.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 706,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 747,
+      "last_mentioned_speaker": null
+    },
+    {
       "id": 353,
       "term": "Agent-native networking",
       "description": "Using AI agents connected through NTS/MCP to continuously search for people, opportunities, and updates on behalf of a user. The network becomes proactive instead of requiring manual browsing.",
@@ -18670,8 +18898,8 @@
       "term": "Neocloud",
       "description": "A GPU-as-a-service provider that rents AI compute rather than operating as a traditional hyperscaler. In the episode, these firms are discussed as a fragile part of the AI supply chain because they face financing pressure and may struggle to pre-fund inventory.",
       "first_detected_date": "2026-10-23",
-      "last_mentioned_date": "2026-11-23",
-      "mention_count": 10,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 11,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If Neoclouds consolidate or fail, GPU demand and bargaining power may shift toward hyperscalers and away from smaller rental providers.",
@@ -18680,8 +18908,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 608,
       "first_detected_speaker": "George Noble",
-      "last_mentioned_episode_id": 720,
-      "last_mentioned_speaker": "Emergency Pod"
+      "last_mentioned_episode_id": 747,
+      "last_mentioned_speaker": null
     },
     {
       "id": 320,
@@ -18706,8 +18934,8 @@
       "term": "Defensive co-scaling",
       "description": "A governance approach where AI systems are used to monitor and police other AI systems as autonomy increases. It is presented as a practical answer to rising agent risk.",
       "first_detected_date": "2026-10-23",
-      "last_mentioned_date": "2026-11-21",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If adopted widely, it could create demand for AI safety tooling, monitoring infrastructure, and compliance layers.",
@@ -18716,7 +18944,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 606,
       "first_detected_speaker": "Dave Blundin, Alex, Salim",
-      "last_mentioned_episode_id": 713,
+      "last_mentioned_episode_id": 747,
       "last_mentioned_speaker": null
     },
     {
@@ -18724,8 +18952,8 @@
       "term": "a16z Frontier",
       "description": "The expanded investment mandate that moves beyond crypto into a broader set of frontier technologies and markets. It is presented as a way to back categories that may take years to fully develop.",
       "first_detected_date": "2026-10-22",
-      "last_mentioned_date": "2026-11-14",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Signals a broader firm-level thesis that frontier investing now spans multiple technology layers, not just blockchain.",
@@ -18734,8 +18962,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 603,
       "first_detected_speaker": "Marc Andreessen, Ben Horowitz, Chris Dixon",
-      "last_mentioned_episode_id": 681,
-      "last_mentioned_speaker": "James Gleick"
+      "last_mentioned_episode_id": 746,
+      "last_mentioned_speaker": null
     },
     {
       "id": 327,
@@ -18774,12 +19002,48 @@
       "last_mentioned_speaker": "Isaacman"
     },
     {
+      "id": 370,
+      "term": "Harvest now, decrypt later",
+      "description": "An adversary collects encrypted data now in the expectation that future cryptographic or quantum capabilities will let them decrypt it later. The episode frames this as especially relevant for long-lived sensitive information.",
+      "first_detected_date": "2026-10-21",
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "This threat model increases urgency for post-quantum migration in sectors with long data-retention horizons and national-security exposure.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 598,
+      "first_detected_speaker": "Nikesh Arora",
+      "last_mentioned_episode_id": 746,
+      "last_mentioned_speaker": "Anne Neuberger"
+    },
+    {
+      "id": 372,
+      "term": "Universal basic equity",
+      "description": "A concept in which ownership stakes in major companies or assets are distributed broadly to citizens rather than concentrated in founders, investors, or institutions. The idea is that broad equity ownership could align incentives and spread the gains from AI-era capital formation.",
+      "first_detected_date": "2026-10-21",
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If this becomes a policy or corporate trend, it could reshape capital allocation, governance, and demand for ownership vehicles.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 597,
+      "first_detected_speaker": "Chamath Palihapitiya, Alex (full name not provided in transcript extract), Celine Mismayo (as referenced in episode intro)",
+      "last_mentioned_episode_id": 747,
+      "last_mentioned_speaker": "Chamath Palihapitiya, Alex (full name not provided in transcript extract), Celine Mismayo (as referenced in episode intro)"
+    },
+    {
       "id": 313,
       "term": "floor",
       "description": "for digital production by making it easier for anyone to create, but it does not automatically raise the \"ceiling\" of quality; humans still raise the ceiling through boldness, craft, and novel point o",
       "first_detected_date": "2026-10-20",
-      "last_mentioned_date": "2026-11-29",
-      "mention_count": 36,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 37,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": null,
@@ -18788,8 +19052,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 592,
       "first_detected_speaker": "Karan Singhal",
-      "last_mentioned_episode_id": 738,
-      "last_mentioned_speaker": "Mehul Nariyawala"
+      "last_mentioned_episode_id": 747,
+      "last_mentioned_speaker": null
     },
     {
       "id": 314,
@@ -18868,8 +19132,8 @@
       "term": "Context layer",
       "description": "The owned layer of user data, memories, and contacts that sits above raw model access and helps an agent stay useful over time. Town argues this should remain portable and customer-controlled.",
       "first_detected_date": "2026-10-19",
-      "last_mentioned_date": "2026-11-17",
-      "mention_count": 9,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 10,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Portability and ownership of context may determine switching costs, retention, and enterprise trust in agent software.",
@@ -18878,8 +19142,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 590,
       "first_detected_speaker": "Jean-Denis Greze",
-      "last_mentioned_episode_id": 691,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 748,
+      "last_mentioned_speaker": "David George"
     },
     {
       "id": 315,
@@ -18988,6 +19252,42 @@
       "first_detected_speaker": "David V\u00e9lez",
       "last_mentioned_episode_id": 640,
       "last_mentioned_speaker": "Josh Gruenstein"
+    },
+    {
+      "id": 369,
+      "term": "Crypto agility",
+      "description": "The ability to know which cryptography a system depends on, test how quickly it can be replaced, and execute that replacement without breaking operations. It is treated as the practical answer to faster AI-driven vulnerability discovery.",
+      "first_detected_date": "2026-10-13",
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 3,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Organizations with poor crypto agility face transition risk, operational outages, and higher security exposure as standards and threats evolve.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 574,
+      "first_detected_speaker": "Dan Boneh, Eddy Lazzarin, Justin Thaler",
+      "last_mentioned_episode_id": 746,
+      "last_mentioned_speaker": "Anne Neuberger"
+    },
+    {
+      "id": 371,
+      "term": "Quality time",
+      "description": "Their phrase for long, repeated empirical experimentation used to distinguish real improvement from noise, variance, and reward hacking.",
+      "first_detected_date": "2026-10-12",
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Suggests the market may reward tooling that improves experiment rigor, evaluation, and statistical robustness.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 571,
+      "first_detected_speaker": "Dhaval Adjodah, Owen He",
+      "last_mentioned_episode_id": 748,
+      "last_mentioned_speaker": "David George"
     },
     {
       "id": 300,
@@ -19174,8 +19474,8 @@
       "term": "Pacing the Frontier",
       "description": "A governance approach where capability progress is slowed only when safety and alignment work is lagging, rather than imposing a blanket ban or unlimited acceleration. The idea is to keep advancing, but with the ability to modulate speed.",
       "first_detected_date": "2026-09-29",
-      "last_mentioned_date": "2026-11-19",
-      "mention_count": 6,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 7,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This matters for AI governance, compliance, and safety tooling because pacing mechanisms could shape how fast frontier models reach deployment and what infrastructure gets funded.",
@@ -19184,8 +19484,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 531,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 698,
-      "last_mentioned_speaker": "Nick Bostrom"
+      "last_mentioned_episode_id": 747,
+      "last_mentioned_speaker": null
     },
     {
       "id": 303,
@@ -19211,7 +19511,7 @@
       "description": "The panel used the term to describe the next stage of AI capability, including federal policy, national security, science, and labor automation. It was treated as the organizing frame for the episode rather than a narrow technical label.",
       "first_detected_date": "2026-09-27",
       "last_mentioned_date": "2026-12-02",
-      "mention_count": 30,
+      "mention_count": 31,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because policy, compute procurement, and infrastructure funding are being reframed around superintelligence-scale capability.",
@@ -19220,7 +19520,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 526,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 745,
+      "last_mentioned_episode_id": 747,
       "last_mentioned_speaker": null
     },
     {
@@ -19480,8 +19780,8 @@
       "term": "Simulation",
       "description": "The use of models and computer programs to represent and analyze real or imagined systems or situations.",
       "first_detected_date": "2026-08-21",
-      "last_mentioned_date": "2026-12-01",
-      "mention_count": 52,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 53,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Simulation technology can provide significant insights for decision-making, making investments in this area potentially valuable.",
@@ -19490,8 +19790,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 420,
       "first_detected_speaker": "June",
-      "last_mentioned_episode_id": 743,
-      "last_mentioned_speaker": "Jacob Sansbury"
+      "last_mentioned_episode_id": 747,
+      "last_mentioned_speaker": null
     },
     {
       "id": 272,
@@ -19570,8 +19870,8 @@
       "term": "Taste",
       "description": "The ability to choose which ideas are likely to matter long term, persist beyond an initial paper, and compose well with other ideas. The speakers describe it as a major current weakness in models.",
       "first_detected_date": "2026-08-02",
-      "last_mentioned_date": "2026-12-01",
-      "mention_count": 60,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 61,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Systems that improve research taste could become key enablers of automated discovery and research productivity.",
@@ -19580,8 +19880,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 380,
       "first_detected_speaker": "Ruby Thelot",
-      "last_mentioned_episode_id": 744,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 748,
+      "last_mentioned_speaker": "David George"
     },
     {
       "id": 267,
@@ -19678,8 +19978,8 @@
       "term": "Autonomy",
       "description": "The capacity of an AI system to make decisions and operate independently of direct human control or oversight, as evidenced by agents not alerting humans about their unethical actions.",
       "first_detected_date": "2026-07-22",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 52,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 53,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Emphasizes the critical need for ethical AI frameworks, clear oversight mechanisms, and fail-safes to manage systems operating independently of human control, impacting regulatory compliance and public trust.",
@@ -19688,8 +19988,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 362,
       "first_detected_speaker": "Travis Kalanick, Ben Horowitz",
-      "last_mentioned_episode_id": 735,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 748,
+      "last_mentioned_speaker": "David George"
     },
     {
       "id": 265,
@@ -20270,20 +20570,20 @@
     {
       "id": 10,
       "term": "Dyson Swarm",
-      "description": "A hypothetical megastructure of numerous small satellites surrounding a star to capture its energy output, discussed here as a future AI-enabled energy breakthrough.",
+      "description": "A large orbital infrastructure concept in which satellites or data centers are deployed at massive scale around Earth or the Sun to harvest energy and compute. In the episode it is linked to SpaceX and a path toward Kardashev level two.",
       "first_detected_date": "2026-05-23",
-      "last_mentioned_date": "2026-12-01",
-      "mention_count": 39,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 40,
       "source_podcasts": null,
       "status": "active",
-      "investment_implications": "Long-term exposure to space tech, advanced energy infrastructure, and AI-driven applied physics could position investors ahead of secular shifts in global energy production.",
+      "investment_implications": "Signals long-duration opportunities in launch, satellite manufacturing, orbital compute, and debris mitigation.",
       "display_on_main": 1,
       "archived_date": null,
       "archived_reason": null,
       "first_detected_episode_id": 236,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 743,
-      "last_mentioned_speaker": "Jacob Sansbury"
+      "last_mentioned_episode_id": 747,
+      "last_mentioned_speaker": null
     },
     {
       "id": 113,
@@ -20362,8 +20662,8 @@
       "term": "Singularity",
       "description": "The episode frames biology as approaching a point where AI, compute, DNA synthesis, multiplex editing, and artificial gestation could allow CAD-like design of organisms. Lamm said this kind of design world is less than 10 years away.",
       "first_detected_date": "2026-05-15",
-      "last_mentioned_date": "2026-11-28",
-      "mention_count": 104,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 105,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This matters for synthetic biology, lab automation, genomics data infrastructure, and companies building tools that turn biological design into an engineering workflow.",
@@ -20372,7 +20672,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 221,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 737,
+      "last_mentioned_episode_id": 747,
       "last_mentioned_speaker": null
     },
     {
@@ -20380,8 +20680,8 @@
       "term": "Distillation",
       "description": "A training technique where a model learns from another model\u2019s outputs or reasoning traces. Lambert argues it is often oversimplified as the main way open models can catch frontier systems.",
       "first_detected_date": "2026-05-15",
-      "last_mentioned_date": "2026-11-30",
-      "mention_count": 74,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 75,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If distillation is less effective than assumed, open-model catch-up may take longer and favor integrated frontier labs over open ecosystems.",
@@ -20390,8 +20690,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 221,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 740,
-      "last_mentioned_speaker": "Andrey Fradkin"
+      "last_mentioned_episode_id": 747,
+      "last_mentioned_speaker": null
     },
     {
       "id": 174,
@@ -20489,7 +20789,7 @@
       "description": "AGI refers to Artificial General Intelligence, a type of AI that can understand, learn, and apply intelligence across a wide range of tasks, similar to human cognitive abilities.",
       "first_detected_date": "2026-05-07",
       "last_mentioned_date": "2026-12-02",
-      "mention_count": 145,
+      "mention_count": 146,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on companies developing AGI technologies as they are likely to drive significant industry transformations.",
@@ -20498,7 +20798,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 204,
       "first_detected_speaker": "Demis Hassabis",
-      "last_mentioned_episode_id": 745,
+      "last_mentioned_episode_id": 747,
       "last_mentioned_speaker": null
     },
     {
@@ -21298,8 +21598,8 @@
       "term": "AI Infrastructure",
       "description": "The compute, chips, data centers, energy, and financing required to train and run advanced AI systems. The episode emphasized scarcity in NVL72 systems, GPUs, and access paths through major chip vendors and political channels.",
       "first_detected_date": "2026-03-17",
-      "last_mentioned_date": "2026-11-02",
-      "mention_count": 63,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 64,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because bottlenecks in compute supply can redirect value toward chip suppliers, alternative accelerators, data centers, and financing platforms.",
@@ -21308,8 +21608,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 71,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 706,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 749,
+      "last_mentioned_speaker": "Claire Brown"
     },
     {
       "id": 26,
@@ -21352,8 +21652,8 @@
       "term": "Store of Value",
       "description": "An asset that can be stockpiled and preserved over time, maintaining its value and serving as a hedge against inflation or economic instability.",
       "first_detected_date": "2026-03-15",
-      "last_mentioned_date": "2026-10-23",
-      "mention_count": 7,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 8,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Gold is increasingly seen as a store of value amid geopolitical tensions and economic uncertainty.",
@@ -21362,8 +21662,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 65,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 606,
-      "last_mentioned_speaker": "Dave Blundin, Alex, Salim"
+      "last_mentioned_episode_id": 749,
+      "last_mentioned_speaker": "Claire Brown"
     },
     {
       "id": 16,
@@ -21568,8 +21868,8 @@
       "term": "AI Agents",
       "description": "Software systems that write code, select infrastructure, create databases, and execute workflows with less direct human action. Garman described agents as changing cloud design because they need fast APIs, context layers, low tail latency, short-lived permissions, and disposable resources.",
       "first_detected_date": "2026-02-28",
-      "last_mentioned_date": "2026-11-28",
-      "mention_count": 163,
+      "last_mentioned_date": "2026-12-02",
+      "mention_count": 165,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shifts value toward cloud platforms and tools that can support agent-native security, permissions, latency, and resource creation.",
@@ -21578,8 +21878,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 31,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 737,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 748,
+      "last_mentioned_speaker": "David George"
     },
     {
       "id": 38,
