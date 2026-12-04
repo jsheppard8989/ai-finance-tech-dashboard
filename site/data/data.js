@@ -3,1561 +3,1561 @@
 
 const dashboardData = {
   schemaVersion: 2,
-  generatedAt: "2026-12-03T18:30:13.645890",
-  chartsVersion: "2026-12-03T18:28:51.458104",
+  generatedAt: "2026-12-03T20:04:50.075741",
+  chartsVersion: "2026-12-03T20:04:18.875906",
   priceSnapshot: {
   "AAPL": {
     "price": 346.85,
     "change_pct": -2.64,
     "name": "Apple Inc.",
-    "updated_at": "2026-12-03T18:27:26.397389",
+    "updated_at": "2026-12-03T20:03:05.201062",
     "price_14d_ago": 356.27
   },
   "AEP": {
     "price": 130.3,
     "change_pct": 0.87,
     "name": "American Electric Power Company",
-    "updated_at": "2026-12-03T18:27:26.900924",
+    "updated_at": "2026-12-03T20:03:05.624080",
     "price_14d_ago": 129.18
   },
   "AMD": {
     "price": 490.43,
     "change_pct": -8.17,
     "name": "Advanced Micro Devices, Inc.",
-    "updated_at": "2026-12-03T18:27:27.542861",
+    "updated_at": "2026-12-03T20:03:06.353083",
     "price_14d_ago": 534.06
   },
   "AMGN": {
     "price": 477.52,
     "change_pct": 2.54,
     "name": "Amgen Inc.",
-    "updated_at": "2026-12-03T18:27:27.759513",
+    "updated_at": "2026-12-03T20:03:06.630610",
     "price_14d_ago": 465.67
   },
   "AMZN": {
     "price": 258.78,
     "change_pct": -2.96,
     "name": "Amazon.com, Inc.",
-    "updated_at": "2026-12-03T18:27:28.455163",
+    "updated_at": "2026-12-03T20:03:07.024652",
     "price_14d_ago": 266.66
   },
   "APO": {
     "price": 124.28,
     "change_pct": 0.66,
     "name": "Apollo Global Management, Inc. ",
-    "updated_at": "2026-12-03T18:27:29.577316",
+    "updated_at": "2026-12-03T20:03:07.804819",
     "price_14d_ago": 123.47
   },
   "APTV": {
     "price": 38.06,
     "change_pct": -1.78,
     "name": "Aptiv PLC",
-    "updated_at": "2026-12-03T18:27:29.825874",
+    "updated_at": "2026-12-03T20:03:08.199685",
     "price_14d_ago": 38.75
   },
   "AVGO": {
     "price": 344.08,
     "change_pct": -0.84,
     "name": "Broadcom Inc.",
-    "updated_at": "2026-12-03T18:27:31.026343",
+    "updated_at": "2026-12-03T20:03:09.375984",
     "price_14d_ago": 347.01
   },
   "BA": {
     "price": 173.57,
     "change_pct": 1.21,
     "name": "Boeing Company (The)",
-    "updated_at": "2026-12-03T18:27:31.977753",
+    "updated_at": "2026-12-03T20:03:09.982813",
     "price_14d_ago": 171.5
   },
   "BABA": {
     "price": 87.26,
     "change_pct": -7.54,
     "name": "Alibaba Group Holding Limited",
-    "updated_at": "2026-12-03T18:27:32.272667",
+    "updated_at": "2026-12-03T20:03:10.168886",
     "price_14d_ago": 94.38
   },
   "BAC": {
     "price": 47.49,
     "change_pct": -6.92,
     "name": "Bank of America Corporation",
-    "updated_at": "2026-12-03T18:27:32.493435",
+    "updated_at": "2026-12-03T20:03:10.381574",
     "price_14d_ago": 51.02
   },
   "BAM": {
     "price": 55.41,
     "change_pct": 7.53,
     "name": "Brookfield Asset Management Inc",
-    "updated_at": "2026-12-03T18:27:32.685354",
+    "updated_at": "2026-12-03T20:03:10.581817",
     "price_14d_ago": 51.53
   },
   "BIDU": {
     "price": 65.54,
     "change_pct": -16.12,
     "name": "Baidu, Inc.",
-    "updated_at": "2026-12-03T18:27:33.567066",
+    "updated_at": "2026-12-03T20:03:11.678339",
     "price_14d_ago": 78.14
   },
   "BP": {
     "price": 44.08,
     "change_pct": -3.54,
     "name": "BP p.l.c.",
-    "updated_at": "2026-12-03T18:27:34.189943",
+    "updated_at": "2026-12-03T20:03:12.548576",
     "price_14d_ago": 45.7
   },
   "BTC": {
-    "price": 52955.72,
-    "change_pct": -11.88,
+    "price": 52527.51,
+    "change_pct": -12.59,
     "name": "Bitcoin USD",
-    "updated_at": "2026-12-03T18:27:34.379395",
+    "updated_at": "2026-12-03T20:03:12.737941",
     "price_14d_ago": 60094.09
   },
   "BTC-USD": {
-    "price": 52955.72,
-    "change_pct": -11.88,
+    "price": 52527.51,
+    "change_pct": -12.59,
     "name": "Bitcoin USD",
-    "updated_at": "2026-12-03T18:27:34.582403",
+    "updated_at": "2026-12-03T20:03:12.925210",
     "price_14d_ago": 60094.09
   },
   "BX": {
     "price": 124.05,
     "change_pct": 3.21,
     "name": "Blackstone Inc.",
-    "updated_at": "2026-12-03T18:27:34.989643",
+    "updated_at": "2026-12-03T20:03:13.359577",
     "price_14d_ago": 120.19
   },
   "BYD": {
     "price": 75.41,
     "change_pct": -2.37,
     "name": "Boyd Gaming Corporation",
-    "updated_at": "2026-12-03T18:27:35.337845",
+    "updated_at": "2026-12-03T20:03:13.636159",
     "price_14d_ago": 77.24
   },
   "CAT": {
     "price": 596.11,
     "change_pct": -0.68,
     "name": "Caterpillar, Inc.",
-    "updated_at": "2026-12-03T18:27:35.967980",
+    "updated_at": "2026-12-03T20:03:14.259654",
     "price_14d_ago": 600.2
   },
   "CCJ": {
     "price": 68.07,
     "change_pct": -3.76,
     "name": "Cameco Corporation",
-    "updated_at": "2026-12-03T18:27:36.197188",
+    "updated_at": "2026-12-03T20:03:14.464715",
     "price_14d_ago": 70.73
   },
   "CEG": {
     "price": 263.5,
     "change_pct": -5.96,
     "name": "Constellation Energy Corporatio",
-    "updated_at": "2026-12-03T18:27:36.425931",
+    "updated_at": "2026-12-03T20:03:14.668833",
     "price_14d_ago": 280.2
   },
   "COIN": {
     "price": 97.38,
     "change_pct": -23.71,
     "name": "Coinbase Global, Inc.",
-    "updated_at": "2026-12-03T18:27:37.787806",
+    "updated_at": "2026-12-03T20:03:16.083736",
     "price_14d_ago": 127.65
   },
   "COPPER": {
-    "price": 5.68,
-    "change_pct": -5.29,
+    "price": 5.69,
+    "change_pct": -5.18,
     "name": "Copper",
-    "updated_at": "2026-12-03T18:27:37.976313",
+    "updated_at": "2026-12-03T20:03:16.402114",
     "price_14d_ago": 6.0
   },
   "CORN": {
     "price": 17.55,
     "change_pct": 2.15,
     "name": "Teucrium Corn Fund ETV",
-    "updated_at": "2026-12-03T18:27:38.197263",
+    "updated_at": "2026-12-03T20:03:16.817539",
     "price_14d_ago": 17.18
   },
   "CRM": {
     "price": 182.88,
     "change_pct": -16.05,
     "name": "Salesforce, Inc.",
-    "updated_at": "2026-12-03T18:27:38.606074",
+    "updated_at": "2026-12-03T20:03:17.330162",
     "price_14d_ago": 217.84
   },
   "CROWD": {
     "price": 271.62,
     "change_pct": 19.86,
     "name": "CrowdStrike Holdings, Inc.",
-    "updated_at": "2026-12-03T18:27:38.799465",
+    "updated_at": "2026-12-03T20:03:17.516258",
     "price_14d_ago": 226.61
   },
   "DBC": {
     "price": 29.96,
     "change_pct": -2.7,
     "name": "Invesco DB Commodity Index Trac",
-    "updated_at": "2026-12-03T18:27:40.105918",
+    "updated_at": "2026-12-03T20:03:18.760009",
     "price_14d_ago": 30.79
   },
   "DELL": {
     "price": 376.18,
     "change_pct": 9.19,
     "name": "Dell Technologies Inc.",
-    "updated_at": "2026-12-03T18:27:40.677205",
+    "updated_at": "2026-12-03T20:03:19.554133",
     "price_14d_ago": 344.53
   },
   "DIS": {
     "price": 129.95,
     "change_pct": 9.23,
     "name": "Walt Disney Company (The)",
-    "updated_at": "2026-12-03T18:27:41.123223",
+    "updated_at": "2026-12-03T20:03:20.130936",
     "price_14d_ago": 118.97
   },
   "DOCS": {
     "price": 28.03,
     "change_pct": -15.93,
     "name": "Doximity, Inc.",
-    "updated_at": "2026-12-03T18:27:41.734562",
+    "updated_at": "2026-12-03T20:03:20.498652",
     "price_14d_ago": 33.34
   },
   "DVN": {
     "price": 43.42,
     "change_pct": -6.78,
     "name": "Devon Energy Corporation",
-    "updated_at": "2026-12-03T18:27:42.496503",
+    "updated_at": "2026-12-03T20:03:20.898358",
     "price_14d_ago": 46.58
   },
   "EBAY": {
     "price": 107.39,
     "change_pct": -11.19,
     "name": "eBay Inc.",
-    "updated_at": "2026-12-03T18:27:42.836484",
+    "updated_at": "2026-12-03T20:03:21.086724",
     "price_14d_ago": 120.92
   },
   "ETH-USD": {
-    "price": 1618.77,
-    "change_pct": -3.77,
+    "price": 1599.9,
+    "change_pct": -4.89,
     "name": "Ethereum USD",
-    "updated_at": "2026-12-03T18:27:43.421028",
+    "updated_at": "2026-12-03T20:03:21.649299",
     "price_14d_ago": 1682.2
   },
   "F": {
     "price": 11.32,
     "change_pct": -4.95,
     "name": "Ford Motor Company",
-    "updated_at": "2026-12-03T18:27:43.644074",
+    "updated_at": "2026-12-03T20:03:21.884943",
     "price_14d_ago": 11.91
   },
   "FB": {
     "price": 44.06,
     "change_pct": -1.3,
     "name": "ProShares S&P 500 Dynamic Buffe",
-    "updated_at": "2026-12-03T18:27:43.837648",
+    "updated_at": "2026-12-03T20:03:22.091969",
     "price_14d_ago": 44.64
   },
   "FCX": {
     "price": 53.82,
     "change_pct": -9.15,
     "name": "Freeport-McMoRan, Inc.",
-    "updated_at": "2026-12-03T18:27:44.053630",
+    "updated_at": "2026-12-03T20:03:22.433459",
     "price_14d_ago": 59.24
   },
   "FSK": {
     "price": 11.53,
     "change_pct": -1.62,
     "name": "FS KKR Capital Corp.",
-    "updated_at": "2026-12-03T18:27:46.130527",
+    "updated_at": "2026-12-03T20:03:24.176857",
     "price_14d_ago": 11.72
   },
   "GC": {
     "price": 0,
     "change_pct": 0,
     "name": "Gold",
-    "updated_at": "2026-12-03T18:27:46.779400",
+    "updated_at": "2026-12-03T20:03:24.733655",
     "price_14d_ago": null
   },
   "GD": {
     "price": 374.17,
     "change_pct": 2.95,
     "name": "General Dynamics Corporation",
-    "updated_at": "2026-12-03T18:27:47.011379",
+    "updated_at": "2026-12-03T20:03:24.966277",
     "price_14d_ago": 363.46
   },
   "GE": {
     "price": 339.54,
     "change_pct": 2.33,
     "name": "GE Aerospace",
-    "updated_at": "2026-12-03T18:27:47.241673",
+    "updated_at": "2026-12-03T20:03:25.266355",
     "price_14d_ago": 331.81
   },
   "GLD": {
     "price": 342.82,
     "change_pct": -3.55,
     "name": "SPDR Gold Shares",
-    "updated_at": "2026-12-03T18:27:47.433835",
+    "updated_at": "2026-12-03T20:03:25.587653",
     "price_14d_ago": 355.45
   },
   "GME": {
     "price": 25.43,
     "change_pct": -1.62,
     "name": "GameStop Corporation",
-    "updated_at": "2026-12-03T18:27:47.633260",
+    "updated_at": "2026-12-03T20:03:25.916565",
     "price_14d_ago": 25.85
   },
   "GOLD": {
-    "price": 3763.8,
-    "change_pct": -2.32,
+    "price": 3755.5,
+    "change_pct": -2.53,
     "name": "Gold",
-    "updated_at": "2026-12-03T18:27:47.824454",
+    "updated_at": "2026-12-03T20:03:26.306943",
     "price_14d_ago": 3853.0
   },
   "GOOG": {
     "price": 287.74,
     "change_pct": -1.63,
     "name": "Alphabet Inc.",
-    "updated_at": "2026-12-03T18:27:48.021748",
+    "updated_at": "2026-12-03T20:03:26.630627",
     "price_14d_ago": 292.52
   },
   "GOOGL": {
     "price": 291.71,
     "change_pct": -1.37,
     "name": "Alphabet Inc.",
-    "updated_at": "2026-12-03T18:27:48.217393",
+    "updated_at": "2026-12-03T20:03:26.817023",
     "price_14d_ago": 295.77
   },
   "GS": {
     "price": 842.57,
     "change_pct": -8.07,
     "name": "Goldman Sachs Group, Inc. (The)",
-    "updated_at": "2026-12-03T18:27:48.564141",
+    "updated_at": "2026-12-03T20:03:27.088416",
     "price_14d_ago": 916.56
   },
   "Gold": {
     "price": 40.79,
     "change_pct": 12.62,
     "name": "Gold.com, Inc.",
-    "updated_at": "2026-12-03T18:27:48.773029",
+    "updated_at": "2026-12-03T20:03:27.299330",
     "price_14d_ago": 36.22
   },
   "HFGM": {
     "price": 27.63,
     "change_pct": -5.26,
     "name": "Unlimited HFGM Global Macro ETF",
-    "updated_at": "2026-12-03T18:27:48.988407",
+    "updated_at": "2026-12-03T20:03:27.490181",
     "price_14d_ago": 29.16
   },
   "HG": {
     "price": 36.96,
     "change_pct": -3.75,
     "name": "Hamilton Insurance Group, Ltd.",
-    "updated_at": "2026-12-03T18:27:49.183540",
+    "updated_at": "2026-12-03T20:03:27.680257",
     "price_14d_ago": 38.4
   },
   "IBM": {
     "price": 274.67,
     "change_pct": 11.14,
     "name": "International Business Machines",
-    "updated_at": "2026-12-03T18:27:50.652546",
+    "updated_at": "2026-12-03T20:03:29.235328",
     "price_14d_ago": 247.13
   },
   "IEF": {
     "price": 90.39,
     "change_pct": 0.39,
     "name": "iShares 7-10 Year Treasury Bond",
-    "updated_at": "2026-12-03T18:27:50.873042",
+    "updated_at": "2026-12-03T20:03:29.451753",
     "price_14d_ago": 90.04
   },
   "INDA": {
     "price": 52.52,
     "change_pct": 2.08,
     "name": "Ishares MSCI India ETF",
-    "updated_at": "2026-12-03T18:27:51.407545",
+    "updated_at": "2026-12-03T20:03:29.833154",
     "price_14d_ago": 51.45
   },
   "INFY": {
     "price": 12.84,
     "change_pct": 4.48,
     "name": "Infosys Limited",
-    "updated_at": "2026-12-03T18:27:51.811075",
+    "updated_at": "2026-12-03T20:03:30.583634",
     "price_14d_ago": 12.29
   },
   "INTC": {
     "price": 63.06,
     "change_pct": 5.7,
     "name": "Intel Corporation",
-    "updated_at": "2026-12-03T18:27:52.027576",
+    "updated_at": "2026-12-03T20:03:30.928496",
     "price_14d_ago": 59.66
   },
   "IWD": {
     "price": 257.8,
     "change_pct": -2.09,
     "name": "iShares Russell 1000 Value Inde",
-    "updated_at": "2026-12-03T18:27:52.234209",
+    "updated_at": "2026-12-03T20:03:31.272951",
     "price_14d_ago": 263.31
   },
   "IWF": {
     "price": 113.19,
     "change_pct": -1.48,
     "name": "iShares Russell 1000 Growth Fun",
-    "updated_at": "2026-12-03T18:27:52.581491",
+    "updated_at": "2026-12-03T20:03:31.474742",
     "price_14d_ago": 114.89
   },
   "IWM": {
     "price": 276.71,
     "change_pct": -0.3,
     "name": "iShares Russell 2000 Index Fund",
-    "updated_at": "2026-12-03T18:27:52.794825",
+    "updated_at": "2026-12-03T20:03:31.685345",
     "price_14d_ago": 277.54
   },
   "JNJ": {
     "price": 264.38,
     "change_pct": -7.48,
     "name": "Johnson & Johnson",
-    "updated_at": "2026-12-03T18:27:53.159677",
+    "updated_at": "2026-12-03T20:03:31.911550",
     "price_14d_ago": 285.75
   },
   "JPM": {
     "price": 320.91,
     "change_pct": -7.3,
     "name": "JP Morgan Chase & Co.",
-    "updated_at": "2026-12-03T18:27:53.369609",
+    "updated_at": "2026-12-03T20:03:32.139365",
     "price_14d_ago": 346.19
   },
   "KKR": {
     "price": 96.76,
     "change_pct": -1.32,
     "name": "KKR & Co. Inc.",
-    "updated_at": "2026-12-03T18:27:53.567645",
+    "updated_at": "2026-12-03T20:03:32.333038",
     "price_14d_ago": 98.05
   },
   "LLY": {
     "price": 1390.95,
     "change_pct": -3.64,
     "name": "Eli Lilly and Company",
-    "updated_at": "2026-12-03T18:27:54.371484",
+    "updated_at": "2026-12-03T20:03:33.202184",
     "price_14d_ago": 1443.5
   },
   "LMT": {
     "price": 618.28,
     "change_pct": 3.73,
     "name": "Lockheed Martin Corporation",
-    "updated_at": "2026-12-03T18:27:54.606360",
+    "updated_at": "2026-12-03T20:03:33.427622",
     "price_14d_ago": 596.04
   },
   "LYFT": {
     "price": 17.02,
     "change_pct": 0.24,
     "name": "Lyft, Inc.",
-    "updated_at": "2026-12-03T18:27:55.738473",
+    "updated_at": "2026-12-03T20:03:34.531733",
     "price_14d_ago": 16.98
   },
   "META": {
     "price": 627.51,
     "change_pct": -2.21,
     "name": "Meta Platforms, Inc.",
-    "updated_at": "2026-12-03T18:27:57.223160",
+    "updated_at": "2026-12-03T20:03:35.618064",
     "price_14d_ago": 641.69
   },
   "MGM": {
     "price": 33.46,
     "change_pct": -0.09,
     "name": "MGM Resorts International",
-    "updated_at": "2026-12-03T18:27:57.636806",
+    "updated_at": "2026-12-03T20:03:36.019682",
     "price_14d_ago": 33.49
   },
   "MINE": {
     "price": 2.03,
     "change_pct": -12.5,
     "name": "Mayfair Gold Corp.",
-    "updated_at": "2026-12-03T18:27:57.836414",
+    "updated_at": "2026-12-03T20:03:36.205607",
     "price_14d_ago": 2.32
   },
   "MRK": {
     "price": 142.75,
     "change_pct": -3.39,
     "name": "Merck & Company, Inc.",
-    "updated_at": "2026-12-03T18:27:58.616691",
+    "updated_at": "2026-12-03T20:03:36.960745",
     "price_14d_ago": 147.76
   },
   "MRNA": {
     "price": 245.96,
     "change_pct": 10.11,
     "name": "Moderna, Inc.",
-    "updated_at": "2026-12-03T18:27:58.944005",
+    "updated_at": "2026-12-03T20:03:37.145825",
     "price_14d_ago": 223.37
   },
   "MS": {
     "price": 173.73,
     "change_pct": -8.87,
     "name": "Morgan Stanley",
-    "updated_at": "2026-12-03T18:27:59.297979",
+    "updated_at": "2026-12-03T20:03:37.416512",
     "price_14d_ago": 190.65
   },
   "MSFT": {
     "price": 467.11,
     "change_pct": -10.84,
     "name": "Microsoft Corporation",
-    "updated_at": "2026-12-03T18:27:59.647325",
+    "updated_at": "2026-12-03T20:03:37.615025",
     "price_14d_ago": 523.88
   },
   "MSTR": {
     "price": 70.96,
     "change_pct": -36.43,
     "name": "Strategy Inc",
-    "updated_at": "2026-12-03T18:27:59.843014",
+    "updated_at": "2026-12-03T20:03:37.940806",
     "price_14d_ago": 111.62
   },
   "MU": {
     "price": 761.1,
     "change_pct": -2.21,
     "name": "Micron Technology, Inc.",
-    "updated_at": "2026-12-03T18:28:00.058560",
+    "updated_at": "2026-12-03T20:03:38.159065",
     "price_14d_ago": 778.31
   },
   "NEE": {
     "price": 87.44,
     "change_pct": 2.73,
     "name": "NextEra Energy, Inc.",
-    "updated_at": "2026-12-03T18:28:00.939180",
+    "updated_at": "2026-12-03T20:03:39.023248",
     "price_14d_ago": 85.12
   },
   "NFLX": {
     "price": 59.78,
     "change_pct": -3.81,
     "name": "Netflix, Inc.",
-    "updated_at": "2026-12-03T18:28:01.319698",
+    "updated_at": "2026-12-03T20:03:39.402786",
     "price_14d_ago": 62.15
   },
   "NKE": {
     "price": 36.07,
     "change_pct": -5.05,
     "name": "Nike, Inc.",
-    "updated_at": "2026-12-03T18:28:01.922326",
+    "updated_at": "2026-12-03T20:03:40.253182",
     "price_14d_ago": 37.99
   },
   "NOC": {
     "price": 585.63,
     "change_pct": 6.4,
     "name": "Northrop Grumman Corporation",
-    "updated_at": "2026-12-03T18:28:02.147471",
+    "updated_at": "2026-12-03T20:03:40.610834",
     "price_14d_ago": 550.43
   },
   "NVDA": {
     "price": 150.57,
     "change_pct": -7.54,
     "name": "NVIDIA Corporation",
-    "updated_at": "2026-12-03T18:28:02.553771",
+    "updated_at": "2026-12-03T20:03:41.127198",
     "price_14d_ago": 162.85
   },
   "NVS": {
     "price": 154.13,
     "change_pct": -3.97,
     "name": "Novartis AG",
-    "updated_at": "2026-12-03T18:28:02.954157",
+    "updated_at": "2026-12-03T20:03:41.514348",
     "price_14d_ago": 160.5
   },
   "Nasdaq": {
     "price": 672.16,
     "change_pct": -1.14,
     "name": "Invesco QQQ Trust, Series 1",
-    "updated_at": "2026-12-03T18:28:03.165662",
+    "updated_at": "2026-12-03T20:03:41.717969",
     "price_14d_ago": 679.89
   },
   "OKLO": {
     "price": 22.72,
     "change_pct": -5.02,
     "name": "Oklo Inc.",
-    "updated_at": "2026-12-03T18:28:03.554530",
+    "updated_at": "2026-12-03T20:03:42.094804",
     "price_14d_ago": 23.92
   },
   "ORCL": {
     "price": 107.69,
     "change_pct": -14.09,
     "name": "Oracle Corporation",
-    "updated_at": "2026-12-03T18:28:04.225021",
+    "updated_at": "2026-12-03T20:03:42.661842",
     "price_14d_ago": 125.35
   },
   "PALL": {
     "price": 17.25,
     "change_pct": -4.85,
     "name": "abrdn Physical Palladium Shares",
-    "updated_at": "2026-12-03T18:28:04.902833",
+    "updated_at": "2026-12-03T20:03:43.228550",
     "price_14d_ago": 18.13
   },
   "PANW": {
     "price": 461.91,
     "change_pct": 43.34,
     "name": "Palo Alto Networks, Inc.",
-    "updated_at": "2026-12-03T18:28:05.100973",
+    "updated_at": "2026-12-03T20:03:43.413321",
     "price_14d_ago": 322.24
   },
   "PBR": {
     "price": 16.48,
     "change_pct": -10.14,
     "name": "Petroleo Brasileiro S.A. Petrob",
-    "updated_at": "2026-12-03T18:28:05.316748",
+    "updated_at": "2026-12-03T20:03:43.621406",
     "price_14d_ago": 18.34
   },
   "PFE": {
     "price": 28.32,
     "change_pct": -1.97,
     "name": "Pfizer, Inc.",
-    "updated_at": "2026-12-03T18:28:05.864833",
+    "updated_at": "2026-12-03T20:03:44.028241",
     "price_14d_ago": 28.89
   },
   "PLTM": {
     "price": 13.08,
     "change_pct": -8.4,
     "name": "GraniteShares Platinum Shares E",
-    "updated_at": "2026-12-03T18:28:06.390314",
+    "updated_at": "2026-12-03T20:03:44.676873",
     "price_14d_ago": 14.28
   },
   "PLTR": {
     "price": 181.77,
     "change_pct": 8.2,
     "name": "Palantir Technologies Inc.",
-    "updated_at": "2026-12-03T18:28:06.721052",
+    "updated_at": "2026-12-03T20:03:44.998693",
     "price_14d_ago": 167.99
   },
   "PQT": {
     "price": 0,
     "change_pct": 0,
     "name": "PQT",
-    "updated_at": "2026-12-03T18:28:07.106484",
+    "updated_at": "2026-12-03T20:03:45.382499",
     "price_14d_ago": null
   },
   "PQUS": {
     "price": 27.62,
     "change_pct": -2.05,
     "name": "Pictet AI Enhanced US Equity ET",
-    "updated_at": "2026-12-03T18:28:07.375874",
+    "updated_at": "2026-12-03T20:03:45.645389",
     "price_14d_ago": 28.2
   },
   "PSBD": {
     "price": 9.5,
     "change_pct": -3.06,
     "name": "Palmer Square Capital BDC Inc.",
-    "updated_at": "2026-12-03T18:28:07.612288",
+    "updated_at": "2026-12-03T20:03:45.832126",
     "price_14d_ago": 9.8
   },
   "PYPL": {
     "price": 58.03,
     "change_pct": -2.11,
     "name": "PayPal Holdings, Inc.",
-    "updated_at": "2026-12-03T18:28:07.804339",
+    "updated_at": "2026-12-03T20:03:46.017420",
     "price_14d_ago": 59.28
   },
   "QQQ": {
     "price": 672.16,
     "change_pct": -1.14,
     "name": "Invesco QQQ Trust, Series 1",
-    "updated_at": "2026-12-03T18:28:08.457541",
+    "updated_at": "2026-12-03T20:03:46.655253",
     "price_14d_ago": 679.89
   },
   "QTA": {
     "price": 0,
     "change_pct": 0,
     "name": "QTA",
-    "updated_at": "2026-12-03T18:28:08.650524",
+    "updated_at": "2026-12-03T20:03:46.871314",
     "price_14d_ago": null
   },
   "RBLX": {
     "price": 57.1,
     "change_pct": 14.41,
     "name": "Roblox Corporation",
-    "updated_at": "2026-12-03T18:28:09.030615",
+    "updated_at": "2026-12-03T20:03:47.260780",
     "price_14d_ago": 49.91
   },
   "RKLB": {
     "price": 60.13,
     "change_pct": -2.28,
     "name": "Rocket Lab Corporation",
-    "updated_at": "2026-12-03T18:28:10.683468",
+    "updated_at": "2026-12-03T20:03:48.392156",
     "price_14d_ago": 61.53
   },
   "Russell": {
     "price": 276.71,
     "change_pct": -0.3,
     "name": "iShares Russell 2000 Index Fund",
-    "updated_at": "2026-12-03T18:28:11.881113",
+    "updated_at": "2026-12-03T20:03:49.519760",
     "price_14d_ago": 277.54
   },
   "S&P": {
     "price": 7405.98,
     "change_pct": -2.06,
     "name": "S&P 500",
-    "updated_at": "2026-12-03T18:28:12.217656",
+    "updated_at": "2026-12-03T20:03:49.707352",
     "price_14d_ago": 7561.67
   },
   "S&P 500": {
     "price": 7405.98,
     "change_pct": -2.06,
     "name": "S&P 500",
-    "updated_at": "2026-12-03T18:28:12.413931",
+    "updated_at": "2026-12-03T20:03:49.907728",
     "price_14d_ago": 7561.67
   },
   "SAMSUNG ELECTRONICS": {
-    "price": 204750.0,
-    "change_pct": 7.59,
+    "price": 208500.0,
+    "change_pct": 9.56,
     "name": "SamsungElec",
-    "updated_at": "2026-12-03T18:28:12.625688",
+    "updated_at": "2026-12-03T20:03:50.103305",
     "price_14d_ago": 190300.0
   },
   "SAP": {
     "price": 202.2,
     "change_pct": -13.92,
     "name": "SAP  SE",
-    "updated_at": "2026-12-03T18:28:12.838722",
+    "updated_at": "2026-12-03T20:03:50.441267",
     "price_14d_ago": 234.9
   },
   "SF": {
     "price": 67.54,
     "change_pct": -7.16,
     "name": "Stifel Financial Corporation",
-    "updated_at": "2026-12-03T18:28:13.063638",
+    "updated_at": "2026-12-03T20:03:50.864235",
     "price_14d_ago": 72.75
   },
   "SK HYNIX": {
-    "price": 1387000.0,
-    "change_pct": 26.32,
+    "price": 1412000.0,
+    "change_pct": 28.6,
     "name": "SK hynix",
-    "updated_at": "2026-12-03T18:28:14.088994",
+    "updated_at": "2026-12-03T20:03:51.831060",
     "price_14d_ago": 1098000.0
   },
   "SLB": {
     "price": 49.15,
     "change_pct": -4.88,
     "name": "SLB Limited",
-    "updated_at": "2026-12-03T18:28:14.316924",
+    "updated_at": "2026-12-03T20:03:52.041559",
     "price_14d_ago": 51.67
   },
   "SMH": {
     "price": 469.17,
     "change_pct": -3.61,
     "name": "VanEck Semiconductor ETF",
-    "updated_at": "2026-12-03T18:28:14.986820",
+    "updated_at": "2026-12-03T20:03:52.438993",
     "price_14d_ago": 486.75
   },
   "SMR": {
     "price": 3.91,
     "change_pct": -16.09,
     "name": "NuScale Power Corporation",
-    "updated_at": "2026-12-03T18:28:15.321457",
+    "updated_at": "2026-12-03T20:03:52.726979",
     "price_14d_ago": 4.66
   },
   "SNAP": {
     "price": 5.61,
     "change_pct": 6.65,
     "name": "Snap Inc.",
-    "updated_at": "2026-12-03T18:28:15.553875",
+    "updated_at": "2026-12-03T20:03:52.914111",
     "price_14d_ago": 5.26
   },
   "SNWGF": {
     "price": 8.87,
     "change_pct": -4.93,
     "name": "SNOWLINE GOLD CORP",
-    "updated_at": "2026-12-03T18:28:15.951338",
+    "updated_at": "2026-12-03T20:03:53.450345",
     "price_14d_ago": 9.33
   },
   "SOYB": {
     "price": 26.29,
     "change_pct": 1.23,
     "name": "Teucrium Soybean Fund ETV",
-    "updated_at": "2026-12-03T18:28:16.145689",
+    "updated_at": "2026-12-03T20:03:53.895810",
     "price_14d_ago": 25.97
   },
   "SPCE": {
     "price": 1.35,
     "change_pct": -26.63,
     "name": "Virgin Galactic Holdings, Inc.",
-    "updated_at": "2026-12-03T18:28:16.547885",
+    "updated_at": "2026-12-03T20:03:54.406744",
     "price_14d_ago": 1.84
   },
   "SPX": {
     "price": 7405.98,
     "change_pct": -2.06,
     "name": "S&P 500",
-    "updated_at": "2026-12-03T18:28:17.119714",
+    "updated_at": "2026-12-03T20:03:55.051198",
     "price_14d_ago": 7561.67
   },
   "SPY": {
     "price": 739.18,
     "change_pct": -2.01,
     "name": "State Street SPDR S&P 500 ETF T",
-    "updated_at": "2026-12-03T18:28:17.347753",
+    "updated_at": "2026-12-03T20:03:55.257179",
     "price_14d_ago": 754.37
   },
   "SQQQ": {
     "price": 41.4,
     "change_pct": -2.5,
     "name": "ProShares UltraPro Short QQQ",
-    "updated_at": "2026-12-03T18:28:17.560496",
+    "updated_at": "2026-12-03T20:03:55.455719",
     "price_14d_ago": 42.46
   },
   "SQUARE": {
     "price": 78.12,
     "change_pct": -7.64,
     "name": "Block, Inc.",
-    "updated_at": "2026-12-03T18:28:17.769639",
+    "updated_at": "2026-12-03T20:03:55.636071",
     "price_14d_ago": 84.58
   },
   "Semiconductors": {
     "price": 469.17,
     "change_pct": -3.61,
     "name": "VanEck Semiconductor ETF",
-    "updated_at": "2026-12-03T18:28:18.235576",
+    "updated_at": "2026-12-03T20:03:56.147991",
     "price_14d_ago": 486.75
   },
   "T": {
     "price": 22.89,
     "change_pct": 3.2,
     "name": "AT&T Inc.",
-    "updated_at": "2026-12-03T18:28:18.515872",
+    "updated_at": "2026-12-03T20:03:56.499600",
     "price_14d_ago": 22.18
   },
   "TDOC": {
     "price": 7.62,
     "change_pct": -13.41,
     "name": "Teladoc Health, Inc.",
-    "updated_at": "2026-12-03T18:28:18.925273",
+    "updated_at": "2026-12-03T20:03:57.244854",
     "price_14d_ago": 8.8
   },
   "TIPS": {
     "price": 0.0,
     "change_pct": -0.0,
     "name": "Tianrong Internet Products and ",
-    "updated_at": "2026-12-03T18:28:19.514745",
+    "updated_at": "2026-12-03T20:03:57.795881",
     "price_14d_ago": 0.0
   },
   "TLT": {
     "price": 79.87,
     "change_pct": 0.62,
     "name": "iShares 20+ Year Treasury Bond ",
-    "updated_at": "2026-12-03T18:28:19.738719",
+    "updated_at": "2026-12-03T20:03:58.064249",
     "price_14d_ago": 79.38
   },
   "TSLA": {
     "price": 424.76,
     "change_pct": 8.85,
     "name": "Tesla, Inc.",
-    "updated_at": "2026-12-03T18:28:20.009977",
+    "updated_at": "2026-12-03T20:03:58.243014",
     "price_14d_ago": 390.22
   },
   "TSM": {
     "price": 376.05,
     "change_pct": -5.69,
     "name": "Taiwan Semiconductor Manufactur",
-    "updated_at": "2026-12-03T18:28:20.225597",
+    "updated_at": "2026-12-03T20:03:58.442692",
     "price_14d_ago": 398.73
   },
   "UBER": {
     "price": 65.34,
     "change_pct": -6.24,
     "name": "Uber Technologies, Inc.",
-    "updated_at": "2026-12-03T18:28:21.087493",
+    "updated_at": "2026-12-03T20:03:59.005600",
     "price_14d_ago": 69.69
   },
   "UNG": {
     "price": 10.31,
     "change_pct": 1.58,
     "name": "United States Natural Gas Fund ",
-    "updated_at": "2026-12-03T18:28:21.697495",
+    "updated_at": "2026-12-03T20:03:59.377426",
     "price_14d_ago": 10.15
   },
   "URANIUM": {
     "price": 31.29,
     "change_pct": -1.73,
     "name": "Uranium ETF",
-    "updated_at": "2026-12-03T18:28:22.419462",
+    "updated_at": "2026-12-03T20:04:00.116233",
     "price_14d_ago": 31.84
   },
   "USD": {
     "price": 47.22,
     "change_pct": -13.97,
     "name": "ProShares Ultra Semiconductors",
-    "updated_at": "2026-12-03T18:28:22.659596",
+    "updated_at": "2026-12-03T20:04:00.327682",
     "price_14d_ago": 54.89
   },
   "USDX": {
     "price": 25.64,
     "change_pct": 0.14,
     "name": "SGI Enhanced Core ETF",
-    "updated_at": "2026-12-03T18:28:22.866497",
+    "updated_at": "2026-12-03T20:04:00.584786",
     "price_14d_ago": 25.6
   },
   "USO": {
     "price": 140.18,
     "change_pct": -3.71,
     "name": "United States Oil Fund",
-    "updated_at": "2026-12-03T18:28:23.130746",
+    "updated_at": "2026-12-03T20:04:00.773883",
     "price_14d_ago": 145.58
   },
   "UTHR": {
     "price": 564.75,
     "change_pct": -4.47,
     "name": "United Therapeutics Corporation",
-    "updated_at": "2026-12-03T18:28:23.328054",
+    "updated_at": "2026-12-03T20:04:00.956094",
     "price_14d_ago": 591.17
   },
   "UUU": {
     "price": 5.29,
     "change_pct": 0.0,
     "name": "Universal Safety Products, Inc.",
-    "updated_at": "2026-12-03T18:28:23.524667",
+    "updated_at": "2026-12-03T20:04:01.143228",
     "price_14d_ago": null
   },
   "V": {
     "price": 430.33,
     "change_pct": 1.07,
     "name": "Visa Inc.",
-    "updated_at": "2026-12-03T18:28:23.922329",
+    "updated_at": "2026-12-03T20:04:01.520450",
     "price_14d_ago": 425.76
   },
   "VEEV": {
     "price": 267.48,
     "change_pct": -11.29,
     "name": "Veeva Systems Inc.",
-    "updated_at": "2026-12-03T18:28:24.794369",
+    "updated_at": "2026-12-03T20:04:02.071281",
     "price_14d_ago": 301.53
   },
   "VIX": {
     "price": 18.46,
     "change_pct": -19.42,
     "name": "CBOE Volatility Index",
-    "updated_at": "2026-12-03T18:28:25.699630",
+    "updated_at": "2026-12-03T20:04:03.073875",
     "price_14d_ago": 22.91
   },
   "VLO": {
     "price": 356.86,
     "change_pct": -6.05,
     "name": "Valero Energy Corporation",
-    "updated_at": "2026-12-03T18:28:25.926577",
+    "updated_at": "2026-12-03T20:04:03.310994",
     "price_14d_ago": 379.83
   },
   "VRTX": {
     "price": 532.75,
     "change_pct": -1.09,
     "name": "Vertex Pharmaceuticals Incorpor",
-    "updated_at": "2026-12-03T18:28:26.123291",
+    "updated_at": "2026-12-03T20:04:03.499485",
     "price_14d_ago": 538.6
   },
   "WFC": {
     "price": 81.06,
     "change_pct": -5.8,
     "name": "Wells Fargo & Company",
-    "updated_at": "2026-12-03T18:28:26.349132",
+    "updated_at": "2026-12-03T20:04:03.723118",
     "price_14d_ago": 86.05
   },
   "WIT": {
     "price": 2.17,
     "change_pct": 2.36,
     "name": "Wipro Limited",
-    "updated_at": "2026-12-03T18:28:26.742882",
+    "updated_at": "2026-12-03T20:04:04.111573",
     "price_14d_ago": 2.12
   },
   "WMT": {
     "price": 126.04,
     "change_pct": -1.6,
     "name": "Walmart Inc.",
-    "updated_at": "2026-12-03T18:28:27.244029",
+    "updated_at": "2026-12-03T20:04:04.521830",
     "price_14d_ago": 128.09
   },
   "WTBN": {
     "price": 24.07,
     "change_pct": 0.17,
     "name": "WisdomTree Bianco Total Return ",
-    "updated_at": "2026-12-03T18:28:27.655732",
+    "updated_at": "2026-12-03T20:04:04.913450",
     "price_14d_ago": 24.03
   },
   "WTI": {
-    "price": 84.4,
-    "change_pct": -1.54,
+    "price": 84.35,
+    "change_pct": -1.6,
     "name": "WTI Crude",
-    "updated_at": "2026-12-03T18:28:27.853231",
+    "updated_at": "2026-12-03T20:04:05.090667",
     "price_14d_ago": 85.72
   },
   "WTI CRUDE OIL": {
-    "price": 84.4,
-    "change_pct": -1.54,
+    "price": 84.35,
+    "change_pct": -1.6,
     "name": "WTI Crude",
-    "updated_at": "2026-12-03T18:28:28.042483",
+    "updated_at": "2026-12-03T20:04:05.274085",
     "price_14d_ago": 85.72
   },
   "XAU-USD": {
     "price": 0,
     "change_pct": 0,
     "name": "XAU9999 Meme USD",
-    "updated_at": "2026-12-03T18:28:28.975121",
+    "updated_at": "2026-12-03T20:04:05.974341",
     "price_14d_ago": 0.0
   },
   "XOM": {
     "price": 161.37,
     "change_pct": -5.4,
     "name": "ExxonMobil Holdings Corporation",
-    "updated_at": "2026-12-03T18:28:29.908473",
+    "updated_at": "2026-12-03T20:04:06.654687",
     "price_14d_ago": 170.59
   },
   "ZIM": {
     "price": 30.8,
     "change_pct": 4.98,
     "name": "ZIM Integrated Shipping Service",
-    "updated_at": "2026-12-03T18:28:30.298825",
+    "updated_at": "2026-12-03T20:04:07.035580",
     "price_14d_ago": 29.34
   },
   "HIMS": {
     "price": 15.39,
     "change_pct": -22.0,
     "name": "Hims & Hers Health, Inc.",
-    "updated_at": "2026-12-03T18:28:30.894084",
+    "updated_at": "2026-12-03T20:04:07.591024",
     "price_14d_ago": 19.73
   },
   "GDRX": {
     "price": 2.26,
     "change_pct": -36.52,
     "name": "GoodRx Holdings, Inc.",
-    "updated_at": "2026-12-03T18:28:31.099537",
+    "updated_at": "2026-12-03T20:04:07.949865",
     "price_14d_ago": 3.56
   },
   "TEM": {
     "price": 64.11,
     "change_pct": -10.46,
     "name": "Tempus AI, Inc.",
-    "updated_at": "2026-12-03T18:28:31.292240",
+    "updated_at": "2026-12-03T20:04:08.347058",
     "price_14d_ago": 71.6
   },
   "GH": {
     "price": 167.09,
     "change_pct": 10.15,
     "name": "Guardant Health, Inc.",
-    "updated_at": "2026-12-03T18:28:31.657982",
+    "updated_at": "2026-12-03T20:04:08.532758",
     "price_14d_ago": 151.7
   },
   "ABT": {
     "price": 102.11,
     "change_pct": -5.91,
     "name": "Abbott Laboratories",
-    "updated_at": "2026-12-03T18:28:31.889866",
+    "updated_at": "2026-12-03T20:04:08.932283",
     "price_14d_ago": 108.52
   },
   "ARM": {
     "price": 179.63,
     "change_pct": -5.72,
     "name": "Arm Holdings plc",
-    "updated_at": "2026-12-03T18:27:30.471044",
+    "updated_at": "2026-12-03T20:03:08.974095",
     "price_14d_ago": 190.53
   },
   "HOOD": {
     "price": 73.2,
     "change_pct": -5.99,
     "name": "Robinhood Markets, Inc.",
-    "updated_at": "2026-12-03T18:27:49.604588",
+    "updated_at": "2026-12-03T20:03:28.158207",
     "price_14d_ago": 77.86
   },
   "SPOT": {
     "price": 629.89,
     "change_pct": 2.82,
     "name": "Spotify Technology S.A.",
-    "updated_at": "2026-12-03T18:28:16.740327",
+    "updated_at": "2026-12-03T20:03:54.599799",
     "price_14d_ago": 612.63
   },
   "CRWV": {
     "price": 54.62,
     "change_pct": 2.8,
     "name": "CoreWeave, Inc.",
-    "updated_at": "2026-12-03T18:27:39.447502",
+    "updated_at": "2026-12-03T20:03:18.146681",
     "price_14d_ago": 53.13
   },
   "LENS": {
     "price": 40.06,
     "change_pct": -2.54,
     "name": "Sarmaya Thematic ETF",
-    "updated_at": "2026-12-03T18:27:53.760242",
+    "updated_at": "2026-12-03T20:03:32.593529",
     "price_14d_ago": 41.11
   },
   "TCEHY": {
     "price": 43.18,
     "change_pct": -13.19,
     "name": "Tencent Holding Ltd.",
-    "updated_at": "2026-12-03T18:28:18.732972",
+    "updated_at": "2026-12-03T20:03:56.924719",
     "price_14d_ago": 49.74
   },
   "SHOP": {
     "price": 140.92,
     "change_pct": -4.19,
     "name": "Shopify Inc.",
-    "updated_at": "2026-12-03T18:28:13.258495",
+    "updated_at": "2026-12-03T20:03:51.055842",
     "price_14d_ago": 147.09
   },
   "BWET": {
     "price": 829.0,
     "change_pct": 33.99,
     "name": "Breakwave Tanker Shipping ETF",
-    "updated_at": "2026-12-03T18:27:34.782031",
+    "updated_at": "2026-12-03T20:03:13.134596",
     "price_14d_ago": 618.68
   },
   "CRWD": {
     "price": 271.62,
     "change_pct": 19.86,
     "name": "CrowdStrike Holdings, Inc.",
-    "updated_at": "2026-12-03T18:27:39.220241",
+    "updated_at": "2026-12-03T20:03:17.961050",
     "price_14d_ago": 226.61
   },
   "DHT": {
     "price": 21.95,
     "change_pct": -1.35,
     "name": "DHT Holdings, Inc.",
-    "updated_at": "2026-12-03T18:27:40.893232",
+    "updated_at": "2026-12-03T20:03:19.889106",
     "price_14d_ago": 22.25
   },
   "ECO": {
     "price": 79.99,
     "change_pct": -9.94,
     "name": "Okeanis Eco Tankers Corp.",
-    "updated_at": "2026-12-03T18:27:43.033544",
+    "updated_at": "2026-12-03T20:03:21.274936",
     "price_14d_ago": 88.82
   },
   "FMCC": {
     "price": 3.72,
     "change_pct": -5.34,
     "name": "Freddie Mac",
-    "updated_at": "2026-12-03T18:27:45.135716",
+    "updated_at": "2026-12-03T20:03:23.335711",
     "price_14d_ago": 3.93
   },
   "FNMA": {
     "price": 3.95,
     "change_pct": -12.42,
     "name": "Fannie Mae",
-    "updated_at": "2026-12-03T18:27:45.505816",
+    "updated_at": "2026-12-03T20:03:23.583517",
     "price_14d_ago": 4.51
   },
   "FRO": {
     "price": 46.9,
     "change_pct": -0.15,
     "name": "Frontline Plc",
-    "updated_at": "2026-12-03T18:27:45.929728",
+    "updated_at": "2026-12-03T20:03:23.973496",
     "price_14d_ago": 46.97
   },
   "FTNT": {
     "price": 164.58,
     "change_pct": 29.37,
     "name": "Fortinet, Inc.",
-    "updated_at": "2026-12-03T18:27:46.586133",
+    "updated_at": "2026-12-03T20:03:24.551018",
     "price_14d_ago": 127.22
   },
   "QLYS": {
     "price": 243.7,
     "change_pct": 40.92,
     "name": "Qualys, Inc.",
-    "updated_at": "2026-12-03T18:28:08.237015",
+    "updated_at": "2026-12-03T20:03:46.411693",
     "price_14d_ago": 172.94
   },
   "RITM": {
     "price": 8.41,
     "change_pct": -6.24,
     "name": "Rithm Capital Corp.",
-    "updated_at": "2026-12-03T18:28:10.485803",
+    "updated_at": "2026-12-03T20:03:48.206933",
     "price_14d_ago": 8.97
   },
   "RPD": {
     "price": 18.14,
     "change_pct": 25.88,
     "name": "Rapid7, Inc.",
-    "updated_at": "2026-12-03T18:28:11.261326",
+    "updated_at": "2026-12-03T20:03:48.953069",
     "price_14d_ago": 14.41
   },
   "AMAT": {
     "price": 344.08,
     "change_pct": -7.13,
     "name": "Applied Materials, Inc.",
-    "updated_at": "2026-12-03T18:27:27.323398",
+    "updated_at": "2026-12-03T20:03:06.163662",
     "price_14d_ago": 370.5
   },
   "LRCX": {
     "price": 210.94,
     "change_pct": -6.63,
     "name": "Lam Research Corporation",
-    "updated_at": "2026-12-03T18:27:54.996187",
+    "updated_at": "2026-12-03T20:03:33.818564",
     "price_14d_ago": 225.92
   },
   "HUBS": {
     "price": 191.42,
     "change_pct": -11.89,
     "name": "HubSpot, Inc.",
-    "updated_at": "2026-12-03T18:27:49.806744",
+    "updated_at": "2026-12-03T20:03:28.340492",
     "price_14d_ago": 217.25
   },
   "MCD": {
     "price": 281.0,
     "change_pct": 3.32,
     "name": "McDonald's Corporation",
-    "updated_at": "2026-12-03T18:27:56.837171",
+    "updated_at": "2026-12-03T20:03:35.171178",
     "price_14d_ago": 271.97
   },
   "CART": {
     "price": 56.82,
     "change_pct": -3.48,
     "name": "Maplebear Inc.",
-    "updated_at": "2026-12-03T18:27:35.723566",
+    "updated_at": "2026-12-03T20:03:14.019345",
     "price_14d_ago": 58.87
   },
   "VGS": {
     "price": 0,
     "change_pct": 0,
     "name": "VGS",
-    "updated_at": "2026-12-03T18:28:25.316521",
+    "updated_at": "2026-12-03T20:04:02.557163",
     "price_14d_ago": null
   },
   "LEU": {
     "price": 90.96,
     "change_pct": -12.35,
     "name": "Centrus Energy Corp.",
-    "updated_at": "2026-12-03T18:27:53.963841",
+    "updated_at": "2026-12-03T20:03:32.786665",
     "price_14d_ago": 103.78
   },
   "AMP": {
     "price": 499.05,
     "change_pct": -3.92,
     "name": "Ameriprise Financial, Inc.",
-    "updated_at": "2026-12-03T18:27:28.092907",
+    "updated_at": "2026-12-03T20:03:06.833499",
     "price_14d_ago": 519.43
   },
   "ANTH": {
     "price": 0.0,
     "change_pct": 0.0,
     "name": "ANTHERA PHARMACEUTICALS INC",
-    "updated_at": "2026-12-03T18:27:29.375939",
+    "updated_at": "2026-12-03T20:03:07.608538",
     "price_14d_ago": 0.0
   },
   "DB": {
     "price": 33.09,
     "change_pct": -9.64,
     "name": "Deutsche Bank AG",
-    "updated_at": "2026-12-03T18:27:39.872968",
+    "updated_at": "2026-12-03T20:03:18.546817",
     "price_14d_ago": 36.62
   },
   "FSLR": {
     "price": 153.22,
     "change_pct": -10.6,
     "name": "First Solar, Inc.",
-    "updated_at": "2026-12-03T18:27:46.320810",
+    "updated_at": "2026-12-03T20:03:24.362450",
     "price_14d_ago": 171.39
   },
   "NASA": {
     "price": 20.88,
     "change_pct": 0.05,
     "name": "Tema Space Innovators ETF",
-    "updated_at": "2026-12-03T18:28:00.501766",
+    "updated_at": "2026-12-03T20:03:38.597010",
     "price_14d_ago": 20.87
   },
   "ASML": {
     "price": 1368.22,
     "change_pct": -8.49,
     "name": "ASML Holding N.V. - New York Re",
-    "updated_at": "2026-12-03T18:27:30.686901",
+    "updated_at": "2026-12-03T20:03:09.174645",
     "price_14d_ago": 1495.16
   },
   "NET": {
     "price": 373.65,
     "change_pct": 22.18,
     "name": "Cloudflare, Inc.",
-    "updated_at": "2026-12-03T18:28:01.131471",
+    "updated_at": "2026-12-03T20:03:39.214478",
     "price_14d_ago": 305.81
   },
   "BOX": {
     "price": 48.01,
     "change_pct": 10.04,
     "name": "Box, Inc.",
-    "updated_at": "2026-12-03T18:27:33.949954",
+    "updated_at": "2026-12-03T20:03:12.325320",
     "price_14d_ago": 43.63
   },
   "CRSR": {
     "price": 12.24,
     "change_pct": 3.9,
     "name": "Corsair Gaming, Inc.",
-    "updated_at": "2026-12-03T18:27:39.029200",
+    "updated_at": "2026-12-03T20:03:17.767061",
     "price_14d_ago": 11.78
   },
   "CRL": {
     "price": 359.54,
     "change_pct": 6.38,
     "name": "Charles River Laboratories Inte",
-    "updated_at": "2026-12-03T18:27:38.398976",
+    "updated_at": "2026-12-03T20:03:17.140948",
     "price_14d_ago": 337.97
   },
   "BDC": {
     "price": 113.62,
     "change_pct": 11.52,
     "name": "Belden Inc",
-    "updated_at": "2026-12-03T18:27:33.134601",
+    "updated_at": "2026-12-03T20:03:11.005435",
     "price_14d_ago": 101.88
   },
   "CMBS": {
     "price": 47.52,
     "change_pct": 0.27,
     "name": "iShares CMBS Bond ETF",
-    "updated_at": "2026-12-03T18:27:37.119855",
+    "updated_at": "2026-12-03T20:03:15.374686",
     "price_14d_ago": 47.39
   },
   "DBX": {
     "price": 36.83,
     "change_pct": 9.84,
     "name": "Dropbox, Inc.",
-    "updated_at": "2026-12-03T18:27:40.299054",
+    "updated_at": "2026-12-03T20:03:18.957040",
     "price_14d_ago": 33.53
   },
   "HY": {
     "price": 19.01,
     "change_pct": -30.16,
     "name": "Hyster-Yale, Inc.",
-    "updated_at": "2026-12-03T18:27:50.204831",
+    "updated_at": "2026-12-03T20:03:28.732240",
     "price_14d_ago": 27.22
   },
   "IG": {
     "price": 19.62,
     "change_pct": 0.03,
     "name": "Principal Investment Grade Corp",
-    "updated_at": "2026-12-03T18:27:51.075224",
+    "updated_at": "2026-12-03T20:03:29.639369",
     "price_14d_ago": 19.62
   },
   "REIT": {
     "price": 29.83,
     "change_pct": -0.42,
     "name": "ALPS Active REIT ETF",
-    "updated_at": "2026-12-03T18:28:09.359967",
+    "updated_at": "2026-12-03T20:03:47.458228",
     "price_14d_ago": 29.96
   },
   "RAMP": {
     "price": 38.5,
     "change_pct": 0.0,
     "name": "LiveRamp Holdings, Inc.",
-    "updated_at": "2026-12-03T18:28:08.843355",
+    "updated_at": "2026-12-03T20:03:47.074737",
     "price_14d_ago": null
   },
   "DJI": {
     "price": 0,
     "change_pct": 0,
     "name": "DJI",
-    "updated_at": "2026-12-03T18:27:41.396333",
+    "updated_at": "2026-12-03T20:03:20.312145",
     "price_14d_ago": null
   },
   "HON": {
     "price": 237.32,
     "change_pct": 6.68,
     "name": "Honeywell International Inc.",
-    "updated_at": "2026-12-03T18:27:49.418938",
+    "updated_at": "2026-12-03T20:03:27.970213",
     "price_14d_ago": 222.46
   },
   "MAR": {
     "price": 424.05,
     "change_pct": 0.21,
     "name": "Marriott International",
-    "updated_at": "2026-12-03T18:27:56.441934",
+    "updated_at": "2026-12-03T20:03:34.937937",
     "price_14d_ago": 423.16
   },
   "COF": {
     "price": 179.46,
     "change_pct": -8.01,
     "name": "Capital One Financial Corporati",
-    "updated_at": "2026-12-03T18:27:37.591528",
+    "updated_at": "2026-12-03T20:03:15.759733",
     "price_14d_ago": 195.08
   },
   "HYG": {
     "price": 76.33,
     "change_pct": -0.79,
     "name": "iShares iBoxx $ High Yield Corp",
-    "updated_at": "2026-12-03T18:27:50.421857",
+    "updated_at": "2026-12-03T20:03:28.923471",
     "price_14d_ago": 76.94
   },
   "SNOW": {
     "price": 283.61,
     "change_pct": -2.54,
     "name": "Snowflake Inc.",
-    "updated_at": "2026-12-03T18:28:15.743804",
+    "updated_at": "2026-12-03T20:03:53.112084",
     "price_14d_ago": 291.0
   },
   "DOCU": {
     "price": 76.72,
     "change_pct": -5.0,
     "name": "DocuSign, Inc.",
-    "updated_at": "2026-12-03T18:27:42.150357",
+    "updated_at": "2026-12-03T20:03:20.690429",
     "price_14d_ago": 80.76
   },
   "FIG": {
     "price": 17.86,
     "change_pct": -8.17,
     "name": "Figma, Inc.",
-    "updated_at": "2026-12-03T18:27:44.447005",
+    "updated_at": "2026-12-03T20:03:22.802559",
     "price_14d_ago": 19.45
   },
   "MPC": {
     "price": 375.78,
     "change_pct": -9.37,
     "name": "Marathon Petroleum Corporation",
-    "updated_at": "2026-12-03T18:27:58.235861",
+    "updated_at": "2026-12-03T20:03:36.733979",
     "price_14d_ago": 414.65
   },
   "NU": {
     "price": 12.16,
     "change_pct": -8.02,
     "name": "Nu Holdings Ltd.",
-    "updated_at": "2026-12-03T18:28:02.352550",
+    "updated_at": "2026-12-03T20:03:40.932301",
     "price_14d_ago": 13.22
   },
   "AXON": {
     "price": 360.56,
     "change_pct": 14.31,
     "name": "Axon Enterprise, Inc.",
-    "updated_at": "2026-12-03T18:27:31.403445",
+    "updated_at": "2026-12-03T20:03:09.567882",
     "price_14d_ago": 315.43
   },
   "RNG": {
     "price": 73.14,
     "change_pct": -2.98,
     "name": "Ringcentral, Inc.",
-    "updated_at": "2026-12-03T18:28:10.880815",
+    "updated_at": "2026-12-03T20:03:48.581992",
     "price_14d_ago": 75.39
   },
   "TWLO": {
     "price": 192.28,
     "change_pct": -8.96,
     "name": "Twilio Inc.",
-    "updated_at": "2026-12-03T18:28:20.424996",
+    "updated_at": "2026-12-03T20:03:58.631996",
     "price_14d_ago": 211.21
   },
   "ANT": {
     "price": 121.04,
     "change_pct": 24.57,
     "name": "Anthropic, PBC",
-    "updated_at": "2026-12-03T18:27:29.179073",
+    "updated_at": "2026-12-03T20:03:07.397262",
     "price_14d_ago": null
   },
   "SRUUF": {
     "price": 18.17,
     "change_pct": -0.87,
     "name": "Sprott Physical Uranium Trust",
-    "updated_at": "2026-12-03T18:28:17.959201",
+    "updated_at": "2026-12-03T20:03:55.822485",
     "price_14d_ago": 18.33
   },
   "OTCM": {
     "price": 51.5,
     "change_pct": -1.34,
     "name": "OTC Markets Group Inc.",
-    "updated_at": "2026-12-03T18:28:04.426795",
+    "updated_at": "2026-12-03T20:03:42.860858",
     "price_14d_ago": 52.2
   },
   "ZIP": {
     "price": 6.37,
     "change_pct": 15.61,
     "name": "ZipRecruiter, Inc.",
-    "updated_at": "2026-12-03T18:28:30.496017",
+    "updated_at": "2026-12-03T20:04:07.223450",
     "price_14d_ago": 5.51
   },
   "BHP": {
     "price": 75.82,
     "change_pct": -4.62,
     "name": "BHP Group Limited",
-    "updated_at": "2026-12-03T18:27:33.363903",
+    "updated_at": "2026-12-03T20:03:11.353946",
     "price_14d_ago": 79.49
   },
   "FNV": {
     "price": 262.46,
     "change_pct": 6.25,
     "name": "Franco-Nevada Corporation",
-    "updated_at": "2026-12-03T18:27:45.721123",
+    "updated_at": "2026-12-03T20:03:23.775615",
     "price_14d_ago": 247.01
   },
   "RGLD": {
     "price": 259.16,
     "change_pct": 0.88,
     "name": "Royal Gold, Inc.",
-    "updated_at": "2026-12-03T18:28:09.777849",
+    "updated_at": "2026-12-03T20:03:47.798837",
     "price_14d_ago": 256.89
   },
   "RIO": {
     "price": 80.15,
     "change_pct": -3.38,
     "name": "Rio Tinto Plc",
-    "updated_at": "2026-12-03T18:28:10.137332",
+    "updated_at": "2026-12-03T20:03:48.010789",
     "price_14d_ago": 82.95
   },
   "WPM": {
     "price": 136.73,
     "change_pct": 4.02,
     "name": "Wheaton Precious Metals Corp",
-    "updated_at": "2026-12-03T18:28:27.449606",
+    "updated_at": "2026-12-03T20:04:04.725931",
     "price_14d_ago": 131.45
   },
   "AGIO": {
     "price": 32.73,
     "change_pct": 3.61,
     "name": "Agios Pharmaceuticals, Inc.",
-    "updated_at": "2026-12-03T18:27:27.109540",
+    "updated_at": "2026-12-03T20:03:05.823573",
     "price_14d_ago": 31.59
   },
   "CL": {
     "price": 98.46,
     "change_pct": -1.21,
     "name": "Colgate-Palmolive Company",
-    "updated_at": "2026-12-03T18:27:36.867276",
+    "updated_at": "2026-12-03T20:03:15.108701",
     "price_14d_ago": 99.67
   },
   "QCOM": {
     "price": 169.03,
     "change_pct": -1.99,
     "name": "QUALCOMM Incorporated",
-    "updated_at": "2026-12-03T18:28:08.033816",
+    "updated_at": "2026-12-03T20:03:46.227122",
     "price_14d_ago": 172.47
   },
   "SI": {
     "price": 24.15,
     "change_pct": 16.72,
     "name": "Shoulder Innovations, Inc.",
-    "updated_at": "2026-12-03T18:28:13.453253",
+    "updated_at": "2026-12-03T20:03:51.245036",
     "price_14d_ago": 20.69
   },
   "SITM": {
     "price": 472.5,
     "change_pct": 6.29,
     "name": "SiTime Corporation",
-    "updated_at": "2026-12-03T18:28:13.876451",
+    "updated_at": "2026-12-03T20:03:51.616457",
     "price_14d_ago": 444.54
   },
   "XLB": {
     "price": 52.2,
     "change_pct": -0.06,
     "name": "State Street Materials Select S",
-    "updated_at": "2026-12-03T18:28:29.324592",
+    "updated_at": "2026-12-03T20:04:06.184532",
     "price_14d_ago": 52.23
   },
   "XLE": {
     "price": 62.83,
     "change_pct": -3.28,
     "name": "State Street Energy Select Sect",
-    "updated_at": "2026-12-03T18:28:29.675589",
+    "updated_at": "2026-12-03T20:04:06.419890",
     "price_14d_ago": 64.96
   },
   "SMCI": {
     "price": 25.93,
     "change_pct": -3.5,
     "name": "Super Micro Computer, Inc.",
-    "updated_at": "2026-12-03T18:28:14.647838",
+    "updated_at": "2026-12-03T20:03:52.225819",
     "price_14d_ago": 26.87
   },
   "MA": {
     "price": 666.83,
     "change_pct": 0.85,
     "name": "Mastercard Incorporated",
-    "updated_at": "2026-12-03T18:27:56.080748",
+    "updated_at": "2026-12-03T20:03:34.728266",
     "price_14d_ago": 661.19
   },
   "ANET": {
     "price": 201.15,
     "change_pct": 1.96,
     "name": "Arista Networks, Inc.",
-    "updated_at": "2026-12-03T18:27:28.850228",
+    "updated_at": "2026-12-03T20:03:07.210223",
     "price_14d_ago": 197.29
   },
   "OKTA": {
     "price": 232.17,
     "change_pct": 26.96,
     "name": "Okta, Inc.",
-    "updated_at": "2026-12-03T18:28:03.807642",
+    "updated_at": "2026-12-03T20:03:42.280284",
     "price_14d_ago": 182.87
   },
   "MDRX": {
@@ -1592,20 +1592,90 @@ const dashboardData = {
     "price": 44.71,
     "change_pct": -7.45,
     "name": "UBS Group AG Registered",
-    "updated_at": "2026-12-03T18:28:21.431594",
+    "updated_at": "2026-12-03T20:03:59.194849",
     "price_14d_ago": 48.31
   },
   "DDOG": {
     "price": 190.53,
     "change_pct": 3.46,
     "name": "Datadog, Inc.",
-    "updated_at": "2026-12-03T18:27:40.492596",
+    "updated_at": "2026-12-03T20:03:19.142796",
     "price_14d_ago": 184.16
   }
 },
   tickerScores: [],
   archive: {
   "insights": [
+    {
+      "id": 760,
+      "title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+      "source_type": "podcast",
+      "source_name": "Invest Like the Best with Patrick O'Shaughnessy",
+      "source_date": "2026-12-03",
+      "summary": "Michael Dell says Dell has repeatedly survived technology cycles by adapting early, and he frames today\u2019s AI wave as a \u201crace with no finish line.\u201d He argues the company is reworking internal processes end to end, and that the biggest gains come not from giving people isolated AI tools, but from redesigning workflows and then using autonomous coding agents to execute them. In his example, software work that once took large teams and long cycles is now handled by four to six architects working from detailed specifications with autonomous coding agents in a couple of weeks.\n\nHe says enterprise AI adoption is still at the beginning of the S-curve, and that skepticism and excesses are normal in every major wave. Dell also argues that the main barriers are human, not technical: leaders need the courage to blow up old processes, and transformation cannot happen in silos. He says Dell\u2019s server and networking business has grown \u201cmore than a hundred percent\u201d over the last three or four quarters, reinforcing his view that AI infrastructure demand is only starting.\n\nDell describes the AI infrastructure market as a shift from early demand at AI labs and hyperscalers toward a more distributed model that also includes \u201cneocloud\u201d providers. He says this distribution will resemble electricity over time, with compute \u201ceverywhere\u201d across many providers. He also emphasizes risk factors such as capital constraints, regulation, community benefit agreements, supply-chain limitations, and safety concerns around the speed of change.\n\nThe conversation also covers Dell\u2019s go-private transaction and the later EMC deal. He says going private let Dell invest for the long term, and that within 18 months the company had paid down most debt and net debt was \u201calmost zero.\u201d On EMC, he says the acquisition was helped by EMC\u2019s 80% economic interest in VMware, which supported debt financing and reduced the equity check to $4 billion. Finally, Dell discusses SpaceX data center deployment, modular data centers that can be built in 6 months or 18 months, and Invest America, which he says could put children\u2019s accounts into the S&P 500 and lead to \u201cseveral times better\u201d life outcomes.",
+      "key_takeaway": "Dell argues that AI-driven process redesign and distributed infrastructure demand are still early, and that Dell is positioned to benefit through speed, scale, and modular deployment.",
+      "tickers_mentioned": [
+        "DELL"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-03",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 751,
+      "notable_quotes": [
+        {
+          "speaker": "Michael Dell",
+          "quote": "Now we have four to six people who are incredibly talented, world-class architects, they write an very detailed specification and they work with the autonomous coding agents and in a couple of weeks, that is an enormous change."
+        },
+        {
+          "speaker": "Michael Dell",
+          "quote": "I stood up in front of our team, and I said, we're going to have a new competitor in five years. This competitor is going to be in every business that we're in, except they're going to be faster, more innovative, lower cost, and they're going to put us out of business."
+        },
+        {
+          "speaker": "Michael Dell",
+          "quote": "Because EMC had an 80% economic interest in VMware, which was a public company in New York Stock Exchange, we could use that security to get a whole bunch of debt, and it was also one of the lower points for interest rates, and we only had to put up $4 billion in equity."
+        }
+      ]
+    },
+    {
+      "id": 761,
+      "title": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+      "source_type": "podcast",
+      "source_name": "Macro Voices",
+      "source_date": "2026-12-03",
+      "summary": "Charlie McElligott argues that the AI complex is effectively \u201ctoo big to fail,\u201d and that the policy response he calls the \u201cTrump put\u201d has stopped the immediate market bleeding and helped spark a risk-on rebound. He says the rally is real in the short run, but it does not fix the underlying financing and growth pressures tied to AI capex, electricity constraints, and wider credit spreads.\n\nHe repeatedly frames the problem as structural rather than cyclical. Charlie says the AI buildout depends on electricity \u201cthat we don't have and cannot possibly build in the time frame we need to build it,\u201d and he thinks government intervention only postpones the strain rather than removing it. He links that postponement to renewed trouble in 2027 if financing costs, issuance digestion, and credit spreads begin leaking wider again.\n\nCharlie also argues that market structure matters. He says volatility-control and target-vol strategies can amplify moves, and he interprets higher VVIX as demand for wings and wider probability distributions. He wants VIX back in the teens, while noting the front VIX future was 19 and a half at the time of speaking. He also says the market could get a near-term lift from CPI downside surprises if lower energy prices feed through.\n\nOn the trading side, Patrick Ceresna presents a defined-risk \u201csemiconductor energy barbell\u201d using SMH and XLE, with Jan. 15, 2027 puts to cap downside. The hosts also note that S&P futures were back above the 200-day moving average, while they discussed the USD around 105, Bitcoin down more than 10%, gold\u2019s recovery, and WTI bouncing near the 80 dollar zone.",
+      "key_takeaway": "Policy support may keep AI and related equities afloat for now, but Charlie McElligott says the underlying electricity and financing strain is only being postponed, not solved.",
+      "tickers_mentioned": [
+        "NVDA",
+        "AMZN",
+        "AAPL",
+        "SMH",
+        "XLE"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-03",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 750,
+      "notable_quotes": [
+        {
+          "speaker": "Charlie McElligott",
+          "quote": "So AI is too big to fail, and in that case, the intervention, the Trump put effectively that we saw last week with in video with Jensen with AI, has stopped the bleeding, yet it actually creates the conditions again to have the same problems in 2027, because it keeps squeezing more blood from the stone, the capex trickle down, the financing required, the funding pressure that creates, the tighter "
+        },
+        {
+          "speaker": "Charlie McElligott",
+          "quote": "It depends on electricity that we don't have and cannot possibly build in the time frame we need to build it. It's that simple. And so that has to get reconciled somehow, and it seems really clear, the Trump administration is saying, look, we're going to intervene, we're going, you know, the Trump put us in play that clearly is what sparked this rally that we're seeing is taking us above the 200-d"
+        },
+        {
+          "speaker": "Charlie McElligott",
+          "quote": "If you continue seeing the credit leaking wider spread widening, you know, in the cash bonds or in the, you know, CDS, then I think that is, you know, a good tell that that financing strain simply doesn't just disappear."
+        }
+      ]
+    },
     {
       "id": 755,
       "title": "Anthropic & OpenAI should release their secret internal models",
@@ -1916,7 +1986,7 @@ const dashboardData = {
       "key_takeaway": "Matic\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-29",
       "archived_date": null,
@@ -1982,7 +2052,7 @@ const dashboardData = {
         "LLY"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-11-28",
       "archived_date": null,
@@ -19694,8 +19764,8 @@ const dashboardData = {
       "term": "Feedback loop",
       "description": "The time between making a change and seeing it inside the playable game. In this episode, it refers to collapsing the old build-test cycle into minutes.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-01",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Shorter feedback loops can improve creator retention, content quality, and product velocity.",
@@ -19704,16 +19774,16 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 744,
-      "last_mentioned_speaker": "Jacob Sansbury"
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 377,
       "term": "AI native",
       "description": "A workflow where core company functions are carried out by agents rather than humans, including support, operations, and scheduling.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If true at scale, it could lower operating costs and increase the leverage of a small team.",
@@ -19722,8 +19792,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 747,
-      "last_mentioned_speaker": "Jacob Sansbury"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 367,
@@ -19778,6 +19848,24 @@ const dashboardData = {
       "first_detected_speaker": "Robert Cohen",
       "last_mentioned_episode_id": 746,
       "last_mentioned_speaker": "Robert Cohen"
+    },
+    {
+      "id": 379,
+      "term": "air pocket",
+      "description": "A period of weaker-than-expected demand growth. Tay uses it for the possibility that enterprise AI spend growth may fall short around 2027.",
+      "first_detected_date": "2026-11-25",
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "A 2027 air pocket would mean current market expectations could still be too high, creating valuation risk for AI beneficiaries.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 730,
+      "first_detected_speaker": "Kenneth Tay",
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 360,
@@ -19874,8 +19962,8 @@ const dashboardData = {
       "term": "circular financing",
       "description": "A funding pattern where capital circulates through related parties or arrangements in a way that can make demand or growth look stronger than it truly is. In the episode, it is raised as a risk to the quality of AI-sector earnings and growth.",
       "first_detected_date": "2026-11-22",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If circular financing is widespread, reported revenue growth may overstate real end demand and inflate valuations.",
@@ -19884,8 +19972,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 716,
       "first_detected_speaker": "Carson Block",
-      "last_mentioned_episode_id": 747,
-      "last_mentioned_speaker": "Carson Block"
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 348,
@@ -19928,8 +20016,8 @@ const dashboardData = {
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 48,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 50,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -19938,16 +20026,16 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 749,
-      "last_mentioned_speaker": "Claire Brown"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 342,
       "term": "perplexity",
       "description": "A metric for how surprised a language model is, on average, by the correct next words in pre-training. It is presented as a relatively clean metric for pre-training progress.",
       "first_detected_date": "2026-11-17",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 9,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 10,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Perplexity matters because it is one of the clearer signals for whether pre-training is improving, even if it is less helpful for open-ended research tasks.",
@@ -19956,8 +20044,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 747,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 343,
@@ -20036,8 +20124,8 @@ const dashboardData = {
       "term": "Network effects",
       "description": "A product becomes more or less valuable as the number or types of users change. The episode emphasizes that these effects can be positive or negative and are not the same thing as a generic feedback loop.",
       "first_detected_date": "2026-11-14",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This helps distinguish real moats from slogans and improves underwriting of pricing power and retention.",
@@ -20046,8 +20134,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 681,
       "first_detected_speaker": "James Gleick",
-      "last_mentioned_episode_id": 748,
-      "last_mentioned_speaker": "David George"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 347,
@@ -20108,8 +20196,8 @@ const dashboardData = {
       "term": "Dispersion",
       "description": "The degree to which individual stocks move differently from one another; high dispersion means low correlation and more idiosyncratic behavior.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-11-30",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High dispersion changes the payoff profile for structured products and can make index-level hedging less effective.",
@@ -20118,8 +20206,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 741,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 351,
@@ -20162,8 +20250,8 @@ const dashboardData = {
       "term": "Gating",
       "description": "A deployment approach where human review or runtime checks intervene on high-risk model outputs before action is taken.",
       "first_detected_date": "2026-11-08",
-      "last_mentioned_date": "2026-11-09",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Important for enterprise adoption because even high benchmark scores may still be too error-prone for regulated workflows.",
@@ -20172,8 +20260,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 661,
       "first_detected_speaker": "Laks Ganapathi",
-      "last_mentioned_episode_id": 664,
-      "last_mentioned_speaker": "Labs Buy, Garrett Lord, Nishant"
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 355,
@@ -20252,8 +20340,8 @@ const dashboardData = {
       "term": "Blue tsunami",
       "description": "The episode\u2019s framing for a strong Democratic election result that increases congressional leverage over foreign policy and war funding. It is used as a political regime-shift concept rather than just an election label.",
       "first_detected_date": "2026-11-05",
-      "last_mentioned_date": "2026-11-12",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Could alter energy risk premia, defense policy, and geopolitical uncertainty pricing across oil, gold, and defense-related assets.",
@@ -20262,8 +20350,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 649,
       "first_detected_speaker": "Michael Every",
-      "last_mentioned_episode_id": 675,
-      "last_mentioned_speaker": "Mike Alkin"
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 325,
@@ -20446,6 +20534,24 @@ const dashboardData = {
       "last_mentioned_speaker": "Lucas (last name not provided)"
     },
     {
+      "id": 378,
+      "term": "Fed put",
+      "description": "The market belief that the Federal Reserve will ease policy to support asset prices during stress. Deluard argues this protection is largely unavailable because inflation remains too sticky.",
+      "first_detected_date": "2026-10-27",
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If the Fed cannot quickly ease, equities have less downside support and bonds may trade more on liquidity than policy rescue.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 617,
+      "first_detected_speaker": "Vincent Deluard",
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
+    },
+    {
       "id": 317,
       "term": "Sub-agents",
       "description": "Specialized agent components that each own a particular part of code or workflow, rather than relying on one universal agent. Levie frames this as a practical answer to the context problem.",
@@ -20504,8 +20610,8 @@ const dashboardData = {
       "term": "Neocloud",
       "description": "A GPU-as-a-service provider that rents AI compute rather than operating as a traditional hyperscaler. In the episode, these firms are discussed as a fragile part of the AI supply chain because they face financing pressure and may struggle to pre-fund inventory.",
       "first_detected_date": "2026-10-23",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 11,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 12,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If Neoclouds consolidate or fail, GPU demand and bargaining power may shift toward hyperscalers and away from smaller rental providers.",
@@ -20514,8 +20620,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 608,
       "first_detected_speaker": "George Noble",
-      "last_mentioned_episode_id": 747,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 320,
@@ -20648,8 +20754,8 @@ const dashboardData = {
       "term": "floor",
       "description": "for digital production by making it easier for anyone to create, but it does not automatically raise the \"ceiling\" of quality; humans still raise the ceiling through boldness, craft, and novel point o",
       "first_detected_date": "2026-10-20",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 37,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 38,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": null,
@@ -20658,8 +20764,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 592,
       "first_detected_speaker": "Karan Singhal",
-      "last_mentioned_episode_id": 747,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 314,
@@ -20738,8 +20844,8 @@ const dashboardData = {
       "term": "Context layer",
       "description": "The owned layer of user data, memories, and contacts that sits above raw model access and helps an agent stay useful over time. Town argues this should remain portable and customer-controlled.",
       "first_detected_date": "2026-10-19",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 10,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 11,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Portability and ownership of context may determine switching costs, retention, and enterprise trust in agent software.",
@@ -20748,8 +20854,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 590,
       "first_detected_speaker": "Jean-Denis Greze",
-      "last_mentioned_episode_id": 748,
-      "last_mentioned_speaker": "David George"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 315,
@@ -21314,8 +21420,8 @@ const dashboardData = {
       "term": "Loops",
       "description": "An operational framework where AI systems handle repetitive tasks in cascading scopes, from individual personal workflows up to large parts of an entire company, freeing humans for strategic and intuitive work.",
       "first_detected_date": "2026-09-12",
-      "last_mentioned_date": "2026-12-01",
-      "mention_count": 36,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 37,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Companies architected around loops may achieve superior capital efficiency and scalability by compressing operational overhead into automated cycles.",
@@ -21324,8 +21430,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 473,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 743,
-      "last_mentioned_speaker": "Jacob Sansbury"
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 284,
@@ -21386,8 +21492,8 @@ const dashboardData = {
       "term": "Simulation",
       "description": "The use of models and computer programs to represent and analyze real or imagined systems or situations.",
       "first_detected_date": "2026-08-21",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 53,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 54,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Simulation technology can provide significant insights for decision-making, making investments in this area potentially valuable.",
@@ -21396,8 +21502,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 420,
       "first_detected_speaker": "June",
-      "last_mentioned_episode_id": 747,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 272,
@@ -21476,8 +21582,8 @@ const dashboardData = {
       "term": "Taste",
       "description": "The ability to choose which ideas are likely to matter long term, persist beyond an initial paper, and compose well with other ideas. The speakers describe it as a major current weakness in models.",
       "first_detected_date": "2026-08-02",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 61,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 62,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Systems that improve research taste could become key enablers of automated discovery and research productivity.",
@@ -21486,8 +21592,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 380,
       "first_detected_speaker": "Ruby Thelot",
-      "last_mentioned_episode_id": 748,
-      "last_mentioned_speaker": "David George"
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 267,
@@ -21746,8 +21852,8 @@ const dashboardData = {
       "term": "AI Boom",
       "description": "A period characterized by rapid technological advancement, significant investment, and widespread adoption of artificial intelligence, leading to substantial economic growth and wealth creation.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-11-29",
-      "mention_count": 28,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 30,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This era presents unparalleled opportunities for investors to back innovative startups and capitalize on transformative industry shifts.",
@@ -21756,8 +21862,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 320,
       "first_detected_speaker": "Liaquat Ahamed",
-      "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulauf"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 279,
@@ -21782,8 +21888,8 @@ const dashboardData = {
       "term": "Hyperscalers",
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
-      "last_mentioned_date": "2026-11-30",
-      "mention_count": 87,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 89,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -21792,8 +21898,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 741,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 256,
@@ -21944,8 +22050,8 @@ const dashboardData = {
       "term": "AI CapEx",
       "description": "Capital spending on AI infrastructure such as chips, servers, and data centers. In the episode, it is treated as a powerful investment cycle rather than an automatic bubble.",
       "first_detected_date": "2026-06-08",
-      "last_mentioned_date": "2026-11-30",
-      "mention_count": 42,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 43,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "The key question is which companies convert spending into strong returns on capital versus weak or negative returns.",
@@ -21954,8 +22060,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 271,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 741,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 234,
@@ -23204,8 +23310,8 @@ const dashboardData = {
       "term": "AI Infrastructure",
       "description": "The compute, chips, data centers, energy, and financing required to train and run advanced AI systems. The episode emphasized scarcity in NVL72 systems, GPUs, and access paths through major chip vendors and political channels.",
       "first_detected_date": "2026-03-17",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 64,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 66,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because bottlenecks in compute supply can redirect value toward chip suppliers, alternative accelerators, data centers, and financing platforms.",
@@ -23214,8 +23320,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 71,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 749,
-      "last_mentioned_speaker": "Claire Brown"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 26,
@@ -23402,8 +23508,8 @@ const dashboardData = {
       "term": "AI Race",
       "description": "The idea that countries and companies are competing to reach and control leading AI capability first. The panel contrasted this race framing with arguments that the technology is open-ended and may run for decades.",
       "first_detected_date": "2026-03-11",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 48,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 49,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because race dynamics can accelerate chip demand, government spending, and regulatory intervention.",
@@ -23412,8 +23518,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 60,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 745,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott"
     },
     {
       "id": 12,
@@ -23474,8 +23580,8 @@ const dashboardData = {
       "term": "AI Agents",
       "description": "Software systems that write code, select infrastructure, create databases, and execute workflows with less direct human action. Garman described agents as changing cloud design because they need fast APIs, context layers, low tail latency, short-lived permissions, and disposable resources.",
       "first_detected_date": "2026-02-28",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 165,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 166,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shifts value toward cloud platforms and tools that can support agent-native security, permissions, latency, and resource creation.",
@@ -23484,8 +23590,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 31,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 748,
-      "last_mentioned_speaker": "David George"
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell"
     },
     {
       "id": 38,
@@ -23749,6 +23855,90 @@ const dashboardData = {
 },
   mainContent: {
   "insights": [
+    {
+      "id": 761,
+      "title": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+      "source_type": "podcast",
+      "source_name": "Macro Voices",
+      "source_date": "2026-12-03",
+      "summary": "Charlie McElligott argues that the AI complex is effectively \u201ctoo big to fail,\u201d and that the policy response he calls the \u201cTrump put\u201d has stopped the immediate market bleeding and helped spark a risk-on rebound. He says the rally is real in the short run, but it does not fix the underlying financing and growth pressures tied to AI capex, electricity constraints, and wider credit spreads.\n\nHe repeatedly frames the problem as structural rather than cyclical. Charlie says the AI buildout depends on electricity \u201cthat we don't have and cannot possibly build in the time frame we need to build it,\u201d and he thinks government intervention only postpones the strain rather than removing it. He links that postponement to renewed trouble in 2027 if financing costs, issuance digestion, and credit spreads begin leaking wider again.\n\nCharlie also argues that market structure matters. He says volatility-control and target-vol strategies can amplify moves, and he interprets higher VVIX as demand for wings and wider probability distributions. He wants VIX back in the teens, while noting the front VIX future was 19 and a half at the time of speaking. He also says the market could get a near-term lift from CPI downside surprises if lower energy prices feed through.\n\nOn the trading side, Patrick Ceresna presents a defined-risk \u201csemiconductor energy barbell\u201d using SMH and XLE, with Jan. 15, 2027 puts to cap downside. The hosts also note that S&P futures were back above the 200-day moving average, while they discussed the USD around 105, Bitcoin down more than 10%, gold\u2019s recovery, and WTI bouncing near the 80 dollar zone.",
+      "key_takeaway": "Policy support may keep AI and related equities afloat for now, but Charlie McElligott says the underlying electricity and financing strain is only being postponed, not solved.",
+      "tickers_mentioned": [
+        "NVDA",
+        "AMZN",
+        "AAPL",
+        "SMH",
+        "XLE"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-03",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 750,
+      "notable_quotes": [
+        {
+          "speaker": "Charlie McElligott",
+          "quote": "So AI is too big to fail, and in that case, the intervention, the Trump put effectively that we saw last week with in video with Jensen with AI, has stopped the bleeding, yet it actually creates the conditions again to have the same problems in 2027, because it keeps squeezing more blood from the stone, the capex trickle down, the financing required, the funding pressure that creates, the tighter "
+        },
+        {
+          "speaker": "Charlie McElligott",
+          "quote": "It depends on electricity that we don't have and cannot possibly build in the time frame we need to build it. It's that simple. And so that has to get reconciled somehow, and it seems really clear, the Trump administration is saying, look, we're going to intervene, we're going, you know, the Trump put us in play that clearly is what sparked this rally that we're seeing is taking us above the 200-d"
+        },
+        {
+          "speaker": "Charlie McElligott",
+          "quote": "If you continue seeing the credit leaking wider spread widening, you know, in the cash bonds or in the, you know, CDS, then I think that is, you know, a good tell that that financing strain simply doesn't just disappear."
+        }
+      ],
+      "episode_release_date": "2026-12-03",
+      "guest_name": null,
+      "key_tickers": [
+        "NVDA",
+        "AMZN",
+        "AAPL",
+        "SMH",
+        "XLE"
+      ]
+    },
+    {
+      "id": 760,
+      "title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+      "source_type": "podcast",
+      "source_name": "Invest Like the Best with Patrick O'Shaughnessy",
+      "source_date": "2026-12-03",
+      "summary": "Michael Dell says Dell has repeatedly survived technology cycles by adapting early, and he frames today\u2019s AI wave as a \u201crace with no finish line.\u201d He argues the company is reworking internal processes end to end, and that the biggest gains come not from giving people isolated AI tools, but from redesigning workflows and then using autonomous coding agents to execute them. In his example, software work that once took large teams and long cycles is now handled by four to six architects working from detailed specifications with autonomous coding agents in a couple of weeks.\n\nHe says enterprise AI adoption is still at the beginning of the S-curve, and that skepticism and excesses are normal in every major wave. Dell also argues that the main barriers are human, not technical: leaders need the courage to blow up old processes, and transformation cannot happen in silos. He says Dell\u2019s server and networking business has grown \u201cmore than a hundred percent\u201d over the last three or four quarters, reinforcing his view that AI infrastructure demand is only starting.\n\nDell describes the AI infrastructure market as a shift from early demand at AI labs and hyperscalers toward a more distributed model that also includes \u201cneocloud\u201d providers. He says this distribution will resemble electricity over time, with compute \u201ceverywhere\u201d across many providers. He also emphasizes risk factors such as capital constraints, regulation, community benefit agreements, supply-chain limitations, and safety concerns around the speed of change.\n\nThe conversation also covers Dell\u2019s go-private transaction and the later EMC deal. He says going private let Dell invest for the long term, and that within 18 months the company had paid down most debt and net debt was \u201calmost zero.\u201d On EMC, he says the acquisition was helped by EMC\u2019s 80% economic interest in VMware, which supported debt financing and reduced the equity check to $4 billion. Finally, Dell discusses SpaceX data center deployment, modular data centers that can be built in 6 months or 18 months, and Invest America, which he says could put children\u2019s accounts into the S&P 500 and lead to \u201cseveral times better\u201d life outcomes.",
+      "key_takeaway": "Dell argues that AI-driven process redesign and distributed infrastructure demand are still early, and that Dell is positioned to benefit through speed, scale, and modular deployment.",
+      "tickers_mentioned": [
+        "DELL"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-03",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 751,
+      "notable_quotes": [
+        {
+          "speaker": "Michael Dell",
+          "quote": "Now we have four to six people who are incredibly talented, world-class architects, they write an very detailed specification and they work with the autonomous coding agents and in a couple of weeks, that is an enormous change."
+        },
+        {
+          "speaker": "Michael Dell",
+          "quote": "I stood up in front of our team, and I said, we're going to have a new competitor in five years. This competitor is going to be in every business that we're in, except they're going to be faster, more innovative, lower cost, and they're going to put us out of business."
+        },
+        {
+          "speaker": "Michael Dell",
+          "quote": "Because EMC had an 80% economic interest in VMware, which was a public company in New York Stock Exchange, we could use that security to get a whole bunch of debt, and it was also one of the lower points for interest rates, and we only had to put up $4 billion in equity."
+        }
+      ],
+      "episode_release_date": "2026-12-03",
+      "guest_name": "Michael Dell",
+      "key_tickers": [
+        "DELL"
+      ]
+    },
     {
       "id": 759,
       "title": "The Generational Opportunity to Short Low-Quality US Stocks Isn\u2019t Over | Claire Brown",
@@ -24119,78 +24309,6 @@ const dashboardData = {
       "key_tickers": [
         "NVDA"
       ]
-    },
-    {
-      "id": 749,
-      "title": "Why the Road to Rosie Starts With a Vacuum | Matic",
-      "source_type": "podcast",
-      "source_name": "The a16z Show",
-      "source_date": "2026-11-29",
-      "summary": "The episode centers on Matic\u2019s view that home robotics should start with one reliable job, not a general-purpose humanoid. Mehul Nariyawala argues the company began by solving floor cleaning, then building trust through reliability, perception, and repeated real-world performance before expanding into broader household tasks.\n\nA major technical theme is that robotics is far harder than software, especially in messy home environments where failures are difficult to diagnose. Mehul says Matic spent about three and a half years reaching \u201cfive nines\u201d of SLAM accuracy and claims the company is among the only ones with such precise mapping. He also emphasizes that all processing happens locally on the robot, with no cloud, as part of the security and product design.\n\nThe business side focuses on real-world scale and data. The host notes Matic has raised over $60 million, while Mehul says the company has data from over 16,000 homes, produces about 200 robots per day when running smoothly, and has grown from 9 employees in early 2020 to more than 200. Pricing is framed around roughly $2,000 or less, with earlier iterations around $1,000 to $1,500, to make the device more like consumer electronics than a luxury purchase.\n\nThe roadmap is explicitly phased: trusted floor cleaner first, then trusted organizer, then trusted housekeeper. Mehul contrasts Matic\u2019s vision-first approach with older robots like iRobot, arguing those products were built before modern computer vision and could not see homes in full 3D. The episode\u2019s broader thesis is that reliability, on-device intelligence, and household data are the path to durable adoption.",
-      "key_takeaway": "Matic\u2019s core claim is that reliable, on-device, vision-based floor cleaning backed by data from 16,000+ homes is the right path to broader home robotics.",
-      "tickers_mentioned": [],
-      "sentiment": "neutral",
-      "display_on_main": 1,
-      "display_order": 0,
-      "added_date": "2026-11-29",
-      "archived_date": null,
-      "archived_reason": null,
-      "podcast_episode_id": 738,
-      "notable_quotes": [
-        {
-          "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
-          "quote": "It took us about three and a half years to get to a point where it's has a five nines of accuracy."
-        },
-        {
-          "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
-          "quote": "Everything just processed locally on this machine."
-        },
-        {
-          "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
-          "quote": "If hardware is 10x harder than software, I think robotics is 100x harder."
-        }
-      ],
-      "episode_release_date": "2026-11-29",
-      "guest_name": null,
-      "key_tickers": []
-    },
-    {
-      "id": 748,
-      "title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
-      "source_type": "podcast",
-      "source_name": "Moonshots with Peter Diamandis",
-      "source_date": "2026-11-28",
-      "summary": "The episode argues that longevity therapeutics could become an even bigger economic opportunity than AI, using GLP-1 and AI revenue/loss comparisons to frame how large the market may become. The hosts and David Sinclair contrast companies like Lilly, Anthropic, and OpenAI with the potential scale of anti-aging drugs, while Sinclair argues that age-related disease is a solvable problem rather than a biological destiny.\n\nSinclair explains his information-theory-of-aging thesis: aging is driven by loss of epigenetic information, and cells can be pushed back toward a younger state by restoring a reset program. He says his team has seen encouraging early human safety signals with ER100, a gene therapy aimed at retinal ganglion cells, but he is careful to frame it as a safety trial and not proof of efficacy. He also discusses SL100, a pill/drink-style program built from three molecules, saying it has produced strong rejuvenation signals in mice and could be line-of-sight for humans next year.\n\nA major theme is that AI will accelerate this field by improving clocks, screening molecules, and optimizing interventions much faster than traditional timelines. Sinclair and the hosts repeatedly stress that the bottleneck is not just molecule discovery, but validation, safety prediction, and regulatory cadence, though better AI tools could still cut years off the process. The episode also touches on reprogramming as a possible route to cancer treatment and memory restoration in dementia models.\n\nThe discussion broadens into the social and funding implications of longevity. Sinclair argues that public and private support, including Friends of Sinclair Lab, can let experiments start immediately instead of waiting through long grant cycles, and he says the broader impact of successful rejuvenation would reshape fear, ethics, and attitudes toward death. The hosts also raise contrarian questions about where the epigenetic \u201cbackup copy\u201d lives and whether it may be something other than DNA.",
-      "key_takeaway": "Longevity may become a much larger market than AI if epigenetic reprogramming therapies translate from early human safety signals and mouse rejuvenation into scalable treatments.",
-      "tickers_mentioned": [
-        "LLY"
-      ],
-      "sentiment": "neutral",
-      "display_on_main": 1,
-      "display_order": 0,
-      "added_date": "2026-11-28",
-      "archived_date": null,
-      "archived_reason": null,
-      "podcast_episode_id": 737,
-      "notable_quotes": [
-        {
-          "speaker": "David Sinclair",
-          "quote": "I went from my three four million dollar budget a year to zero."
-        },
-        {
-          "speaker": "one host",
-          "quote": "it was not even meant to test efficacy it's a great result. Sorry. It's an encouraging result. If you can't encourage a result. Yes I will say it was a great result."
-        },
-        {
-          "speaker": "one host",
-          "quote": "those molecules could go into humans next year"
-        }
-      ],
-      "episode_release_date": "2026-11-28",
-      "guest_name": null,
-      "key_tickers": [
-        "LLY"
-      ]
     }
   ],
   "definitions": [
@@ -24321,8 +24439,8 @@ const dashboardData = {
       "term": "Taste",
       "description": "The ability to choose which ideas are likely to matter long term, persist beyond an initial paper, and compose well with other ideas. The speakers describe it as a major current weakness in models.",
       "first_detected_date": "2026-08-02",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 61,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 62,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Systems that improve research taste could become key enablers of automated discovery and research productivity.",
@@ -24331,18 +24449,18 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 380,
       "first_detected_speaker": "",
-      "last_mentioned_episode_id": 748,
-      "last_mentioned_speaker": "David George",
-      "novelty_score": 2.0711,
-      "overton_score": 2.0711,
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott",
+      "novelty_score": 2.0833,
+      "overton_score": 2.0833,
       "resonance_pct": 77,
       "is_established": false,
       "first_detected_podcast": "The a16z Show",
       "first_detected_episode_title": "Ruby Thelot on Internet Culture, AI, and the Future of Taste",
       "first_detected_episode_date": "2026-08-02",
-      "last_mentioned_podcast": "Invest Like the Best with Patrick O'Shaughnessy",
-      "last_mentioned_episode_title": "David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]",
-      "last_mentioned_episode_date": "2026-12-02"
+      "last_mentioned_podcast": "Macro Voices",
+      "last_mentioned_episode_title": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+      "last_mentioned_episode_date": "2026-12-03"
     },
     {
       "id": 282,
@@ -24377,8 +24495,8 @@ const dashboardData = {
       "term": "Hyperscalers",
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
-      "last_mentioned_date": "2026-11-30",
-      "mention_count": 87,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 89,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -24387,18 +24505,18 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 741,
-      "last_mentioned_speaker": "",
-      "novelty_score": 1.6309,
-      "overton_score": 1.6309,
-      "resonance_pct": 71,
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell",
+      "novelty_score": 1.6563,
+      "overton_score": 1.6563,
+      "resonance_pct": 72,
       "is_established": false,
       "first_detected_podcast": "All-In with Chamath, Jason, Sacks & Friedberg",
       "first_detected_episode_title": "World's First Trillionaire, Anthropic Fable Banned, The New Oligarchs, Iran Peace Deal",
       "first_detected_episode_date": "2026-06-19",
-      "last_mentioned_podcast": "The Credit Edge by Bloomberg Intelligence",
-      "last_mentioned_episode_title": "Credit Executives Warn AI Discipline is Critical",
-      "last_mentioned_episode_date": "2026-11-30"
+      "last_mentioned_podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+      "last_mentioned_episode_title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+      "last_mentioned_episode_date": "2026-12-03"
     },
     {
       "id": 283,
@@ -24743,8 +24861,8 @@ const dashboardData = {
       "term": "AI Boom",
       "description": "A period characterized by rapid technological advancement, significant investment, and widespread adoption of artificial intelligence, leading to substantial economic growth and wealth creation.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-11-29",
-      "mention_count": 28,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 30,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This era presents unparalleled opportunities for investors to back innovative startups and capitalize on transformative industry shifts.",
@@ -24753,18 +24871,18 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 320,
       "first_detected_speaker": "Liaquat Ahamed",
-      "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulauf",
-      "novelty_score": 0.4492,
-      "overton_score": 0.4492,
-      "resonance_pct": 43,
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell",
+      "novelty_score": 0.4783,
+      "overton_score": 0.4783,
+      "resonance_pct": 44,
       "is_established": true,
       "first_detected_podcast": "Monetary Matters with Jack Farley",
       "first_detected_episode_title": "Rothschilds, Railroads, & Ruin | Liaquat Ahamed on \u201c1873\u201d (New Book!)",
       "first_detected_episode_date": "2026-06-29",
-      "last_mentioned_podcast": "Monetary Matters with Jack Farley",
-      "last_mentioned_episode_title": "Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
-      "last_mentioned_episode_date": "2026-11-29"
+      "last_mentioned_podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+      "last_mentioned_episode_title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+      "last_mentioned_episode_date": "2026-12-03"
     },
     {
       "id": 256,
@@ -24801,8 +24919,8 @@ const dashboardData = {
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-02",
-      "mention_count": 48,
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 50,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -24811,18 +24929,18 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 749,
-      "last_mentioned_speaker": "Claire Brown",
-      "novelty_score": 4.1956,
-      "overton_score": 4.1956,
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell",
+      "novelty_score": 4.2334,
+      "overton_score": 4.2334,
       "resonance_pct": 94,
       "is_established": false,
       "first_detected_podcast": "The a16z Show",
       "first_detected_episode_title": "The Missing Layer for Personal AI | First Person Labs\u2019 Ken Liu",
       "first_detected_episode_date": "2026-11-18",
-      "last_mentioned_podcast": "Monetary Matters with Jack Farley",
-      "last_mentioned_episode_title": "The Generational Opportunity to Short Low-Quality US Stocks Isn\u2019t Over | Claire Brown",
-      "last_mentioned_episode_date": "2026-12-02",
+      "last_mentioned_podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+      "last_mentioned_episode_title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+      "last_mentioned_episode_date": "2026-12-03",
       "first_heard_recent": true
     },
     {
@@ -24855,6 +24973,35 @@ const dashboardData = {
       "first_heard_recent": true
     },
     {
+      "id": 361,
+      "term": "Network effects",
+      "description": "A product becomes more or less valuable as the number or types of users change. The episode emphasizes that these effects can be positive or negative and are not the same thing as a generic feedback loop.",
+      "first_detected_date": "2026-11-14",
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 5,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "This helps distinguish real moats from slogans and improves underwriting of pricing power and retention.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 681,
+      "first_detected_speaker": "James Gleick",
+      "last_mentioned_episode_id": 751,
+      "last_mentioned_speaker": "Michael Dell",
+      "novelty_score": 2.5083,
+      "overton_score": 2.5083,
+      "resonance_pct": 82,
+      "is_established": false,
+      "first_detected_podcast": "The a16z Show",
+      "first_detected_episode_title": "From the Telephone to Modern Computing | James Gleick",
+      "first_detected_episode_date": "2026-11-14",
+      "last_mentioned_podcast": "Invest Like the Best with Patrick O'Shaughnessy",
+      "last_mentioned_episode_title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+      "last_mentioned_episode_date": "2026-12-03",
+      "first_heard_recent": true
+    },
+    {
       "id": 344,
       "term": "MCP",
       "description": "Model Context Protocol, which Rocha describes as an increasingly important integration surface for AI agents and B2B software workflows. He says official vendor-maintained MCP integrations can influence buyer decisions.",
@@ -24881,6 +25028,35 @@ const dashboardData = {
       "last_mentioned_podcast": "The a16z Show",
       "last_mentioned_episode_title": "The One-Person Biotech | OpenAI Life Sciences",
       "last_mentioned_episode_date": "2026-11-23",
+      "first_heard_recent": true
+    },
+    {
+      "id": 336,
+      "term": "Dispersion",
+      "description": "The degree to which individual stocks move differently from one another; high dispersion means low correlation and more idiosyncratic behavior.",
+      "first_detected_date": "2026-11-09",
+      "last_mentioned_date": "2026-12-03",
+      "mention_count": 5,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "High dispersion changes the payoff profile for structured products and can make index-level hedging less effective.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 665,
+      "first_detected_speaker": "Cem Karsan, Noel Smith",
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott",
+      "novelty_score": 2.4249,
+      "overton_score": 2.4249,
+      "resonance_pct": 81,
+      "is_established": false,
+      "first_detected_podcast": "Monetary Matters with Jack Farley",
+      "first_detected_episode_title": "Structural Flows Will Support Stocks Until the U.S. Treasury Crisis in 2027 | Cem Karsan & Noel Smith | Kai Asset Management",
+      "first_detected_episode_date": "2026-11-09",
+      "last_mentioned_podcast": "Macro Voices",
+      "last_mentioned_episode_title": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+      "last_mentioned_episode_date": "2026-12-03",
       "first_heard_recent": true
     },
     {
@@ -24913,61 +25089,32 @@ const dashboardData = {
       "first_heard_recent": true
     },
     {
-      "id": 361,
-      "term": "Network effects",
-      "description": "A product becomes more or less valuable as the number or types of users change. The episode emphasizes that these effects can be positive or negative and are not the same thing as a generic feedback loop.",
-      "first_detected_date": "2026-11-14",
-      "last_mentioned_date": "2026-12-02",
+      "id": 326,
+      "term": "Blue tsunami",
+      "description": "The episode\u2019s framing for a strong Democratic election result that increases congressional leverage over foreign policy and war funding. It is used as a political regime-shift concept rather than just an election label.",
+      "first_detected_date": "2026-11-05",
+      "last_mentioned_date": "2026-12-03",
       "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
-      "investment_implications": "This helps distinguish real moats from slogans and improves underwriting of pricing power and retention.",
+      "investment_implications": "Could alter energy risk premia, defense policy, and geopolitical uncertainty pricing across oil, gold, and defense-related assets.",
       "display_on_main": 0,
       "archived_date": null,
       "archived_reason": null,
-      "first_detected_episode_id": 681,
-      "first_detected_speaker": "James Gleick",
-      "last_mentioned_episode_id": 748,
-      "last_mentioned_speaker": "David George",
-      "novelty_score": 2.1057,
-      "overton_score": 2.1057,
-      "resonance_pct": 77,
-      "is_established": false,
-      "first_detected_podcast": "The a16z Show",
-      "first_detected_episode_title": "From the Telephone to Modern Computing | James Gleick",
-      "first_detected_episode_date": "2026-11-14",
-      "last_mentioned_podcast": "Invest Like the Best with Patrick O'Shaughnessy",
-      "last_mentioned_episode_title": "David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]",
-      "last_mentioned_episode_date": "2026-12-02",
-      "first_heard_recent": true
-    },
-    {
-      "id": 336,
-      "term": "Dispersion",
-      "description": "The degree to which individual stocks move differently from one another; high dispersion means low correlation and more idiosyncratic behavior.",
-      "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-11-30",
-      "mention_count": 4,
-      "source_podcasts": null,
-      "status": "active",
-      "investment_implications": "High dispersion changes the payoff profile for structured products and can make index-level hedging less effective.",
-      "display_on_main": 0,
-      "archived_date": null,
-      "archived_reason": null,
-      "first_detected_episode_id": 665,
-      "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 741,
-      "last_mentioned_speaker": "",
-      "novelty_score": 2.024,
-      "overton_score": 2.024,
+      "first_detected_episode_id": 649,
+      "first_detected_speaker": "Michael Every",
+      "last_mentioned_episode_id": 750,
+      "last_mentioned_speaker": "Charlie McElligott",
+      "novelty_score": 1.9912,
+      "overton_score": 1.9912,
       "resonance_pct": 76,
       "is_established": false,
-      "first_detected_podcast": "Monetary Matters with Jack Farley",
-      "first_detected_episode_title": "Structural Flows Will Support Stocks Until the U.S. Treasury Crisis in 2027 | Cem Karsan & Noel Smith | Kai Asset Management",
-      "first_detected_episode_date": "2026-11-09",
-      "last_mentioned_podcast": "The Credit Edge by Bloomberg Intelligence",
-      "last_mentioned_episode_title": "Credit Executives Warn AI Discipline is Critical",
-      "last_mentioned_episode_date": "2026-11-30",
+      "first_detected_podcast": "Macro Voices",
+      "first_detected_episode_title": "MacroVoices #557 Michael Every: The Blue Tsunami Lands on Markets... and Geopolitics",
+      "first_detected_episode_date": "2026-11-05",
+      "last_mentioned_podcast": "Macro Voices",
+      "last_mentioned_episode_title": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+      "last_mentioned_episode_date": "2026-12-03",
       "first_heard_recent": true
     },
     {
@@ -24994,35 +25141,6 @@ const dashboardData = {
       "first_detected_podcast": "Invest Like the Best with Patrick O'Shaughnessy",
       "first_detected_episode_title": "Ramtin Naimi on the State of Venture Investing - [Invest Like the Best, EP.499]",
       "first_detected_episode_date": "2026-11-06",
-      "last_mentioned_podcast": "Latent Space: The AI Engineer Podcast",
-      "last_mentioned_episode_title": "Inside the AI Training Data Market \u2014 Gabe Greenberg, G2i",
-      "last_mentioned_episode_date": "2026-11-27",
-      "first_heard_recent": true
-    },
-    {
-      "id": 330,
-      "term": "Software factory",
-      "description": "A phase of software development where building is industrialized, standardized, and optimized for throughput. In the episode, it refers to the current push toward more automated, production-like software creation.",
-      "first_detected_date": "2026-11-03",
-      "last_mentioned_date": "2026-11-27",
-      "mention_count": 4,
-      "source_podcasts": null,
-      "status": "active",
-      "investment_implications": "Signals demand for tooling that increases throughput, standardization, and agent-managed production workflows.",
-      "display_on_main": 0,
-      "archived_date": null,
-      "archived_reason": null,
-      "first_detected_episode_id": 643,
-      "first_detected_speaker": "Zach Lloyd",
-      "last_mentioned_episode_id": 736,
-      "last_mentioned_speaker": "Gabe Greenberg",
-      "novelty_score": 1.9265,
-      "overton_score": 1.9265,
-      "resonance_pct": 75,
-      "is_established": false,
-      "first_detected_podcast": "Latent Space: The AI Engineer Podcast",
-      "first_detected_episode_title": "\u26a1\ufe0f The 2026 Software Factory Standard \u2014 Zach Lloyd, Warp.dev",
-      "first_detected_episode_date": "2026-11-03",
       "last_mentioned_podcast": "Latent Space: The AI Engineer Podcast",
       "last_mentioned_episode_title": "Inside the AI Training Data Market \u2014 Gabe Greenberg, G2i",
       "last_mentioned_episode_date": "2026-11-27",
@@ -70253,61 +70371,216 @@ const dashboardData = {
       "NVDA",
       "HOOD"
     ]
+  },
+  "760": {
+    "id": 755,
+    "insight_id": 760,
+    "podcast_episode_id": 751,
+    "overview": "The non-obvious setup here is that Dell is not treating AI as a software feature layer; he is treating it as an operating-system redesign for the whole company. The useful signal is not just that Dell is pushing AI internally, but that he is explicitly mapping processes end to end, deciding which functions are worth preserving, and replacing legacy workflows with specification-led execution by small senior teams plus autonomous coding agents. That is a materially different posture from the more common enterprise pattern of sprinkling copilots on top of unchanged processes.\n\nAnother important wrinkle is that Dell\u2019s framing of AI infrastructure demand is not \u201chyperscalers win everything.\u201d He describes a progression from labs to hyperscalers to more distributed providers, with a world where compute ends up \u201ceverywhere\u201d much like electricity. That matters because it implies a broader supply chain and a more fragmented customer base than the market often assumes, which can favor firms that are good at speed, integration, and deployment logistics rather than just raw scale.\n\nThe financing history is also more revealing than the headline deal narrative. The go-private and EMC transactions are presented not simply as capital-structure moves, but as mechanisms that changed the company\u2019s time horizon, allowed aggressive reinvestment, and created room to use balance sheet assets strategically. That lens helps explain why Dell keeps emphasizing speed, modularity, and execution: he is viewing corporate structure, product design, and customer deployment as one connected system.",
+    "key_takeaways_detailed": [],
+    "investment_thesis": "The actionable takeaway is to watch Dell Technologies as an AI infrastructure and execution story, not just as a PC/server cyclical. The key question is whether the company can convert internal AI process redesign into measurable margin, cycle-time, and productivity gains while simultaneously monetizing the external AI buildout through servers, networking, storage, and modular deployment. The practical watchpoints are: whether revenue per employee and operating leverage continue to improve, whether AI infrastructure growth remains broad enough to outlast a hyperscaler-only phase, and whether modular deployment actually shortens customer commissioning timelines. If those indicators hold, the market can support a higher-quality earnings profile than a plain hardware multiple would imply. If they stall, the AI narrative remains more about demand smoothing than durable economic advantage. A second implication is that vendor selection may hinge on integration speed and financing flexibility. Dell\u2019s comments suggest that buyers want a partner that can pre-test, pre-integrate, and ship faster, while also handling the messy realities of power, permitting, and site constraints. That keeps attention on execution quality, supply-chain reliability, and capital discipline rather than on AI enthusiasm alone.",
+    "ticker_analysis": {
+      "DELL": {
+        "rationale": "Dell Technologies is the core public-market expression of the episode. Michael Dell says the company is reworking internal processes around AI, using autonomous coding agents, and benefiting from AI infrastructure demand that is growing more than a hundred percent in its server and networking business over recent quarters.",
+        "positioning": "Watch / constructive",
+        "risk": "The thesis weakens if AI-related growth normalizes faster than expected, if internal productivity claims do not show up in reported margins and operating leverage, or if supply-chain and power constraints slow delivery."
+      },
+      "VMW": {
+        "rationale": "VMware is central to the financing logic of the EMC acquisition. Michael Dell says EMC\u2019s 80% economic interest in VMware helped secure debt and reduced the equity check needed for the transaction.",
+        "positioning": "Watch / legacy value reference",
+        "risk": "The risk is that the strategic value of VMware is overstated in hindsight, or that the financing benefit does not translate into sustained value creation for Dell Technologies shareholders."
+      }
+    },
+    "positioning_guidance": "",
+    "risk_factors": [],
+    "contrarian_signals": [
+      "Dell\u2019s AI productivity gains remain anecdotal and do not appear in reported margin expansion or cycle-time disclosures.",
+      "AI infrastructure demand becomes too concentrated in a small number of hyperscaler customers.",
+      "Power, permitting, or supply-chain constraints prevent modular deployments from scaling economically.",
+      "Enterprise AI adoption stays stuck at isolated tool use rather than process redesign."
+    ],
+    "catalysts": [
+      "Next 10-Q / 10-K cycle: evidence of margin and productivity improvement from internal AI redesign.",
+      "Quarterly server and networking results: confirmation that AI infrastructure growth is still accelerating.",
+      "Customer deployment updates: more evidence that modular data centers are reducing commissioning time.",
+      "Capital allocation or financing disclosures: signs that Dell can keep funding AI-related growth without balance-sheet strain."
+    ],
+    "related_insights": null,
+    "audio_timestamp_start": null,
+    "audio_timestamp_end": null,
+    "transcript_excerpt": null,
+    "created_at": "2026-12-03T20:02:57.333250",
+    "updated_at": "2026-12-04 02:02:57",
+    "episode_evidence": "Michael Dell: \"Now we have four to six people who are incredibly talented, world-class architects, they write an very detailed specification and they work with the autonomous coding agents and in a couple of weeks, that is an enormous change.\"\nMichael Dell: \"I stood up in front of our team, and I said, we're going to have a new competitor in five years. This competitor is going to be in every business that we're in, except they're going to be faster, more innovative, lower cost, and they're going to put us out of business.\"\nMichael Dell: \"The thing I'm most surprised by is, this is going to sound a little weird, is how slow it's been.\"\nMichael Dell: \"So, we were able to, with these racks showing up on a daily basis, within 24 hours, they were generating tokens because we'd already tested them and it was a total construction site.\"\nMichael Dell: \"Because EMC had an 80% economic interest in VMware, which was a public company in New York Stock Exchange, we could use that security to get a whole bunch of debt, and it was also one of the lower points for interest rates, and we only had to put up $4 billion in equity.\"",
+    "falsification_tracks": [
+      "By FY2027 10-K, Dell Technologies should show materially higher operating income per employee and revenue per employee versus the pre-AI modernization baseline; if either metric is flat or down by more than 10%, the productivity thesis is weakened.",
+      "By Nov. 2027 10-K, Dell Technologies should disclose continued AI server and networking growth above 25% year over year; if growth falls below that threshold, the demand-acceleration thesis loses support.",
+      "By Dec. 31, 2027, market or customer disclosures tied to Dell Technologies should show modular data center deployments cutting time-to-commissioning by at least 20% versus conventional builds; if not, the modular speed claim is not holding.",
+      "By FY2026 10-K, Dell Technologies should be able to point to improved gross margin or operating margin from AI-related mix and process redesign; if margins do not improve by at least 100 basis points from the modernization baseline, the thesis is weaker.",
+      "By the next SEC filing cycle after any major AI capex program update, if Dell Technologies\u2019 disclosed order backlog or customer pipeline tied to AI infrastructure is below 2x the recent quarterly AI infrastructure revenue run rate, the demand narrative becomes harder to sustain."
+    ],
+    "schema_version": 1,
+    "model_used": "gpt-5.4-mini",
+    "input_tokens": 9175,
+    "output_tokens": 1481,
+    "cost_usd": 0.006772874999999999,
+    "attempt_count": 1,
+    "generation_mode": "extraction",
+    "insight_title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+    "source_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "source_date": "2026-12-03",
+    "key_tickers": [
+      "DELL"
+    ]
+  },
+  "761": {
+    "id": 756,
+    "insight_id": 761,
+    "podcast_episode_id": 750,
+    "overview": "The non-obvious read is that the episode is not really about an AI rally or a simple valuation debate; it is about a temporary suppression of funding stress in a sector whose constraint set is physical, financial, and mechanical at the same time. Charlie\u2019s more interesting point is that policy support can improve price action without improving the underlying buildout equation, so the market can look healthier while the bottleneck actually gets more expensive to solve. That makes the episode useful less as a call on next week\u2019s tape and more as a framework for identifying when AI strength is still a reflexive liquidity trade versus when it starts to convert into self-funding industrial capacity. The other subtle point is that volatility structure matters as much as fundamentals here: if VVIX stays elevated and credit spreads start to leak wider again, the path can change quickly even if headline index price action remains constructive.",
+    "key_takeaways_detailed": [],
+    "investment_thesis": "The actionable setup is to treat the current AI-led rebound as a repricing of left-tail risk, not proof that the long-duration AI capex cycle is fixed. Worth watching is whether funding conditions, especially cash-bond and CDS spreads tied to hyperscaler and data-center financing, keep improving after the policy support fades. If spreads stabilize and electricity buildout proxies improve, the rally can extend; if not, the current strength may be a window to reduce exposure to the most duration-sensitive AI beneficiaries and rotate toward names with cleaner cash generation or more explicit balance-sheet support. The defined-risk SMH/XLE barbell discussed on the show is useful because it expresses both sides of the same macro problem: AI demand can keep semis supported while energy and inflation risk preserve a hedge against the infrastructure constraint. The main practical filter is whether the market is rewarding actual capacity expansion and free-cash-flow resilience, or merely rewarding the policy backstop.",
+    "ticker_analysis": {
+      "NVDA": {
+        "rationale": "Nvidia sits at the center of the episode\u2019s policy-backstop thesis because Charlie repeatedly ties the AI rebound to the 'Jensen' event and the broader idea that AI is now treated as too big to fail. The name matters as a proxy for how much of the AI complex is being supported by expectations of intervention rather than by near-term fundamental relief.",
+        "positioning": "Watch",
+        "risk": "If the policy halo fades and financing spreads widen again, Nvidia can reprice on the realization that the capex funnel still depends on stressed funding and constrained power buildout."
+      },
+      "AMZN": {
+        "rationale": "Amazon is used as evidence that hyperscaler financing needs remain heavy, with the $13 billion convert cited as a sign that issuance digestion is not linear. The convert market appearance matters because it suggests even strong franchises are still leaning on market access to fund AI-related spending.",
+        "positioning": "Watch",
+        "risk": "The risk is that convert issuance keeps expanding while free-cash-flow improvement fails to keep pace, which would confirm that funding pressure has merely been deferred."
+      },
+      "AAPL": {
+        "rationale": "Apple is framed as an anti-AI, cash-rich contrast name, with buybacks presented as evidence of a different kind of capital allocation regime. It matters because Charlie contrasts cash returners with capex-heavy AI beneficiaries.",
+        "positioning": "Relative Buy",
+        "risk": "If liquidity leadership narrows and Apple loses its relative-performance cushion, the cash-return premium can compress even if the company remains fundamentally strong."
+      },
+      "SMH": {
+        "rationale": "SMH is the semiconductor leg of the expressed barbell, and it captures the upside from continued AI investment and any momentum that comes from the intervention-driven risk-on move. It is the cleanest liquid expression of AI compute exposure in the episode.",
+        "positioning": "Watch",
+        "risk": "Semis are vulnerable if the market decides that the AI capex cycle is being funded at too high a cost, or if higher rates and weaker credit digestion hit multiples."
+      },
+      "XLE": {
+        "rationale": "XLE is the hedge leg of the barbell, reflecting the episode\u2019s electricity, inflation, and energy-scarcity concerns. It also serves as a proxy for the idea that AI infrastructure can push on power and commodity constraints rather than solve them.",
+        "positioning": "Watch",
+        "risk": "If oil and energy prices roll over and the inflation impulse fades, XLE loses its value as a compensating leg against the AI/electricity bottleneck thesis."
+      }
+    },
+    "positioning_guidance": "",
+    "risk_factors": [],
+    "contrarian_signals": [
+      "Credit spreads tighten while hyperscaler issuance remains heavy, suggesting the market is happily absorbing the capex wave.",
+      "VVIX collapses toward the low 80s or below, implying less demand for wings and a narrower distribution of outcomes.",
+      "AI leaders keep outperforming despite weak incremental earnings revisions, indicating positioning and reflexivity are still dominant.",
+      "Electricity and grid-related capex accelerates faster than expected, reducing the bottleneck narrative sooner than anticipated.",
+      "Energy rolls over sharply while inflation prints cool, removing the need for an energy hedge leg."
+    ],
+    "catalysts": [
+      "Next CPI print if lower energy prices feed through to a downside surprise.",
+      "Any new large hyperscaler debt or convert issuance announcement that tests market digestibility.",
+      "A fresh widening in IG cash-bond spreads or CDS tied to AI-linked financing.",
+      "A sustained move in VVIX back above 90, signaling renewed tail-risk demand.",
+      "Follow-through above the S&P 500 200-day moving average, confirming the intervention-led rebound is still intact."
+    ],
+    "related_insights": null,
+    "audio_timestamp_start": null,
+    "audio_timestamp_end": null,
+    "transcript_excerpt": null,
+    "created_at": "2026-12-03T20:03:04.480599",
+    "updated_at": "2026-12-04 02:03:04",
+    "episode_evidence": "Charlie McElligott: So AI is too big to fail, and in that case, the intervention, the Trump put effectively that we saw last week with in video with Jensen with AI, has stopped the bleeding, yet it actually creates the conditions again to have the same problems in 2027, because it keeps squeezing more blood from the stone, the capex trickle down, the financing required, the funding pressure that creates, the tighter financial conditions, and all that stuff.\nCharlie McElligott: It depends on electricity that we don't have and cannot possibly build in the time frame we need to build it. It's that simple. And so that has to get reconciled somehow, and it seems really clear, the Trump administration is saying, look, we're going to intervene, we're going, you know, the Trump put us in play that clearly is what sparked this rally that we're seeing is taking us above the 200-day moving average today.\nCharlie McElligott: If you continue seeing the credit leaking wider spread widening, you know, in the cash bonds or in the, you know, CDS, then I think that is, you know, a good tell that that financing strain simply doesn't just disappear.\nCharlie McElligott: VVIX, I just say that when volleyball is higher, when VVIX is high, that speaks to demand for tales or demand for the wings, right? The probability distribution is moving wider. The potential for bigger moves to happen is, you know, whether that's down or up is increasing.\nPatrick Ceresna: Including those premiums, the maximum downside is approximately 10% on the SMH allocation and 7% on the XLE before costs and dividends. And the upside remains uncapped with the insurance premiums only reducing our net returns.",
+    "falsification_tracks": [
+      "By 2027-03-31, the gap between AI-related capex growth and operating cash flow does not widen by at least 20% at the major hyperscaler level in 10-Q/10-K filings, which would undermine the claim that financing pressure is still being postponed rather than resolved; source: company 10-Q/10-K filings.",
+      "By 2027-06-30, ICE BofA US IG OAS does not widen by at least 25 bps from the post-intervention levels discussed in the episode, which would weaken the claim that credit is leaking wider again; source: ICE BofA US Corporate Index data.",
+      "By 2027-03-31, CBOE VVIX does not revisit 90 or higher at any point during a new volatility stress window, which would undercut the view that tail-demand remains elevated and the distribution is still widening; source: CBOE VVIX data.",
+      "By 2027-01-31, the S&P 500 remains above its 200-day moving average and does not suffer a drawdown greater than 7% from the episode-date level, which would challenge the short-term de-risking scenario tied to a fading policy backstop; source: S&P Dow Jones Indices.",
+      "By 2027-12-31, U.S. utility-scale power and transmission additions do not accelerate by at least 10% year over year, which would contradict the claim that the electricity bottleneck is too slow to solve on the AI buildout timeline; source: EIA."
+    ],
+    "schema_version": 1,
+    "model_used": "gpt-5.4-mini",
+    "input_tokens": 8797,
+    "output_tokens": 2006,
+    "cost_usd": 0.007812375,
+    "attempt_count": 1,
+    "generation_mode": "extraction",
+    "insight_title": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+    "source_name": "Macro Voices",
+    "source_date": "2026-12-03",
+    "key_tickers": [
+      "NVDA",
+      "AMZN",
+      "AAPL",
+      "SMH",
+      "XLE"
+    ]
   }
 },
   suggestedTerms: [
   {
-    "id": 1373,
-    "term": "factor volatility",
-    "definition": "The episode uses this to describe unusually violent, fast-moving swings in factor performance and market behavior. Brown treats it as a sign that correlations and crowding are changing quickly.",
-    "investment_implications": "When factor volatility spikes, crowded long and short books can move violently against investors, which increases the value of tactical risk control and selective short ideas.",
+    "id": 1379,
+    "term": "race with no finish line",
+    "definition": "Michael Dell uses this phrase to describe the way Dell is continuously reworking itself with AI rather than treating transformation as a one-time project. The idea is that process and product reinvention must keep happening as technology keeps changing.",
+    "investment_implications": "It implies persistent reinvestment in AI-enabled operating leverage, which can support margin and speed advantages over time.",
     "source_type": "auto_extracted",
     "mention_count": 1,
     "source_diversity": 1,
     "relevance_score": 50,
-    "submitted_date": "2026-12-04 00:26:48",
+    "submitted_date": "2026-12-04 02:02:35",
     "priority_score": 80
   },
   {
-    "id": 1374,
-    "term": "low-quality US equities",
-    "definition": "Brown uses this to mean companies with weak predictable revenue growth, weak margins and balance sheets, frequent dilution, and managements that make implausible promises.",
-    "investment_implications": "She argues these are the best short targets in the current regime because speculative support and issuance dynamics can eventually reverse.",
+    "id": 1380,
+    "term": "specification-driven design",
+    "definition": "Michael Dell describes a software-development approach where a small team writes a very detailed specification and works with autonomous coding agents instead of relying on large manual engineering teams. He presents it as a major compression in development cycle time.",
+    "investment_implications": "This is a sign that AI can materially reduce software labor intensity and shorten product cycles for enterprise operators.",
     "source_type": "auto_extracted",
     "mention_count": 1,
     "source_diversity": 1,
     "relevance_score": 50,
-    "submitted_date": "2026-12-04 00:26:48",
+    "submitted_date": "2026-12-04 02:02:35",
     "priority_score": 80
   },
   {
-    "id": 1375,
-    "term": "alpha becomes beta faster",
-    "definition": "Brown is describing a world where AI and modern tooling let more people discover, copy, and crowd the same edge almost immediately.",
-    "investment_implications": "If a strategy\u2019s edge gets copied too quickly, returns can decay faster and hedge funds need to adapt their research and execution process.",
+    "id": 1381,
+    "term": "modular data centers",
+    "definition": "Michael Dell describes containerized, Lego-like data center deployment built from prefabricated pieces rather than fully custom construction. He says this can shorten delivery to 6 months or 18 months if the site already has the slab, power, and permits.",
+    "investment_implications": "Faster deployment can unlock AI infrastructure spend sooner and reduce bottlenecks in power-constrained markets.",
     "source_type": "auto_extracted",
     "mention_count": 1,
     "source_diversity": 1,
     "relevance_score": 50,
-    "submitted_date": "2026-12-04 00:26:48",
+    "submitted_date": "2026-12-04 02:02:35",
     "priority_score": 80
   },
   {
-    "id": 1370,
-    "term": "technical terminator",
-    "definition": "David George uses this phrase for founders who begin with deep technical strength and later become highly effective commercial operators. He presents it as a founder archetype that can produce exceptional companies.",
-    "investment_implications": "It matters because he thinks these founders combine product intuition, technical depth, and commercial intensity, which can create durable competitive advantages.",
+    "id": 1376,
+    "term": "Trump put",
+    "definition": "A policy backstop Charlie McElligott uses to describe government intervention that can stabilize AI-related markets and stop a selloff. He presents it as support that reduces near-term downside without fixing the structural problem.",
+    "investment_implications": "If the backstop works, it can support AI-linked equities and financial conditions in the near term, but it may also defer the next stress event.",
     "source_type": "auto_extracted",
     "mention_count": 1,
     "source_diversity": 1,
     "relevance_score": 50,
-    "submitted_date": "2026-12-03 04:45:50",
+    "submitted_date": "2026-12-04 02:00:06",
     "priority_score": 80
   }
 ],
   podcastGuests: [
   {
-    "id": 129889,
+    "id": 129984,
+    "name": "Michael Dell",
+    "slug": "michael-dell",
+    "bio": null,
+    "known_for": null,
+    "last_main_idea": "Dell argues that AI-driven process redesign and distributed infrastructure demand are still early, and that Dell is positioned to benefit through speed, scale, and modular deployment.",
+    "last_episode_title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "last_episode_date": "2026-12-03",
+    "appearance_count": 1
+  },
+  {
+    "id": 129985,
     "name": "David George",
     "slug": "david-george",
     "bio": null,
@@ -70319,7 +70592,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129890,
+    "id": 129986,
     "name": "Claire Brown",
     "slug": "claire-brown",
     "bio": null,
@@ -70331,7 +70604,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129891,
+    "id": 129987,
     "name": "Andrey Fradkin",
     "slug": "andrey-fradkin",
     "bio": null,
@@ -70343,7 +70616,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129892,
+    "id": 129988,
     "name": "Ray Dalio (2019)",
     "slug": "ray-dalio-2019",
     "bio": null,
@@ -70355,7 +70628,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129893,
+    "id": 129989,
     "name": "Jennifer Bailey (2024)",
     "slug": "jennifer-bailey-2024",
     "bio": null,
@@ -70367,7 +70640,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129894,
+    "id": 129990,
     "name": "OpenAI Life Sciences",
     "slug": "openai-life-sciences",
     "bio": null,
@@ -70379,7 +70652,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129895,
+    "id": 129991,
     "name": "Gavin Baker",
     "slug": "gavin-baker",
     "bio": null,
@@ -70391,7 +70664,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129896,
+    "id": 129992,
     "name": "Carson Block",
     "slug": "carson-block",
     "bio": "Carson Block is the founder of Muddy Waters Research, a short seller known for exposing accounting frauds in global equities.",
@@ -70403,7 +70676,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129898,
+    "id": 129994,
     "name": "Nick Bostrom",
     "slug": "nick-bostrom",
     "bio": null,
@@ -70415,7 +70688,7 @@ const dashboardData = {
     "appearance_count": 2
   },
   {
-    "id": 129897,
+    "id": 129993,
     "name": "Rick Rule",
     "slug": "rick-rule",
     "bio": null,
@@ -70427,7 +70700,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129899,
+    "id": 129995,
     "name": "David Shapiro",
     "slug": "david-shapiro",
     "bio": null,
@@ -70439,7 +70712,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129900,
+    "id": 129996,
     "name": "Recursive Self-Improvement",
     "slug": "recursive-self-improvement",
     "bio": null,
@@ -70451,7 +70724,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129901,
+    "id": 129997,
     "name": "Keller Cliffton",
     "slug": "keller-cliffton",
     "bio": null,
@@ -70463,7 +70736,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129902,
+    "id": 129998,
     "name": "James Gleick",
     "slug": "james-gleick",
     "bio": null,
@@ -70475,7 +70748,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129903,
+    "id": 129999,
     "name": "Zach Reitano",
     "slug": "zach-reitano",
     "bio": null,
@@ -70487,7 +70760,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129904,
+    "id": 130000,
     "name": "Mike Volpi",
     "slug": "mike-volpi",
     "bio": null,
@@ -70499,7 +70772,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129905,
+    "id": 130001,
     "name": "David Orr",
     "slug": "david-orr",
     "bio": null,
@@ -70511,7 +70784,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129906,
+    "id": 130002,
     "name": "Justin Mares",
     "slug": "justin-mares",
     "bio": null,
@@ -70523,7 +70796,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 129907,
+    "id": 130003,
     "name": "Jamin Ball",
     "slug": "deep-dive",
     "bio": null,
@@ -70532,18 +70805,6 @@ const dashboardData = {
     "last_episode_title": "Why Would Anthropic Go Public Now? \u2014 Jamin Ball, Altimeter",
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-11-07",
-    "appearance_count": 1
-  },
-  {
-    "id": 129908,
-    "name": "John Somorjai",
-    "slug": "john-somorjai",
-    "bio": null,
-    "known_for": null,
-    "last_main_idea": "Salesforce's distribution and acquisition platform can rapidly turn AI-native products into high-adoption, outcome-priced workflows, as shown by Finn and Slack.",
-    "last_episode_title": "Inside Salesforce\u2019s $100 Billion M&A Playbook | John Somorjai",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-11-06",
     "appearance_count": 1
   }
 ],
@@ -70979,6 +71240,67 @@ const dashboardData = {
         }
       ]
     }
+  },
+  {
+    "id": 75,
+    "name": "Michael Dell",
+    "slug": "michael-dell",
+    "bio": "Founder and CEO of Dell Technologies. He built his first product as an upgrade kit for IBM computers and has navigated multiple technology cycles across decades.",
+    "known_for": "Building one of the world's largest technology infrastructure companies and being an influential figure in the tech industry.",
+    "net_worth_usd": 37600000000.0,
+    "net_worth_source": "https://www.wikidata.org/wiki/Q218630",
+    "net_worth_updated_at": "2026-03-19T15:06:02.916452",
+    "voice_tone": "",
+    "voice_style": "",
+    "voice_delivery_notes": "",
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-04 02:02:35",
+    "last_episode_title": "Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "last_episode_date": "2026-12-03",
+    "mention_score": 2,
+    "mention_score_decayed": 2,
+    "last_main_idea": "Dell argues that AI-driven process redesign and distributed infrastructure demand are still early, and that Dell is positioned to benefit through speed, scale, and modular deployment.",
+    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-03 \u2022 Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
+    "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
+    "supporting_takeaway": "Michael Dell says software development at Dell has moved from large teams and long schedules to four to six architects using autonomous coding agents in a couple of weeks.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-03-19T21:22:53.714266",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Michael Dell",
+      "fetched_at": "2026-03-20T02:22:53.714063+00:00",
+      "cliff_notes": "Michael Dell founded Dell Technologies in 1984, originally named PCs Limited, at the age of 19. The company quickly grew to become one of the leading computer technology providers, specializing in manufacturing and selling personal computers, servers, and storage devices. Dell's innovative direct-sales model allowed customers to order custom-configured PCs, which streamlined the supply chain and reduced costs. Over the years, Dell Technologies expanded through acquisitions and strategic partnerships, becoming a multinational technology giant. Michael Dell's leadership and vision have been instrumental in shaping the company's success and its impact on the tech industry.",
+      "derived": {
+        "current_role": "Founder and CEO of Dell Technologies",
+        "education": "University of Texas at Austin; dropped out to focus on his business"
+      },
+      "infobox": {
+        "Born": "February 23, 1965",
+        "Nationality": "American"
+      },
+      "lead_paragraphs": [
+        "Michael Dell founded Dell Technologies in 1984, originally named PCs Limited, at the age of 19. The company quickly grew to become one of the leading computer technology providers, specializing in manufacturing and selling personal computers, servers, and storage devices. Dell's innovative direct-sales model allowed customers to order custom-configured PCs, which streamlined the supply chain and reduced costs.",
+        "Over the years, Dell Technologies expanded through acquisitions and strategic partnerships, becoming a multinational technology giant. Michael Dell's leadership and vision have been instrumental in shaping the company's success and its impact on the tech industry."
+      ],
+      "sections": [
+        {
+          "heading": "Dell Technologies",
+          "body": "Michael Dell founded Dell Technologies in 1984, which grew to become one of the world's largest technology infrastructure companies. The company is known for its innovative direct-sales model and its wide range of computer technology products."
+        },
+        {
+          "heading": "Innovation and Growth",
+          "body": "Under Michael Dell's leadership, Dell Technologies has been at the forefront of technological innovation, constantly expanding its product offerings and market reach. The company's growth has been driven by strategic acquisitions, such as the acquisition of EMC Corporation in 2016, which significantly broadened its portfolio."
+        },
+        {
+          "heading": "Philanthropy",
+          "body": "Michael Dell is also known for his philanthropic efforts. Through the Michael & Susan Dell Foundation, he has made significant contributions to various causes, including education, urban health, and family economic stability."
+        }
+      ]
+    },
+    "net_worth": "$37.60B"
   },
   {
     "id": 96,
@@ -71697,6 +72019,33 @@ const dashboardData = {
       ]
     },
     "net_worth": "$7.7M"
+  },
+  {
+    "id": 751,
+    "name": "Charlie McElligott",
+    "slug": "charlie-mcelligott",
+    "bio": "Nomura Global Markets cross-asset strategist.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-04 02:00:06",
+    "last_episode_title": "MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+    "last_podcast_name": "Macro Voices",
+    "last_episode_date": "2026-12-03",
+    "mention_score": 1,
+    "mention_score_decayed": 1,
+    "last_main_idea": "Policy support may keep AI and related equities afloat for now, but Charlie McElligott says the underlying electricity and financing strain is only being postponed, not solved.",
+    "last_proof_cite": "Macro Voices \u2022 2026-12-03 \u2022 MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
+    "last_proof_snippet": "AI is too big to fail, and in that case, the intervention, the Trump put effectively that we saw last week with in video with Jensen with AI, has stopped a bleeding yet.",
+    "supporting_takeaway": "Charlie McElligott says the electricity requirement for AI cannot be met fast enough, so the structural bottleneck remains even after the rally.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 749,
@@ -92736,67 +93085,6 @@ const dashboardData = {
         }
       ]
     }
-  },
-  {
-    "id": 75,
-    "name": "Michael Dell",
-    "slug": "michael-dell",
-    "bio": "Michael Dell is an American businessman and philanthropist, best known as the founder and CEO of Dell Technologies, one of the world's largest technology infrastructure companies.",
-    "known_for": "Building one of the world's largest technology infrastructure companies and being an influential figure in the tech industry.",
-    "net_worth_usd": 37600000000.0,
-    "net_worth_source": "https://www.wikidata.org/wiki/Q218630",
-    "net_worth_updated_at": "2026-03-19T15:06:02.916452",
-    "voice_tone": "",
-    "voice_style": "",
-    "voice_delivery_notes": "",
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-03-17 10:15:16",
-    "last_episode_title": "Stealth Startups and the Digitization of the Physical World",
-    "last_podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
-    "last_episode_date": "2026-03-17",
-    "mention_score": 1,
-    "mention_score_decayed": 0.0,
-    "last_main_idea": "Travis Kalanick's stealth startup, Cloud Kitchens, has been operating under the radar for seven years.",
-    "last_proof_cite": "All-In with Chamath, Jason, Sacks & Friedberg \u2022 2026-03-17 \u2022 Stealth Startups and the Digitization of the Physical World",
-    "last_proof_snippet": "The company's strategy was to keep its operations secret, even from employees, to maintain a competitive edge.",
-    "supporting_takeaway": "The company's strategy was to keep its operations secret, even from employees, to maintain a competitive edge.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-03-19T21:22:53.714266",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Michael Dell",
-      "fetched_at": "2026-03-20T02:22:53.714063+00:00",
-      "cliff_notes": "Michael Dell founded Dell Technologies in 1984, originally named PCs Limited, at the age of 19. The company quickly grew to become one of the leading computer technology providers, specializing in manufacturing and selling personal computers, servers, and storage devices. Dell's innovative direct-sales model allowed customers to order custom-configured PCs, which streamlined the supply chain and reduced costs. Over the years, Dell Technologies expanded through acquisitions and strategic partnerships, becoming a multinational technology giant. Michael Dell's leadership and vision have been instrumental in shaping the company's success and its impact on the tech industry.",
-      "derived": {
-        "current_role": "Founder and CEO of Dell Technologies",
-        "education": "University of Texas at Austin; dropped out to focus on his business"
-      },
-      "infobox": {
-        "Born": "February 23, 1965",
-        "Nationality": "American"
-      },
-      "lead_paragraphs": [
-        "Michael Dell founded Dell Technologies in 1984, originally named PCs Limited, at the age of 19. The company quickly grew to become one of the leading computer technology providers, specializing in manufacturing and selling personal computers, servers, and storage devices. Dell's innovative direct-sales model allowed customers to order custom-configured PCs, which streamlined the supply chain and reduced costs.",
-        "Over the years, Dell Technologies expanded through acquisitions and strategic partnerships, becoming a multinational technology giant. Michael Dell's leadership and vision have been instrumental in shaping the company's success and its impact on the tech industry."
-      ],
-      "sections": [
-        {
-          "heading": "Dell Technologies",
-          "body": "Michael Dell founded Dell Technologies in 1984, which grew to become one of the world's largest technology infrastructure companies. The company is known for its innovative direct-sales model and its wide range of computer technology products."
-        },
-        {
-          "heading": "Innovation and Growth",
-          "body": "Under Michael Dell's leadership, Dell Technologies has been at the forefront of technological innovation, constantly expanding its product offerings and market reach. The company's growth has been driven by strategic acquisitions, such as the acquisition of EMC Corporation in 2016, which significantly broadened its portfolio."
-        },
-        {
-          "heading": "Philanthropy",
-          "body": "Michael Dell is also known for his philanthropic efforts. Through the Michael & Susan Dell Foundation, he has made significant contributions to various causes, including education, urban health, and family economic stability."
-        }
-      ]
-    },
-    "net_worth": "$37.60B"
   },
   {
     "id": 66,
