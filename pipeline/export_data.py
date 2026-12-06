@@ -85,6 +85,7 @@ def _count_podcasts_analyzed_today() -> int:
 
 
 SUMMARY_OVERRIDES_PATH = Path(__file__).parent / "summary_overrides.json"
+EPISODE_EXCLUDES_PATH = Path(__file__).parent / "episode_excludes.json"
 
 
 
@@ -104,6 +105,87 @@ def _load_override_rules():
         return json.loads(SUMMARY_OVERRIDES_PATH.read_text(encoding="utf-8"))
     except FileNotFoundError:
         return {}
+
+
+def _load_episode_excludes():
+    """Return (episode_ids, insight_ids) that must never be written to the public site."""
+    try:
+        data = json.loads(EPISODE_EXCLUDES_PATH.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return set(), set()
+    ep_ids, insight_ids = set(), set()
+    for r in data.get("excludes") or []:
+        if not isinstance(r, dict):
+            continue
+        if r.get("podcast_episode_id") is not None:
+            ep_ids.add(int(r["podcast_episode_id"]))
+        if r.get("insight_id") is not None:
+            insight_ids.add(int(r["insight_id"]))
+    return ep_ids, insight_ids
+
+
+def _as_int(value):
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None
+
+
+def _record_is_excluded_episode(obj, ep_ids, insight_ids):
+    """True if this card/insight/deep-dive record belongs to an excluded episode."""
+    if not isinstance(obj, dict) or (not ep_ids and not insight_ids):
+        return False
+    peid = _as_int(obj.get("podcast_episode_id"))
+    if peid is not None and peid in ep_ids:
+        return True
+    iid = _as_int(obj.get("insight_id"))
+    if iid is not None and iid in insight_ids:
+        return True
+    rid = _as_int(obj.get("id"))
+    if rid is not None and rid in insight_ids:
+        return True
+    # podcast_summaries.json uses id = podcast_episodes.id and has episode_title.
+    # Do not treat pundit/guest/overton ids as episode ids (they also have an "id").
+    if (
+        rid is not None
+        and rid in ep_ids
+        and ("episode_title" in obj or "podcast_name" in obj)
+        and "last_episode_title" not in obj
+    ):
+        return True
+    return False
+
+
+def _drop_excluded_episodes(obj, ep_ids=None, insight_ids=None):
+    """Remove excluded episode cards from lists and Deep Dive maps (in place)."""
+    if ep_ids is None or insight_ids is None:
+        ep_ids, insight_ids = _load_episode_excludes()
+    if not ep_ids and not insight_ids:
+        return obj
+    if isinstance(obj, list):
+        kept = []
+        for item in obj:
+            _drop_excluded_episodes(item, ep_ids, insight_ids)
+            if not _record_is_excluded_episode(item, ep_ids, insight_ids):
+                kept.append(item)
+        obj[:] = kept
+        return obj
+    if isinstance(obj, dict):
+        drop_keys = []
+        for key, value in obj.items():
+            if isinstance(value, (dict, list)):
+                _drop_excluded_episodes(value, ep_ids, insight_ids)
+            if isinstance(value, dict) and (
+                _record_is_excluded_episode(value, ep_ids, insight_ids)
+                or (str(key).isdigit() and int(key) in insight_ids)
+            ):
+                drop_keys.append(key)
+        for key in drop_keys:
+            del obj[key]
+        return obj
+    return obj
+
+
 
 
 TITLE_FIELDS = ("episode_title", "title", "insight_title")
@@ -477,6 +559,7 @@ def _apply_summary_overrides(obj):
                 for v in o:
                     final_tickers(v)
         final_tickers(obj)
+    _drop_excluded_episodes(obj)
     return obj
 
 

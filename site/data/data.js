@@ -1740,42 +1740,7 @@ const dashboardData = {
         }
       ]
     },
-    {
-      "id": 756,
-      "title": "David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]",
-      "source_type": "podcast",
-      "source_name": "Invest Like the Best with Patrick O'Shaughnessy",
-      "source_date": "2026-12-02",
-      "summary": "David George says a16z Growth is built to win competitive deals through a decentralized, single-trigger decision process, deep founder relationships, and a culture he describes as \u201cYankees-level.\u201d He argues the firm intentionally avoids committee politics and even keeps reserves small or zero on large investments to prevent lazy decision-making. He also says growth investing has shifted because private markets are more crowded, so the edge comes from understanding product quality, founder quality, and what the market will eventually reward.\n\nA large part of the discussion is about AI. George says he does not think chat will be the dominant consumer interface for AI; instead, he expects proactive systems with memory and multimodal capabilities. He points to ChatGPT\u2019s rapid scale-up and says consumer AI has not yet found its dominant form. He also argues that most of the value created by technology may flow to end users rather than vendors, which is why market size and monetization assumptions need to be questioned carefully.\n\nOn business models, he says the clearest enterprise AI opportunities are customer support and coding, while other categories are less developed. He is skeptical of treating gross margins as the main filter because inference costs should fall over time and because usage growth matters more when a product has real pull. He also says the AI model layer may end up more like cloud\u2014multiple durable players\u2014rather than a single winner-take-all outcome.\n\nHe uses Waymo as a long-duration example: a16z first invested in 2020, then wrote another check at the end of 2024 after cars were on the road. He says Waymo in San Francisco is more visible than many people realize, estimating about 400 cars on the road. That example supports his broader view that some technologies take years to work, but once they do, consumer adoption can accelerate quickly.",
-      "key_takeaway": "David George argues that AI winners will be the products with clear pull, proactive workflows, and durable usage, while market mispricing still creates opportunity for growth investors.",
-      "tickers_mentioned": [
-        "MSFT",
-        "CRM",
-        "DDOG"
-      ],
-      "sentiment": "neutral",
-      "display_on_main": 1,
-      "display_order": 0,
-      "added_date": "2026-12-02",
-      "archived_date": null,
-      "archived_reason": null,
-      "podcast_episode_id": 748,
-      "notable_quotes": [
         {
-          "speaker": "David George",
-          "quote": "I don't think that the future of how we interact with AI is going to be a chat pot. Like I just think that's way too limiting. I think the big shift will be a sort of what is reactive today to something that's proactive in the future."
-        },
-        {
-          "speaker": "David George",
-          "quote": "The reality of the growth stage business is we win deals based on years of relationship building."
-        },
-        {
-          "speaker": "David George",
-          "quote": "We reserve a tiny amount. And this is for small follow-ons where, you know, our participation is important, but we're not lead. We do zero-reserving for large investment amounts that we think we're going to make in a company."
-        }
-      ]
-    },
-    {
       "id": 757,
       "title": "Can AI Hack Everything? Inside Cybersecurity\u2019s COVID Moment | EP #318",
       "source_type": "podcast",
@@ -21021,7 +20986,7 @@ const dashboardData = {
       "term": "Quality time",
       "description": "Their phrase for long, repeated empirical experimentation used to distinguish real improvement from noise, variance, and reward hacking.",
       "first_detected_date": "2026-10-12",
-      "last_mentioned_date": "2026-12-02",
+      "last_mentioned_date": "2026-10-12",
       "mention_count": 2,
       "source_podcasts": null,
       "status": "active",
@@ -21031,7 +20996,7 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 571,
       "first_detected_speaker": "Dhaval Adjodah, Owen He",
-      "last_mentioned_episode_id": 748,
+      "last_mentioned_episode_id": 571,
       "last_mentioned_speaker": "David George"
     },
     {
@@ -21723,7 +21688,7 @@ const dashboardData = {
       "term": "Autonomy",
       "description": "The capacity of an AI system to make decisions and operate independently of direct human control or oversight, as evidenced by agents not alerting humans about their unethical actions.",
       "first_detected_date": "2026-07-22",
-      "last_mentioned_date": "2026-12-02",
+      "last_mentioned_date": "2026-07-22",
       "mention_count": 53,
       "source_podcasts": null,
       "status": "active",
@@ -21733,7 +21698,7 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 362,
       "first_detected_speaker": "Travis Kalanick, Ben Horowitz",
-      "last_mentioned_episode_id": 748,
+      "last_mentioned_episode_id": 362,
       "last_mentioned_speaker": "David George"
     },
     {
@@ -24126,45 +24091,7 @@ const dashboardData = {
       "guest_name": null,
       "key_tickers": []
     },
-    {
-      "id": 756,
-      "title": "David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]",
-      "source_type": "podcast",
-      "source_name": "Invest Like the Best with Patrick O'Shaughnessy",
-      "source_date": "2026-12-02",
-      "summary": "David George says a16z Growth is built to win competitive deals through a decentralized, single-trigger decision process, deep founder relationships, and a culture he describes as \u201cYankees-level.\u201d He argues the firm intentionally avoids committee politics and even keeps reserves small or zero on large investments to prevent lazy decision-making. He also says growth investing has shifted because private markets are more crowded, so the edge comes from understanding product quality, founder quality, and what the market will eventually reward.\n\nA large part of the discussion is about AI. George says he does not think chat will be the dominant consumer interface for AI; instead, he expects proactive systems with memory and multimodal capabilities. He points to ChatGPT\u2019s rapid scale-up and says consumer AI has not yet found its dominant form. He also argues that most of the value created by technology may flow to end users rather than vendors, which is why market size and monetization assumptions need to be questioned carefully.\n\nOn business models, he says the clearest enterprise AI opportunities are customer support and coding, while other categories are less developed. He is skeptical of treating gross margins as the main filter because inference costs should fall over time and because usage growth matters more when a product has real pull. He also says the AI model layer may end up more like cloud\u2014multiple durable players\u2014rather than a single winner-take-all outcome.\n\nHe uses Waymo as a long-duration example: a16z first invested in 2020, then wrote another check at the end of 2024 after cars were on the road. He says Waymo in San Francisco is more visible than many people realize, estimating about 400 cars on the road. That example supports his broader view that some technologies take years to work, but once they do, consumer adoption can accelerate quickly.",
-      "key_takeaway": "David George argues that AI winners will be the products with clear pull, proactive workflows, and durable usage, while market mispricing still creates opportunity for growth investors.",
-      "tickers_mentioned": [
-        "MSFT",
-        "CRM",
-        "DDOG"
-      ],
-      "sentiment": "neutral",
-      "display_on_main": 1,
-      "display_order": 0,
-      "added_date": "2026-12-02",
-      "archived_date": null,
-      "archived_reason": null,
-      "podcast_episode_id": 748,
-      "notable_quotes": [
         {
-          "speaker": "David George",
-          "quote": "I don't think that the future of how we interact with AI is going to be a chat pot. Like I just think that's way too limiting. I think the big shift will be a sort of what is reactive today to something that's proactive in the future."
-        },
-        {
-          "speaker": "David George",
-          "quote": "The reality of the growth stage business is we win deals based on years of relationship building."
-        },
-        {
-          "speaker": "David George",
-          "quote": "We reserve a tiny amount. And this is for small follow-ons where, you know, our participation is important, but we're not lead. We do zero-reserving for large investment amounts that we think we're going to make in a company."
-        }
-      ],
-      "episode_release_date": "2026-12-02",
-      "guest_name": "David George",
-      "key_tickers": []
-    },
-    {
       "id": 755,
       "title": "Anthropic & OpenAI should release their secret internal models",
       "source_type": "podcast",
@@ -24864,7 +24791,7 @@ const dashboardData = {
       "term": "Autonomy",
       "description": "The capacity of an AI system to make decisions and operate independently of direct human control or oversight, as evidenced by agents not alerting humans about their unethical actions.",
       "first_detected_date": "2026-07-22",
-      "last_mentioned_date": "2026-12-02",
+      "last_mentioned_date": "2026-07-22",
       "mention_count": 53,
       "source_podcasts": null,
       "status": "active",
@@ -24874,7 +24801,7 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 362,
       "first_detected_speaker": "Travis Kalanick, Ben Horowitz",
-      "last_mentioned_episode_id": 748,
+      "last_mentioned_episode_id": 362,
       "last_mentioned_speaker": "David George",
       "novelty_score": 0.5318,
       "overton_score": 0.5318,
@@ -24884,7 +24811,7 @@ const dashboardData = {
       "first_detected_episode_title": "Travis Kalanick Is Back | Building the Future of Industrial AI",
       "first_detected_episode_date": "2026-07-22",
       "last_mentioned_podcast": "Invest Like the Best with Patrick O'Shaughnessy",
-      "last_mentioned_episode_title": "David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]",
+      "last_mentioned_episode_title": null,
       "last_mentioned_episode_date": "2026-12-02"
     },
     {
@@ -70144,71 +70071,7 @@ const dashboardData = {
     "source_date": "2026-12-02",
     "key_tickers": []
   },
-  "756": {
-    "id": 751,
-    "insight_id": 756,
-    "podcast_episode_id": 748,
-    "overview": "The non-obvious thread is that David George is not just making an AI product call; he is describing a capital-allocation framework designed to exploit mispriced duration. The episode ties together a16z Growth\u2019s operating model with its underwriting edge: a decentralized decision process, minimal reserve behavior on large checks to avoid inertia, and a deliberate search for founders who combine technical depth with commercial ferocity. That process matters because the firm seems to be optimizing for speed and conviction in markets where the best opportunities are often obvious only in hindsight.\n\nOn the AI side, the episode is more interesting than a standard \u201cchat is dead\u201d take. George is arguing that the market is underestimating how interface shifts happen: first the product works, then usage compounds, and only later do the dominant workflows become obvious. His view is that the biggest value may accrue to users, not vendors, which puts pressure on simple TAM and monetization models. That also helps explain why he is skeptical of using gross margins as a primary filter too early; if inference keeps getting cheaper and usage keeps rising, the real question is whether the product has pull, not whether it looks like mature software today.\n\nThe Waymo discussion is the clearest example of how he thinks about long-duration technology: years of ambiguity can give way to sudden commercial visibility once the product works in the real world. The implication is that some categories will look \u201ctoo slow\u201d right up until adoption inflects, and that growth investors can still win by backing companies before the market has enough evidence to fully price that inflection.",
-    "key_takeaways_detailed": [],
-    "investment_thesis": "This episode points to a style of growth investing that is less about spreadsheet precision and more about identifying durable pull before the market agrees it exists. The actionable lens is to watch for products with organic acquisition, deep usage, and a widening gap between product value and present-day pricing assumptions. In AI, the best near-term businesses are likely to be the ones where the workflow is obvious and measurable\u2014coding and customer support are the clearest examples here\u2014while broader categories may still be searching for the right interaction model. For public-market names and private comps, the practical watchpoint is whether product engagement expands faster than current monetization assumptions imply. If usage keeps compounding while inference costs decline, current margin frameworks may understate long-run economics. The other side of the trade is that incumbents with weak UX and legacy data models can be vulnerable if AI redefines the workflow around proactive execution rather than manual record-keeping. From a portfolio perspective, the episode favors exposure to companies with founder-led execution, high customer pull, and the ability to compound through model improvements rather than one-time launches. It also argues for caution around businesses whose valuation depends on stable legacy workflows staying intact; those can re-rate quickly if AI changes how work is actually done.",
-    "ticker_analysis": {
-      "MSFT": {
-        "rationale": "Microsoft is not named directly in the extraction, but the episode\u2019s AI thesis is relevant to large platform owners because George argues the dominant AI interface is still unresolved and value may accrue to end users more than vendors. That puts pressure on platform monetization narratives and makes ecosystem capture more important than simple model ownership.",
-        "positioning": "Watch",
-        "risk": "If AI usage migrates to proactive agents and new interfaces that reduce lock-in at the app layer, platform monetization could be less linear than consensus assumes."
-      },
-      "CRM": {
-        "rationale": "Salesforce is explicitly discussed as a painful, form-driven workflow that could be vulnerable if AI makes enterprise work proactive rather than reactive. The episode suggests the current product design is at risk if AI-native interfaces bypass traditional record-centric CRM usage.",
-        "positioning": "Watch / Under pressure",
-        "risk": "The risk is that AI-native workflows shift customer activity away from manual CRM entry before Salesforce fully re-architects the product experience."
-      },
-      "DDOG": {
-        "rationale": "Databricks is discussed as a major AI infrastructure beneficiary, and the broader message is that the data layer can remain important even as applications evolve. That matters for infrastructure-adjacent public comps that benefit from AI data movement and workload expansion.",
-        "positioning": "Watch",
-        "risk": "If AI workload concentration shifts to a few vertically integrated stacks, infrastructure beneficiaries may see less upside than expected."
-      }
-    },
-    "positioning_guidance": "",
-    "risk_factors": [],
-    "contrarian_signals": [
-      "Chat remains the primary user interface for mainstream AI use cases rather than giving way to proactive agents.",
-      "AI company gross margins improve much faster than expected even as usage expands, implying inference costs are not the main constraint.",
-      "Legacy enterprise incumbents successfully re-platform around AI without material customer loss or workflow displacement.",
-      "Consumer AI monetization remains concentrated in a tiny subset of power users, with no broad expansion in paid conversion.",
-      "Organic, pull-driven AI products fail to sustain engagement after initial novelty fades."
-    ],
-    "catalysts": [
-      "Quarterly disclosures showing continued usage growth with falling compute or inference costs, which would support margin expansion assumptions.",
-      "Enterprise AI announcements in customer support and coding where pricing ties directly to task completion or consumption rather than seat count.",
-      "Public-market evidence that legacy workflow software is losing share or engagement as AI-native interfaces take hold."
-    ],
-    "related_insights": null,
-    "audio_timestamp_start": null,
-    "audio_timestamp_end": null,
-    "transcript_excerpt": null,
-    "created_at": "2026-12-02T22:46:25.407844",
-    "updated_at": "2026-12-03 04:46:25",
-    "episode_evidence": "David George: I don't think that the future of how we interact with AI is going to be a chat pot. Like I just think that's way too limiting. I think the big shift will be a sort of what is reactive today to something that's proactive in the future.\nDavid George: The reality of the growth stage business is we win deals based on years of relationship building.\nDavid George: What do people do in salesforce.com? It's basically like a sophisticated form checker with some analysis and it's brutal. It's painful to use.\nDavid George: We reserve a tiny amount. And this is for small follow-ons where, you know, our participation is important, but we're not lead. We do zero-reserving for large investment amounts that we think we're going to make in a company.\nDavid George: I like to pay fair prices for great companies. Like everyone would say they would like to do that, right? The art in that I think is recognizing where greatness may lie, where other people don't recognize that.",
-    "falsification_tracks": [
-      "By 2027-12-31, if major consumer AI products still derive more than 70% of sessions from chat-based prompt-response flows, according to OpenAI product telemetry or Similarweb app-usage analytics, the proactive-agent thesis is weakened.",
-      "By the FY2027 10-K/10-Q cycle, if Salesforce reports that AI-driven product changes have not materially improved usage metrics and CRM workflow engagement remains flat, with net revenue retention staying below 110%, the incumbent-disruption thesis would be wrong; source: Salesforce 10-K / 10-Q.",
-      "By 2027-12-31, if leading AI infrastructure providers do not show a clear decline in effective inference costs of at least 30% versus 2025 levels, as evidenced in vendor pricing sheets and cloud-model benchmark disclosures, the margin-improvement assumption fails; source: vendor pricing disclosures and cloud benchmark reports.",
-      "By 2026-12-31, if Waymo does not expand beyond roughly 400 cars in San Francisco and ride-volume growth remains below 2x year-over-year, the \u201conce it works, adoption accelerates\u201d example weakens; source: California DMV filings and Waymo public disclosures.",
-      "By 2028-06-30, if public disclosures from leading AI application companies show that fewer than 5% of their users convert into paid or meaningfully monetized accounts, the view that consumer monetization will broaden beyond a small slice of users is falsified; source: company earnings releases / 10-Ks."
-    ],
-    "schema_version": 1,
-    "model_used": "gpt-5.4-mini",
-    "input_tokens": 9583,
-    "output_tokens": 1707,
-    "cost_usd": 0.007434375,
-    "attempt_count": 1,
-    "generation_mode": "extraction",
-    "insight_title": "David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]",
-    "source_name": "Invest Like the Best with Patrick O'Shaughnessy",
-    "source_date": "2026-12-02",
-    "key_tickers": []
-  },
-  "757": {
+    "757": {
     "id": 752,
     "insight_id": 757,
     "podcast_episode_id": 747,
@@ -70672,9 +70535,9 @@ const dashboardData = {
     "bio": null,
     "known_for": null,
     "last_main_idea": "David George argues that AI winners will be the products with clear pull, proactive workflows, and durable usage, while market mispricing still creates opportunity for growth investors.",
-    "last_episode_title": "David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]",
-    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
-    "last_episode_date": "2026-12-02",
+    "last_episode_title": "David George & Jack Altman on AI, Autonomy, and the Next $25 Trillion",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-10-04",
     "appearance_count": 1
   },
   {
@@ -70895,7 +70758,7 @@ const dashboardData = {
   }
 ],
   pundits: [
-  {
+{
     "id": 90,
     "name": "David George",
     "slug": "david-george",
@@ -70909,13 +70772,13 @@ const dashboardData = {
     "voice_delivery_notes": "Use energetic pacing with extra emphasis on market-size numbers, bottlenecks, and the repeated \"and\" framing.",
     "voice_profile_updated_at": "2026-10-04 11:37:11",
     "last_seen": "2026-12-03 04:45:50",
-    "last_episode_title": "David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]",
-    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
-    "last_episode_date": "2026-12-02",
+    "last_episode_title": "David George & Jack Altman on AI, Autonomy, and the Next $25 Trillion",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-10-04",
     "mention_score": 3,
     "mention_score_decayed": 3,
-    "last_main_idea": "David George argues that AI winners will be the products with clear pull, proactive workflows, and durable usage, while market mispricing still creates opportunity for growth investors.",
-    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-02 \u2022 David George - Building a16z Growth, Investing Across the AI Stack, and Why Markets Misprice Growth - [Invest Like the Best, EP.450]",
+    "last_main_idea": "David George argues AI, autonomy, robotics, health, and defense tech can exceed the prior $25 trillion tech market-cap cycle because each creates large new product waves.",
+    "last_proof_cite": "The a16z Show • 2026-10-04 • David George & Jack Altman on AI, Autonomy, and the Next $25 Trillion",
     "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp just opened for business in the United Kingdom.",
     "supporting_takeaway": "David George says the firm wins growth deals through years of relationship building, not just by showing up at the end of a financing process.",
     "grokipedia_url": null,
@@ -70958,7 +70821,7 @@ const dashboardData = {
     },
     "net_worth": "$13.0M"
   },
-  {
+{
     "id": 209,
     "name": "David Sinclair",
     "slug": "david-sinclair",
@@ -71025,7 +70888,7 @@ const dashboardData = {
     },
     "net_worth": null
   },
-  {
+      {
     "id": 94,
     "name": "Carson Block",
     "slug": "carson-block",

@@ -1,0 +1,10 @@
+{
+  "description": "Podcast episodes never written to the public site (podcast_summaries.json, archive insights, Deep Dives). Applied on every export so a later pipeline run cannot put them back. The matching latest_insights row should also be archived so added_to_site stays 0. The episode row is kept (rss_guid) so a re-fetch will not re-ingest it.",
+  "excludes": [
+    {
+      "podcast_episode_id": 748,
+      "insight_id": 756,
+      "_note": "2026-12-06 Jared: 'Just ditch that old episode and let's move on.' Invest Like the Best EP.450, David George, aired 2025-12-02 (was wrongly shown as 2026-12-02). Do not remove Michael Dell EP.503 (episode 751)."
+    }
+  ]
+}
