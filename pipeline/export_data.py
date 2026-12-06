@@ -142,16 +142,18 @@ def _record_is_excluded_episode(obj, ep_ids, insight_ids):
     if iid is not None and iid in insight_ids:
         return True
     rid = _as_int(obj.get("id"))
-    if rid is not None and rid in insight_ids:
-        return True
     # podcast_summaries.json uses id = podcast_episodes.id and has episode_title.
     # Do not treat pundit/guest/overton ids as episode ids (they also have an "id").
-    if (
+    # Also do not treat that episode id as an insight id: excluded insight 756
+    # (ILTB EP.450) must not hide later podcast_episodes.id 756 (Ode).
+    is_episode_summary = (
         rid is not None
-        and rid in ep_ids
         and ("episode_title" in obj or "podcast_name" in obj)
         and "last_episode_title" not in obj
-    ):
+    )
+    if rid is not None and rid in insight_ids and not is_episode_summary:
+        return True
+    if is_episode_summary and rid in ep_ids:
         return True
     return False
 
