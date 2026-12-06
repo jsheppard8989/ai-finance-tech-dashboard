@@ -1172,25 +1172,24 @@ def process_transcript_file(transcript_path: Path, client_info, db) -> Optional[
             pass
 
     # Hard stop: do not analyze or add to DB anything before Feb 2026.
-    # If we don't have a sidecar published date, the AI-derived date can be wrong
-    # (we'd otherwise skip legitimate recent episodes and then pipeline-health
-    # will forever show "Not in DB yet" for that RSS item).
+    # Previously, a pre-cutoff AI date with no RSS sidecar was restamped to
+    # date.today(), which published Invest Like the Best EP.450 (aired 2025-12-02)
+    # as 2026-12-02 (card 748). Skip instead, sidecar or not; do not invent a date.
+    # To recover a recent episode the model dated too early, add a sidecar date
+    # and clear the processed marker, then re-run.
     try:
-        from cutoff_date import CUTOFF_DATE_ISO
-        from datetime import date as _date
-        cutoff = _date.fromisoformat(CUTOFF_DATE_ISO)
-        if episode_date < cutoff:
-            if sidecar_has_date:
-                print(
-                    f"    ⏭ Skipping (published {episode_date} is before Feb 2026 cutoff; sidecar date present)"
-                )
-                mark_transcript_processed(transcript_path, -1)
-                return None
-            # Clamp: trust "recentness" more than AI date when we have no sidecar.
-            episode_date = date.today()
-            print(
-                f"    ⚠ Clamping episode_date to {episode_date} (AI inferred {analysis.get('episode_date','')} < cutoff; no sidecar date)"
+        from cutoff_date import should_skip_episode_date
+        if should_skip_episode_date(episode_date):
+            why = (
+                "sidecar date present"
+                if sidecar_has_date
+                else "no sidecar date; inferred date kept, not restamped"
             )
+            print(
+                f"    ⏭ Skipping (published {episode_date} is before Feb 2026 cutoff; {why})"
+            )
+            mark_transcript_processed(transcript_path, -1)
+            return None
     except Exception:
         pass
 
