@@ -69,6 +69,12 @@ def render_markdown(body: str) -> str:
             items = "".join("<li>" + _inline(_BULLET_RE.sub("", e)) + "</li>" for e in esc)
             out.append(f"<ul>{items}</ul>")
             continue
+        om = re.match(r"^(\d{1,3})\. ", lines[0])
+        if om and all(re.match(r"^\d{1,3}\. ", l) for l in lines):
+            items = "".join("<li>" + _inline(re.sub(r"^\d{1,3}\. ", "", e)) + "</li>" for e in esc)
+            start = int(om.group(1))
+            out.append(f'<ol start="{start}">{items}</ol>' if start != 1 else f"<ol>{items}</ol>")
+            continue
         m = re.match(r"^(#{1,3}) (.+)$", lines[0])
         if m and len(lines) == 1:
             lvl = len(m.group(1)) + 3  # h4..h6 inside the card
@@ -76,6 +82,19 @@ def render_markdown(body: str) -> str:
             continue
         out.append("<p>" + "<br>".join(_inline(e) for e in esc) + "</p>")
     return "\n".join(out)
+
+
+def thesis_summary(body: str) -> str:
+    """The Thesis section's bold sentence, verbatim (markers stripped), or '' if there is none.
+    Used for the short homepage summary card; the full piece opens in a modal."""
+    m = re.search(r"^## Thesis\b[^\n]*\n+(.*?)(?=^## |\Z)", body, re.S | re.M)
+    if not m:
+        return ""
+    for para in re.split(r"\n\s*\n", m.group(1).strip()):
+        pm = re.fullmatch(r"\*\*(.+?)\*\*", para.strip(), re.S)
+        if pm:
+            return " ".join(pm.group(1).split())
+    return ""
 
 
 def latest_post(src_dir: Path = SRC_DIR):
@@ -96,8 +115,12 @@ def build(src_dir: Path = SRC_DIR) -> dict:
     post = latest_post(src_dir)
     if not post:
         return {"empty": True}
-    return {"title": html.escape(post["title"], quote=False), "date": post["date"],
-            "author": html.escape(post["author"], quote=False), "html": render_markdown(post["body"])}
+    out = {"title": html.escape(post["title"], quote=False), "date": post["date"],
+           "author": html.escape(post["author"], quote=False), "html": render_markdown(post["body"])}
+    summary = thesis_summary(post["body"])
+    if summary:  # optional: the homepage card shows it above a "Read the full commentary" button
+        out["summary"] = _inline(html.escape(summary, quote=False))
+    return out
 
 
 BAKE_START = "<!--commentary-lastgood:start-->"

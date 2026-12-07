@@ -2226,23 +2226,77 @@
       .plumbing-expand summary:hover { color: #00d4ff; }
       .plumbing-expand[open] summary { color: #00d4ff; }
       .plumbing-expand .expand-content { color: #8892b0; font-size: 0.68rem; line-height: 1.45; margin-top: 0.35rem; padding-left: 0.5rem; border-left: 2px solid rgba(0, 212, 255, 0.2); }
-      /* Market Commentary fills its card. clamp() is the no-JS fallback; fitCommentary() refines it. */
-      #market-commentary { display: flex; flex-direction: column; }
-      #commentary-body { font-size: clamp(15px, 0.55rem + 0.45vw, 20px); overflow-wrap: anywhere; }
-      #commentary-body.fit-box { flex: 1 1 0; min-height: 0; overflow: hidden; }
+      /* Market Commentary: short summary card on the home page; the full piece opens in a modal. */
+      #market-commentary { border-color: rgba(0, 212, 255, 0.35); }
+      #market-commentary .mc-kicker { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: #00d4ff; margin: 0 0 0.35rem; }
+      #market-commentary .mc-title { color: #e6f1ff; font-size: 1.25rem; font-weight: 700; line-height: 1.25; margin: 0 0 0.3rem; }
+      #market-commentary .mc-meta { color: #9ca3af; font-size: 0.78rem; margin: 0 0 0.7rem; }
+      #market-commentary .mc-summary { color: #cbd5e1; font-size: 1.02rem; line-height: 1.55; margin: 0 0 0.9rem; font-weight: 600; overflow-wrap: anywhere; }
+      .mc-btn { display: inline-block; background: #00d4ff; color: #0a192f; border: 0; border-radius: 8px; padding: 0.65rem 1.1rem; font-size: 0.95rem; font-weight: 700; cursor: pointer; font-family: inherit; }
+      .mc-btn:hover { background: #5ee7ff; }
+      .mc-btn:focus-visible, .mc-close:focus-visible { outline: 3px solid #fbbf24; outline-offset: 2px; }
+      .mc-btn.mc-btn-ghost { background: transparent; color: #00d4ff; border: 1px solid #00d4ff; }
+      .mc-btn.mc-btn-ghost:hover { background: rgba(0, 212, 255, 0.12); }
+      dialog#commentary-modal { margin: auto; inset: 0; padding: 0; border: 1px solid rgba(0, 212, 255, 0.4); border-radius: 12px; background: #0f2540; color: #cbd5e1; width: min(820px, calc(100vw - 1.5rem)); max-height: calc(100dvh - 1.5rem); overflow: hidden; }
+      dialog#commentary-modal[open] { display: flex; flex-direction: column; }
+      dialog#commentary-modal::backdrop { background: rgba(2, 8, 20, 0.78); }
+      #commentary-modal .mc-head { display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.9rem 1rem; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+      #commentary-modal .mc-head-text { flex: 1; min-width: 0; }
+      #commentary-modal .mc-head h2 { margin: 0 0 0.2rem; font-size: 1.15rem; color: #e6f1ff; line-height: 1.3; }
+      #commentary-modal .mc-head .mc-meta { margin: 0; color: #9ca3af; font-size: 0.78rem; }
+      .mc-close { flex: none; background: transparent; color: #e6f1ff; border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 8px; min-width: 44px; min-height: 44px; font-size: 1.4rem; line-height: 1; cursor: pointer; }
+      .mc-close:hover { background: rgba(255, 255, 255, 0.1); }
+      #commentary-modal .mc-scroll { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 1rem 1.1rem 1.25rem; font-size: 1rem; line-height: 1.6; overflow-wrap: anywhere; }
+      #commentary-modal .mc-scroll h4, #commentary-modal .mc-scroll h5, #commentary-modal .mc-scroll h6 { color: #00d4ff; font-size: 1.05rem; margin: 1.4rem 0 0.5rem; }
+      #commentary-modal .mc-scroll p { margin: 0 0 0.85rem; }
+      #commentary-modal .mc-scroll strong { color: #e6f1ff; }
+      #commentary-modal .mc-scroll ul, #commentary-modal .mc-scroll ol { margin: 0 0 0.85rem; padding-left: 1.4rem; }
+      #commentary-modal .mc-scroll li { margin-bottom: 0.6rem; }
+      #commentary-modal .mc-scroll a { color: #7dd3fc; text-decoration: underline; }
+      #commentary-modal .mc-foot { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: space-between; align-items: center; padding: 0.75rem 1rem; border-top: 1px solid rgba(255, 255, 255, 0.12); background: rgba(0, 0, 0, 0.2); }
+      #commentary-modal .mc-foot span { color: #9ca3af; font-size: 0.85rem; }
+      body.mc-open { overflow: hidden; }
     </style>
     <div class="plumbing-widgets" style="margin: 1rem 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.75rem;">
-      <!-- Market Commentary (Ric's latest post; site/data/commentary/latest.json) -->
-      <div class="card" id="market-commentary" style="padding: 0.75rem; margin-bottom: 0;">
-        <h3 style="font-size: 0.9rem; color: #00d4ff; margin-bottom: 0.25rem;">📝 Market Commentary</h3>
-        <div id="commentary-meta" style="color: #6b7280; font-size: 0.62rem; margin-bottom: 0.35rem;"></div>
-        <div id="commentary-title" style="color: #e6f1ff; font-size: 0.8rem; font-weight: 600; margin-bottom: 0.35rem;"></div>
-        <div id="commentary-body" class="commentary-body" style="color: #a8b2d1; line-height: 1.45;">
-          <span style="color: #a8b2d1;">Loading commentary…</span>
-        </div>
+      <!-- Market Commentary (Ric's latest post; site/data/commentary/latest.json): short summary card + full piece in a modal -->
+      <div class="card" id="market-commentary" style="padding: 1rem 1.15rem; margin-bottom: 0;">
+        <p class="mc-kicker">📝 Market Commentary</p>
+        <h2 class="mc-title" id="commentary-title"></h2>
+        <p class="mc-meta" id="commentary-meta"></p>
+        <p class="mc-summary" id="commentary-summary"><span>Loading commentary…</span></p>
+        <button type="button" class="mc-btn" id="commentary-open" aria-haspopup="dialog" hidden>Read the full commentary</button>
+        <noscript><p class="mc-meta">Turn on JavaScript to read the full commentary.</p></noscript>
         <!--commentary-lastgood:start--><!--commentary-lastgood:end-->
       </div>
     </div>
+    <dialog id="commentary-modal" aria-labelledby="commentary-modal-title">
+      <div class="mc-head">
+        <div class="mc-head-text">
+          <h2 id="commentary-modal-title"></h2>
+          <p class="mc-meta" id="commentary-modal-meta"></p>
+        </div>
+        <button type="button" class="mc-close" id="commentary-close" aria-label="Close full commentary">×</button>
+      </div>
+      <div class="mc-scroll" id="commentary-body" tabindex="0"></div>
+      <div class="mc-foot">
+        <span>Want the next one in your inbox?</span>
+        <span>
+          <button type="button" class="mc-btn mc-btn-ghost" id="commentary-to-signup">Get new research by email ↓</button>
+          <button type="button" class="mc-btn mc-btn-ghost" id="commentary-close2">Close</button>
+        </span>
+      </div>
+    </dialog>
+    <section id="signup" class="card signup-card" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">Get new research by email</h2>
+      <p class="signup-dek">New research pieces. Email only, unsubscribe anytime.</p>
+      <form class="signup-form" action="https://app.kit.com/forms/10236979/subscriptions" method="post" accept-charset="utf-8" data-sv-form="10236979" data-uid="7ac38e24ff">
+        <label class="signup-label" for="signup-email">Email Address</label>
+        <input id="signup-email" type="email" name="email_address" autocomplete="email" required>
+        <button type="submit" class="signup-submit">Subscribe</button>
+      </form>
+      <p class="signup-note">We won't send you spam. Unsubscribe at any time.</p>
+    </section>
+
     <!-- Latest research piece (the Research menu now holds theses only) -->
     <style>
       #latest-piece { margin: 1rem 0 1.25rem; padding: 1rem 1.15rem; }
@@ -2266,17 +2320,6 @@
       <p class="lp-dek">For the next 12 to 24 months, an AI chip is only worth as much as the energized megawatt under it.</p>
     </section>
 
-
-    <section id="signup" class="card signup-card" aria-labelledby="signup-heading">
-      <h2 id="signup-heading">Get new research by email</h2>
-      <p class="signup-dek">New research pieces. Email only, unsubscribe anytime.</p>
-      <form class="signup-form" action="https://app.kit.com/forms/10236979/subscriptions" method="post" accept-charset="utf-8" data-sv-form="10236979" data-uid="7ac38e24ff">
-        <label class="signup-label" for="signup-email">Email Address</label>
-        <input id="signup-email" type="email" name="email_address" autocomplete="email" required>
-        <button type="submit" class="signup-submit">Subscribe</button>
-      </form>
-      <p class="signup-note">We won't send you spam. Unsubscribe at any time.</p>
-    </section>
 
     <div class="grid">
       <!-- Left Column - Portfolio + Overton Window -->
@@ -2324,9 +2367,13 @@
 
     <script>
       // Market Commentary: newest post rendered (and HTML-escaped) by pipeline/export_commentary.py.
+      // The home page shows a short summary card; the full piece opens in an accessible modal.
       (function () {
         const bodyEl = document.getElementById('commentary-body');
-        if (!bodyEl) return;
+        const dlg = document.getElementById('commentary-modal');
+        const openBtn = document.getElementById('commentary-open');
+        const summaryEl = document.getElementById('commentary-summary');
+        if (!bodyEl || !dlg || !openBtn) return;
         // Fallback chain: live latest.json -> last copy this browser saw -> copy baked into the
         // page at deploy -> only then "coming soon". A failed fetch never blanks a known post.
         const KEY = 'commentary:lastgood';
@@ -2337,11 +2384,22 @@
         const render = c => {
           const d = new Date(c.date + 'T12:00:00');
           const when = isNaN(d) ? c.date : d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
-          document.getElementById('commentary-meta').innerHTML = when + (c.author ? ' · ' + c.author : '');  // author is pre-escaped
+          const meta = when + (c.author ? ' · ' + c.author : '');  // author is pre-escaped
+          document.getElementById('commentary-meta').innerHTML = meta;
           document.getElementById('commentary-title').innerHTML = c.title || '';
+          document.getElementById('commentary-modal-title').innerHTML = c.title || '';
+          document.getElementById('commentary-modal-meta').innerHTML = meta;
+          if (c.summary) {
+            summaryEl.innerHTML = c.summary;  // pre-escaped by export_commentary.py
+          } else {  // older stored post with no summary field: first paragraph of the body
+            const tmp = document.createElement('div'); tmp.innerHTML = c.html;
+            const first = tmp.querySelector('p');
+            summaryEl.textContent = first ? first.textContent : '';
+          }
           bodyEl.innerHTML = c.html;  // pre-escaped by export_commentary.py
+          openBtn.hidden = false;
         };
-        const fallback = () => { const c = newest(stored(), baked()); if (c) render(c); else bodyEl.textContent = 'First commentary coming soon'; };
+        const fallback = () => { const c = newest(stored(), baked()); if (c) render(c); else { summaryEl.textContent = 'First commentary coming soon'; openBtn.hidden = true; } };
         fallback();  // show the last good post right away, then upgrade to the live one
         fetch('./data/commentary/latest.json?v=' + Date.now(), { cache: 'no-store' })
           .then(r => { if (!r.ok) throw new Error('latest.json HTTP ' + r.status); return r.json(); })
@@ -2350,36 +2408,36 @@
             render(c);
             try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (_) {}
           })
-          .catch(fallback)
-          .then(fitCommentary);
+          .catch(fallback);
 
-        // Fit-to-box: binary-search the largest font size whose text fits the space the
-        // grid row gives this card. Never overflows: if even the readable minimum does not
-        // fit (single-column mobile, or this card sets the row height), fall back to normal
-        // flow at the clamp() size so the card grows instead of clipping.
-        function fitCommentary() {
-          const narrow = window.matchMedia('(max-width: 600px)').matches;
-          const MIN = narrow ? 15 : 14, MAX = 22;
-          bodyEl.style.fontSize = '';
-          bodyEl.classList.add('fit-box');
-          const avail = bodyEl.clientHeight;
-          const fits = px => { bodyEl.style.fontSize = px + 'px'; return bodyEl.scrollHeight <= avail + 1; };
-          if (narrow || avail < 40 || !fits(MIN)) {
-            bodyEl.classList.remove('fit-box');
-            bodyEl.style.fontSize = '';
-            return;
+        // Modal: native <dialog> (showModal) gives Esc-to-close, a focus trap and an inert page behind it.
+        let opener = null;
+        const closeModal = () => { if (dlg.open) dlg.close(); };
+        openBtn.addEventListener('click', () => {
+          opener = openBtn;
+          if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+          document.body.classList.add('mc-open');
+          bodyEl.scrollTop = 0;
+          document.getElementById('commentary-close').focus();
+        });
+        dlg.addEventListener('close', () => {
+          document.body.classList.remove('mc-open');
+          if (opener) opener.focus();
+        });
+        dlg.addEventListener('click', e => { if (e.target === dlg) closeModal(); });  // backdrop click
+        dlg.addEventListener('keydown', e => { if (e.key === 'Escape' && !dlg.showModal) closeModal(); });
+        document.getElementById('commentary-close').addEventListener('click', closeModal);
+        document.getElementById('commentary-close2').addEventListener('click', closeModal);
+        document.getElementById('commentary-to-signup').addEventListener('click', () => {
+          opener = null;  // focus goes to the signup field instead
+          closeModal();
+          const sig = document.getElementById('signup');
+          if (sig) {
+            sig.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            const em = document.getElementById('signup-email');
+            if (em) em.focus({ preventScroll: true });
           }
-          let lo = MIN, hi = MAX;
-          while (hi - lo > 0.25) { const mid = (lo + hi) / 2; if (fits(mid)) lo = mid; else hi = mid; }
-          bodyEl.style.fontSize = lo.toFixed(2) + 'px';
-        }
-        let t;
-        const refit = () => { clearTimeout(t); t = setTimeout(fitCommentary, 120); };
-        window.addEventListener('resize', refit);
-        window.addEventListener('load', refit);
-        if (document.fonts && document.fonts.ready) document.fonts.ready.then(refit);
-        const grid = bodyEl.closest('.plumbing-widgets');
-        if (grid && window.ResizeObserver) new ResizeObserver(refit).observe(grid);
+        });
       })();
     </script>
     <!-- Disclaimer -->

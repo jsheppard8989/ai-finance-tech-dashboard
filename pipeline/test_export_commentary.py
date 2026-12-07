@@ -90,3 +90,52 @@ def test_bake_embeds_last_good_and_keeps_it_on_empty(tmp_path):
     assert json.loads(blob) == data
     assert ec.bake(page, data) and page.read_text().count('id="commentary-lastgood"') == 1
     assert not ec.bake(page, {"empty": True}) and json.loads(page.read_text().split('lastgood">', 1)[1].split("</script>", 1)[0]) == data
+
+
+THESIS_POST = """---
+title: T
+date: 2026-12-06
+author: Ric Santori
+---
+**Published now.**
+
+## Thesis (OPINION)
+
+**The rally is "real" & it buys time.**
+
+Not this one.
+
+## Why
+
+1. **First (OPINION).** body
+
+2. second [x](https://e.com/a)
+
+- bullet
+"""
+
+
+def test_summary_is_thesis_bold_sentence_verbatim_and_escaped(tmp_path):
+    (tmp_path / "2026-12-06.md").write_text(THESIS_POST)
+    d = ec.build(tmp_path)
+    assert d["summary"] == 'The rally is "real" &amp; it buys time.'
+    assert "Not this one" not in d["summary"]
+
+
+def test_no_thesis_means_no_summary(tmp_path):
+    (tmp_path / "2026-10-23.md").write_text(POST)
+    assert "summary" not in ec.build(tmp_path)
+
+
+def test_numbered_items_render_as_ordered_lists(tmp_path):
+    (tmp_path / "2026-12-06.md").write_text(THESIS_POST)
+    h = ec.build(tmp_path)["html"]
+    assert "<ol><li><strong>First (OPINION).</strong> body</li></ol>" in h
+    assert '<ol start="2"><li>second <a href="https://e.com/a"' in h
+    assert "<ul><li>bullet</li></ul>" in h
+
+
+def test_home_card_has_modal_and_signup_hook():
+    html = (Path(__file__).resolve().parents[1] / "site" / "index.html").read_text()
+    assert 'id="commentary-modal"' in html and "Read the full commentary" in html
+    assert 'id="commentary-to-signup"' in html and "showModal" in html
