@@ -1,5 +1,25 @@
 [
   {
+    "id": 765,
+    "podcast_name": "The Circuit",
+    "episode_title": "AWS re:Invent, AI diffusion, and more AI compute and adoption trends.",
+    "episode_date": "2026-12-07",
+    "summary": "Ben Bajarin and Jay Goldberg frame AWS re:Invent as a moment where AI is moving from pilots to production and into a broader \"diffusion cycle.\" They argue that many enterprises now treat AI as just another software workload, so the winning stack has to solve governance, telemetry, compliance, and security rather than only chase model novelty.\n\nThey contrast analyst reactions that called the event \"boring\" with enterprise developers who found it practical. Jay Goldberg says an SRE at a fintech/SaaS company kept coming back to the fact that they use Bedrock because it is already in their data environment, which means it is covered by SLAs and the clients. That, in their view, is the core of AWS\u2019s enterprise stickiness.\n\nBen Bajarin is especially constructive on AWS because of its data gravity, customer telemetry, broad model choice on Bedrock, and the new open-weight model Ergo. He says Nitro has a shield that can keep even Amazon from seeing customer data when third-party models are run on Amazon hardware, which he sees as a major trust advantage for regulated enterprises.\n\nThey also discuss AWS Trainium SR3 and the idea that fast decode will matter for inference-heavy, security-sensitive workloads such as real-time threat analysis. On the broader infrastructure side, they debate whether the market could see a GPU glut next year depending on how much power comes online, and they also touch on Marvell, Lumentum, Momentum, and Credo, where the market seems skeptical despite some long-term logic around networking and optics.\n\nTheir overall view is that enterprise AI adoption is less about hype and more about practical deployment details, and that AWS is positioned to benefit if the enterprise inference wave continues. At the same time, they flag risks around overbuilding GPU supply, security assumptions, and execution complexity in semiconductor and networking deals.",
+    "key_takeaways": [
+      "Ben Bajarin says AI is moving from pilots to production and into a diffusion cycle as enterprises scale beyond the first wave of spenders.",
+      "Jay Goldberg says the most important customer objection is often not model quality but that Bedrock is already in the enterprise data environment, which keeps the workload covered by SLAs and clients.",
+      "Ben Bajarin says AWS looks better positioned for enterprise inference because of data gravity, telemetry, governance, and the breadth of model choice on Bedrock.",
+      "Ben Bajarin says Nitro has a shield for open-weight workloads so that even Amazon cannot see customer data when third-party models are run on Amazon hardware.",
+      "Ben Bajarin says Ergo is a good model that is not frontier level but is close, and he thinks that matters because Amazon is pretty reliant on Anthropic models.",
+      "Ben Bajarin says there is a big demand for fast decode, and he ties that to real-time threat analysis that needs super low latency.",
+      "Jay Goldberg says the market reaction to Marvell and Momentum is skeptical, with both stocks down, which he says is weird for an acquisition.",
+      "Ben Bajarin says the GPU market could face a glut next year depending on what power comes online and what gets delayed.",
+      "Ben Bajarin says the criticism of Credo is that copper will matter less than fiber in the future, but he also says copper does not go away anytime soon."
+    ],
+    "investment_thesis": "AWS may capture enterprise AI inference because enterprises want AI where their data already lives, with Nitro and Bedrock reducing trust and compliance friction.",
+    "key_tickers": null
+  },
+  {
     "id": 764,
     "podcast_name": "The a16z Show",
     "episode_title": "Databricks CEO Ali Ghodsi: \u201cAI Kind of Manages Me\u201d",

@@ -32,6 +32,42 @@
       ]
     },
     {
+      "id": 775,
+      "title": "AWS re:Invent, AI diffusion, and more AI compute and adoption trends.",
+      "source_type": "podcast",
+      "source_name": "The Circuit",
+      "source_date": "2026-12-07",
+      "summary": "Ben Bajarin and Jay Goldberg frame AWS re:Invent as a moment where AI is moving from pilots to production and into a broader \"diffusion cycle.\" They argue that many enterprises now treat AI as just another software workload, so the winning stack has to solve governance, telemetry, compliance, and security rather than only chase model novelty.\n\nThey contrast analyst reactions that called the event \"boring\" with enterprise developers who found it practical. Jay Goldberg says an SRE at a fintech/SaaS company kept coming back to the fact that they use Bedrock because it is already in their data environment, which means it is covered by SLAs and the clients. That, in their view, is the core of AWS\u2019s enterprise stickiness.\n\nBen Bajarin is especially constructive on AWS because of its data gravity, customer telemetry, broad model choice on Bedrock, and the new open-weight model Ergo. He says Nitro has a shield that can keep even Amazon from seeing customer data when third-party models are run on Amazon hardware, which he sees as a major trust advantage for regulated enterprises.\n\nThey also discuss AWS Trainium SR3 and the idea that fast decode will matter for inference-heavy, security-sensitive workloads such as real-time threat analysis. On the broader infrastructure side, they debate whether the market could see a GPU glut next year depending on how much power comes online, and they also touch on Marvell, Lumentum, Momentum, and Credo, where the market seems skeptical despite some long-term logic around networking and optics.\n\nTheir overall view is that enterprise AI adoption is less about hype and more about practical deployment details, and that AWS is positioned to benefit if the enterprise inference wave continues. At the same time, they flag risks around overbuilding GPU supply, security assumptions, and execution complexity in semiconductor and networking deals.",
+      "key_takeaway": "AWS may capture enterprise AI inference because enterprises want AI where their data already lives, with Nitro and Bedrock reducing trust and compliance friction.",
+      "tickers_mentioned": [
+        "AMZN",
+        "MRVL",
+        "LITE",
+        "CRDO"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-07",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 765,
+      "notable_quotes": [
+        {
+          "speaker": "Ben Bajarin",
+          "quote": "We are at this point where we're going to we're moving from pilots to production production."
+        },
+        {
+          "speaker": "Jay Goldberg",
+          "quote": "For him what mattered most just kept coming back to that is like we just use bedrock because it's it's already in their data environment."
+        },
+        {
+          "speaker": "Ben Bajarin",
+          "quote": "But I didn't know is that basically nitro has a shield for the way that it handles open weight so if you are running for example anthropic on Amazon hardware right and that's is using nitro even Amazon can't see your data."
+        }
+      ]
+    },
+    {
       "id": 771,
       "title": "Top 100 Papers of 2026 \u2014 NeurIPS 2026 Preview with alphaXiv",
       "source_type": "podcast",
@@ -377,7 +413,7 @@
         "DELL"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-03",
       "archived_date": null,
@@ -18517,6 +18553,24 @@
   "definitions": [],
   "overton": [
     {
+      "id": 394,
+      "term": "context",
+      "description": "The enterprise-specific information an AI system needs in order to be useful, including meetings, data, permissions, and institutional knowledge. Ghodsi treats this as the real bottleneck in enterprise AI.",
+      "first_detected_date": "2026-12-07",
+      "last_mentioned_date": "2026-12-07",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Investors should focus on products that connect models to enterprise context, because better models alone may not translate into enterprise value without it.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 764,
+      "first_detected_speaker": "Ali Ghodsi",
+      "last_mentioned_episode_id": 765,
+      "last_mentioned_speaker": "Ali Ghodsi"
+    },
+    {
       "id": 389,
       "term": "post quantum",
       "description": "A cryptography regime designed to remain secure against quantum-enabled attacks or other future cryptanalytic advances. The hosts say systems should migrate in that direction now.",
@@ -18823,6 +18877,24 @@
       "last_mentioned_speaker": "Felix Zulauf"
     },
     {
+      "id": 393,
+      "term": "Inference cloud",
+      "description": "A cloud provider focused on serving inference workloads rather than training. The hosts argue that most real inference capacity sits with hyperscalers, not the smaller GPU rental companies.",
+      "first_detected_date": "2026-11-23",
+      "last_mentioned_date": "2026-12-07",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If inference demand is concentrated at hyperscalers, it strengthens the strategic position of AWS, Google, and similar platforms relative to merchant GPU renters.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 718,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 765,
+      "last_mentioned_speaker": null
+    },
+    {
       "id": 356,
       "term": "export controls",
       "description": "Government restrictions on the transfer of advanced technology, especially chips and related hardware, to China. Carson Block argues they are strategically important and should be enforced more aggressively.",
@@ -18899,8 +18971,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-06",
-      "mention_count": 60,
+      "last_mentioned_date": "2026-12-07",
+      "mention_count": 61,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -18909,8 +18981,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 763,
-      "last_mentioned_speaker": "Sam Altman"
+      "last_mentioned_episode_id": 765,
+      "last_mentioned_speaker": null
     },
     {
       "id": 342,
@@ -19133,8 +19205,8 @@
       "term": "Skew",
       "description": "The pricing imbalance between downside puts and upside calls in options markets.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-11-30",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-07",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High skew can make downside protection expensive and shape which option structures are attractive.",
@@ -19143,7 +19215,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 741,
+      "last_mentioned_episode_id": 765,
       "last_mentioned_speaker": null
     },
     {
@@ -19727,8 +19799,8 @@
       "term": "floor",
       "description": "for digital production by making it easier for anyone to create, but it does not automatically raise the \"ceiling\" of quality; humans still raise the ceiling through boldness, craft, and novel point o",
       "first_detected_date": "2026-10-20",
-      "last_mentioned_date": "2026-12-05",
-      "mention_count": 40,
+      "last_mentioned_date": "2026-12-07",
+      "mention_count": 41,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": null,
@@ -19737,8 +19809,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 592,
       "first_detected_speaker": "Karan Singhal",
-      "last_mentioned_episode_id": 761,
-      "last_mentioned_speaker": "Carmen Li"
+      "last_mentioned_episode_id": 765,
+      "last_mentioned_speaker": null
     },
     {
       "id": 314,
