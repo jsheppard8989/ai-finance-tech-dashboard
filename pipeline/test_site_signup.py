@@ -84,6 +84,21 @@ def test_home_signup_follows_market_commentary():
     assert source.count('id="signup"') == 1 and source.count('id="signup-email"') == 1
 
 
+def test_home_has_compact_signup_above_the_market_commentary():
+    """Dec 6 2026: one compact native Kit form above the fold; the full card stays below the commentary."""
+    source = (SITE / "index.html").read_text(encoding="utf-8")
+    top_at = source.find('id="signup-top"')
+    assert 0 < top_at < source.find('id="market-commentary"') < source.find('id="signup"')
+    block = source[top_at:source.find("</section>", top_at)]
+    assert KIT_ACTION in block and 'method="post"' in block
+    assert 'name="email_address"' in block
+    assert 'data-sv-form="10236979"' in block and 'data-uid="7ac38e24ff"' in block
+    assert KIT_SCRIPT not in block and KIT_EMBED not in block
+    assert source.count(KIT_ACTION) == 2  # compact form + full card, nothing else
+    assert source.count('id="signup-top-email"') == 1
+    assert "trade" not in block.lower() and "bet" not in block.lower().replace("better", "")
+
+
 def test_research_signup_sits_at_end_of_the_piece():
     for name in ALWAYS_PAGES:
         if name == "index.html":
