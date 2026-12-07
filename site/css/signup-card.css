@@ -134,3 +134,82 @@ main ~ #signup.signup-card {
     width: 100%;
   }
 }
+
+/* Compact above-the-fold signup on the home page: label + email + button on one line (desktop), stacked on mobile. */
+.signup-compact {
+  box-sizing: border-box;
+  margin: 1rem 0 0;
+  padding: 0.6rem 0.9rem;
+  background: var(--panel, rgba(255, 255, 255, 0.05));
+  border: 1px solid var(--line, rgba(255, 255, 255, 0.1));
+  border-radius: 12px;
+  color: var(--ink, #e8e8e8);
+}
+
+.signup-compact .signup-compact-form {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.6rem;
+  align-items: center;
+  margin: 0;
+}
+
+.signup-compact .signup-compact-label {
+  flex: 0 0 auto;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--acc, #00d4ff);
+}
+
+.signup-compact input[type="email"] {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+  border: 1px solid var(--line, rgba(255, 255, 255, 0.15));
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--ink, #e8e8e8);
+  font-size: 0.9rem;
+  font-family: inherit;
+}
+
+.signup-compact input[type="email"]::placeholder {
+  color: var(--mut, #8892b0);
+}
+
+.signup-compact input[type="email"]:focus {
+  outline: none;
+  border-color: rgba(0, 212, 255, 0.5);
+  box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.15);
+}
+
+.signup-compact .signup-submit {
+  flex: 0 0 auto;
+  padding: 0.5rem 1.1rem;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #00d4ff 0%, #7b2cbf 100%);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.signup-compact .signup-submit:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .signup-compact .signup-compact-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .signup-compact input[type="email"] {
+    width: 100%;
+    flex: 0 0 auto;
+  }
+  .signup-compact .signup-submit {
+    width: 100%;
+  }
+}
