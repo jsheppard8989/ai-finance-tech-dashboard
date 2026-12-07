@@ -70,12 +70,18 @@ def test_required_pages_have_native_kit_signup():
         _assert_native_kit_card((SITE / name).read_text(encoding="utf-8"), name)
 
 
-def test_home_signup_follows_latest_piece():
+def test_home_signup_follows_market_commentary():
+    """Dec 6 2026: the Market Commentary (summary card + modal) is front and center and the Kit card
+    sits right below it, because the piece points readers to the form just below."""
     source = (SITE / "index.html").read_text(encoding="utf-8")
     signup_at = source.find('id="signup"')
     assert signup_at != -1
     assert 'id="scoreboard-summary"' not in source
-    assert source.find('id="latest-piece"') < signup_at < source.find('<div class="grid">')
+    card_at = source.find('id="market-commentary"')
+    assert 0 < card_at < signup_at < source.find('<div class="grid">')
+    between = source[card_at:signup_at]
+    assert 'id="latest-piece"' not in between  # nothing sits between the commentary and the signup card
+    assert source.count('id="signup"') == 1 and source.count('id="signup-email"') == 1
 
 
 def test_research_signup_sits_at_end_of_the_piece():
