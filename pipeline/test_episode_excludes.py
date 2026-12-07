@@ -51,3 +51,21 @@ def test_apply_summary_overrides_also_drops_excluded_episode():
     }
     export_data._apply_summary_overrides(payload)
     assert [r["id"] for r in payload["insights"]] == [760]
+
+
+def test_episode_id_756_not_dropped_as_insight_756():
+    """Excluded insight 756 must not hide a later episode whose podcast_episodes.id is also 756."""
+    summaries = [
+        {"id": 756, "podcast_name": "Latent Space", "episode_title": "Inside Ode with Anthropic's $1.5B AI Services Bet"},
+        {"id": 748, "podcast_name": "Invest Like the Best", "episode_title": "EP.450 David George"},
+    ]
+    archive = {
+        "insights": [
+            {"id": 756, "podcast_episode_id": 748, "title": "EP.450 David George"},
+            {"id": 765, "podcast_episode_id": 756, "title": "Inside Ode with Anthropic's $1.5B AI Services Bet"},
+        ]
+    }
+    export_data._drop_excluded_episodes(summaries)
+    export_data._drop_excluded_episodes(archive)
+    assert [r["id"] for r in summaries] == [756]
+    assert [r["id"] for r in archive["insights"]] == [765]

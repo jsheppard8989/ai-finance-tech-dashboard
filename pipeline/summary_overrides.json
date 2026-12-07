@@ -3203,7 +3203,14 @@
     {"insight_id": 750, "podcast_episode_id": 739, "_note": "Nov 30 2026 (Tony nightly, G g_fixes_ops_2026-11-30.md 6 FINAL, G approved 10:08 AM CT): garbled 2-year/Fed funds figures reworded to G's exact sentence. Also applied in the DB.", "replacements": [["He framed the market as already tightening via the 2-year at 480 or something above 480, with Fed funds at 4, so he thinks the long end offers the best fixed-income opportunity.", "He said short-term Treasury yields are already doing the tightening, so he thinks the long end offers the best fixed-income opportunity."]]},
     {"insight_id": 751, "podcast_episode_id": 741, "_note": "Dec 1 2026 (Tony nightly, G g_741_fixes_2026-12-01.md): Andrew Liao -> Andrew Liau (H.I.G. Capital); 'He argues...' sentence attributed to Iain Stealey (not Liau). Exact G wording; also applied in the DB. Quotes untouched.", "replacements": [["Andrew Liao", "Andrew Liau"], ["He argues that this supply could create opportunities for active managers, but also says next year’s technical picture may be challenged if issuance keeps coming.", "Iain Stealey argues that hyperscaler supply could create opportunities for active managers, but also says next year’s technical picture may be challenged if issuance keeps coming."]]},
     {"insight_id": 753, "podcast_episode_id": 743, "_note": "Dec 1 2026 (Tony nightly, G g_743_date_2026-12-01.md): 'starting in 2024' -> 'starting back in 2024' in summary/supporting takeaway only; quotes ('starting back and 2024') verbatim. Exact G wording; also applied in the DB.", "replacements": [["over the next few years, starting in 2024", "over the next few years, starting back in 2024"]]},
-    {"insight_id": 754, "podcast_episode_id": 744, "_note": "Dec 2 2026 (Tony nightly, G g_754_fixes_2026-12-02.md pairs 1,2,3,4,5): 'Suitebench' -> SWE-bench (ASR error); 'kill SWE-bench' line moves from Omar to 'one host' (no name inserted); mergeability point to Melvin. Pair 5 is stored-only. Quote text verbatim apart from SWE-bench. Exact G wording; also applied in the DB.", "replacements": [["Omar says Frontier code was designed to kill Suitebench by judging more than correctness, including mergeability and other real-world constraints, while Melvin says evaluators and graders must also become much stronger as models become more capable.", "A host who was on the Frontier Code team at Cognition says Frontier Code was designed to kill SWE-bench. Melvin says it judges more than correctness, including mergeability and other real-world constraints, and that evaluators and graders must also become much stronger as models become more capable."], ["Our explicit goal was to kill Suitebench", "Our explicit goal was to kill SWE-bench"], ["Omar Sanseviero: Our explicit goal was to kill", "one host: Our explicit goal was to kill"], ["Omar Sanseviero says the explicit goal for Frontier code was to kill Suitebench, and that coding evals need to include mergeability and other real-world rubrics.", "A host who was on the Frontier Code team at Cognition says the explicit goal for Frontier Code was to kill SWE-bench. Melvin Johnson says the benchmark judges more than correctness, including mergeability and other real-world rubrics."]], "relabel_quotes": [["Our explicit goal was to kill Suitebench", "one host"]]}
+    {"insight_id": 754, "podcast_episode_id": 744, "_note": "Dec 2 2026 (Tony nightly, G g_754_fixes_2026-12-02.md pairs 1,2,3,4,5): 'Suitebench' -> SWE-bench (ASR error); 'kill SWE-bench' line moves from Omar to 'one host' (no name inserted); mergeability point to Melvin. Pair 5 is stored-only. Quote text verbatim apart from SWE-bench. Exact G wording; also applied in the DB.", "replacements": [["Omar says Frontier code was designed to kill Suitebench by judging more than correctness, including mergeability and other real-world constraints, while Melvin says evaluators and graders must also become much stronger as models become more capable.", "A host who was on the Frontier Code team at Cognition says Frontier Code was designed to kill SWE-bench. Melvin says it judges more than correctness, including mergeability and other real-world constraints, and that evaluators and graders must also become much stronger as models become more capable."], ["Our explicit goal was to kill Suitebench", "Our explicit goal was to kill SWE-bench"], ["Omar Sanseviero: Our explicit goal was to kill", "one host: Our explicit goal was to kill"], ["Omar Sanseviero says the explicit goal for Frontier code was to kill Suitebench, and that coding evals need to include mergeability and other real-world rubrics.", "A host who was on the Frontier Code team at Cognition says the explicit goal for Frontier Code was to kill SWE-bench. Melvin Johnson says the benchmark judges more than correctness, including mergeability and other real-world rubrics."]], "relabel_quotes": [["Our explicit goal was to kill Suitebench", "one host"]]},
+    {
+      "insight_id": 763,
+      "podcast_episode_id": 753,
+      "episode_title": "Deep Dive on Grok Bot 1.0",
+      "_note": "Dec 6 2026 (G, Tony publish-guard block): Latent Space card 763 / ep 753 is about Grok Bot 1.0 (title already correct). Stored text says GroqBot and lists GROQ; global_name_replacements maps GroqBot -> Grok Bot. Drop the Groq ticker (chip company), which is not the subject of this episode.",
+      "drop_tickers": ["GROQ"]
+    }
   ],
   "terms": [
     {
@@ -4105,7 +4112,12 @@
     ["Felix Zulough", "Felix Zulauf"],
     ["Mayhul Nariowala", "Mehul Nariyawala"],
     ["Mayhul", "Mehul"],
-    ["a long technical bet can look uncertain", "a long technical effort can look uncertain"]
+    ["a long technical bet can look uncertain", "a long technical effort can look uncertain"],
+    ["Ode is betting that", "Ode's thesis is that"],
+    ["Covenant is betting that", "Covenant's view is that"],
+    ["are usually a poor bet today", "are usually a poor use of effort today"],
+    ["Jamoth/Paul Habatilla", "Chamath Palihapitiya"],
+    ["Vincent Gave said Saudi Arabia", "Dr. Anas Alhajji said Saudi Arabia"]
   ],
   "global_name_replacements": [
     [
@@ -4783,6 +4795,14 @@
     [
       "Yon Venek",
       "Jan van Eck"
+    ],
+    [
+      "GroqBot",
+      "Grok Bot"
+    ],
+    [
+      "Alo Atomics",
+      "Aalo Atomics"
     ]
   ],
   "name_replacements": [
