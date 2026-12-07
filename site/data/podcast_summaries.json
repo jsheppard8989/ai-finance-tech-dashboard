@@ -1,5 +1,23 @@
 [
   {
+    "id": 764,
+    "podcast_name": "The a16z Show",
+    "episode_title": "Databricks CEO Ali Ghodsi: \u201cAI Kind of Manages Me\u201d",
+    "episode_date": "2026-12-07",
+    "summary": "Ali Ghodsi argues that the main bottleneck for enterprise AI is not model intelligence but context: access to meetings, data, permissions, and institutional knowledge. He says Databricks uses an internal AI system called Gene that prepares his meetings, analyzes financials and org structure, respects access control, and behaves like a management layer that helps him decide what to do.\n\nGhodsi says the practical way to use AI is to ask high-level questions and let the system return options, rather than trying to delegate narrowly. He describes asking Gene about cost cutting, seeing a curve of token spending, and then using that to guide action on Databricks\u2019 smart router, which he says can save up to 60% cost for some engineering groups.\n\nHe believes enterprise diffusion will take five to 10 years, especially because regulated environments slow adoption and because companies need to modernize processes, not just buy models. He also says recursive self-improvement is overhyped, while agents are underhyped as a source of productivity gains, even if the payoff arrives later than marketed.\n\nGhodsi adds that AI value in enterprises will depend on data access, security, governance, and ontology layers. He suggests some SaaS vendors with valuable internal data may move toward higher charges and consumption-based pricing as agents use that data more heavily, while firms that fail to evolve could be disrupted.",
+    "key_takeaways": [
+      "Ali Ghodsi says enterprise AI\u2019s biggest constraint is context, not model intelligence, because models still need access to meetings, data, permissions, and institutional knowledge.",
+      "Ali Ghodsi says Databricks\u2019 Gene prepares his meetings every day and functions like a management layer that helps him manage the business.",
+      "Ali Ghodsi says the right way to use AI is to ask big questions and let Gene return analysis and options, rather than trying to micromanage the system.",
+      "Ali Ghodsi says Databricks\u2019 smart router can save up to 60% cost for some engineering groups.",
+      "Ali Ghodsi says enterprise AI diffusion will take five to 10 years, and that regulation makes diffusion slower.",
+      "Ali Ghodsi says recursive self-improvement is overhyped, while agents are underhyped as a source of economy-wide productivity gains.",
+      "Ali Ghodsi says SaaS vendors that have valuable proprietary data may shift toward consumption-based pricing as agents increase data usage."
+    ],
+    "investment_thesis": "Enterprise AI value will be driven more by context, access control, and ontology than by model intelligence alone.",
+    "key_tickers": null
+  },
+  {
     "id": 763,
     "podcast_name": "The a16z Show",
     "episode_title": "Sam Altman: \u201cWe\u2019re on the Eve of the Singularity\u201d",
