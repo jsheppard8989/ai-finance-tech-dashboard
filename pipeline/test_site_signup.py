@@ -14,7 +14,7 @@ KIT_SCRIPT = (
 CSS_HREF = "./css/signup-card.css"
 SIGNUP_COPY = "Get new research by email"
 
-# Home + in-repo Research menu pages + the retired-page stubs (they keep the signup card).
+# Home + in-repo Research menu pages + the retired-page stubs + archive and Long & Short (all carry the signup card).
 # Dec 4 2026: trade content left the site; the five retired trade URLs are stubs with the card.
 RETIRED_PAGES = [
     "trades.html",
@@ -23,23 +23,24 @@ RETIRED_PAGES = [
     "lrcx-paid-to-wait.html",
     "mu-memory-cycle.html",
 ]
+# Archive and Long & Short are app-style pages (no <main>/<footer>); the card sits at the end of .container.
+APP_PAGES = [
+    "archive.html",
+    "debait.html",
+]
 ALWAYS_PAGES = [
     "index.html",
     "power-bottleneck.html",
     "compute-thesis.html",
     "healthcare.html",
     "qqq-filter.html",
-] + RETIRED_PAGES
-SKIP_PAGES = [
-    "archive.html",
-    "debait.html",
-]
+] + RETIRED_PAGES + APP_PAGES
 
 
 def _required_pages():
-    """Every site page except archive/debait must carry the signup card."""
-    pages = sorted(p.name for p in SITE.glob("*.html") if p.name not in SKIP_PAGES)
-    assert set(pages) == set(ALWAYS_PAGES), "new site page: add it to ALWAYS_PAGES (or SKIP_PAGES)"
+    """Every site page must carry the signup card."""
+    pages = sorted(p.name for p in SITE.glob("*.html"))
+    assert set(pages) == set(ALWAYS_PAGES), "new site page: add it to ALWAYS_PAGES"
     return pages
 
 
@@ -86,19 +87,18 @@ def test_home_signup_follows_market_commentary():
 
 def test_research_signup_sits_at_end_of_the_piece():
     for name in ALWAYS_PAGES:
-        if name == "index.html":
+        if name == "index.html" or name in APP_PAGES:
             continue
         source = (SITE / name).read_text(encoding="utf-8")
         assert source.find("</main>") < source.find('id="signup"') < source.find("<footer>"), name
 
 
-def test_signup_is_not_on_held_or_archive_pages():
-    for name in SKIP_PAGES:
+def test_archive_and_debait_signup_sits_before_the_disclaimer():
+    for name in APP_PAGES:
         source = (SITE / name).read_text(encoding="utf-8")
-        assert 'id="signup"' not in source, name
-        assert KIT_EMBED not in source, name
-        assert "app.kit.com/forms/10236979" not in source, name
-        assert CSS_HREF not in source, name
+        assert source.count('id="signup"') == 1, name
+        assert source.count('id="signup-email"') == 1, name
+        assert source.find('id="signup"') < source.find('class="site-disclaimer"'), name
 
 
 def test_no_kit_embed_script_on_any_site_page():
