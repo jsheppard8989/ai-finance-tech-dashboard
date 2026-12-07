@@ -1,6 +1,37 @@
 {
   "insights": [
     {
+      "id": 774,
+      "title": "Databricks CEO Ali Ghodsi: \u201cAI Kind of Manages Me\u201d",
+      "source_type": "podcast",
+      "source_name": "The a16z Show",
+      "source_date": "2026-12-07",
+      "summary": "Ali Ghodsi argues that the main bottleneck for enterprise AI is not model intelligence but context: access to meetings, data, permissions, and institutional knowledge. He says Databricks uses an internal AI system called Gene that prepares his meetings, analyzes financials and org structure, respects access control, and behaves like a management layer that helps him decide what to do.\n\nGhodsi says the practical way to use AI is to ask high-level questions and let the system return options, rather than trying to delegate narrowly. He describes asking Gene about cost cutting, seeing a curve of token spending, and then using that to guide action on Databricks\u2019 smart router, which he says can save up to 60% cost for some engineering groups.\n\nHe believes enterprise diffusion will take five to 10 years, especially because regulated environments slow adoption and because companies need to modernize processes, not just buy models. He also says recursive self-improvement is overhyped, while agents are underhyped as a source of productivity gains, even if the payoff arrives later than marketed.\n\nGhodsi adds that AI value in enterprises will depend on data access, security, governance, and ontology layers. He suggests some SaaS vendors with valuable internal data may move toward higher charges and consumption-based pricing as agents use that data more heavily, while firms that fail to evolve could be disrupted.",
+      "key_takeaway": "Enterprise AI value will be driven more by context, access control, and ontology than by model intelligence alone.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-07",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 764,
+      "notable_quotes": [
+        {
+          "speaker": "Ali Ghodsi",
+          "quote": "Without access to a company's data, meetings and institutional knowledge, even the smartest model can only do so much."
+        },
+        {
+          "speaker": "Ali Ghodsi",
+          "quote": "every day I wake up, it basically has prepared for me all my meetings."
+        },
+        {
+          "speaker": "Ali Ghodsi",
+          "quote": "I saw today that our smart router can save up to 60% cost now for some of these groups that it's running on."
+        }
+      ]
+    },
+    {
       "id": 771,
       "title": "Top 100 Papers of 2026 \u2014 NeurIPS 2026 Preview with alphaXiv",
       "source_type": "podcast",
@@ -550,7 +581,7 @@
         "HOOD"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-03",
       "archived_date": null,
@@ -18918,6 +18949,24 @@
       "last_mentioned_speaker": "Sam Altman"
     },
     {
+      "id": 392,
+      "term": "Ontology",
+      "description": "A structured graph of a company that links people, meetings, documents, messages, and decisions. In the episode, it is presented as the missing layer that lets AI understand enterprise context and act usefully.",
+      "first_detected_date": "2026-11-17",
+      "last_mentioned_date": "2026-12-07",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If this layer becomes necessary for enterprise AI, data platforms that build and govern it could capture durable value.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 692,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 764,
+      "last_mentioned_speaker": "Ali Ghodsi"
+    },
+    {
       "id": 352,
       "term": "Checks and balances",
       "description": "The speakers use this in a mechanism-design sense: systems that constrain harmful behavior through incentives, oversight, and institutional structure rather than relying only on perfect model alignment.",
@@ -19498,8 +19547,8 @@
       "term": "Background agents",
       "description": "AI agents that run behind the scenes to execute tasks without constant manual prompting. Levie says current organizations are not yet structured to kick off many of them at scale.",
       "first_detected_date": "2026-10-25",
-      "last_mentioned_date": "2026-12-05",
-      "mention_count": 6,
+      "last_mentioned_date": "2026-12-07",
+      "mention_count": 7,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Companies building reliable background-agent orchestration may own a major infrastructure layer for enterprise automation.",
@@ -19508,8 +19557,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 610,
       "first_detected_speaker": "Aaron Levie",
-      "last_mentioned_episode_id": 759,
-      "last_mentioned_speaker": "Anastasios Angelopoulos"
+      "last_mentioned_episode_id": 764,
+      "last_mentioned_speaker": "Ali Ghodsi"
     },
     {
       "id": 322,
@@ -20002,8 +20051,8 @@
       "term": "Human in the Loop",
       "description": "A deployment model where humans review, guide, or approve agent actions before the system becomes more autonomous.",
       "first_detected_date": "2026-10-02",
-      "last_mentioned_date": "2026-11-25",
-      "mention_count": 19,
+      "last_mentioned_date": "2026-12-07",
+      "mention_count": 20,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Human-in-the-loop systems create trust and training data that can move enterprise customers from pilot use to higher-value autonomous workflows.",
@@ -20012,8 +20061,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 546,
       "first_detected_speaker": "Seema Amble, Vlad Kyle",
-      "last_mentioned_episode_id": 729,
-      "last_mentioned_speaker": "Thariq Shihipar"
+      "last_mentioned_episode_id": 764,
+      "last_mentioned_speaker": "Ali Ghodsi"
     },
     {
       "id": 390,
@@ -20182,8 +20231,8 @@
       "term": "Superintelligence",
       "description": "The panel used the term to describe the next stage of AI capability, including federal policy, national security, science, and labor automation. It was treated as the organizing frame for the episode rather than a narrow technical label.",
       "first_detected_date": "2026-09-27",
-      "last_mentioned_date": "2026-12-05",
-      "mention_count": 32,
+      "last_mentioned_date": "2026-12-07",
+      "mention_count": 33,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because policy, compute procurement, and infrastructure funding are being reframed around superintelligence-scale capability.",
@@ -20192,8 +20241,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 526,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 760,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 764,
+      "last_mentioned_speaker": "Ali Ghodsi"
     },
     {
       "id": 310,
@@ -21460,8 +21509,8 @@
       "term": "AGI",
       "description": "AGI refers to Artificial General Intelligence, a type of AI that can understand, learn, and apply intelligence across a wide range of tasks, similar to human cognitive abilities.",
       "first_detected_date": "2026-05-07",
-      "last_mentioned_date": "2026-12-05",
-      "mention_count": 149,
+      "last_mentioned_date": "2026-12-07",
+      "mention_count": 150,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on companies developing AGI technologies as they are likely to drive significant industry transformations.",
@@ -21470,8 +21519,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 204,
       "first_detected_speaker": "Demis Hassabis",
-      "last_mentioned_episode_id": 760,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 764,
+      "last_mentioned_speaker": "Ali Ghodsi"
     },
     {
       "id": 162,
@@ -22522,8 +22571,8 @@
       "term": "AI Agents",
       "description": "Software systems that write code, select infrastructure, create databases, and execute workflows with less direct human action. Garman described agents as changing cloud design because they need fast APIs, context layers, low tail latency, short-lived permissions, and disposable resources.",
       "first_detected_date": "2026-02-28",
-      "last_mentioned_date": "2026-12-05",
-      "mention_count": 168,
+      "last_mentioned_date": "2026-12-07",
+      "mention_count": 169,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shifts value toward cloud platforms and tools that can support agent-native security, permissions, latency, and resource creation.",
@@ -22532,8 +22581,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 31,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 760,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 764,
+      "last_mentioned_speaker": "Ali Ghodsi"
     },
     {
       "id": 38,
