@@ -76,6 +76,7 @@
     .dd-ticker { background: rgba(255, 255, 255, 0.03); padding: 1rem; border-radius: 8px; margin-bottom: 1rem; }
     .dd-ticker-name { background: rgba(0, 212, 255, 0.2); color: #00d4ff; padding: 0.25rem 0.75rem; border-radius: 4px; font-weight: 600; font-size: 0.9rem; display: inline-block; margin-bottom: 0.5rem; }
   </style>
+  <link rel="stylesheet" href="./css/signup-card.css">
 </head>
 <body>
   <div class="container">
@@ -105,6 +106,16 @@
     <div id="insightsSection" class="section active"></div>
     <div id="overtonSection" class="section"></div>
     <div id="punditsSection" class="section"></div>
+    <section id="signup" class="signup-card" aria-labelledby="signup-heading">
+      <h2 id="signup-heading">Get new research by email</h2>
+      <p class="signup-dek">New research pieces. Email only, unsubscribe anytime.</p>
+      <form class="signup-form" action="https://app.kit.com/forms/10236979/subscriptions" method="post" accept-charset="utf-8" data-sv-form="10236979" data-uid="7ac38e24ff">
+        <label class="signup-label" for="signup-email">Email Address</label>
+        <input id="signup-email" type="email" name="email_address" autocomplete="email" required>
+        <button type="submit" class="signup-submit">Subscribe</button>
+      </form>
+      <p class="signup-note">We won't send you spam. Unsubscribe at any time.</p>
+    </section>
   </div>
 
   <!-- Deep Dive Modal -->
