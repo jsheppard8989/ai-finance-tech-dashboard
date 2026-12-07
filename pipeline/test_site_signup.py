@@ -1,4 +1,5 @@
 """Regression checks for the Kit newsletter signup card."""
+import re
 from pathlib import Path
 
 
@@ -12,7 +13,18 @@ KIT_SCRIPT = (
     'src="https://scarcity-abundance.kit.com/7ac38e24ff/index.js"></script>'
 )
 CSS_HREF = "./css/signup-card.css"
-SIGNUP_COPY = "Get new research by email"
+SIGNUP_COPY = "Get new research by email"  # default heading (home uses the commentary-first heading)
+HOME_HEADING = "Get the commentary by email"  # G(ai)ndolf variant A (variant B: "Get new research by email")
+RETIRED_DEK = "This page is retired. Get new research pieces, market commentary, and podcast summaries by email."
+# Page-specific promise (p.signup-dek) and button (button.signup-submit); one Kit list, a different angle per page.
+PAGE_COPY = {
+    "index.html": ("New plain-English market commentary, plus research pieces and podcast summaries.", "Get the commentary"),
+    "compute-thesis.html": ("New research pieces on the AI compute shortage, plus market commentary and podcast summaries.", "Get new research"),
+    "healthcare.html": ("New research pieces, including any later healthcare notes, plus market commentary and podcast summaries.", "Get new research"),
+    "power-bottleneck.html": ("New research pieces on power and the AI build-out, plus market commentary and podcast summaries.", "Get new research"),
+    "qqq-filter.html": ("New research pieces on how markets are built, plus market commentary and podcast summaries.", "Get new research"),
+    "page_shell.html": ("New research pieces, plus market commentary and podcast summaries.", "Get new research"),
+}
 
 # Home + in-repo Research menu pages + the retired-page stubs (they keep the signup card).
 # Dec 4 2026: trade content left the site; the five retired trade URLs are stubs with the card.
@@ -23,6 +35,7 @@ RETIRED_PAGES = [
     "lrcx-paid-to-wait.html",
     "mu-memory-cycle.html",
 ]
+PAGE_COPY.update({name: (RETIRED_DEK, "Get new research") for name in RETIRED_PAGES})
 ALWAYS_PAGES = [
     "index.html",
     "power-bottleneck.html",
@@ -51,8 +64,13 @@ def _assert_native_kit_card(source: str, name: str) -> None:
     assert 'name="email_address"' in source, name
     assert 'data-sv-form="10236979"' in source, name
     assert 'data-uid="7ac38e24ff"' in source, name
-    assert SIGNUP_COPY in source, name
-    assert "New research pieces. Email only, unsubscribe anytime." in source, name
+    heading = HOME_HEADING if name == "index.html" else SIGNUP_COPY
+    dek, button = PAGE_COPY[name]
+    assert f'<h2 id="signup-heading">{heading}</h2>' in source, name
+    assert f'<p class="signup-dek">{dek}</p>' in source, name
+    assert f'<button type="submit" class="signup-submit">{button}</button>' in source, name
+    assert "We won't send you spam. Unsubscribe at any time." in source, name
+    assert not re.search(r"\bbets?\b", source.split('id="signup"', 1)[1].split("</section>", 1)[0], re.I), name
     assert "trade" not in source.split('id="signup"', 1)[1].split("</section>", 1)[0].lower(), name
     assert KIT_SCRIPT not in source, name
     assert KIT_EMBED not in source, name
@@ -112,3 +130,8 @@ def test_page_shell_includes_signup_for_new_research_pages():
     shell = (ROOT / "docs" / "research" / "mu" / "page_shell.html").read_text(encoding="utf-8")
     _assert_native_kit_card(shell, "page_shell.html")
     assert shell.find("</main>") < shell.find('id="signup"') < shell.find("<footer>")
+
+
+def test_home_commentary_jump_button_matches_the_home_heading():
+    source = (SITE / "index.html").read_text(encoding="utf-8")
+    assert f'id="commentary-to-signup">{HOME_HEADING} ↓</button>' in source
