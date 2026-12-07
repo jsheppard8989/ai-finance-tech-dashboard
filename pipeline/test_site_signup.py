@@ -58,6 +58,26 @@ def _assert_native_kit_card(source: str, name: str) -> None:
     assert KIT_EMBED not in source, name
 
 
+def test_every_kit_form_carries_its_page_source_tag():
+    """Signups are counted by piece: each form has data-kit-tag=<page slug> and a hidden fields[source] with the
+    same value. TODO (Jared/Wendy): a custom field with key 'source' must exist in Kit, or the value is dropped."""
+    shell = ROOT / "docs" / "research" / "mu" / "page_shell.html"
+    # Retired trade stubs share one neutral slug ("retired"); the template carries a placeholder to replace per piece.
+    slugs = {p: ("home" if p.name == "index.html" else "retired" if p.name in RETIRED_PAGES else p.stem)
+             for p in SITE.glob("*.html")}
+    slugs[shell] = "new-piece-slug"
+    for path, slug in slugs.items():
+        source = path.read_text(encoding="utf-8")
+        forms = [f for f in source.split("<form")[1:] if KIT_ACTION in f.split(">", 1)[0]]
+        if not forms:  # archive/debait carry no card on main; any form added later must be tagged
+            assert path.name in ("archive.html", "debait.html"), path.name
+            continue
+        for form in forms:
+            form = form.split("</form>", 1)[0]
+            assert f'data-kit-tag="{slug}"' in form, path.name
+            assert f'<input type="hidden" name="fields[source]" value="{slug}">' in form, path.name
+
+
 def test_shared_signup_stylesheet_exists():
     css = (SITE / "css" / "signup-card.css").read_text(encoding="utf-8")
     assert "#signup.signup-card" in css
