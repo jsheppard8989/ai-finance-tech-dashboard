@@ -1,5 +1,23 @@
 [
   {
+    "id": 769,
+    "podcast_name": "Latent Space: The AI Engineer Podcast",
+    "episode_title": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
+    "episode_date": "2026-12-08",
+    "summary": "Jan \u010curn says Apify now has about 100,000 tools, called actors, on its marketplace, with about 5,000 developers and about 100,000 customers worldwide. He says the business is \"almost like 100 million ARR now,\" that he thinks it is around 80, and that it is growing like three times year over year. He also says the current main constraint is demand, not supply, after Apify solved the marketplace cold-start problem.\n\n\u010curn emphasizes creator economics as proof of traction. He says Apify is paying about $2 million per month to creators, which is about four times as much as last year. He argues Apify could not build and maintain this long tail internally, and that one API key can unlock access to 100,000 services, making the marketplace valuable for AI and agent workflows.\n\nA major theme is agentic commerce, which \u010curn says will develop faster but is still at very low volume. He says people are still using agents with fixed API keys, that the volume is \"basically nonexistent,\" and cites only $1.5 million of global monthly volume for X for O2 and $1,500 for MPP. He says Apify supported MPP early because variable billing makes standard fixed-fee agent payments insufficient, and he thinks agents will need money and economic autonomy once they do longer, more complicated jobs.\n\n\u010curn also describes Apify as \"a router for everything but LLMs,\" with distribution and integrations as a defensibility driver. He says Apify is aiming to be the most available MCP connector for Claude, ChatGPT, and other agents, and that the trigger for broader adoption may be native wallet support and deeper product integration. He adds that security is increasingly hard to defend against and that systems are, in his view, impossible to fully protect now.",
+    "key_takeaways": [
+      "Jan \u010curn says Apify has about 100,000 tools on its marketplace, with about 5,000 developers and about 100,000 customers worldwide.",
+      "Jan \u010curn says Apify is \"almost like 100 million ARR now,\" thinks it is around 80, and says the company is growing like three times year over year.",
+      "Jan \u010curn says Apify is paying about $2 million per month to creators, which is about four times as much as last year.",
+      "Jan \u010curn says Apify's current main constraint is demand, not supply, after the marketplace cold-start problem was solved.",
+      "Jan \u010curn says agentic payments are still tiny in volume, with X for O2 at about $1.5 million global monthly volume and MPP at about $1,500 only.",
+      "Jan \u010curn says Apify supported MPP because its variable billing makes fixed-fee agent payments awkward, and he expects agentic commerce to grow once wallet support and deeper integrations arrive.",
+      "Jan \u010curn says systems are increasingly hard to secure and that Apify has had to handle security and incident response with transparency."
+    ],
+    "investment_thesis": "Apify is building a large, fast-growing tool marketplace for agents, and \u010curn says creator payouts, demand growth, and integrations are now the key moats.",
+    "key_tickers": null
+  },
+  {
     "id": 768,
     "podcast_name": "The a16z Show",
     "episode_title": "AI Is Hollywood\u2019s Next Pixar Moment | Jeffrey Katzenberg",
