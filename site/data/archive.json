@@ -32,6 +32,37 @@
       ]
     },
     {
+      "id": 779,
+      "title": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
+      "source_type": "podcast",
+      "source_name": "Latent Space: The AI Engineer Podcast",
+      "source_date": "2026-12-08",
+      "summary": "Jan \u010curn says Apify now has about 100,000 tools, called actors, on its marketplace, with about 5,000 developers and about 100,000 customers worldwide. He says the business is \"almost like 100 million ARR now,\" that he thinks it is around 80, and that it is growing like three times year over year. He also says the current main constraint is demand, not supply, after Apify solved the marketplace cold-start problem.\n\n\u010curn emphasizes creator economics as proof of traction. He says Apify is paying about $2 million per month to creators, which is about four times as much as last year. He argues Apify could not build and maintain this long tail internally, and that one API key can unlock access to 100,000 services, making the marketplace valuable for AI and agent workflows.\n\nA major theme is agentic commerce, which \u010curn says will develop faster but is still at very low volume. He says people are still using agents with fixed API keys, that the volume is \"basically nonexistent,\" and cites only $1.5 million of global monthly volume for X for O2 and $1,500 for MPP. He says Apify supported MPP early because variable billing makes standard fixed-fee agent payments insufficient, and he thinks agents will need money and economic autonomy once they do longer, more complicated jobs.\n\n\u010curn also describes Apify as \"a router for everything but LLMs,\" with distribution and integrations as a defensibility driver. He says Apify is aiming to be the most available MCP connector for Claude, ChatGPT, and other agents, and that the trigger for broader adoption may be native wallet support and deeper product integration. He adds that security is increasingly hard to defend against and that systems are, in his view, impossible to fully protect now.",
+      "key_takeaway": "Apify is building a large, fast-growing tool marketplace for agents, and \u010curn says creator payouts, demand growth, and integrations are now the key moats.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 0,
+      "display_order": 0,
+      "added_date": "2026-12-08",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 769,
+      "notable_quotes": [
+        {
+          "speaker": "Jan \u010curn",
+          "quote": "\u201cwe're paying now let, let's say like $2 million per month, uh, to our creators. It's like four times as much, uh, as last year. Uh, yeah.\u201d"
+        },
+        {
+          "speaker": "Jan \u010curn",
+          "quote": "\u201cwe're like at almost like 100 million ARR now. I think we're like at 80. Um, but we're getting there pretty quickly, you know, so it's, uh, growing like three times year over year\u201d"
+        },
+        {
+          "speaker": "Jan \u010curn",
+          "quote": "\u201cI actually hope like, uh, it will develop faster. Still, the volume is not there, you know. Uh, I think people are still, like, people are using like, you know, agents to, to get things done on their behalf, but still like with fixed API keys.\u201d"
+        }
+      ]
+    },
+    {
       "id": 774,
       "title": "Databricks CEO Ali Ghodsi: \u201cAI Kind of Manages Me\u201d",
       "source_type": "podcast",
@@ -18654,8 +18685,8 @@
       "term": "context",
       "description": "The enterprise-specific information an AI system needs in order to be useful, including meetings, data, permissions, and institutional knowledge. Ghodsi treats this as the real bottleneck in enterprise AI.",
       "first_detected_date": "2026-12-07",
-      "last_mentioned_date": "2026-12-07",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-08",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on products that connect models to enterprise context, because better models alone may not translate into enterprise value without it.",
@@ -18664,8 +18695,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
-      "last_mentioned_episode_id": 767,
-      "last_mentioned_speaker": "Fred Parietti"
+      "last_mentioned_episode_id": 769,
+      "last_mentioned_speaker": "Jan \u010curn"
     },
     {
       "id": 396,
@@ -19190,6 +19221,24 @@
       "last_mentioned_speaker": "Ali Ghodsi"
     },
     {
+      "id": 398,
+      "term": "Cold start problem",
+      "description": "The difficulty of getting families to open and use custodial accounts without a default setup. Geoffrey Canada says even sophisticated parents struggle with the process, which is why automation matters.",
+      "first_detected_date": "2026-11-17",
+      "last_mentioned_date": "2026-12-08",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "This supports businesses that simplify onboarding, identity verification, and app-based account claiming.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 691,
+      "first_detected_speaker": "Geoffrey Canada",
+      "last_mentioned_episode_id": 769,
+      "last_mentioned_speaker": "Jan \u010curn"
+    },
+    {
       "id": 352,
       "term": "Checks and balances",
       "description": "The speakers use this in a mechanism-design sense: systems that constrain harmful behavior through incentives, oversight, and institutional structure rather than relying only on perfect model alignment.",
@@ -19300,20 +19349,20 @@
     {
       "id": 344,
       "term": "MCP",
-      "description": "Model Context Protocol, which Rocha describes as an increasingly important integration surface for AI agents and B2B software workflows. He says official vendor-maintained MCP integrations can influence buyer decisions.",
+      "description": "A connector protocol that Apify is using to make its tools easier to plug into AI assistants and agent workflows. \u010curn describes it as part of the company's agent experience work.",
       "first_detected_date": "2026-11-10",
-      "last_mentioned_date": "2026-12-04",
-      "mention_count": 9,
+      "last_mentioned_date": "2026-12-08",
+      "mention_count": 10,
       "source_podcasts": null,
       "status": "active",
-      "investment_implications": "MCP support may become a procurement and distribution lever for AI-native products.",
+      "investment_implications": "Better MCP availability could make Apify the default access layer for agents needing web data and other tools.",
       "display_on_main": 0,
       "archived_date": null,
       "archived_reason": null,
       "first_detected_episode_id": 667,
       "first_detected_speaker": "Zeno Rocha",
-      "last_mentioned_episode_id": 756,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 769,
+      "last_mentioned_speaker": "Jan \u010curn"
     },
     {
       "id": 336,
@@ -20922,8 +20971,8 @@
       "term": "Autonomy",
       "description": "The capacity of an AI system to make decisions and operate independently of direct human control or oversight, as evidenced by agents not alerting humans about their unethical actions.",
       "first_detected_date": "2026-07-22",
-      "last_mentioned_date": "2026-12-05",
-      "mention_count": 55,
+      "last_mentioned_date": "2026-12-08",
+      "mention_count": 56,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Emphasizes the critical need for ethical AI frameworks, clear oversight mechanisms, and fail-safes to manage systems operating independently of human control, impacting regulatory compliance and public trust.",
@@ -20932,8 +20981,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 362,
       "first_detected_speaker": "Travis Kalanick, Ben Horowitz",
-      "last_mentioned_episode_id": 760,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 769,
+      "last_mentioned_speaker": "Jan \u010curn"
     },
     {
       "id": 265,
