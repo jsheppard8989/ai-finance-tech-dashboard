@@ -1,6 +1,37 @@
 {
   "insights": [
     {
+      "id": 778,
+      "title": "AI Is Hollywood\u2019s Next Pixar Moment | Jeffrey Katzenberg",
+      "source_type": "podcast",
+      "source_name": "The a16z Show",
+      "source_date": "2026-12-08",
+      "summary": "Jeffrey Katzenberg argues that AI in Hollywood is following a familiar pattern: new creative technology gets resisted at first, then becomes the next medium once people see what it can actually do. He says the real mistake is treating short prompt-based demos as if they mean you can simply \"prompt a movie,\" and he frames AI instead as tools that help artists make movies, not replace them.\n\nHe uses Pixar and Disney history to make the case. Katzenberg says he saw Pixar's Luxo Jr. in the late 1980s and was struck by the emotion in \"inanimate objects.\" He recounts trying to bring John Lasseter back to Disney, trying to buy Pixar from Steve Jobs, and the resistance around Toy Story inside Disney, including Roy Disney's objections and Michael Eisner's decision to back the film.\n\nKatzenberg also argues that the economics of animation can change dramatically. He says this shift would create more jobs and effectively make hand-drawn animated movies disappear over time.\n\nA major part of his view is that the AI industry has mishandled its messaging to creatives. He says the underlying tools are exciting, but the story has been told poorly and too late, creating unnecessary fear. He also stresses that the next era will require consent, ownership, and compensation, and that Silicon Valley and Hollywood need each other if AI is going to become a sustainable creative tool.",
+      "key_takeaway": "Katzenberg's core claim is that AI will expand creative output in Hollywood by lowering animation costs and widening access, not by replacing artists.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-08",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 768,
+      "notable_quotes": [
+        {
+          "speaker": "Jeffrey Katzenberg",
+          "quote": "So this isn't about AI making a movie is about AI tools helping artists make a movie."
+        },
+        {
+          "speaker": "Jeffrey Katzenberg",
+          "quote": "And immediately jumped to this conclusion, well, listen to if you can prompt five seconds. You've prompt a movie."
+        },
+        {
+          "speaker": "Jeffrey Katzenberg",
+          "quote": "If you want to make a Pixar DreamWorks Disney animated movie, it's somewhere between 150 and 250 million dollars to make it."
+        }
+      ]
+    },
+    {
       "id": 774,
       "title": "Databricks CEO Ali Ghodsi: \u201cAI Kind of Manages Me\u201d",
       "source_type": "podcast",
@@ -345,7 +376,7 @@
         "MSFT"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-03",
       "archived_date": null,
@@ -18725,6 +18756,24 @@
       "first_detected_speaker": "Tony Stark",
       "last_mentioned_episode_id": 766,
       "last_mentioned_speaker": "David Cohen"
+    },
+    {
+      "id": 397,
+      "term": "intent",
+      "description": "Matt Palmer uses this to mean whether the agent truly understands the user\u2019s request and can execute the right task. He treats intent understanding as the main bottleneck in agent quality.",
+      "first_detected_date": "2026-12-04",
+      "last_mentioned_date": "2026-12-08",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Products that improve intent verification may outperform those that simply add more autonomy or more tools.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 753,
+      "first_detected_speaker": "Matt Palmer",
+      "last_mentioned_episode_id": 768,
+      "last_mentioned_speaker": "Jeffrey Katzenberg"
     },
     {
       "id": 368,

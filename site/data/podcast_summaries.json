@@ -1,5 +1,22 @@
 [
   {
+    "id": 768,
+    "podcast_name": "The a16z Show",
+    "episode_title": "AI Is Hollywood\u2019s Next Pixar Moment | Jeffrey Katzenberg",
+    "episode_date": "2026-12-08",
+    "summary": "Jeffrey Katzenberg argues that AI in Hollywood is following a familiar pattern: new creative technology gets resisted at first, then becomes the next medium once people see what it can actually do. He says the real mistake is treating short prompt-based demos as if they mean you can simply \"prompt a movie,\" and he frames AI instead as tools that help artists make movies, not replace them.\n\nHe uses Pixar and Disney history to make the case. Katzenberg says he saw Pixar's Luxo Jr. in the late 1980s and was struck by the emotion in \"inanimate objects.\" He recounts trying to bring John Lasseter back to Disney, trying to buy Pixar from Steve Jobs, and the resistance around Toy Story inside Disney, including Roy Disney's objections and Michael Eisner's decision to back the film.\n\nKatzenberg also argues that the economics of animation can change dramatically. He says this shift would create more jobs and effectively make hand-drawn animated movies disappear over time.\n\nA major part of his view is that the AI industry has mishandled its messaging to creatives. He says the underlying tools are exciting, but the story has been told poorly and too late, creating unnecessary fear. He also stresses that the next era will require consent, ownership, and compensation, and that Silicon Valley and Hollywood need each other if AI is going to become a sustainable creative tool.",
+    "key_takeaways": [
+      "Jeffrey Katzenberg says AI is not about machines making movies on their own, but about AI tools helping artists make movies.",
+      "Jeffrey Katzenberg says the leap from being able to prompt five seconds of video to being able to \"prompt a movie\" is a misunderstanding of creativity.",
+      "Jeffrey Katzenberg says current resistance to AI in Hollywood resembles earlier resistance to Pixar-era computer animation and other technology shifts.",
+      "Jeffrey Katzenberg says Toy Story only got made because Michael Eisner told him to go make the movie and handle Roy Disney.",
+      "Jeffrey Katzenberg says the future of AI in entertainment depends on consent, ownership, and compensation for creators and artists.",
+      "Jeffrey Katzenberg says better AI outputs, not just talk, are what will convince Hollywood and Silicon Valley to work together."
+    ],
+    "investment_thesis": "Katzenberg's core claim is that AI will expand creative output in Hollywood by lowering animation costs and widening access, not by replacing artists.",
+    "key_tickers": null
+  },
+  {
     "id": 767,
     "podcast_name": "Latent Space: The AI Engineer Podcast",
     "episode_title": "\ud83d\udd2c Robotics for Personal Cell Therapy with batch size = 1 \u2014 Fred Parietti, Multiply Labs",
