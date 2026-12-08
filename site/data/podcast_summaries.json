@@ -1,5 +1,45 @@
 [
   {
+    "id": 767,
+    "podcast_name": "Latent Space: The AI Engineer Podcast",
+    "episode_title": "\ud83d\udd2c Robotics for Personal Cell Therapy with batch size = 1 \u2014 Fred Parietti, Multiply Labs",
+    "episode_date": "2026-12-07",
+    "summary": "Fred Parietti frames Multiply Labs as a robotics company for GMP manufacturing of advanced biological therapies, not lab discovery. He argues that the core problem is making personalized or small-batch therapies sterile, compliant, and economically scalable, especially for CAR T and similar cell therapies where a single failed step can waste a batch.\n\nParietti says teleoperation is too expensive and hard to scale for robotics data collection, and he sees video-based imitation learning as the better path. He claims the data burden has fallen dramatically, from around 100 or 1,000 examples to roughly 1 to 10 examples, which makes it practical to train robots on difficult long-tail tasks without bothering scientists with teleop setups.\n\nHe also makes a strong manufacturing argument: humans should not be in clean rooms, sterility has to exist from day one, and the primary bottleneck is operational rather than scientific. He says incubator capacity is the main throughput constraint, estimates roughly 12 to 18 bioreactors or patients per incubator, and says 10 incubators can mean 120 patients in parallel. He describes a modular automated factory with pass-through decontamination using vaporized hydrogen peroxide and says auto-cleaning may be available next year.\n\nOn adoption, Parietti says the FDA is not the main obstacle because it is data-driven and likes robots; he thinks organizational inertia and the cost of re-creating facilities are the real barriers. He says the company raised $75 million in a Series B, with the round aimed at supply chain scaling, and cites throughput gains of more than 3x from last year with a goal of another 2x or 3x next year. He also notes that Nvidia is a close partner, and that supply chain and hardware scaling are central to the next phase.",
+    "key_takeaways": [
+      "Fred Parietti says Multiply Labs builds robotic systems specifically for the manufacturing of advanced biological therapies, where the product must be sterile and meet FDA regulations.",
+      "Fred Parietti says teleoperation is too expensive and hard to scale, while video demonstration data has become practical because the sample requirement has fallen to about 1 to 10 examples.",
+      "Fred Parietti says sterility from day one is the only way to make a process that can result in a medicine you can infuse in a patient.",
+      "Fred Parietti says the main production bottleneck in cell therapy is incubator capacity, not the biological process itself, and he cites about 12 to 18 bioreactors or patients per incubator.",
+      "Fred Parietti says humans should not be in clean rooms, and Multiply is implementing auto-cleaning features that he says could be available next year.",
+      "Fred Parietti says adoption resistance is driven more by organizational inertia and the cost of rebuilding facilities than by the FDA.",
+      "Fred Parietti says Multiply raised $75 million in a Series B, with the money aimed at supply chain scaling, and he claims throughput improved more than 3x last year with another 2x or 3x targeted next year."
+    ],
+    "investment_thesis": "Multiply Labs is trying to make personalized cell therapy manufacturing scalable by replacing human-in-clean-room workflows with robotic GMP systems and modular automation.",
+    "key_tickers": [
+      "NVDA"
+    ]
+  },
+  {
+    "id": 766,
+    "podcast_name": "ChinaTalk",
+    "episode_title": "Cyber Pearl Harbor + Industrial Espionage with Ex-CIA Deputy Director David Cohen",
+    "episode_date": "2026-12-07",
+    "summary": "David Cohen argues that the next big intelligence shock could come from cyber, but the scariest part of a \u201cCyber Pearl Harbor\u201d is not just local damage; it is a cascading financial-sector freeze. He says major firms have already taken cybersecurity seriously, yet a rogue agent getting into a financial firm could still cause \u201ca bunch of draw bridges coming, being drawn up.\u201d He also says a major cyber event could change budgets and operational practices quickly.\n\nOn encryption, Cohen says a world where encryption is broken or meaningfully weakened would be more unstable because plans and intentions become easier to determine. He frames this as especially dangerous for authoritarian states that depend on secrecy. He also says adversaries, including China and Russia, already pursue \u201chold and decrypt later\u201d strategies, so even partial weakening of encryption raises strategic risks.\n\nThe episode\u2019s central policy argument is Cohen\u2019s call to end the U.S. self-imposed prohibition on sharing commercially valuable intelligence with American companies. He says the proposal is targeted, not a free-for-all, and should focus on countries like the PRC and on dual-use technologies. He argues for guardrails, neutral criteria, congressional oversight, and inspector general review, because the alternative risks favoritism, corruption, and entrenching incumbents. He also says the proposal should not include \u201ceffects operations\u201d like sabotage.\n\nThe hosts press on whether this kind of industrial espionage matters relative to other policies such as chips and export controls. Cohen answers that if his hearing is right, it ought to be a \u201c2026, 2027 thing,\u201d not a 2029 one. He ties the case to frontier technologies like semiconductors, quantum, batteries, and AI, saying the U.S. should use intelligence to help firms compete faster against China. On AI, Cohen says it will become more useful in intelligence analysis and decision support, but strategic calls in the Situation Room often have no objective \u201cright answer,\u201d so AI can inform decisions without replacing human judgment.",
+    "key_takeaways": [
+      "David Cohen says a Cyber Pearl Harbor is plausible, and the most worrying consequence is a financial-sector freeze rather than only immediate localized cyber damage.",
+      "David Cohen says major firms have been taking cybersecurity quite seriously, but a rogue agent getting into one of the firms in the financial sector could still cause \u201ca bunch of draw bridges coming, being drawn up.\u201d",
+      "David Cohen says a world where encryption is broken or meaningfully weakened makes it easier to determine plans and intentions, which he sees as destabilizing.",
+      "David Cohen says his industrial-espionage proposal is to dispense with the self-imposed prohibition on sharing commercially valuable intelligence with U.S. companies, but only with robust guardrails and oversight.",
+      "David Cohen says the proposal should be targeted at countries primarily the PRC and at dual-use technologies, not a free-for-all.",
+      "David Cohen says Congress and inspector generals should oversee the program, and it should not be done \u201cin the shadows\u201d without transparency to the American public.",
+      "David Cohen says AI will be increasingly useful in intelligence work and in informing the president, but it is unlikely to reliably produce the \u201cright answer\u201d for strategic Situation Room decisions."
+    ],
+    "investment_thesis": "Cohen\u2019s main claim is that targeted intelligence-sharing with U.S. companies could accelerate competitiveness in dual-use technologies without abandoning guardrails.",
+    "key_tickers": [
+      "NVDA"
+    ]
+  },
+  {
     "id": 765,
     "podcast_name": "The Circuit",
     "episode_title": "AWS re:Invent, AI diffusion, and more AI compute and adoption trends.",
