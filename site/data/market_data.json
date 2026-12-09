@@ -12,7 +12,7 @@
     "_source_url": "https://gpu-index.semianalysis.com/",
     "_api_url": "https://gpu-index.semianalysis.com/api/public-data",
     "_data_type": "api_index",
-    "last_fetched": "2026-12-08T19:14:01.390854",
+    "last_fetched": "2026-12-08T23:51:18.832682",
     "h100": {
       "daily_date": "Dec 09, 2026",
       "daily_date_iso": "2026-12-09",
@@ -116,9 +116,9 @@
     "b200": {
       "daily_date": "Dec 09, 2026",
       "composite_index": {
-        "display": "$7.01",
+        "display": "$7.11",
         "type": "single",
-        "value": 7.01
+        "value": 7.11
       }
     },
     "a100": {
@@ -877,7 +877,7 @@
         6.9,
         7.02,
         7.09,
-        7.01
+        7.11
       ]
     },
     "history_summary": {
@@ -924,7 +924,7 @@
     "as_of": "2026-11-30T18:38:04.263Z",
     "unit": "USD per GPU-hour",
     "methodology": "kalshi-ladder-median-50-v2+unsmoothed-v1",
-    "last_fetched": "2026-12-08T19:14:01.674476",
+    "last_fetched": "2026-12-08T23:51:18.998567",
     "b200": {
       "points": [
         {
@@ -1165,11 +1165,11 @@
     "explanation": "demand strong for the newest chips, supply catching up on older ones.",
     "chips": {
       "b200": {
-        "spot": 7.01,
-        "spot_30d_pct": 9.4,
-        "spot_90d_pct": 24.1,
-        "forward_vs_spot_pct": 3.2,
-        "score": 12.2,
+        "spot": 7.11,
+        "spot_30d_pct": 10.9,
+        "spot_90d_pct": 25.8,
+        "forward_vs_spot_pct": 1.8,
+        "score": 12.8,
         "trend": "rising"
       },
       "h100": {
@@ -1191,6 +1191,6 @@
     },
     "rule": "mean of spot 30d %, spot 90d % and forward avg vs today %; >+3% rising, <-3% dropping, else steady",
     "as_of": "2026-12-09",
-    "generated_at": "2026-12-08T19:14:01"
+    "generated_at": "2026-12-08T23:51:18"
   }
 }
