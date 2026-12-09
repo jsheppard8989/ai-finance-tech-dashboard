@@ -1,5 +1,23 @@
 [
   {
+    "id": 770,
+    "podcast_name": "The a16z Show",
+    "episode_title": "The Parts Bottlenecking American Manufacturing | Amca",
+    "episode_date": "2026-12-09",
+    "summary": "The episode argues that America\u2019s manufacturing bottleneck is often not factory capacity but \u201cproducibility\u201d: parts and subsystems that were never designed to be made quickly or at scale. Jai Malik says the problem shows up in legacy aerospace and defense components like valves, switches, and actuators, where the same designs have persisted for decades and supplier incentives to re-engineer them were weak.\n\nConnor Love argues that software and AI are useful, but they cannot solve manufacturing by themselves. He says the winning companies will have to own the whole stack, including engineering and production lines, because physical problems still require physical iteration, prototyping, and manufacturing know-how.\n\nJai Malik describes Amca\u2019s workflow as AI-assisted design followed by rapid in-house prototyping, testing, and data feedback into redesign. He says the company can turn around certain parts within basically 48 hours, and gives one customer example where a redesign delivered 90% lower cost and 95% lower lead time.\n\nJai Malik also says the aging supplier base creates a looming expertise cliff, with \u201ctens of thousands if not millions\u201d of parts potentially exposed because there are only \u201cone or two suppliers left for in the entire country.\u201d He says Amca has about 10 factories, raised a close to a billion dollars round, and is entering a public private partnership with Toby Hanna Army Depot to engineer and co-produce parts the Army needs more of. He frames the opportunity as a long cycle, saying manufacturing is primed for a trillion dollar buildout over the next 10 to 15 years.",
+    "key_takeaways": [
+      "Jai Malik says America\u2019s bottleneck is often not factory capacity but producibility, meaning components that were never engineered for fast, scalable production.",
+      "Connor Love says software and AI will not one shot every physical problem, and he says companies must own engineering and production lines.",
+      "Jai Malik says legacy aerospace and defense parts like valves, switches, and actuators have been built the same way for the last 40 years, which reduced incentives for suppliers to re-innovate.",
+      "Jai Malik says Amca takes customer requirements, generates a complete digital package, prototypes in-house, tests rapidly, and feeds the results back into the design.",
+      "Jai Malik says a customer example showed 90% lower cost and 95% lower lead time, with fabrication happening within basically 48 hours of the request.",
+      "Jai Malik says Amca has about 10 factories, raised a close to a billion dollars round, and is entering a public private partnership with Toby Hanna Army Depot.",
+      "Jai Malik says the next 10 to 15 years could bring a trillion dollar buildout in manufacturing, and he expects the best companies to combine software, engineering, production, and capital."
+    ],
+    "investment_thesis": "Amca argues that redesigning critical parts for producibility can cut cost and lead time far more than adding factory capacity alone.",
+    "key_tickers": null
+  },
+  {
     "id": 769,
     "podcast_name": "Latent Space: The AI Engineer Podcast",
     "episode_title": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
