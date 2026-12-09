@@ -3210,6 +3210,19 @@
       "episode_title": "Deep Dive on Grok Bot 1.0",
       "_note": "Dec 6 2026 (G, Tony publish-guard block): Latent Space card 763 / ep 753 is about Grok Bot 1.0 (title already correct). Stored text says GroqBot and lists GROQ; global_name_replacements maps GroqBot -> Grok Bot. Drop the Groq ticker (chip company), which is not the subject of this episode.",
       "drop_tickers": ["GROQ"]
+    },
+    {
+      "insight_id": 774,
+      "podcast_episode_id": 764,
+      "_note": "Dec 8 2026 (Tony nightly batch, G(ai)ndolf 2.0 name fixes): Databricks' AI system is Genie, not Gene (a16z 'AI Kind of Manages Me' transcript: 'talking about Genie', 'Genie is understanding all the financials'). Scoped to this card only (insight 774 / ep 764 incl. Deep Dive + podcast summary); NOT a global swap, which would hit real people named Gene (e.g. Gene Munster). Context phrases only, never a bare 'Gene' substring (would hit General/Generation).",
+      "replacements": [
+        ["internal AI system called Gene that", "internal AI system called Genie that"],
+        ["He describes asking Gene about", "He describes asking Genie about"],
+        ["Databricks\u2019 Gene prepares", "Databricks\u2019 Genie prepares"],
+        ["let Gene return analysis", "let Genie return analysis"],
+        ["expose more of Gene-like workflow", "expose more of Genie-like workflow"],
+        ["should confirm Gene can reliably", "should confirm Genie can reliably"]
+      ]
     }
   ],
   "terms": [
@@ -3592,6 +3605,17 @@
         "definition": "Heinemeier Hansson’s idea that local, self-hosted models running on desktop hardware will become practically useful and widely demanded. It implies more value for local inference stacks and hardware-friendly software.",
         "first_seen_speaker": "David Heinemeier Hansson",
         "last_seen_speaker": "David Heinemeier Hansson"
+      }
+    },
+    {
+      "id": 396,
+      "scope": "overton",
+      "when": {
+        "first_detected_episode_id": 764
+      },
+      "_note": "Dec 8 2026 (Tony nightly batch, G(ai)ndolf 2.0 name fixes): Archive Overton term 396 is Databricks' Genie (Ali Ghodsi, a16z ep 764), mis-transcribed as 'Gene'. Name only, gated to this term's first-detected episode; no global Gene->Genie rule.",
+      "set": {
+        "term": "Genie"
       }
     }
   ],
@@ -4803,6 +4827,14 @@
     [
       "Alo Atomics",
       "Aalo Atomics"
+    ],
+    [
+      "Trainium SR3",
+      "Trainium3SR"
+    ],
+    [
+      "Hellmann & Friedman",
+      "Hellman & Friedman"
     ]
   ],
   "name_replacements": [
@@ -11499,7 +11531,8 @@
     {"id": 725, "_note": "Nov 29 2026 (Tony nightly, G g_name_fixes_2026-11-29.md 2): Matic co-founder bio, Maddox -> Matic (Reiner Pope / pundit 216 Maddox lines are HELD for G and untouched); exact G wording; also applied in the DB.", "replacements": [["Maddox", "Matic"]]},
     {"id": 737, "_note": "Nov 30 2026 (Tony nightly, G g_fixes_ops_2026-11-30.md 1b): entity 737 is Sebastiano Pirro, CIO at Algebris, found in the 751 scope check; not in today's exported pundit list. Also applied in the DB.", "set": {"name": "Sebastiano Pirro", "slug": "sebastiano-pirro", "bio": "Chief Investment Officer at Algebris."}},
     {"id": 725, "_note": "Nov 30 2026 (Tony nightly, G g_fixes_ops_2026-11-30.md leftover 4): slug only, Thariq method; no inbound links, no redirect. Also applied in the DB.", "set": {"slug": "mehul-nariyawala"}},
-    {"id": 727, "_note": "Nov 30 2026 (Tony nightly, G g_fixes_ops_2026-11-30.md leftovers 3-4): Zulauf Consulting + slug, Thariq method; no inbound links, no redirect. Also applied in the DB.", "set": {"slug": "felix-zulauf"}, "replacements": [["Zulough Consulting", "Zulauf Consulting"]]}
+    {"id": 727, "_note": "Nov 30 2026 (Tony nightly, G g_fixes_ops_2026-11-30.md leftovers 3-4): Zulauf Consulting + slug, Thariq method; no inbound links, no redirect. Also applied in the DB.", "set": {"slug": "felix-zulauf"}, "replacements": [["Zulough Consulting", "Zulauf Consulting"]]},
+    {"id": 764, "when": {"last_episode_title": "Databricks CEO Ali Ghodsi: \u201cAI Kind of Manages Me\u201d"}, "_note": "Dec 8 2026 (Tony nightly batch, G(ai)ndolf 2.0 name fixes): Ali Ghodsi supporting_takeaway, Databricks' Genie (not Gene), same fix as insight 774 / ep 764. Scoped to pundit 764 while that episode is his latest; no global Gene->Genie rule (Gene Munster etc.).", "replacements": [["Databricks\u2019 Gene prepares", "Databricks\u2019 Genie prepares"]]}
   ],
   "pundit_merges": [
     {
