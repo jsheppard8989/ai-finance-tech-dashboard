@@ -2175,6 +2175,7 @@
     }
 </style>
   <link rel="stylesheet" href="./css/signup-card.css">
+  <link rel="stylesheet" href="./css/liquidity-chart.css?v=20261210">
 </head>
 <body>
   <div class="container">
@@ -2199,6 +2200,7 @@
           <span class="lt-title">Liquidity Pulse</span>
           <span class="lt-score lt-neutral" id="lt-score">—</span>
           <span class="lt-band lt-neutral" id="lt-band">Loading</span>
+          <button type="button" class="lt-history-btn" id="lt-history-btn" aria-haspopup="dialog">History</button>
         </div>
         <div class="lt-rail-sub">
           <span class="lt-lean" id="lt-lean"></span>
@@ -4124,6 +4126,8 @@
     }
 
   </script>
+  <script src="./js/liquidity-model.js?v=20261210"></script>
+  <script src="./js/liquidity-chart.js?v=20261210"></script>
   <script src="./js/research-nav.js"></script>
   <script>
   /* Motion pass (Nov 2026): landing-light spill strength per card + reveal-on-scroll. */
