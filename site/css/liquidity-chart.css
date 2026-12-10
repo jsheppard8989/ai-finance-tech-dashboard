@@ -1,0 +1,38 @@
+/* Liquidity Pulse history modal (home page). */
+.lt-history-btn { margin-left: auto; background: transparent; color: #00d4ff; border: 1px solid rgba(0, 212, 255, 0.5); border-radius: 6px; padding: 1px 8px; font: inherit; font-size: 0.66rem; font-weight: 600; cursor: pointer; line-height: 1.5; white-space: nowrap; }
+.lt-history-btn:hover { background: rgba(0, 212, 255, 0.12); }
+.lt-history-btn:focus-visible, .lp-close:focus-visible, .lp-toggle button:focus-visible, #lp-chart svg:focus-visible { outline: 3px solid #fbbf24; outline-offset: 2px; }
+dialog#lp-modal { margin: auto; inset: 0; padding: 0; border: 1px solid rgba(0, 212, 255, 0.4); border-radius: 12px; background: #0f2540; color: #cbd5e1; width: min(860px, calc(100vw - 1rem)); max-height: calc(100dvh - 1rem); overflow: hidden; }
+dialog#lp-modal[open] { display: flex; flex-direction: column; }
+dialog#lp-modal::backdrop { background: rgba(2, 8, 20, 0.78); }
+body.lp-open { overflow: hidden; }
+#lp-modal .lp-head { display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.8rem 1rem; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+#lp-modal .lp-head-text { flex: 1; min-width: 0; }
+#lp-modal h2 { margin: 0 0 0.2rem; font-size: 1.15rem; color: #e6f1ff; line-height: 1.3; }
+#lp-modal .lp-sub { margin: 0; color: #9ca3af; font-size: 0.8rem; line-height: 1.4; }
+#lp-modal .lp-close { flex: none; background: transparent; color: #e6f1ff; border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 8px; min-width: 44px; min-height: 44px; font-size: 1.4rem; line-height: 1; cursor: pointer; }
+#lp-modal .lp-close:hover { background: rgba(255, 255, 255, 0.1); }
+#lp-modal .lp-scroll { flex: 1 1 auto; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 0.9rem 1rem 1.1rem; }
+#lp-modal .lp-headline { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.2rem 0.7rem; margin-bottom: 0.8rem; }
+#lp-modal .lp-big { font-size: 2rem; font-weight: 800; font-variant-numeric: tabular-nums; line-height: 1.1; }
+#lp-modal .lp-bandname { font-size: 1.2rem; font-weight: 700; }
+#lp-modal .lp-since { color: #9ca3af; font-size: 0.85rem; }
+.lp-on { color: #34d399; } .lp-off { color: #f87171; } .lp-mid { color: #a8b3cf; }
+#lp-modal .lp-toggle { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 0.6rem; }
+#lp-modal .lp-toggle button { background: transparent; color: #cbd5e1; border: 1px solid rgba(255, 255, 255, 0.25); border-radius: 999px; padding: 0.35rem 0.8rem; min-height: 36px; font: inherit; font-size: 0.8rem; cursor: pointer; }
+#lp-modal .lp-toggle button[aria-pressed="true"] { background: #00d4ff; border-color: #00d4ff; color: #0a192f; font-weight: 700; }
+#lp-modal .lp-readout { display: flex; flex-wrap: wrap; gap: 0.2rem 0.8rem; min-height: 1.5rem; font-size: 0.88rem; color: #cbd5e1; font-variant-numeric: tabular-nums; }
+#lp-modal .lp-readout strong { color: #e6f1ff; }
+#lp-modal .lp-dim { color: #8892b0; }
+#lp-modal .lp-chart { width: 100%; }
+#lp-modal .lp-chart svg { display: block; width: 100%; touch-action: pan-y; }
+#lp-modal .lp-note { margin: 0.5rem 0 0; color: #9ca3af; font-size: 0.82rem; line-height: 1.5; }
+#lp-modal .lp-fine { color: #8892b0; font-size: 0.78rem; }
+#lp-modal .lp-foot { display: flex; flex-wrap: wrap; gap: 0.5rem 0.8rem; justify-content: space-between; align-items: center; padding: 0.6rem 1rem; border-top: 1px solid rgba(255, 255, 255, 0.12); background: rgba(0, 0, 0, 0.2); font-size: 0.85rem; color: #9ca3af; }
+#lp-modal .lp-link { background: transparent; color: #00d4ff; border: 1px solid #00d4ff; border-radius: 8px; padding: 0.4rem 0.8rem; min-height: 40px; font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+#lp-modal .lp-link:hover { background: rgba(0, 212, 255, 0.12); }
+#lp-modal .lp-link:focus-visible { outline: 3px solid #fbbf24; outline-offset: 2px; }
+@media (max-width: 768px) {
+  .lt-history-btn { margin-left: 0; }
+  #lp-modal .lp-big { font-size: 1.7rem; }
+}
