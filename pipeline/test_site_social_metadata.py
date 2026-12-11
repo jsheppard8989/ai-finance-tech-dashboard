@@ -64,7 +64,8 @@ def test_every_site_page_has_static_social_metadata_and_ordered_nav():
         assert _content(source, r'<meta property="og:type" content="([^"]*)">') == og_type
         assert _content(source, r'<meta property="og:image" content="([^"]*)">') == IMAGE_URL
         assert _content(source, r'<meta name="twitter:card" content="([^"]*)">') == "summary_large_image"
-        assert _content(source, r'<meta name="twitter:site" content="([^"]*)">') == "@MrsDogood1722"
+        # Dec 11 2026 (Jared): the Dogood X link and twitter:site tag are removed from the site.
+        assert "twitter:site" not in source
         assert _content(source, r'<meta name="twitter:title" content="([^"]*)">') == title
         assert _content(source, r'<meta name="twitter:description" content="([^"]*)">') == description
         assert _content(source, r'<meta name="twitter:image" content="([^"]*)">') == IMAGE_URL
@@ -76,13 +77,12 @@ def test_every_site_page_has_static_social_metadata_and_ordered_nav():
         top_level = [
             (href, label)
             for href, label in visible
-            if href in {"index.html", "archive.html", "debait.html", "https://x.com/MrsDogood1722"}
+            if href in {"index.html", "archive.html", "debait.html"}
         ]
         expected = [
             *(([("index.html", "Home")]) if filename != "index.html" else []),
             ("archive.html", "Archive"),
             ("debait.html", "Long & Short"),
-            ("https://x.com/MrsDogood1722", "Follow Lance Factor (@MrsDogood1722)"),
         ]
         assert top_level == expected
         assert "data-trades-menu" not in nav
@@ -99,7 +99,7 @@ def test_research_shell_and_generator_refresh_social_text(tmp_path):
         'meta name="description"',
         'meta property="og:title"',
         'meta name="twitter:title"',
-        "Follow Lance Factor (@MrsDogood1722)",
+        'href="debait.html"',
     ):
         assert marker in source
 
@@ -154,3 +154,22 @@ def test_research_shell_and_generator_refresh_social_text(tmp_path):
     for attribute in ("description", "twitter:description"):
         assert f'<meta name="{attribute}" content="Title-only fallback">' in generated
     assert '<meta property="og:description" content="Title-only fallback">' in generated
+
+
+def test_no_dogood_x_reference_anywhere_in_repo():
+    """Dec 11 2026 (Jared): remove the Dogood X link from the site, including generators and tests."""
+    needle = "dogood"
+    hits = []
+    skip_dirs = {".git", "node_modules", "__pycache__", ".venv", "venv"}
+    for path in ROOT.rglob("*"):
+        if not path.is_file() or any(part in skip_dirs for part in path.parts):
+            continue
+        if path.resolve() == Path(__file__).resolve():
+            continue
+        try:
+            text = path.read_text(encoding="utf-8")
+        except (UnicodeDecodeError, OSError):
+            continue
+        if needle in text.lower():
+            hits.append(str(path.relative_to(ROOT)))
+    assert hits == [], hits
