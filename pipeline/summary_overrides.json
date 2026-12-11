@@ -4141,7 +4141,9 @@
     ["Covenant is betting that", "Covenant's view is that"],
     ["are usually a poor bet today", "are usually a poor use of effort today"],
     ["Jamoth/Paul Habatilla", "Chamath Palihapitiya"],
-    ["Vincent Gave said Saudi Arabia", "Dr. Anas Alhajji said Saudi Arabia"]
+    ["Vincent Gave said Saudi Arabia", "Dr. Anas Alhajji said Saudi Arabia"],
+    ["public private partnership with Toby Hanna Army Depot", "public-private partnership with Tobyhanna Army Depot"],
+    ["public private partnership with Tobyhanna Army Depot", "public-private partnership with Tobyhanna Army Depot"]
   ],
   "global_name_replacements": [
     [
@@ -4835,7 +4837,8 @@
     [
       "Hellmann & Friedman",
       "Hellman & Friedman"
-    ]
+    ],
+    ["Toby Hanna", "Tobyhanna"]
   ],
   "name_replacements": [
     [
