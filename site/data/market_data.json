@@ -12,7 +12,7 @@
     "_source_url": "https://gpu-index.semianalysis.com/",
     "_api_url": "https://gpu-index.semianalysis.com/api/public-data",
     "_data_type": "api_index",
-    "last_fetched": "2026-12-12T01:33:20.205333",
+    "last_fetched": "2026-12-12T05:11:18.148524",
     "h100": {
       "daily_date": "Dec 12, 2026",
       "daily_date_iso": "2026-12-12",
@@ -924,7 +924,7 @@
     "as_of": "2026-11-30T18:38:04.263Z",
     "unit": "USD per GPU-hour",
     "methodology": "kalshi-ladder-median-50-v2+unsmoothed-v1",
-    "last_fetched": "2026-12-12T01:33:20.567526",
+    "last_fetched": "2026-12-12T05:11:18.312264",
     "b200": {
       "points": [
         {
@@ -1191,6 +1191,6 @@
     },
     "rule": "mean of spot 30d %, spot 90d % and forward avg vs today %; >+3% rising, <-3% dropping, else steady",
     "as_of": "2026-12-12",
-    "generated_at": "2026-12-12T01:33:20"
+    "generated_at": "2026-12-12T05:11:18"
   }
 }
