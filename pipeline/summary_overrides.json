@@ -3223,6 +3223,138 @@
         ["expose more of Gene-like workflow", "expose more of Genie-like workflow"],
         ["should confirm Gene can reliably", "should confirm Genie can reliably"]
       ]
+    },
+    {
+      "insight_id": 755,
+      "podcast_episode_id": 745,
+      "_note": "Dec 13 2026 (G packet, P0-3 approved by Jared Dec 13 12:01 PM CT 'Yes POs'): Dec 3 source-checked corrections /workspace/cos/fixes/summaries_744_745_corrections_2026-12-03.md A1-A5, relabel_quotes, S1-S7 (stored key_takeaways). 'cloud usage' -> 'Claude usage'; 60 days is Dario Amodei's; solo essay narrated by Dwarkesh Patel, so 'one host' -> 'Dwarkesh Patel'. RSI gloss in key_takeaway NOT included (HELD).",
+      "replacements": [
+        [
+          "The core policy proposal is a pacing amendment: no model should be used to build its successor until it has been publicly deployed for at least 90 days, after an initial shorter period such as 60 days.",
+          "The core policy proposal is an amendment to a waiting period that Dario Amodei suggested in a recent essay on pacing (60 to 90 days at first, during which a lab could not use a new model to build the next one): no model should be used to build its successor until it has been publicly deployed for at least 90 days."
+        ],
+        [
+          "They cite a situational-awareness letter saying Anthropic internal usage is roughly a third of the world’s cloud usage, up from less than 10% in the first half of the year, as evidence that internal capability can run far ahead of public releases.",
+          "They cite a situational-awareness letter saying roughly a third of all the world’s Claude usage is Anthropic’s own internal usage, up from less than 10% in the first half of the year, as a sign that labs are shifting toward using their best models for their own research and serving the public on the side."
+        ],
+        [
+          "roughly a And a third of all of the world's cloud usage is Anthropix own internal usage",
+          "roughly a third of all of the world's Claude usage is Anthropic's own internal usage"
+        ],
+        [
+          "Anthropic's internal share of cloud usage falls below 20%",
+          "Anthropic's internal share of Claude usage falls below 20%"
+        ],
+        [
+          "one host: No model can be used to build its successor",
+          "Dwarkesh Patel: No model can be used to build its successor"
+        ],
+        [
+          "one host: If the alignment and monitoring that you have on these models is this shaky",
+          "Dwarkesh Patel: If the alignment and monitoring that you have on these models is this shaky"
+        ],
+        [
+          "one host: Releasing our frontier model publicly is the only way",
+          "Dwarkesh Patel: Releasing our frontier model publicly is the only way"
+        ],
+        [
+          "one host: Anthropic should be forced to deploy Model 4",
+          "Dwarkesh Patel: Anthropic should be forced to deploy Model 4"
+        ],
+        [
+          "one host: According to the recent situational awareness letter",
+          "Dwarkesh Patel: According to the recent situational awareness letter"
+        ],
+        [
+          "one host says no model should be used to build its successor",
+          "Dwarkesh Patel says no model should be used to build its successor"
+        ],
+        [
+          "one host argues that if alignment and monitoring are shaky for public use",
+          "Dwarkesh Patel argues that if alignment and monitoring are shaky for public use"
+        ],
+        [
+          "one host says releasing frontier models publicly is the only way",
+          "Dwarkesh Patel says releasing frontier models publicly is the only way"
+        ],
+        [
+          "one host says Anthropic should be forced to deploy Model 4",
+          "Dwarkesh Patel says Anthropic should be forced to deploy Model 4"
+        ],
+        [
+          "one host cites the situational-awareness letter saying roughly a third of the world’s cloud usage is Anthropic’s internal usage",
+          "Dwarkesh Patel cites the situational-awareness letter saying roughly a third of all the world’s Claude usage is Anthropic’s own internal usage"
+        ],
+        [
+          "one host argues that external deployment is essential",
+          "Dwarkesh Patel argues that external deployment is essential"
+        ],
+        [
+          "one host says the risk profile worsens as recursive self-improvement accelerates",
+          "Dwarkesh Patel says the risk profile worsens as recursive self-improvement accelerates"
+        ]
+      ],
+      "relabel_quotes": [
+        [
+          "No model can be used to build its successor",
+          "Dwarkesh Patel"
+        ],
+        [
+          "it's clearly way more dangerous to use these models to do recursive self-improvement",
+          "Dwarkesh Patel"
+        ],
+        [
+          "Releasing our frontier model publicly is the only way we currently have to test whether it's aligned",
+          "Dwarkesh Patel"
+        ]
+      ]
+    },
+    {
+      "insight_id": 754,
+      "podcast_episode_id": 744,
+      "_note": "Dec 13 2026 (G packet, P0-3 approved by Jared Dec 13 12:01 PM CT 'Yes POs'): Dec 3 source-checked corrections B1-B3 (saturation line is Melvin Johnson), B5 (trim stray words from the 'kill SWE-bench' quote; speaker stays 'one host'), C1-C6 (three Omar Sanseviero lines credited to Melvin). Separate rule; the Dec 2 rule for 754 stays as is.",
+      "replacements": [
+        [
+          "one host: Like, benchmarks are getting saturated every couple of weeks now.",
+          "Melvin Johnson: Like, benchmarks are getting saturated every couple of weeks now."
+        ],
+        [
+          "one host says benchmarks are getting saturated every couple of weeks",
+          "Melvin Johnson says benchmarks are getting saturated every couple of weeks"
+        ],
+        [
+          "They say benchmarks are saturating every couple of weeks, which pushes the team toward",
+          "Melvin says benchmarks are saturating every couple of weeks, which pushes the team toward"
+        ],
+        [
+          "Our explicit goal was to kill SWE-bench. Okay. That was like what- I know. I know... H one when I- I I know. I know.",
+          "Our explicit goal was to kill SWE-bench."
+        ],
+        [
+          "Melvin Johnson: So we have a hundred thousand people ready to input the models",
+          "Omar Sanseviero: So we have a hundred thousand people ready to input the models"
+        ],
+        [
+          "Melvin Johnson: Maybe in one year we could have 1,000, 2,000, maybe 10,000 different benchmarks",
+          "Omar Sanseviero: Maybe in one year we could have 1,000, 2,000, maybe 10,000 different benchmarks"
+        ],
+        [
+          "Melvin says most users have switched to the internal version, and that 100,000 people are ready to input feedback via Antigravity",
+          "Melvin says most users have switched to the internal version. Omar says 100,000 people are ready to input feedback via Antigravity"
+        ],
+        [
+          "Melvin Johnson says Antigravity has almost most users switched internally and that 100,000 people are ready to input feedback via the system.",
+          "Melvin Johnson says almost most users have switched to the internal version of Antigravity. Omar Sanseviero says 100,000 people are ready to input feedback via the system."
+        ],
+        [
+          "Melvin Johnson says Kaggle could become a benchmark ecosystem with 1,000, 2,000, or maybe 10,000 different benchmarks within one year.",
+          "Omar Sanseviero says Kaggle could become a benchmark ecosystem with 1,000, 2,000, or maybe 10,000 different benchmarks within one year."
+        ],
+        [
+          "Melvin Johnson says Gemini Decisions is a preview, not a GA model",
+          "Omar Sanseviero says Gemini Decisions is a preview, not a GA model"
+        ]
+      ]
     }
   ],
   "terms": [
