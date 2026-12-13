@@ -3355,6 +3355,64 @@
           "Omar Sanseviero says Gemini Decisions is a preview, not a GA model"
         ]
       ]
+    },
+    {
+      "insight_id": 781,
+      "podcast_episode_id": 771,
+      "_note": "Dec 13 2026 (Tony, plumbing; Jared 'Yes all 3' 4:25 PM CT, decisions.md: repair Mac export blocked since Dec 9). Deep-dive evidence quote ASR 'open AI' is the company OpenAI (WSJ revenue report); same swap as cards 601/680. Only the name changes.",
+      "replacements": [
+        [
+          "The Wall Street Journal reported open AI ended November",
+          "The Wall Street Journal reported OpenAI ended November"
+        ]
+      ]
+    },
+    {
+      "insight_id": 787,
+      "podcast_episode_id": 776,
+      "_note": "Dec 13 2026 (Tony, plumbing; Jared 'Yes all 3' 4:25 PM CT, decisions.md: repair Mac export blocked since Dec 9). Jim Bianco quote ASR company names (card + deep-dive evidence); only the two names change, same treatment as cards 601/640/680.",
+      "replacements": [
+        [
+          "anthropic and open AI jointly delivered",
+          "Anthropic and OpenAI jointly delivered"
+        ]
+      ]
+    },
+    {
+      "insight_id": 790,
+      "podcast_episode_id": 780,
+      "_note": "Dec 13 2026 (Tony, plumbing; Jared 'Yes all 3' 4:25 PM CT, decisions.md: repair Mac export blocked since Dec 9). Quote ASR company names (card + deep-dive evidence); only the two names change, same treatment as cards 601/640/680.",
+      "replacements": [
+        [
+          "says anthropic and open AI are losing market share",
+          "says Anthropic and OpenAI are losing market share"
+        ]
+      ]
+    },
+    {
+      "insight_id": 792,
+      "podcast_episode_id": 782,
+      "_note": "Dec 13 2026 (Tony, plumbing; Jared 'Yes all 3' 4:25 PM CT, decisions.md: repair Mac export blocked since Dec 9). Deep-dive overview prose: 'open AI' here means open-source AI (Prime Intellect / open superintelligence), not the company; same treatment as cards 404/450/473.",
+      "replacements": [
+        [
+          "Prime Intellect wants open AI,",
+          "Prime Intellect wants open-source AI,"
+        ]
+      ]
+    },
+    {
+      "insight_id": 793,
+      "podcast_episode_id": 783,
+      "_note": "Dec 13 2026 (Tony, plumbing; Jared 'Yes all 3' 4:25 PM CT, decisions.md: repair Mac export blocked since Dec 9). George Robertson quote 'In an open AI, they're seeking to capitalize...' is an ASR garble (transcript EWWMN5639790099: '...in an open AI, they're seeking to capitalize'); the company/companies meant can't be told from the audio text, so the quote is removed (not reworded), same treatment as card 622 quote #3. Also cut from the deep-dive episode_evidence.",
+      "replacements": [
+        [
+          "George Robertson: \"In an open AI, they're seeking to capitalize in the end by a bankruptcy, and they're going to force a the largest bankruptcy ever in bankruptcy court in the United States, and that's where their capitalization will come from.\"\n",
+          ""
+        ]
+      ],
+      "drop_quotes": [
+        "In an open AI, they're seeking to capitalize in the end by a bankruptcy"
+      ]
     }
   ],
   "terms": [
@@ -4275,7 +4333,15 @@
     ["Jamoth/Paul Habatilla", "Chamath Palihapitiya"],
     ["Vincent Gave said Saudi Arabia", "Dr. Anas Alhajji said Saudi Arabia"],
     ["public private partnership with Toby Hanna Army Depot", "public-private partnership with Tobyhanna Army Depot"],
-    ["public private partnership with Tobyhanna Army Depot", "public-private partnership with Tobyhanna Army Depot"]
+    ["public private partnership with Tobyhanna Army Depot", "public-private partnership with Tobyhanna Army Depot"],
+    [
+      "Satrini (full name not provided in transcript)",
+      "Citrini"
+    ],
+    [
+      "A credit-risk measure that Jack Farley discusses and Robertson uses as an indicator",
+      "A credit-risk measure discussed by Jack Farley and used by Robertson as an indicator"
+    ]
   ],
   "global_name_replacements": [
     [
