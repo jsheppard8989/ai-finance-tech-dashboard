@@ -3,1554 +3,1554 @@
     "price": 338.65,
     "change_pct": -2.99,
     "name": "Apple Inc.",
-    "updated_at": "2026-12-14T05:43:36.094736",
+    "updated_at": "2026-12-14T07:23:01.507726",
     "price_14d_ago": 349.08
   },
   "AEP": {
     "price": 121.17,
     "change_pct": -4.73,
     "name": "American Electric Power Company",
-    "updated_at": "2026-12-14T05:43:36.708387",
+    "updated_at": "2026-12-14T07:23:02.082051",
     "price_14d_ago": 127.19
   },
   "AMD": {
     "price": 420.28,
     "change_pct": -7.32,
     "name": "Advanced Micro Devices, Inc.",
-    "updated_at": "2026-12-14T05:43:37.462100",
+    "updated_at": "2026-12-14T07:23:02.826909",
     "price_14d_ago": 453.46
   },
   "AMGN": {
     "price": 472.32,
     "change_pct": 5.18,
     "name": "Amgen Inc.",
-    "updated_at": "2026-12-14T05:43:37.661926",
+    "updated_at": "2026-12-14T07:23:03.029614",
     "price_14d_ago": 449.04
   },
   "AMZN": {
     "price": 252.39,
     "change_pct": -1.17,
     "name": "Amazon.com, Inc.",
-    "updated_at": "2026-12-14T05:43:38.055830",
+    "updated_at": "2026-12-14T07:23:03.410707",
     "price_14d_ago": 255.39
   },
   "APO": {
     "price": 110.85,
     "change_pct": -5.21,
     "name": "Apollo Global Management, Inc. ",
-    "updated_at": "2026-12-14T05:43:39.227060",
+    "updated_at": "2026-12-14T07:23:04.761010",
     "price_14d_ago": 116.94
   },
   "APTV": {
     "price": 36.34,
     "change_pct": -4.14,
     "name": "Aptiv PLC",
-    "updated_at": "2026-12-14T05:43:39.431445",
+    "updated_at": "2026-12-14T07:23:04.951193",
     "price_14d_ago": 37.91
   },
   "AVGO": {
     "price": 350.8,
     "change_pct": 11.88,
     "name": "Broadcom Inc.",
-    "updated_at": "2026-12-14T05:43:40.493508",
+    "updated_at": "2026-12-14T07:23:05.889599",
     "price_14d_ago": 313.55
   },
   "BA": {
     "price": 159.87,
     "change_pct": -1.55,
     "name": "Boeing Company (The)",
-    "updated_at": "2026-12-14T05:43:41.189694",
+    "updated_at": "2026-12-14T07:23:06.481984",
     "price_14d_ago": 162.39
   },
   "BABA": {
     "price": 87.22,
     "change_pct": 1.37,
     "name": "Alibaba Group Holding Limited",
-    "updated_at": "2026-12-14T05:43:41.382356",
+    "updated_at": "2026-12-14T07:23:06.668331",
     "price_14d_ago": 86.04
   },
   "BAC": {
     "price": 45.33,
     "change_pct": -5.84,
     "name": "Bank of America Corporation",
-    "updated_at": "2026-12-14T05:43:41.600771",
+    "updated_at": "2026-12-14T07:23:06.877279",
     "price_14d_ago": 48.14
   },
   "BAM": {
     "price": 51.21,
     "change_pct": 2.4,
     "name": "Brookfield Asset Management Inc",
-    "updated_at": "2026-12-14T05:43:41.797564",
+    "updated_at": "2026-12-14T07:23:07.067020",
     "price_14d_ago": 50.01
   },
   "BIDU": {
     "price": 65.84,
     "change_pct": 0.78,
     "name": "Baidu, Inc.",
-    "updated_at": "2026-12-14T05:43:42.607870",
+    "updated_at": "2026-12-14T07:23:07.879600",
     "price_14d_ago": 65.33
   },
   "BP": {
     "price": 41.78,
     "change_pct": -1.53,
     "name": "BP p.l.c.",
-    "updated_at": "2026-12-14T05:43:43.231983",
+    "updated_at": "2026-12-14T07:23:08.629317",
     "price_14d_ago": 42.43
   },
   "BTC": {
-    "price": 46772.01,
-    "change_pct": -21.55,
+    "price": 46828.44,
+    "change_pct": -21.46,
     "name": "Bitcoin USD",
-    "updated_at": "2026-12-14T05:43:43.435101",
+    "updated_at": "2026-12-14T07:23:08.818342",
     "price_14d_ago": 59621.58
   },
   "BTC-USD": {
-    "price": 46772.01,
-    "change_pct": -21.55,
+    "price": 46828.44,
+    "change_pct": -21.46,
     "name": "Bitcoin USD",
-    "updated_at": "2026-12-14T05:43:43.639697",
+    "updated_at": "2026-12-14T07:23:09.005398",
     "price_14d_ago": 59621.58
   },
   "BX": {
     "price": 113.25,
     "change_pct": -2.25,
     "name": "Blackstone Inc.",
-    "updated_at": "2026-12-14T05:43:44.050343",
+    "updated_at": "2026-12-14T07:23:09.386758",
     "price_14d_ago": 115.86
   },
   "BYD": {
     "price": 77.42,
     "change_pct": 1.9,
     "name": "Boyd Gaming Corporation",
-    "updated_at": "2026-12-14T05:43:44.261011",
+    "updated_at": "2026-12-14T07:23:09.588728",
     "price_14d_ago": 75.98
   },
   "CAT": {
     "price": 530.0,
     "change_pct": -3.11,
     "name": "Caterpillar, Inc.",
-    "updated_at": "2026-12-14T05:43:45.075668",
+    "updated_at": "2026-12-14T07:23:10.370728",
     "price_14d_ago": 547.04
   },
   "CCJ": {
     "price": 63.53,
     "change_pct": 3.3,
     "name": "Cameco Corporation",
-    "updated_at": "2026-12-14T05:43:45.288628",
+    "updated_at": "2026-12-14T07:23:10.572195",
     "price_14d_ago": 61.5
   },
   "CEG": {
     "price": 225.93,
     "change_pct": -10.25,
     "name": "Constellation Energy Corporatio",
-    "updated_at": "2026-12-14T05:43:45.484706",
+    "updated_at": "2026-12-14T07:23:10.836575",
     "price_14d_ago": 251.72
   },
   "COIN": {
     "price": 97.53,
     "change_pct": -10.34,
     "name": "Coinbase Global, Inc.",
-    "updated_at": "2026-12-14T05:43:46.894061",
+    "updated_at": "2026-12-14T07:23:12.309928",
     "price_14d_ago": 108.78
   },
   "COPPER": {
-    "price": 5.38,
-    "change_pct": 0.4,
+    "price": 5.37,
+    "change_pct": 0.07,
     "name": "Copper",
-    "updated_at": "2026-12-14T05:43:47.092455",
+    "updated_at": "2026-12-14T07:23:12.488530",
     "price_14d_ago": 5.36
   },
   "CORN": {
     "price": 16.87,
     "change_pct": -0.71,
     "name": "Teucrium Corn Fund ETV",
-    "updated_at": "2026-12-14T05:43:47.283293",
+    "updated_at": "2026-12-14T07:23:12.673059",
     "price_14d_ago": 16.99
   },
   "CRM": {
     "price": 164.55,
     "change_pct": -11.27,
     "name": "Salesforce, Inc.",
-    "updated_at": "2026-12-14T05:43:47.867034",
+    "updated_at": "2026-12-14T07:23:13.218855",
     "price_14d_ago": 185.46
   },
   "CROWD": {
     "price": 231.4,
     "change_pct": 10.73,
     "name": "CrowdStrike Holdings, Inc.",
-    "updated_at": "2026-12-14T05:43:48.060062",
+    "updated_at": "2026-12-14T07:23:13.406337",
     "price_14d_ago": 208.97
   },
   "DBC": {
     "price": 28.73,
     "change_pct": -1.31,
     "name": "Invesco DB Commodity Index Trac",
-    "updated_at": "2026-12-14T05:43:49.248411",
+    "updated_at": "2026-12-14T07:23:14.541984",
     "price_14d_ago": 29.11
   },
   "DELL": {
     "price": 300.8,
     "change_pct": -10.18,
     "name": "Dell Technologies Inc.",
-    "updated_at": "2026-12-14T05:43:49.845587",
+    "updated_at": "2026-12-14T07:23:15.098306",
     "price_14d_ago": 334.91
   },
   "DIS": {
     "price": 131.7,
     "change_pct": 9.5,
     "name": "Walt Disney Company (The)",
-    "updated_at": "2026-12-14T05:43:50.349770",
+    "updated_at": "2026-12-14T07:23:15.542067",
     "price_14d_ago": 120.27
   },
   "DOCS": {
     "price": 30.37,
     "change_pct": 2.22,
     "name": "Doximity, Inc.",
-    "updated_at": "2026-12-14T05:43:50.744999",
+    "updated_at": "2026-12-14T07:23:15.928656",
     "price_14d_ago": 29.71
   },
   "DVN": {
     "price": 40.91,
     "change_pct": -0.1,
     "name": "Devon Energy Corporation",
-    "updated_at": "2026-12-14T05:43:51.155302",
+    "updated_at": "2026-12-14T07:23:16.385548",
     "price_14d_ago": 40.95
   },
   "EBAY": {
     "price": 105.62,
     "change_pct": -10.22,
     "name": "eBay Inc.",
-    "updated_at": "2026-12-14T05:43:51.364326",
+    "updated_at": "2026-12-14T07:23:16.641307",
     "price_14d_ago": 117.64
   },
   "ETH-USD": {
-    "price": 1449.5,
-    "change_pct": -12.77,
+    "price": 1449.74,
+    "change_pct": -12.75,
     "name": "Ethereum USD",
-    "updated_at": "2026-12-14T05:43:51.939915",
+    "updated_at": "2026-12-14T07:23:17.399948",
     "price_14d_ago": 1661.65
   },
   "F": {
     "price": 11.67,
     "change_pct": 0.17,
     "name": "Ford Motor Company",
-    "updated_at": "2026-12-14T05:43:52.168807",
+    "updated_at": "2026-12-14T07:23:17.623612",
     "price_14d_ago": 11.65
   },
   "FB": {
     "price": 43.44,
     "change_pct": -0.52,
     "name": "ProShares S&P 500 Dynamic Buffe",
-    "updated_at": "2026-12-14T05:43:52.361918",
+    "updated_at": "2026-12-14T07:23:17.809307",
     "price_14d_ago": 43.67
   },
   "FCX": {
     "price": 51.04,
     "change_pct": 2.68,
     "name": "Freeport-McMoRan, Inc.",
-    "updated_at": "2026-12-14T05:43:52.569914",
+    "updated_at": "2026-12-14T07:23:18.011254",
     "price_14d_ago": 49.71
   },
   "FSK": {
     "price": 10.82,
     "change_pct": -1.55,
     "name": "FS KKR Capital Corp.",
-    "updated_at": "2026-12-14T05:43:54.265640",
+    "updated_at": "2026-12-14T07:23:19.575217",
     "price_14d_ago": 10.99
   },
   "GC": {
     "price": 0,
     "change_pct": 0,
     "name": "Gold",
-    "updated_at": "2026-12-14T05:43:54.864193",
+    "updated_at": "2026-12-14T07:23:20.135872",
     "price_14d_ago": null
   },
   "GD": {
     "price": 372.24,
     "change_pct": 7.01,
     "name": "General Dynamics Corporation",
-    "updated_at": "2026-12-14T05:43:55.099293",
+    "updated_at": "2026-12-14T07:23:20.426575",
     "price_14d_ago": 347.84
   },
   "GE": {
     "price": 346.19,
     "change_pct": 7.76,
     "name": "GE Aerospace",
-    "updated_at": "2026-12-14T05:43:55.326399",
+    "updated_at": "2026-12-14T07:23:20.657376",
     "price_14d_ago": 321.26
   },
   "GLD": {
     "price": 340.79,
     "change_pct": 2.33,
     "name": "SPDR Gold Shares",
-    "updated_at": "2026-12-14T05:43:55.526219",
+    "updated_at": "2026-12-14T07:23:20.843583",
     "price_14d_ago": 333.02
   },
   "GME": {
     "price": 20.8,
     "change_pct": -23.81,
     "name": "GameStop Corporation",
-    "updated_at": "2026-12-14T05:43:55.719979",
+    "updated_at": "2026-12-14T07:23:21.034820",
     "price_14d_ago": 27.3
   },
   "GOLD": {
-    "price": 3709.8,
-    "change_pct": 4.15,
+    "price": 3717.9,
+    "change_pct": 4.38,
     "name": "Gold",
-    "updated_at": "2026-12-14T05:43:55.911632",
+    "updated_at": "2026-12-14T07:23:21.218865",
     "price_14d_ago": 3561.9
   },
   "GOOG": {
     "price": 264.8,
     "change_pct": -5.27,
     "name": "Alphabet Inc.",
-    "updated_at": "2026-12-14T05:43:56.105568",
+    "updated_at": "2026-12-14T07:23:21.405117",
     "price_14d_ago": 279.53
   },
   "GOOGL": {
     "price": 268.85,
     "change_pct": -4.7,
     "name": "Alphabet Inc.",
-    "updated_at": "2026-12-14T05:43:56.306348",
+    "updated_at": "2026-12-14T07:23:21.595637",
     "price_14d_ago": 282.1
   },
   "GS": {
     "price": 792.53,
     "change_pct": -3.77,
     "name": "Goldman Sachs Group, Inc. (The)",
-    "updated_at": "2026-12-14T05:43:56.707286",
+    "updated_at": "2026-12-14T07:23:21.982971",
     "price_14d_ago": 823.62
   },
   "Gold": {
     "price": 40.2,
     "change_pct": 5.68,
     "name": "Gold.com, Inc.",
-    "updated_at": "2026-12-14T05:43:56.911585",
+    "updated_at": "2026-12-14T07:23:22.169537",
     "price_14d_ago": 38.04
   },
   "HFGM": {
     "price": 26.36,
     "change_pct": -0.34,
     "name": "Unlimited HFGM Global Macro ETF",
-    "updated_at": "2026-12-14T05:43:57.111562",
+    "updated_at": "2026-12-14T07:23:22.353235",
     "price_14d_ago": 26.45
   },
   "HG": {
     "price": 35.28,
     "change_pct": -8.48,
     "name": "Hamilton Insurance Group, Ltd.",
-    "updated_at": "2026-12-14T05:43:57.314161",
+    "updated_at": "2026-12-14T07:23:22.533635",
     "price_14d_ago": 38.55
   },
   "IBM": {
     "price": 275.3,
     "change_pct": 18.15,
     "name": "International Business Machines",
-    "updated_at": "2026-12-14T05:43:58.776782",
+    "updated_at": "2026-12-14T07:23:23.929855",
     "price_14d_ago": 233.0
   },
   "IEF": {
     "price": 91.73,
     "change_pct": 0.1,
     "name": "iShares 7-10 Year Treasury Bond",
-    "updated_at": "2026-12-14T05:43:58.983168",
+    "updated_at": "2026-12-14T07:23:24.197458",
     "price_14d_ago": 91.64
   },
   "INDA": {
     "price": 53.31,
     "change_pct": 2.24,
     "name": "Ishares MSCI India ETF",
-    "updated_at": "2026-12-14T05:43:59.384542",
+    "updated_at": "2026-12-14T07:23:24.650643",
     "price_14d_ago": 52.14
   },
   "INFY": {
     "price": 12.88,
     "change_pct": 6.45,
     "name": "Infosys Limited",
-    "updated_at": "2026-12-14T05:43:59.854955",
+    "updated_at": "2026-12-14T07:23:25.111237",
     "price_14d_ago": 12.1
   },
   "INTC": {
     "price": 54.65,
     "change_pct": -8.4,
     "name": "Intel Corporation",
-    "updated_at": "2026-12-14T05:44:00.065827",
+    "updated_at": "2026-12-14T07:23:25.307874",
     "price_14d_ago": 59.66
   },
   "IWD": {
     "price": 248.58,
     "change_pct": -1.5,
     "name": "iShares Russell 1000 Value Inde",
-    "updated_at": "2026-12-14T05:44:00.274504",
+    "updated_at": "2026-12-14T07:23:25.506027",
     "price_14d_ago": 252.37
   },
   "IWF": {
     "price": 106.77,
     "change_pct": -2.79,
     "name": "iShares Russell 1000 Growth Fun",
-    "updated_at": "2026-12-14T05:44:00.483548",
+    "updated_at": "2026-12-14T07:23:25.703960",
     "price_14d_ago": 109.83
   },
   "IWM": {
     "price": 263.25,
     "change_pct": -0.94,
     "name": "iShares Russell 2000 Index Fund",
-    "updated_at": "2026-12-14T05:44:00.768362",
+    "updated_at": "2026-12-14T07:23:25.906055",
     "price_14d_ago": 265.74
   },
   "JNJ": {
     "price": 258.48,
     "change_pct": -4.28,
     "name": "Johnson & Johnson",
-    "updated_at": "2026-12-14T05:44:00.996833",
+    "updated_at": "2026-12-14T07:23:26.138094",
     "price_14d_ago": 270.05
   },
   "JPM": {
     "price": 302.9,
     "change_pct": -4.35,
     "name": "JP Morgan Chase & Co.",
-    "updated_at": "2026-12-14T05:44:01.214529",
+    "updated_at": "2026-12-14T07:23:26.359685",
     "price_14d_ago": 316.66
   },
   "KKR": {
     "price": 90.1,
     "change_pct": -2.72,
     "name": "KKR & Co. Inc.",
-    "updated_at": "2026-12-14T05:44:01.436055",
+    "updated_at": "2026-12-14T07:23:26.553963",
     "price_14d_ago": 92.62
   },
   "LLY": {
     "price": 1374.86,
     "change_pct": 0.75,
     "name": "Eli Lilly and Company",
-    "updated_at": "2026-12-14T05:44:02.424657",
+    "updated_at": "2026-12-14T07:23:27.603014",
     "price_14d_ago": 1364.6
   },
   "LMT": {
     "price": 610.34,
     "change_pct": 6.76,
     "name": "Lockheed Martin Corporation",
-    "updated_at": "2026-12-14T05:44:02.660119",
+    "updated_at": "2026-12-14T07:23:27.844967",
     "price_14d_ago": 571.67
   },
   "LYFT": {
     "price": 14.92,
     "change_pct": -8.01,
     "name": "Lyft, Inc.",
-    "updated_at": "2026-12-14T05:44:03.647085",
+    "updated_at": "2026-12-14T07:23:28.815775",
     "price_14d_ago": 16.22
   },
   "META": {
     "price": 687.34,
     "change_pct": 15.02,
     "name": "Meta Platforms, Inc.",
-    "updated_at": "2026-12-14T05:44:04.800935",
+    "updated_at": "2026-12-14T07:23:29.818386",
     "price_14d_ago": 597.6
   },
   "MGM": {
     "price": 33.26,
     "change_pct": -1.28,
     "name": "MGM Resorts International",
-    "updated_at": "2026-12-14T05:44:05.203117",
+    "updated_at": "2026-12-14T07:23:30.200336",
     "price_14d_ago": 33.69
   },
   "MINE": {
     "price": 1.92,
     "change_pct": -9.86,
     "name": "Mayfair Gold Corp.",
-    "updated_at": "2026-12-14T05:44:05.401049",
+    "updated_at": "2026-12-14T07:23:30.388371",
     "price_14d_ago": 2.13
   },
   "MRK": {
     "price": 139.17,
     "change_pct": 2.73,
     "name": "Merck & Company, Inc.",
-    "updated_at": "2026-12-14T05:44:06.038745",
+    "updated_at": "2026-12-14T07:23:31.063735",
     "price_14d_ago": 135.47
   },
   "MRNA": {
     "price": 235.11,
     "change_pct": 10.86,
     "name": "Moderna, Inc.",
-    "updated_at": "2026-12-14T05:44:06.228808",
+    "updated_at": "2026-12-14T07:23:31.321628",
     "price_14d_ago": 212.08
   },
   "MS": {
     "price": 162.16,
     "change_pct": -6.05,
     "name": "Morgan Stanley",
-    "updated_at": "2026-12-14T05:44:06.639521",
+    "updated_at": "2026-12-14T07:23:31.747084",
     "price_14d_ago": 172.6
   },
   "MSFT": {
     "price": 439.91,
     "change_pct": -10.68,
     "name": "Microsoft Corporation",
-    "updated_at": "2026-12-14T05:44:06.850366",
+    "updated_at": "2026-12-14T07:23:31.969873",
     "price_14d_ago": 492.5
   },
   "MSTR": {
     "price": 60.16,
     "change_pct": -28.72,
     "name": "Strategy Inc",
-    "updated_at": "2026-12-14T05:44:07.042909",
+    "updated_at": "2026-12-14T07:23:32.152905",
     "price_14d_ago": 84.4
   },
   "MU": {
     "price": 756.75,
     "change_pct": 6.93,
     "name": "Micron Technology, Inc.",
-    "updated_at": "2026-12-14T05:44:07.263786",
+    "updated_at": "2026-12-14T07:23:32.366816",
     "price_14d_ago": 707.7
   },
   "NEE": {
     "price": 80.04,
     "change_pct": -4.68,
     "name": "NextEra Energy, Inc.",
-    "updated_at": "2026-12-14T05:44:08.065051",
+    "updated_at": "2026-12-14T07:23:33.140543",
     "price_14d_ago": 83.97
   },
   "NFLX": {
     "price": 61.89,
     "change_pct": 6.52,
     "name": "Netflix, Inc.",
-    "updated_at": "2026-12-14T05:44:08.487377",
+    "updated_at": "2026-12-14T07:23:33.513319",
     "price_14d_ago": 58.1
   },
   "NKE": {
     "price": 34.16,
     "change_pct": 1.18,
     "name": "Nike, Inc.",
-    "updated_at": "2026-12-14T05:44:09.082768",
+    "updated_at": "2026-12-14T07:23:34.122376",
     "price_14d_ago": 33.76
   },
   "NOC": {
     "price": 568.49,
     "change_pct": 4.86,
     "name": "Northrop Grumman Corporation",
-    "updated_at": "2026-12-14T05:44:09.374272",
+    "updated_at": "2026-12-14T07:23:34.341434",
     "price_14d_ago": 542.14
   },
   "NVDA": {
     "price": 127.53,
     "change_pct": -22.73,
     "name": "NVIDIA Corporation",
-    "updated_at": "2026-12-14T05:44:09.776205",
+    "updated_at": "2026-12-14T07:23:34.769627",
     "price_14d_ago": 165.05
   },
   "NVS": {
     "price": 151.71,
     "change_pct": -0.15,
     "name": "Novartis AG",
-    "updated_at": "2026-12-14T05:44:10.195021",
+    "updated_at": "2026-12-14T07:23:35.251338",
     "price_14d_ago": 151.94
   },
   "Nasdaq": {
     "price": 640.57,
     "change_pct": -1.61,
     "name": "Invesco QQQ Trust, Series 1",
-    "updated_at": "2026-12-14T05:44:10.403821",
+    "updated_at": "2026-12-14T07:23:35.469992",
     "price_14d_ago": 651.03
   },
   "OKLO": {
     "price": 18.13,
     "change_pct": -12.71,
     "name": "Oklo Inc.",
-    "updated_at": "2026-12-14T05:44:10.793255",
+    "updated_at": "2026-12-14T07:23:35.837969",
     "price_14d_ago": 20.77
   },
   "ORCL": {
     "price": 97.18,
     "change_pct": -14.51,
     "name": "Oracle Corporation",
-    "updated_at": "2026-12-14T05:44:11.455379",
+    "updated_at": "2026-12-14T07:23:36.540012",
     "price_14d_ago": 113.68
   },
   "PALL": {
     "price": 16.49,
     "change_pct": 1.66,
     "name": "abrdn Physical Palladium Shares",
-    "updated_at": "2026-12-14T05:44:12.048668",
+    "updated_at": "2026-12-14T07:23:37.123664",
     "price_14d_ago": 16.22
   },
   "PANW": {
     "price": 439.82,
     "change_pct": 24.44,
     "name": "Palo Alto Networks, Inc.",
-    "updated_at": "2026-12-14T05:44:12.250136",
+    "updated_at": "2026-12-14T07:23:37.312650",
     "price_14d_ago": 353.43
   },
   "PBR": {
     "price": 15.56,
     "change_pct": -1.58,
     "name": "Petroleo Brasileiro S.A. Petrob",
-    "updated_at": "2026-12-14T05:44:12.474236",
+    "updated_at": "2026-12-14T07:23:37.512918",
     "price_14d_ago": 15.81
   },
   "PFE": {
     "price": 27.82,
     "change_pct": 1.53,
     "name": "Pfizer, Inc.",
-    "updated_at": "2026-12-14T05:44:12.896441",
+    "updated_at": "2026-12-14T07:23:37.909307",
     "price_14d_ago": 27.4
   },
   "PLTM": {
     "price": 12.42,
     "change_pct": -2.59,
     "name": "GraniteShares Platinum Shares E",
-    "updated_at": "2026-12-14T05:44:13.327043",
+    "updated_at": "2026-12-14T07:23:38.271967",
     "price_14d_ago": 12.75
   },
   "PLTR": {
     "price": 179.83,
     "change_pct": 12.85,
     "name": "Palantir Technologies Inc.",
-    "updated_at": "2026-12-14T05:44:13.523105",
+    "updated_at": "2026-12-14T07:23:38.459338",
     "price_14d_ago": 159.36
   },
   "PQT": {
     "price": 0,
     "change_pct": 0,
     "name": "PQT",
-    "updated_at": "2026-12-14T05:44:13.909291",
+    "updated_at": "2026-12-14T07:23:38.830065",
     "price_14d_ago": null
   },
   "PQUS": {
     "price": 26.38,
     "change_pct": -1.86,
     "name": "Pictet AI Enhanced US Equity ET",
-    "updated_at": "2026-12-14T05:44:14.104321",
+    "updated_at": "2026-12-14T07:23:39.019335",
     "price_14d_ago": 26.88
   },
   "PSBD": {
     "price": 8.99,
     "change_pct": -5.17,
     "name": "Palmer Square Capital BDC Inc.",
-    "updated_at": "2026-12-14T05:44:14.303171",
+    "updated_at": "2026-12-14T07:23:39.205196",
     "price_14d_ago": 9.48
   },
   "PYPL": {
     "price": 55.49,
     "change_pct": 0.45,
     "name": "PayPal Holdings, Inc.",
-    "updated_at": "2026-12-14T05:44:14.497215",
+    "updated_at": "2026-12-14T07:23:39.397296",
     "price_14d_ago": 55.24
   },
   "QQQ": {
     "price": 640.57,
     "change_pct": -1.61,
     "name": "Invesco QQQ Trust, Series 1",
-    "updated_at": "2026-12-14T05:44:15.212665",
+    "updated_at": "2026-12-14T07:23:39.993056",
     "price_14d_ago": 651.03
   },
   "QTA": {
     "price": 0,
     "change_pct": 0,
     "name": "QTA",
-    "updated_at": "2026-12-14T05:44:15.409060",
+    "updated_at": "2026-12-14T07:23:40.252389",
     "price_14d_ago": null
   },
   "RBLX": {
     "price": 71.58,
     "change_pct": 38.59,
     "name": "Roblox Corporation",
-    "updated_at": "2026-12-14T05:44:15.812751",
+    "updated_at": "2026-12-14T07:23:40.634968",
     "price_14d_ago": 51.65
   },
   "RKLB": {
     "price": 55.84,
     "change_pct": 12.51,
     "name": "Rocket Lab Corporation",
-    "updated_at": "2026-12-14T05:44:16.872241",
+    "updated_at": "2026-12-14T07:23:41.633735",
     "price_14d_ago": 49.63
   },
   "Russell": {
     "price": 263.25,
     "change_pct": -0.94,
     "name": "iShares Russell 2000 Index Fund",
-    "updated_at": "2026-12-14T05:44:18.558405",
+    "updated_at": "2026-12-14T07:23:43.230866",
     "price_14d_ago": 265.74
   },
   "S&P": {
     "price": 7066.17,
     "change_pct": -2.36,
     "name": "S&P 500",
-    "updated_at": "2026-12-14T05:44:18.775050",
+    "updated_at": "2026-12-14T07:23:43.418096",
     "price_14d_ago": 7237.17
   },
   "S&P 500": {
     "price": 7066.17,
     "change_pct": -2.36,
     "name": "S&P 500",
-    "updated_at": "2026-12-14T05:44:19.025205",
+    "updated_at": "2026-12-14T07:23:43.632369",
     "price_14d_ago": 7237.17
   },
   "SAMSUNG ELECTRONICS": {
     "price": 175500.0,
     "change_pct": 2.81,
     "name": "SamsungElec",
-    "updated_at": "2026-12-14T05:44:19.255444",
+    "updated_at": "2026-12-14T07:23:43.830776",
     "price_14d_ago": 170700.0
   },
   "SAP": {
     "price": 196.43,
     "change_pct": -3.43,
     "name": "SAP  SE",
-    "updated_at": "2026-12-14T05:44:19.466510",
+    "updated_at": "2026-12-14T07:23:44.036025",
     "price_14d_ago": 203.4
   },
   "SF": {
     "price": 62.51,
     "change_pct": -8.86,
     "name": "Stifel Financial Corporation",
-    "updated_at": "2026-12-14T05:44:19.678522",
+    "updated_at": "2026-12-14T07:23:44.245878",
     "price_14d_ago": 68.59
   },
   "SK HYNIX": {
     "price": 1191000.0,
     "change_pct": 15.63,
     "name": "SK hynix",
-    "updated_at": "2026-12-14T05:44:20.713231",
+    "updated_at": "2026-12-14T07:23:45.335448",
     "price_14d_ago": 1030000.0
   },
   "SLB": {
     "price": 44.11,
     "change_pct": -4.44,
     "name": "SLB Limited",
-    "updated_at": "2026-12-14T05:44:20.949431",
+    "updated_at": "2026-12-14T07:23:45.604130",
     "price_14d_ago": 46.16
   },
   "SMH": {
     "price": 427.03,
     "change_pct": -7.2,
     "name": "VanEck Semiconductor ETF",
-    "updated_at": "2026-12-14T05:44:21.355703",
+    "updated_at": "2026-12-14T07:23:45.977842",
     "price_14d_ago": 460.18
   },
   "SMR": {
     "price": 2.74,
     "change_pct": -22.38,
     "name": "NuScale Power Corporation",
-    "updated_at": "2026-12-14T05:44:21.552879",
+    "updated_at": "2026-12-14T07:23:46.174148",
     "price_14d_ago": 3.53
   },
   "SNAP": {
     "price": 5.41,
     "change_pct": 9.96,
     "name": "Snap Inc.",
-    "updated_at": "2026-12-14T05:44:21.764960",
+    "updated_at": "2026-12-14T07:23:46.361720",
     "price_14d_ago": 4.92
   },
   "SNWGF": {
     "price": 8.23,
     "change_pct": 2.11,
     "name": "SNOWLINE GOLD CORP",
-    "updated_at": "2026-12-14T05:44:22.167887",
+    "updated_at": "2026-12-14T07:23:46.820914",
     "price_14d_ago": 8.06
   },
   "SOYB": {
     "price": 26.33,
     "change_pct": 2.29,
     "name": "Teucrium Soybean Fund ETV",
-    "updated_at": "2026-12-14T05:44:22.554223",
+    "updated_at": "2026-12-14T07:23:47.188635",
     "price_14d_ago": 25.74
   },
   "SPCE": {
     "price": 1.16,
     "change_pct": 8.41,
     "name": "Virgin Galactic Holdings, Inc.",
-    "updated_at": "2026-12-14T05:44:22.944385",
+    "updated_at": "2026-12-14T07:23:47.558291",
     "price_14d_ago": 1.07
   },
   "SPX": {
     "price": 7066.17,
     "change_pct": -2.36,
     "name": "S&P 500",
-    "updated_at": "2026-12-14T05:44:23.514976",
+    "updated_at": "2026-12-14T07:23:48.108544",
     "price_14d_ago": 7237.17
   },
   "SPY": {
     "price": 705.29,
     "change_pct": -2.35,
     "name": "State Street SPDR S&P 500 ETF T",
-    "updated_at": "2026-12-14T05:44:23.733962",
+    "updated_at": "2026-12-14T07:23:48.316199",
     "price_14d_ago": 722.29
   },
   "SQQQ": {
     "price": 47.46,
     "change_pct": 3.31,
     "name": "ProShares UltraPro Short QQQ",
-    "updated_at": "2026-12-14T05:44:23.931725",
+    "updated_at": "2026-12-14T07:23:48.507333",
     "price_14d_ago": 45.94
   },
   "SQUARE": {
     "price": 74.63,
     "change_pct": 1.9,
     "name": "Block, Inc.",
-    "updated_at": "2026-12-14T05:44:24.121809",
+    "updated_at": "2026-12-14T07:23:48.700596",
     "price_14d_ago": 73.24
   },
   "Semiconductors": {
     "price": 427.03,
     "change_pct": -7.2,
     "name": "VanEck Semiconductor ETF",
-    "updated_at": "2026-12-14T05:44:24.712268",
+    "updated_at": "2026-12-14T07:23:49.270284",
     "price_14d_ago": 460.18
   },
   "T": {
     "price": 22.53,
     "change_pct": 1.03,
     "name": "AT&T Inc.",
-    "updated_at": "2026-12-14T05:44:24.939588",
+    "updated_at": "2026-12-14T07:23:49.485042",
     "price_14d_ago": 22.3
   },
   "TDOC": {
     "price": 7.62,
     "change_pct": -0.78,
     "name": "Teladoc Health, Inc.",
-    "updated_at": "2026-12-14T05:44:25.367548",
+    "updated_at": "2026-12-14T07:23:49.938758",
     "price_14d_ago": 7.68
   },
   "TIPS": {
     "price": 0.0,
     "change_pct": 0.0,
     "name": "Tianrong Internet Products and ",
-    "updated_at": "2026-12-14T05:44:26.143135",
+    "updated_at": "2026-12-14T07:23:50.679244",
     "price_14d_ago": 0.0
   },
   "TLT": {
     "price": 81.78,
     "change_pct": 0.11,
     "name": "iShares 20+ Year Treasury Bond ",
-    "updated_at": "2026-12-14T05:44:26.347802",
+    "updated_at": "2026-12-14T07:23:50.879104",
     "price_14d_ago": 81.69
   },
   "TSLA": {
     "price": 349.17,
     "change_pct": -9.41,
     "name": "Tesla, Inc.",
-    "updated_at": "2026-12-14T05:44:26.536241",
+    "updated_at": "2026-12-14T07:23:51.182088",
     "price_14d_ago": 385.46
   },
   "TSM": {
     "price": 330.97,
     "change_pct": -8.97,
     "name": "Taiwan Semiconductor Manufactur",
-    "updated_at": "2026-12-14T05:44:26.742778",
+    "updated_at": "2026-12-14T07:23:51.385753",
     "price_14d_ago": 363.6
   },
   "UBER": {
     "price": 60.37,
     "change_pct": -5.77,
     "name": "Uber Technologies, Inc.",
-    "updated_at": "2026-12-14T05:44:27.524700",
+    "updated_at": "2026-12-14T07:23:52.139777",
     "price_14d_ago": 64.07
   },
   "UNG": {
     "price": 11.26,
     "change_pct": 14.2,
     "name": "United States Natural Gas Fund ",
-    "updated_at": "2026-12-14T05:44:27.916356",
+    "updated_at": "2026-12-14T07:23:52.521025",
     "price_14d_ago": 9.86
   },
   "URANIUM": {
     "price": 28.67,
     "change_pct": 1.06,
     "name": "Uranium ETF",
-    "updated_at": "2026-12-14T05:44:28.696133",
+    "updated_at": "2026-12-14T07:23:53.351474",
     "price_14d_ago": 28.37
   },
   "USD": {
     "price": 38.16,
     "change_pct": -20.12,
     "name": "ProShares Ultra Semiconductors",
-    "updated_at": "2026-12-14T05:44:28.931045",
+    "updated_at": "2026-12-14T07:23:53.567884",
     "price_14d_ago": 47.77
   },
   "USDX": {
     "price": 25.65,
     "change_pct": -0.08,
     "name": "SGI Enhanced Core ETF",
-    "updated_at": "2026-12-14T05:44:29.123781",
+    "updated_at": "2026-12-14T07:23:53.758965",
     "price_14d_ago": 25.67
   },
   "USO": {
     "price": 128.87,
     "change_pct": -3.37,
     "name": "United States Oil Fund",
-    "updated_at": "2026-12-14T05:44:29.320530",
+    "updated_at": "2026-12-14T07:23:53.942010",
     "price_14d_ago": 133.36
   },
   "UTHR": {
     "price": 539.97,
     "change_pct": -3.46,
     "name": "United Therapeutics Corporation",
-    "updated_at": "2026-12-14T05:44:29.534398",
+    "updated_at": "2026-12-14T07:23:54.122950",
     "price_14d_ago": 559.32
   },
   "UUU": {
     "price": 5.29,
     "change_pct": 0.0,
     "name": "Universal Safety Products, Inc.",
-    "updated_at": "2026-12-14T05:44:29.736694",
+    "updated_at": "2026-12-14T07:23:54.309660",
     "price_14d_ago": null
   },
   "V": {
     "price": 429.4,
     "change_pct": 4.89,
     "name": "Visa Inc.",
-    "updated_at": "2026-12-14T05:44:30.201472",
+    "updated_at": "2026-12-14T07:23:54.689511",
     "price_14d_ago": 409.4
   },
   "VEEV": {
     "price": 264.62,
     "change_pct": -1.5,
     "name": "Veeva Systems Inc.",
-    "updated_at": "2026-12-14T05:44:30.782309",
+    "updated_at": "2026-12-14T07:23:55.279364",
     "price_14d_ago": 268.65
   },
   "VIX": {
-    "price": 23.45,
-    "change_pct": -17.11,
+    "price": 23.65,
+    "change_pct": -16.4,
     "name": "CBOE Volatility Index",
-    "updated_at": "2026-12-14T05:44:31.567613",
+    "updated_at": "2026-12-14T07:23:56.030265",
     "price_14d_ago": 28.29
   },
   "VLO": {
     "price": 332.46,
     "change_pct": 0.93,
     "name": "Valero Energy Corporation",
-    "updated_at": "2026-12-14T05:44:31.784447",
+    "updated_at": "2026-12-14T07:23:56.253920",
     "price_14d_ago": 329.4
   },
   "VRTX": {
     "price": 521.38,
     "change_pct": -3.19,
     "name": "Vertex Pharmaceuticals Incorpor",
-    "updated_at": "2026-12-14T05:44:31.973754",
+    "updated_at": "2026-12-14T07:23:56.441298",
     "price_14d_ago": 538.54
   },
   "WFC": {
     "price": 75.61,
     "change_pct": -5.49,
     "name": "Wells Fargo & Company",
-    "updated_at": "2026-12-14T05:44:32.195903",
+    "updated_at": "2026-12-14T07:23:56.659383",
     "price_14d_ago": 80.0
   },
   "WIT": {
     "price": 2.19,
     "change_pct": 5.29,
     "name": "Wipro Limited",
-    "updated_at": "2026-12-14T05:44:32.788454",
+    "updated_at": "2026-12-14T07:23:57.231373",
     "price_14d_ago": 2.08
   },
   "WMT": {
     "price": 124.17,
     "change_pct": -4.18,
     "name": "Walmart Inc.",
-    "updated_at": "2026-12-14T05:44:33.200396",
+    "updated_at": "2026-12-14T07:23:57.695029",
     "price_14d_ago": 129.58
   },
   "WTBN": {
     "price": 24.31,
     "change_pct": 0.06,
     "name": "WisdomTree Bianco Total Return ",
-    "updated_at": "2026-12-14T05:44:33.596353",
+    "updated_at": "2026-12-14T07:23:58.148443",
     "price_14d_ago": 24.3
   },
   "WTI": {
-    "price": 78.36,
-    "change_pct": -4.5,
+    "price": 77.73,
+    "change_pct": -5.27,
     "name": "WTI Crude",
-    "updated_at": "2026-12-14T05:44:33.786182",
+    "updated_at": "2026-12-14T07:23:58.337763",
     "price_14d_ago": 82.05
   },
   "WTI CRUDE OIL": {
-    "price": 78.36,
-    "change_pct": -4.5,
+    "price": 77.73,
+    "change_pct": -5.27,
     "name": "WTI Crude",
-    "updated_at": "2026-12-14T05:44:33.983499",
+    "updated_at": "2026-12-14T07:23:58.521900",
     "price_14d_ago": 82.05
   },
   "XAU-USD": {
     "price": 0,
     "change_pct": 0,
     "name": "XAU9999 Meme USD",
-    "updated_at": "2026-12-14T05:44:34.574598",
+    "updated_at": "2026-12-14T07:23:59.080302",
     "price_14d_ago": 0.0
   },
   "XOM": {
     "price": 152.54,
     "change_pct": -2.78,
     "name": "ExxonMobil Holdings Corporation",
-    "updated_at": "2026-12-14T05:44:35.261216",
+    "updated_at": "2026-12-14T07:23:59.728837",
     "price_14d_ago": 156.9
   },
   "ZIM": {
     "price": 32.0,
     "change_pct": 6.88,
     "name": "ZIM Integrated Shipping Service",
-    "updated_at": "2026-12-14T05:44:35.652750",
+    "updated_at": "2026-12-14T07:24:00.097301",
     "price_14d_ago": 29.94
   },
   "HIMS": {
     "price": 12.91,
     "change_pct": -14.28,
     "name": "Hims & Hers Health, Inc.",
-    "updated_at": "2026-12-14T05:44:36.223310",
+    "updated_at": "2026-12-14T07:24:00.661820",
     "price_14d_ago": 15.06
   },
   "GDRX": {
     "price": 1.98,
     "change_pct": -34.65,
     "name": "GoodRx Holdings, Inc.",
-    "updated_at": "2026-12-14T05:44:36.418335",
+    "updated_at": "2026-12-14T07:24:00.845657",
     "price_14d_ago": 3.03
   },
   "TEM": {
     "price": 55.05,
     "change_pct": -3.49,
     "name": "Tempus AI, Inc.",
-    "updated_at": "2026-12-14T05:44:36.629995",
+    "updated_at": "2026-12-14T07:24:01.031894",
     "price_14d_ago": 57.04
   },
   "GH": {
     "price": 162.03,
     "change_pct": 5.1,
     "name": "Guardant Health, Inc.",
-    "updated_at": "2026-12-14T05:44:36.812653",
+    "updated_at": "2026-12-14T07:24:01.219505",
     "price_14d_ago": 154.17
   },
   "ABT": {
     "price": 104.1,
     "change_pct": 0.75,
     "name": "Abbott Laboratories",
-    "updated_at": "2026-12-14T05:44:37.029987",
+    "updated_at": "2026-12-14T07:24:01.431852",
     "price_14d_ago": 103.32
   },
   "ARM": {
     "price": 156.95,
     "change_pct": -11.16,
     "name": "Arm Holdings plc",
-    "updated_at": "2026-12-14T05:43:40.067298",
+    "updated_at": "2026-12-14T07:23:05.506978",
     "price_14d_ago": 176.67
   },
   "HOOD": {
     "price": 67.13,
     "change_pct": -0.36,
     "name": "Robinhood Markets, Inc.",
-    "updated_at": "2026-12-14T05:43:57.742595",
+    "updated_at": "2026-12-14T07:23:22.939000",
     "price_14d_ago": 67.37
   },
   "SPOT": {
     "price": 633.95,
     "change_pct": 8.23,
     "name": "Spotify Technology S.A.",
-    "updated_at": "2026-12-14T05:44:23.133948",
+    "updated_at": "2026-12-14T07:23:47.739443",
     "price_14d_ago": 585.74
   },
   "CRWV": {
     "price": 40.75,
     "change_pct": -15.68,
     "name": "CoreWeave, Inc.",
-    "updated_at": "2026-12-14T05:43:48.634347",
+    "updated_at": "2026-12-14T07:23:13.954178",
     "price_14d_ago": 48.33
   },
   "LENS": {
     "price": 38.27,
     "change_pct": 1.82,
     "name": "Sarmaya Thematic ETF",
-    "updated_at": "2026-12-14T05:44:01.627671",
+    "updated_at": "2026-12-14T07:23:26.734889",
     "price_14d_ago": 37.58
   },
   "TCEHY": {
     "price": 44.77,
     "change_pct": 1.2,
     "name": "Tencent Holding Ltd.",
-    "updated_at": "2026-12-14T05:44:25.171302",
+    "updated_at": "2026-12-14T07:23:49.692781",
     "price_14d_ago": 44.24
   },
   "SHOP": {
     "price": 161.28,
     "change_pct": 20.09,
     "name": "Shopify Inc.",
-    "updated_at": "2026-12-14T05:44:19.876246",
+    "updated_at": "2026-12-14T07:23:44.431263",
     "price_14d_ago": 134.3
   },
   "BWET": {
     "price": 694.62,
     "change_pct": -8.61,
     "name": "Breakwave Tanker Shipping ETF",
-    "updated_at": "2026-12-14T05:43:43.839051",
+    "updated_at": "2026-12-14T07:23:09.186415",
     "price_14d_ago": 760.03
   },
   "CRWD": {
     "price": 231.4,
     "change_pct": 10.73,
     "name": "CrowdStrike Holdings, Inc.",
-    "updated_at": "2026-12-14T05:43:48.444304",
+    "updated_at": "2026-12-14T07:23:13.770320",
     "price_14d_ago": 208.97
   },
   "DHT": {
     "price": 21.54,
     "change_pct": 3.01,
     "name": "DHT Holdings, Inc.",
-    "updated_at": "2026-12-14T05:43:50.056381",
+    "updated_at": "2026-12-14T07:23:15.303385",
     "price_14d_ago": 20.91
   },
   "ECO": {
     "price": 79.45,
     "change_pct": 0.97,
     "name": "Okeanis Eco Tankers Corp.",
-    "updated_at": "2026-12-14T05:43:51.556084",
+    "updated_at": "2026-12-14T07:23:16.844001",
     "price_14d_ago": 78.69
   },
   "FMCC": {
     "price": 3.41,
     "change_pct": -7.84,
     "name": "Freddie Mac",
-    "updated_at": "2026-12-14T05:43:53.362154",
+    "updated_at": "2026-12-14T07:23:18.778247",
     "price_14d_ago": 3.7
   },
   "FNMA": {
     "price": 3.64,
     "change_pct": -10.12,
     "name": "Fannie Mae",
-    "updated_at": "2026-12-14T05:43:53.573410",
+    "updated_at": "2026-12-14T07:23:18.981254",
     "price_14d_ago": 4.05
   },
   "FRO": {
     "price": 44.74,
     "change_pct": -3.68,
     "name": "Frontline Plc",
-    "updated_at": "2026-12-14T05:43:54.057059",
+    "updated_at": "2026-12-14T07:23:19.384146",
     "price_14d_ago": 46.45
   },
   "FTNT": {
     "price": 173.11,
     "change_pct": 32.04,
     "name": "Fortinet, Inc.",
-    "updated_at": "2026-12-14T05:43:54.664691",
+    "updated_at": "2026-12-14T07:23:19.943765",
     "price_14d_ago": 131.1
   },
   "QLYS": {
     "price": 232.44,
     "change_pct": 17.58,
     "name": "Qualys, Inc.",
-    "updated_at": "2026-12-14T05:44:14.915447",
+    "updated_at": "2026-12-14T07:23:39.795726",
     "price_14d_ago": 197.69
   },
   "RITM": {
     "price": 8.32,
     "change_pct": 1.96,
     "name": "Rithm Capital Corp.",
-    "updated_at": "2026-12-14T05:44:16.681685",
+    "updated_at": "2026-12-14T07:23:41.445782",
     "price_14d_ago": 8.16
   },
   "RPD": {
     "price": 17.2,
     "change_pct": 11.83,
     "name": "Rapid7, Inc.",
-    "updated_at": "2026-12-14T05:44:17.638636",
+    "updated_at": "2026-12-14T07:23:42.400748",
     "price_14d_ago": 15.38
   },
   "AMAT": {
     "price": 309.87,
     "change_pct": -10.67,
     "name": "Applied Materials, Inc.",
-    "updated_at": "2026-12-14T05:43:37.276743",
+    "updated_at": "2026-12-14T07:23:02.648199",
     "price_14d_ago": 346.87
   },
   "LRCX": {
     "price": 182.15,
     "change_pct": -13.16,
     "name": "Lam Research Corporation",
-    "updated_at": "2026-12-14T05:44:03.038535",
+    "updated_at": "2026-12-14T07:23:28.258698",
     "price_14d_ago": 209.76
   },
   "HUBS": {
     "price": 167.28,
     "change_pct": -15.4,
     "name": "HubSpot, Inc.",
-    "updated_at": "2026-12-14T05:43:57.935553",
+    "updated_at": "2026-12-14T07:23:23.137771",
     "price_14d_ago": 197.72
   },
   "MCD": {
     "price": 283.78,
     "change_pct": 2.68,
     "name": "McDonald's Corporation",
-    "updated_at": "2026-12-14T05:44:04.415320",
+    "updated_at": "2026-12-14T07:23:29.450879",
     "price_14d_ago": 276.38
   },
   "CART": {
     "price": 56.6,
     "change_pct": -0.6,
     "name": "Maplebear Inc.",
-    "updated_at": "2026-12-14T05:43:44.843393",
+    "updated_at": "2026-12-14T07:23:10.140241",
     "price_14d_ago": 56.94
   },
   "VGS": {
     "price": 0,
     "change_pct": 0,
     "name": "VGS",
-    "updated_at": "2026-12-14T05:44:31.178593",
+    "updated_at": "2026-12-14T07:23:55.651547",
     "price_14d_ago": null
   },
   "LEU": {
     "price": 70.94,
     "change_pct": -18.28,
     "name": "Centrus Energy Corp.",
-    "updated_at": "2026-12-14T05:44:01.818709",
+    "updated_at": "2026-12-14T07:23:26.923246",
     "price_14d_ago": 86.81
   },
   "AMP": {
     "price": 466.84,
     "change_pct": -5.51,
     "name": "Ameriprise Financial, Inc.",
-    "updated_at": "2026-12-14T05:43:37.856656",
+    "updated_at": "2026-12-14T07:23:03.230821",
     "price_14d_ago": 494.04
   },
   "ANTH": {
     "price": 0.0,
     "change_pct": 0.0,
     "name": "ANTHERA PHARMACEUTICALS INC",
-    "updated_at": "2026-12-14T05:43:38.608878",
+    "updated_at": "2026-12-14T07:23:04.139799",
     "price_14d_ago": 0.0
   },
   "DB": {
     "price": 31.64,
     "change_pct": -4.47,
     "name": "Deutsche Bank AG",
-    "updated_at": "2026-12-14T05:43:49.040662",
+    "updated_at": "2026-12-14T07:23:14.338378",
     "price_14d_ago": 33.12
   },
   "FSLR": {
     "price": 144.56,
     "change_pct": -1.34,
     "name": "First Solar, Inc.",
-    "updated_at": "2026-12-14T05:43:54.462934",
+    "updated_at": "2026-12-14T07:23:19.763264",
     "price_14d_ago": 146.53
   },
   "NASA": {
     "price": 19.58,
     "change_pct": 6.01,
     "name": "Tema Space Innovators ETF",
-    "updated_at": "2026-12-14T05:44:07.645874",
+    "updated_at": "2026-12-14T07:23:32.725735",
     "price_14d_ago": 18.47
   },
   "ASML": {
     "price": 1313.11,
     "change_pct": -5.11,
     "name": "ASML Holding N.V. - New York Re",
-    "updated_at": "2026-12-14T05:43:40.284499",
+    "updated_at": "2026-12-14T07:23:05.702207",
     "price_14d_ago": 1383.78
   },
   "NET": {
     "price": 309.43,
     "change_pct": 6.29,
     "name": "Cloudflare, Inc.",
-    "updated_at": "2026-12-14T05:44:08.297068",
+    "updated_at": "2026-12-14T07:23:33.330014",
     "price_14d_ago": 291.13
   },
   "BOX": {
     "price": 45.91,
     "change_pct": 0.79,
     "name": "Box, Inc.",
-    "updated_at": "2026-12-14T05:43:42.997935",
+    "updated_at": "2026-12-14T07:23:08.259781",
     "price_14d_ago": 45.55
   },
   "CRSR": {
     "price": 11.1,
     "change_pct": -9.09,
     "name": "Corsair Gaming, Inc.",
-    "updated_at": "2026-12-14T05:43:48.254352",
+    "updated_at": "2026-12-14T07:23:13.590926",
     "price_14d_ago": 12.21
   },
   "CRL": {
     "price": 326.71,
     "change_pct": -3.41,
     "name": "Charles River Laboratories Inte",
-    "updated_at": "2026-12-14T05:43:47.672385",
+    "updated_at": "2026-12-14T07:23:13.033925",
     "price_14d_ago": 338.26
   },
   "BDC": {
     "price": 101.38,
     "change_pct": 0.6,
     "name": "Belden Inc",
-    "updated_at": "2026-12-14T05:43:42.194170",
+    "updated_at": "2026-12-14T07:23:07.475902",
     "price_14d_ago": 100.78
   },
   "CMBS": {
     "price": 47.88,
     "change_pct": 0.06,
     "name": "iShares CMBS Bond ETF",
-    "updated_at": "2026-12-14T05:43:46.300515",
+    "updated_at": "2026-12-14T07:23:11.649982",
     "price_14d_ago": 47.85
   },
   "DBX": {
     "price": 36.56,
     "change_pct": 3.36,
     "name": "Dropbox, Inc.",
-    "updated_at": "2026-12-14T05:43:49.448290",
+    "updated_at": "2026-12-14T07:23:14.726885",
     "price_14d_ago": 35.37
   },
   "HY": {
     "price": 18.08,
     "change_pct": 12.44,
     "name": "Hyster-Yale, Inc.",
-    "updated_at": "2026-12-14T05:43:58.341038",
+    "updated_at": "2026-12-14T07:23:23.513691",
     "price_14d_ago": 16.08
   },
   "IG": {
     "price": 19.71,
     "change_pct": -0.08,
     "name": "Principal Investment Grade Corp",
-    "updated_at": "2026-12-14T05:43:59.179938",
+    "updated_at": "2026-12-14T07:23:24.454837",
     "price_14d_ago": 19.73
   },
   "REIT": {
     "price": 29.41,
     "change_pct": 0.2,
     "name": "ALPS Active REIT ETF",
-    "updated_at": "2026-12-14T05:44:16.005449",
+    "updated_at": "2026-12-14T07:23:40.826482",
     "price_14d_ago": 29.35
   },
   "RAMP": {
     "price": 38.5,
     "change_pct": 0.0,
     "name": "LiveRamp Holdings, Inc.",
-    "updated_at": "2026-12-14T05:44:15.612636",
+    "updated_at": "2026-12-14T07:23:40.441639",
     "price_14d_ago": null
   },
   "DJI": {
     "price": 0,
     "change_pct": 0,
     "name": "DJI",
-    "updated_at": "2026-12-14T05:43:50.541324",
+    "updated_at": "2026-12-14T07:23:15.740785",
     "price_14d_ago": null
   },
   "HON": {
     "price": 227.76,
     "change_pct": 2.61,
     "name": "Honeywell International Inc.",
-    "updated_at": "2026-12-14T05:43:57.548484",
+    "updated_at": "2026-12-14T07:23:22.758473",
     "price_14d_ago": 221.97
   },
   "MAR": {
     "price": 417.82,
     "change_pct": 0.53,
     "name": "Marriott International",
-    "updated_at": "2026-12-14T05:44:04.088303",
+    "updated_at": "2026-12-14T07:23:29.217806",
     "price_14d_ago": 415.63
   },
   "COF": {
     "price": 169.67,
     "change_pct": -5.74,
     "name": "Capital One Financial Corporati",
-    "updated_at": "2026-12-14T05:43:46.702204",
+    "updated_at": "2026-12-14T07:23:12.126997",
     "price_14d_ago": 180.01
   },
   "HYG": {
     "price": 76.12,
     "change_pct": -0.52,
     "name": "iShares iBoxx $ High Yield Corp",
-    "updated_at": "2026-12-14T05:43:58.543476",
+    "updated_at": "2026-12-14T07:23:23.700574",
     "price_14d_ago": 76.52
   },
   "SNOW": {
     "price": 265.0,
     "change_pct": -2.31,
     "name": "Snowflake Inc.",
-    "updated_at": "2026-12-14T05:44:21.956701",
+    "updated_at": "2026-12-14T07:23:46.553969",
     "price_14d_ago": 271.27
   },
   "DOCU": {
     "price": 81.94,
     "change_pct": 6.36,
     "name": "DocuSign, Inc.",
-    "updated_at": "2026-12-14T05:43:50.941213",
+    "updated_at": "2026-12-14T07:23:16.112759",
     "price_14d_ago": 77.04
   },
   "FIG": {
     "price": 15.58,
     "change_pct": -8.89,
     "name": "Figma, Inc.",
-    "updated_at": "2026-12-14T05:43:52.963640",
+    "updated_at": "2026-12-14T07:23:18.386857",
     "price_14d_ago": 17.1
   },
   "MPC": {
     "price": 347.71,
     "change_pct": -2.79,
     "name": "Marathon Petroleum Corporation",
-    "updated_at": "2026-12-14T05:44:05.800448",
+    "updated_at": "2026-12-14T07:23:30.829337",
     "price_14d_ago": 357.69
   },
   "NU": {
     "price": 12.62,
     "change_pct": 6.95,
     "name": "Nu Holdings Ltd.",
-    "updated_at": "2026-12-14T05:44:09.573591",
+    "updated_at": "2026-12-14T07:23:34.529301",
     "price_14d_ago": 11.8
   },
   "AXON": {
     "price": 394.08,
     "change_pct": 28.11,
     "name": "Axon Enterprise, Inc.",
-    "updated_at": "2026-12-14T05:43:40.686792",
+    "updated_at": "2026-12-14T07:23:06.083985",
     "price_14d_ago": 307.6
   },
   "RNG": {
     "price": 67.86,
     "change_pct": -2.25,
     "name": "Ringcentral, Inc.",
-    "updated_at": "2026-12-14T05:44:17.251018",
+    "updated_at": "2026-12-14T07:23:42.024631",
     "price_14d_ago": 69.42
   },
   "TWLO": {
     "price": 165.49,
     "change_pct": -10.27,
     "name": "Twilio Inc.",
-    "updated_at": "2026-12-14T05:44:27.133539",
+    "updated_at": "2026-12-14T07:23:51.756089",
     "price_14d_ago": 184.43
   },
   "ANT": {
     "price": 121.64,
     "change_pct": 38.8,
     "name": "Anthropic, PBC",
-    "updated_at": "2026-12-14T05:43:38.422673",
+    "updated_at": "2026-12-14T07:23:03.872074",
     "price_14d_ago": 87.64
   },
   "SRUUF": {
     "price": 17.54,
     "change_pct": -2.01,
     "name": "Sprott Physical Uranium Trust",
-    "updated_at": "2026-12-14T05:44:24.509811",
+    "updated_at": "2026-12-14T07:23:49.081842",
     "price_14d_ago": 17.9
   },
   "OTCM": {
     "price": 51.6,
     "change_pct": 2.1,
     "name": "OTC Markets Group Inc.",
-    "updated_at": "2026-12-14T05:44:11.662518",
+    "updated_at": "2026-12-14T07:23:36.735237",
     "price_14d_ago": 50.54
   },
   "ZIP": {
     "price": 6.81,
     "change_pct": 12.01,
     "name": "ZipRecruiter, Inc.",
-    "updated_at": "2026-12-14T05:44:35.844421",
+    "updated_at": "2026-12-14T07:24:00.288734",
     "price_14d_ago": 6.08
   },
   "BHP": {
     "price": 73.93,
     "change_pct": 4.72,
     "name": "BHP Group Limited",
-    "updated_at": "2026-12-14T05:43:42.415046",
+    "updated_at": "2026-12-14T07:23:07.686126",
     "price_14d_ago": 70.6
   },
   "FNV": {
     "price": 250.54,
     "change_pct": 5.86,
     "name": "Franco-Nevada Corporation",
-    "updated_at": "2026-12-14T05:43:53.848277",
+    "updated_at": "2026-12-14T07:23:19.188920",
     "price_14d_ago": 236.66
   },
   "RGLD": {
     "price": 260.77,
     "change_pct": 11.01,
     "name": "Royal Gold, Inc.",
-    "updated_at": "2026-12-14T05:44:16.257434",
+    "updated_at": "2026-12-14T07:23:41.028501",
     "price_14d_ago": 234.91
   },
   "RIO": {
     "price": 79.06,
     "change_pct": 5.26,
     "name": "Rio Tinto Plc",
-    "updated_at": "2026-12-14T05:44:16.473818",
+    "updated_at": "2026-12-14T07:23:41.238703",
     "price_14d_ago": 75.11
   },
   "WPM": {
     "price": 133.46,
     "change_pct": 13.36,
     "name": "Wheaton Precious Metals Corp",
-    "updated_at": "2026-12-14T05:44:33.399664",
+    "updated_at": "2026-12-14T07:23:57.963953",
     "price_14d_ago": 117.73
   },
   "AGIO": {
     "price": 33.88,
     "change_pct": 18.25,
     "name": "Agios Pharmaceuticals, Inc.",
-    "updated_at": "2026-12-14T05:43:36.888558",
+    "updated_at": "2026-12-14T07:23:02.263531",
     "price_14d_ago": 28.65
   },
   "CL": {
     "price": 96.65,
     "change_pct": -1.31,
     "name": "Colgate-Palmolive Company",
-    "updated_at": "2026-12-14T05:43:46.097550",
+    "updated_at": "2026-12-14T07:23:11.413868",
     "price_14d_ago": 97.93
   },
   "QCOM": {
     "price": 155.65,
     "change_pct": -5.88,
     "name": "QUALCOMM Incorporated",
-    "updated_at": "2026-12-14T05:44:14.710905",
+    "updated_at": "2026-12-14T07:23:39.604813",
     "price_14d_ago": 165.38
   },
   "SI": {
     "price": 24.07,
     "change_pct": 18.92,
     "name": "Shoulder Innovations, Inc.",
-    "updated_at": "2026-12-14T05:44:20.104446",
+    "updated_at": "2026-12-14T07:23:44.622859",
     "price_14d_ago": 20.24
   },
   "SITM": {
     "price": 147.71,
     "change_pct": 0.98,
     "name": "SiTime Corporation",
-    "updated_at": "2026-12-14T05:44:20.493507",
+    "updated_at": "2026-12-14T07:23:45.059020",
     "price_14d_ago": 146.27
   },
   "XLB": {
     "price": 49.86,
     "change_pct": -0.08,
     "name": "State Street Materials Select S",
-    "updated_at": "2026-12-14T05:44:34.796697",
+    "updated_at": "2026-12-14T07:23:59.285316",
     "price_14d_ago": 49.9
   },
   "XLE": {
     "price": 58.82,
     "change_pct": -1.75,
     "name": "State Street Energy Select Sect",
-    "updated_at": "2026-12-14T05:44:35.012902",
+    "updated_at": "2026-12-14T07:23:59.494209",
     "price_14d_ago": 59.87
   },
   "SMCI": {
     "price": 21.58,
     "change_pct": -12.03,
     "name": "Super Micro Computer, Inc.",
-    "updated_at": "2026-12-14T05:44:21.152734",
+    "updated_at": "2026-12-14T07:23:45.784453",
     "price_14d_ago": 24.53
   },
   "MA": {
     "price": 661.33,
     "change_pct": 4.07,
     "name": "Mastercard Incorporated",
-    "updated_at": "2026-12-14T05:44:03.877015",
+    "updated_at": "2026-12-14T07:23:29.010798",
     "price_14d_ago": 635.48
   },
   "ANET": {
     "price": 189.56,
     "change_pct": 6.31,
     "name": "Arista Networks, Inc.",
-    "updated_at": "2026-12-14T05:43:38.241277",
+    "updated_at": "2026-12-14T07:23:03.590768",
     "price_14d_ago": 178.31
   },
   "OKTA": {
     "price": 195.5,
     "change_pct": -5.23,
     "name": "Okta, Inc.",
-    "updated_at": "2026-12-14T05:44:11.051798",
+    "updated_at": "2026-12-14T07:23:36.091576",
     "price_14d_ago": 206.28
   },
   "MDRX": {
@@ -1585,102 +1585,102 @@
     "price": 42.93,
     "change_pct": -4.34,
     "name": "UBS Group AG Registered",
-    "updated_at": "2026-12-14T05:44:27.723971",
+    "updated_at": "2026-12-14T07:23:52.336016",
     "price_14d_ago": 44.88
   },
   "DDOG": {
     "price": 165.35,
     "change_pct": -2.17,
     "name": "Datadog, Inc.",
-    "updated_at": "2026-12-14T05:43:49.644611",
+    "updated_at": "2026-12-14T07:23:14.910887",
     "price_14d_ago": 169.02
   },
   "CRDO": {
     "price": 88.39,
     "change_pct": -27.82,
     "name": "Credo Technology Group Holding ",
-    "updated_at": "2026-12-14T05:43:47.480360",
+    "updated_at": "2026-12-14T07:23:12.851263",
     "price_14d_ago": 122.46
   },
   "LITE": {
     "price": 574.78,
     "change_pct": 5.58,
     "name": "Lumentum Holdings Inc.",
-    "updated_at": "2026-12-14T05:44:02.209217",
+    "updated_at": "2026-12-14T07:23:27.375532",
     "price_14d_ago": 544.38
   },
   "MRVL": {
     "price": 148.86,
     "change_pct": 2.85,
     "name": "Marvell Technology, Inc.",
-    "updated_at": "2026-12-14T05:44:06.430420",
+    "updated_at": "2026-12-14T07:23:31.514297",
     "price_14d_ago": 144.74
   },
   "ABCL": {
     "price": 10.52,
     "change_pct": -0.09,
     "name": "AbCellera Biologics Inc.",
-    "updated_at": "2026-12-14T05:43:36.295085",
+    "updated_at": "2026-12-14T07:23:01.687449",
     "price_14d_ago": 10.53
   },
   "ALRM": {
     "price": 67.52,
     "change_pct": 1.02,
     "name": "Alarm.com Holdings, Inc.",
-    "updated_at": "2026-12-14T05:43:37.070959",
+    "updated_at": "2026-12-14T07:23:02.452486",
     "price_14d_ago": 66.84
   },
   "APLD": {
     "price": 10.66,
     "change_pct": -22.83,
     "name": "Applied Digital Corporation",
-    "updated_at": "2026-12-14T05:43:39.025636",
+    "updated_at": "2026-12-14T07:23:04.525876",
     "price_14d_ago": 13.82
   },
   "CAPS": {
     "price": 0.89,
     "change_pct": -45.15,
     "name": "Capstone Holding Corp.",
-    "updated_at": "2026-12-14T05:43:44.652911",
+    "updated_at": "2026-12-14T07:23:09.951743",
     "price_14d_ago": 1.62
   },
   "RXRX": {
     "price": 2.79,
     "change_pct": 4.69,
     "name": "Recursion Pharmaceuticals, Inc.",
-    "updated_at": "2026-12-14T05:44:18.317474",
+    "updated_at": "2026-12-14T07:23:42.946360",
     "price_14d_ago": 2.66
   },
   "SRPT": {
     "price": 14.02,
     "change_pct": -2.37,
     "name": "Sarepta Therapeutics, Inc.",
-    "updated_at": "2026-12-14T05:44:24.313797",
+    "updated_at": "2026-12-14T07:23:48.897250",
     "price_14d_ago": 14.36
   },
   "TENB": {
     "price": 52.83,
     "change_pct": 15.32,
     "name": "Tenable Holdings, Inc.",
-    "updated_at": "2026-12-14T05:44:25.756540",
+    "updated_at": "2026-12-14T07:23:50.312643",
     "price_14d_ago": 45.81
   },
   "UPWK": {
     "price": 7.54,
     "change_pct": -11.13,
     "name": "Upwork Inc.",
-    "updated_at": "2026-12-14T05:44:28.305933",
+    "updated_at": "2026-12-14T07:23:52.961522",
     "price_14d_ago": 8.49
   },
   "WISE": {
     "price": 23.8,
     "change_pct": -7.32,
     "name": "Themes Generative Artificial In",
-    "updated_at": "2026-12-14T05:44:32.576049",
+    "updated_at": "2026-12-14T07:23:57.029327",
     "price_14d_ago": 25.68
   },
   "_metadata": {
-    "last_updated": "2026-12-14T05:44:37.030022",
+    "last_updated": "2026-12-14T07:24:01.431890",
     "count": 240
   }
 }

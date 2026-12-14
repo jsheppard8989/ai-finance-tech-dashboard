@@ -1,5 +1,110 @@
 [
   {
+    "id": 787,
+    "podcast_name": "The a16z Show",
+    "episode_title": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
+    "episode_date": "2026-12-14",
+    "summary": "Reid Hoffman argues that AI adoption is advancing unevenly: coding agents have made major progress, but adoption outside software teams is still small and fragmented. He says the common \u201ceverything everywhere all at once\u201d view is wrong, and that the first visible explosions will be concentrated in coding and other specific workflows rather than the whole economy at once.\n\nHe is especially concerned about security. Hoffman says open-weight model proliferation will create \u201ca cybersecurity storm\u201d and \u201ca cyber hurricane over the next year,\u201d and he frames that as a near-term defense problem rather than a distant one. At the same time, he rejects the idea that AI will instantly wipe out white-collar work, arguing instead that people will shift toward orchestrating and evaluating agents.\n\nHoffman also argues that many companies will need AI-native reinvention rather than simply bolting tools onto old workflows. He uses the plumbing example to show how AI can compress quote turnaround from \u201clike four or five days\u201d to \u201can hour,\u201d and says that kind of speed can become a competitive advantage. He adds that token spend will rise across industries, but very unevenly, and that firms that use AI to speed real operational steps will see the biggest gains.\n\nBeyond business models, Hoffman says experimentation is cheaper, young people should embrace AI rather than opt out, and universities should not ban AI the way they might forbid calculators or abacuses. He also argues that durability still exists in the AI era, but network effects will evolve, and he treats U.S.-China AI relations as co-evolution with competition and contestation rather than war. On companions, he draws a sharp line between AI systems and friends, saying friendship requires bidirectionality, autonomy, and responsibility.",
+    "key_takeaways": [
+      "Reid Hoffman says coding agents have substantial headroom left, and that the rest of the economy will adopt agentic workflows more slowly and unevenly.",
+      "Reid Hoffman says the \u201ceverything everywhere all at once\u201d view of AI is wrong, and that the first major transformation will be concentrated in coding and other specific workflows.",
+      "Reid Hoffman says open-weight model proliferation will create \u201ca cybersecurity storm\u201d that becomes \u201ca cyber hurricane over the next year.\u201d",
+      "Reid Hoffman says most white-collar work will not disappear overnight; instead, human roles will shift toward orchestrating and evaluating agents.",
+      "Reid Hoffman says many companies need \u201cAI-native\u201d workflow reinvention, because people often ignore tools if they are simply bolted onto old processes.",
+      "Reid Hoffman says AI makes experimentation cheaper, and founders can now build functional demos and iterate much faster than before.",
+      "Reid Hoffman says college-aged anti-AI sentiment is a \u201cmassive mistake,\u201d and universities should measure AI usage differently instead of banning it outright.",
+      "investment_thesis",
+      "AI adoption will be uneven, but the biggest near-term investable edge is in AI-native workflow reinvention and cybersecurity defenses against open-weight model proliferation.",
+      "sentiment",
+      "neutral",
+      "notable_quotes",
+      [
+        {
+          "speaker": "Reid Hoffman",
+          "quote": "Because of the obliterated open weight models, we have a cybersecurity storm that is going to be a cyber hurricane over the next year, and I knew that was going to come my hope, and maybe this is a kind of a changed point of view."
+        },
+        {
+          "speaker": "Reid Hoffman",
+          "quote": "And the problem is you guys both know, when you go, here's a tool, people will, well, I do it this way, and I ignore your tool. And that nothing happens."
+        },
+        {
+          "speaker": "Reid Hoffman",
+          "quote": "It's not next year. It may be five years. It may be ten years, but you've got to start getting ready now."
+        }
+      ],
+      "key_tickers",
+      [],
+      "ticker_mentions",
+      [],
+      "emerging_terms",
+      [
+        {
+          "term": "AI-native",
+          "definition": "A workflow or company design built around AI from the start, rather than adding AI as a bolt-on feature to an existing process. Hoffman uses this to describe businesses that rework the whole process instead of merely inserting a tool.",
+          "investment_angle": "Companies that redesign workflows end-to-end may capture more durable productivity gains than those that only add superficial AI features.",
+          "speaker_quote": "when one of the things I had said is, if you're not AI native, you're not going to make it",
+          "speaker": "Reid Hoffman"
+        },
+        {
+          "term": "cyber hurricane",
+          "definition": "Hoffman\u2019s phrase for a sharp near-term escalation in cybersecurity risk driven by open-weight model availability and agentic misuse. He frames it as a coming surge rather than a distant possibility.",
+          "investment_angle": "Security vendors that can defend against agentic and open-model threats may see accelerating demand.",
+          "speaker_quote": "we have a cybersecurity storm that is going to be a cyber hurricane over the next year",
+          "speaker": "Reid Hoffman"
+        },
+        {
+          "term": "agency",
+          "definition": "The ability to act, experiment, and use tools proactively rather than feeling trapped by technological change. Hoffman treats agency as the right response to AI disruption.",
+          "investment_angle": "Products and platforms that increase user productivity and decision-making speed may benefit from this mindset shift.",
+          "speaker_quote": "we want to increase agency, not decrease agency",
+          "speaker": "Reid Hoffman"
+        }
+      ],
+      "guests",
+      [
+        {
+          "name": "Reid Hoffman",
+          "role": "guest",
+          "bio": "LinkedIn co-founder and Greylock partner. He discusses how AI is changing coding, workflows, security, education, and company building.",
+          "intro_cue": "Josh Elman and I sit down with LinkedIn, co-founder, and Greylock partner, Reid Hoffman"
+        }
+      ],
+      "hosts",
+      [
+        {
+          "name": "Erik Torenberg",
+          "role": "host"
+        },
+        {
+          "name": "Josh Elman",
+          "role": "host"
+        }
+      ],
+      "sentiment_reasoning_error_note_if_any?ignored",
+      "summary2"
+    ],
+    "investment_thesis": "",
+    "key_tickers": null
+  },
+  {
+    "id": 786,
+    "podcast_name": "ChinaTalk",
+    "episode_title": "WarTalk: Colin Kahl on AI",
+    "episode_date": "2026-12-14",
+    "summary": "Colin Kahl argues that drones, cheap missiles, commercial space, cyber, logistics, and AI are creating \u201cmutually shared denial,\u201d which makes conquest and regime change harder for major powers. In his view, that lowers the chance of great-power war but raises the odds of lower-level violence, gray-zone conflict, and repeated escalation probing.\n\nKahl ties that shift to recent conflict examples. He says Russia\u2019s failed attempt to conquer Ukraine was stymied in part by drones and strikes on logistics and war-making capacity behind the lines. He also points to the U.S.-Israeli campaign against Iran, describing something like 17,000 targets in the first 38 days, yet saying Iran still absorbed the pressure and retaliated through shipping and infrastructure effects in the Gulf and on U.S. bases.\n\nThe episode also focuses on AI in crisis decision-making. Kahl says AI is already embedded in observe and orient functions, but the real question is how far it enters decide, especially when life-or-death judgment is involved. He says presidents will still want humans in the room, even if AI becomes deeply integrated into intelligence and crisis systems.\n\nKahl repeatedly warns that the governance and security response will lag the technology. He says the U.S. will face a speed-of-relevance problem, that AI-enabled cyber threats could produce a politically salient \u201cAI Chernobyl\u201d within the next two years, and that critical infrastructure will need denial and resilience rather than punishment alone. He also expects a tiered public/gated/frontier AI regime to emerge, and says the \u201cJensen affair\u201d could help unlock bipartisan action on China-related AI policy and export controls.",
+    "key_takeaways": [
+      "Colin Kahl says drones, cheap missiles, commercial space, cyber, logistics, and AI are producing \u201cmutually shared denial\u201d that makes territorial conquest and regime change harder for major powers.",
+      "Colin Kahl says that same dynamic lowers the probability of great-power war but increases lower-level violence, gray-zone conflict, and escalation dynamics.",
+      "Colin Kahl says Russia\u2019s war in Ukraine showed how drones and strikes on logistics and war-making capacity behind the lines can help stop a major offensive.",
+      "Colin Kahl says the U.S.-Israeli campaign against Iran involved something like 17,000 targets in the first 38 days, yet Iran still endured the pressure and inflicted effects on shipping and infrastructure.",
+      "Colin Kahl says AI is already used in observe and orient functions, but the debated issue is how much it will enter decide, where presidents will still want humans involved.",
+      "Colin Kahl says a significant, politically salient AI event is likely within the next two years, and he calls it an \u201cAI Chernobyl\u201d type of event.",
+      "Colin Kahl says defense against AI-enabled threats must rely on denial and resilience, meaning attackers may get through but should only cause outages measured in minutes, hours, or days, not weeks, months, or years."
+    ],
+    "investment_thesis": "AI is likely to intensify cyber and conflict risks while forcing a shift toward denial, resilience, and gated model governance.",
+    "key_tickers": null
+  },
+  {
     "id": 785,
     "podcast_name": "Latent Space: The AI Engineer Podcast",
     "episode_title": "\u26a1 Silicon Valley Is Reward Hacking \u2014 Jessy Huang",
