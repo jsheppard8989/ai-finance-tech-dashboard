@@ -1,22 +1,24 @@
 {
-  "last_pipeline_run": "2026-12-14T12:43:59.451916",
+  "last_pipeline_run": "2026-12-14T14:20:54.261761",
   "last_steps": {
-    "podcasts_analyzed": 2,
-    "overton_terms": 263,
-    "pundits": 529
+    "podcasts_analyzed": 3,
+    "overton_terms": 265,
+    "pundits": 531
   },
   "main_page": {
     "overton": 13,
     "insights": 12,
-    "pundits": 529
+    "pundits": 531
   },
   "counts": {
-    "ticker_mentions": 316,
-    "podcast_episodes": 756,
+    "ticker_mentions": 317,
+    "podcast_episodes": 757,
     "newsletters": 7,
-    "daily_scores": 251,
-    "overton_terms_total": 263,
-    "latest_insights_total": 769,
-    "today_mentions": {}
+    "daily_scores": 252,
+    "overton_terms_total": 265,
+    "latest_insights_total": 770,
+    "today_mentions": {
+      "podcast": 1
+    }
   }
 }

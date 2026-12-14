@@ -67,6 +67,41 @@
       ]
     },
     {
+      "id": 798,
+      "title": "Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's November Softness",
+      "source_type": "podcast",
+      "source_name": "The Circuit",
+      "source_date": "2026-12-14",
+      "summary": "Ben Bajarin and Jay Goldberg spend much of the episode on Broadcom\u2019s earnings, framing the quarter as strong overall even though gross margins were pressured by supply-chain constraints. Jay Goldberg says gross margins were down about 4 points on the quarter and operating margins down about 1.5, while Ben Bajarin emphasizes that gross margin dollars were still higher and that Tomahawk 7 networking demand looks especially strong.\n\nThey also push back on the headline around NVIDIA\u2019s plan for regional cloud providers. Jay Goldberg argues the language is best understood as an end-to-end compliance business model tied to export controls, legal ownership, periodic inspections, and fleet intelligence, not a sudden pivot into operating a neo-cloud. Ben Bajarin and Jay Goldberg describe this as part of a larger export-control \u201cwhack-a-mole\u201d that started with the Biden-era October 2022 rules and keeps evolving as companies find loopholes and regulators tighten enforcement.\n\nThe episode extends that theme to China, where Ben Bajarin says controls are slowing Chinese leading-edge progress but not stopping it. Jay Goldberg points to new BIS rules from two weeks earlier and says KYC scrutiny on hyperscalers in Asia is rising. They also discuss SMIC as constrained by leading-edge lithography, and a Zhipu model that reportedly reduces HBM needs by 70%, which Jay Goldberg says shows Chinese labs are engineering around memory constraints.\n\nBen Bajarin and Jay Goldberg then discuss neo-cloud consolidation pressure, using NScale\u2019s fundraising slowdown and pause in US campus development as evidence that capital is becoming harder to raise. They tie that to broader land, power, and shell-deal timing risks around the 2028 data center build-out narrative. Ben Bajarin closes with a note that TSMC\u2019s November revenue looked a little light versus normal seasonality and that there are pockets of softness across the Taiwanese supply chain, though he treats it as an early signal rather than a conclusion.",
+      "key_takeaway": "Broadcom looks resilient because strong networking demand and OpEx discipline are offsetting supply-chain-driven gross margin pressure.",
+      "tickers_mentioned": [
+        "AVGO",
+        "NVDA",
+        "TSM"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-14",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 788,
+      "notable_quotes": [
+        {
+          "speaker": "Jay Goldberg",
+          "quote": "Under this model, Nvidia will supply complete integrated computer systems and retain ownership of them for their entire useful life."
+        },
+        {
+          "speaker": "Jay Goldberg",
+          "quote": "gross margins were down, I think four points on the quarter and operating margins was down one and a half."
+        },
+        {
+          "speaker": "Jay Goldberg",
+          "quote": "One of the big Chinese labs, I think Tsupu, came out with a new model that radically reduces the amount of HBM it needs. It's like 70% reduction in HBM."
+        }
+      ]
+    },
+    {
       "id": 794,
       "title": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
       "source_type": "podcast",
@@ -451,7 +486,7 @@
       "key_takeaway": "Bank of America\u2019s Neha Khoda says private credit will be the weakest credit segment in 2027, while loans and high yield face less severe but still elevated default pressure.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-10",
       "archived_date": null,
@@ -19285,6 +19320,24 @@
   "definitions": [],
   "overton": [
     {
+      "id": 415,
+      "term": "KYC",
+      "description": "Know-your-customer controls applied to open model access or distribution. The panel treats it as a proposed way to restrict open-source use and development.",
+      "first_detected_date": "2026-12-12",
+      "last_mentioned_date": "2026-12-14",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If KYC expands into model distribution, it could raise barriers for startups and push open-model activity offshore.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 780,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 788,
+      "last_mentioned_speaker": null
+    },
+    {
       "id": 407,
       "term": "dot plot",
       "description": "The Fed\u2019s projection of the policy rate path across future years, used here to infer where rates may go in 2027. Bianco treats it as an important signal of whether the market should expect further tightening.",
@@ -19541,8 +19594,8 @@
       "term": "intent",
       "description": "Matt Palmer uses this to mean whether the agent truly understands the user\u2019s request and can execute the right task. He treats intent understanding as the main bottleneck in agent quality.",
       "first_detected_date": "2026-12-04",
-      "last_mentioned_date": "2026-12-13",
-      "mention_count": 5,
+      "last_mentioned_date": "2026-12-14",
+      "mention_count": 6,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Products that improve intent verification may outperform those that simply add more autonomy or more tools.",
@@ -19551,8 +19604,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 753,
       "first_detected_speaker": "Matt Palmer",
-      "last_mentioned_episode_id": 784,
-      "last_mentioned_speaker": "Tim Ruffgarden"
+      "last_mentioned_episode_id": 788,
+      "last_mentioned_speaker": null
     },
     {
       "id": 405,
@@ -20135,8 +20188,8 @@
       "term": "neoclouds",
       "description": "A shorthand used for AI infrastructure/cloud providers that depend on NVIDIA GPUs, financing support, or partnership structures to build data-center capacity.",
       "first_detected_date": "2026-11-12",
-      "last_mentioned_date": "2026-12-12",
-      "mention_count": 7,
+      "last_mentioned_date": "2026-12-14",
+      "mention_count": 8,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If NVIDIA reduces support, these businesses could face higher capital costs and slower buildouts.",
@@ -20145,8 +20198,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 699,
       "first_detected_speaker": "Huang Resigns",
-      "last_mentioned_episode_id": 783,
-      "last_mentioned_speaker": "George Robertson"
+      "last_mentioned_episode_id": 788,
+      "last_mentioned_speaker": null
     },
     {
       "id": 366,
@@ -20165,6 +20218,24 @@
       "first_detected_speaker": "Anish Acharya, Jonathan Lai",
       "last_mentioned_episode_id": 743,
       "last_mentioned_speaker": "Jacob Sansbury"
+    },
+    {
+      "id": 414,
+      "term": "customer concentration",
+      "description": "The share of revenue tied to a company's largest customers. Lower concentration can reduce key-account risk and support valuation.",
+      "first_detected_date": "2026-11-12",
+      "last_mentioned_date": "2026-12-14",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "CoreWeave's reported drop to 60% from 70% last year and 75% at IPO was presented as a positive sign.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 699,
+      "first_detected_speaker": "Huang Resigns",
+      "last_mentioned_episode_id": 788,
+      "last_mentioned_speaker": "Huang Resigns"
     },
     {
       "id": 344,
@@ -20262,7 +20333,7 @@
       "description": "The panel references this as a possible type of legislative action on China export controls next year, though it is not fully defined in the discussion.",
       "first_detected_date": "2026-11-09",
       "last_mentioned_date": "2026-12-14",
-      "mention_count": 2,
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If legislation of this type advances, it could reinforce tighter controls on sensitive technology flows and affect semiconductor and AI supply chains.",
@@ -20271,8 +20342,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 710,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 786,
-      "last_mentioned_speaker": "Colin Kahl"
+      "last_mentioned_episode_id": 788,
+      "last_mentioned_speaker": null
     },
     {
       "id": 334,
@@ -20729,8 +20800,8 @@
       "term": "Neocloud",
       "description": "A GPU-as-a-service provider that rents AI compute rather than operating as a traditional hyperscaler. In the episode, these firms are discussed as a fragile part of the AI supply chain because they face financing pressure and may struggle to pre-fund inventory.",
       "first_detected_date": "2026-10-23",
-      "last_mentioned_date": "2026-12-03",
-      "mention_count": 12,
+      "last_mentioned_date": "2026-12-14",
+      "mention_count": 13,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If Neoclouds consolidate or fail, GPU demand and bargaining power may shift toward hyperscalers and away from smaller rental providers.",
@@ -20739,8 +20810,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 608,
       "first_detected_speaker": "George Noble",
-      "last_mentioned_episode_id": 751,
-      "last_mentioned_speaker": "Michael Dell"
+      "last_mentioned_episode_id": 788,
+      "last_mentioned_speaker": null
     },
     {
       "id": 320,
@@ -21179,8 +21250,8 @@
       "term": "HBM",
       "description": "High bandwidth memory, a stacked DRAM architecture used in AI systems. It is more complex to manufacture than standard DRAM and consumes far more wafer area per gigabyte.",
       "first_detected_date": "2026-10-08",
-      "last_mentioned_date": "2026-11-16",
-      "mention_count": 8,
+      "last_mentioned_date": "2026-12-14",
+      "mention_count": 9,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "HBM constraints can keep memory tight and support pricing, margins, and capital equipment demand.",
@@ -21189,7 +21260,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 564,
       "first_detected_speaker": "Stacy Rasgon",
-      "last_mentioned_episode_id": 687,
+      "last_mentioned_episode_id": 788,
       "last_mentioned_speaker": null
     },
     {
@@ -22044,7 +22115,7 @@
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
       "last_mentioned_date": "2026-12-14",
-      "mention_count": 95,
+      "mention_count": 96,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -22053,8 +22124,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 786,
-      "last_mentioned_speaker": "Colin Kahl"
+      "last_mentioned_episode_id": 788,
+      "last_mentioned_speaker": null
     },
     {
       "id": 256,
@@ -23447,8 +23518,8 @@
       "term": "AI Infrastructure",
       "description": "The compute, chips, data centers, energy, and financing required to train and run advanced AI systems. The episode emphasized scarcity in NVL72 systems, GPUs, and access paths through major chip vendors and political channels.",
       "first_detected_date": "2026-03-17",
-      "last_mentioned_date": "2026-12-12",
-      "mention_count": 70,
+      "last_mentioned_date": "2026-12-14",
+      "mention_count": 71,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because bottlenecks in compute supply can redirect value toward chip suppliers, alternative accelerators, data centers, and financing platforms.",
@@ -23457,7 +23528,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 71,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 780,
+      "last_mentioned_episode_id": 788,
       "last_mentioned_speaker": null
     },
     {

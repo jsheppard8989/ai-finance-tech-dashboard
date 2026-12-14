@@ -1,5 +1,28 @@
 [
   {
+    "id": 788,
+    "podcast_name": "The Circuit",
+    "episode_title": "Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's November Softness",
+    "episode_date": "2026-12-14",
+    "summary": "Ben Bajarin and Jay Goldberg spend much of the episode on Broadcom\u2019s earnings, framing the quarter as strong overall even though gross margins were pressured by supply-chain constraints. Jay Goldberg says gross margins were down about 4 points on the quarter and operating margins down about 1.5, while Ben Bajarin emphasizes that gross margin dollars were still higher and that Tomahawk 7 networking demand looks especially strong.\n\nThey also push back on the headline around NVIDIA\u2019s plan for regional cloud providers. Jay Goldberg argues the language is best understood as an end-to-end compliance business model tied to export controls, legal ownership, periodic inspections, and fleet intelligence, not a sudden pivot into operating a neo-cloud. Ben Bajarin and Jay Goldberg describe this as part of a larger export-control \u201cwhack-a-mole\u201d that started with the Biden-era October 2022 rules and keeps evolving as companies find loopholes and regulators tighten enforcement.\n\nThe episode extends that theme to China, where Ben Bajarin says controls are slowing Chinese leading-edge progress but not stopping it. Jay Goldberg points to new BIS rules from two weeks earlier and says KYC scrutiny on hyperscalers in Asia is rising. They also discuss SMIC as constrained by leading-edge lithography, and a Zhipu model that reportedly reduces HBM needs by 70%, which Jay Goldberg says shows Chinese labs are engineering around memory constraints.\n\nBen Bajarin and Jay Goldberg then discuss neo-cloud consolidation pressure, using NScale\u2019s fundraising slowdown and pause in US campus development as evidence that capital is becoming harder to raise. They tie that to broader land, power, and shell-deal timing risks around the 2028 data center build-out narrative. Ben Bajarin closes with a note that TSMC\u2019s November revenue looked a little light versus normal seasonality and that there are pockets of softness across the Taiwanese supply chain, though he treats it as an early signal rather than a conclusion.",
+    "key_takeaways": [
+      "Ben Bajarin says Broadcom\u2019s quarter was strong and the market mainly wanted more 2028 color, not a different near-term earnings story.",
+      "Jay Goldberg says Broadcom\u2019s gross margin pressure was driven more by supply-chain pricing constraints than by direct price competition, and he notes gross margins were down about 4 points while operating margins were down about 1.5.",
+      "Ben Bajarin says Broadcom\u2019s gross margin dollars were higher even with lower gross margin percentages, which helps explain why the quarter still looked healthy.",
+      "Jay Goldberg says NVIDIA\u2019s regional-cloud language is a compliance framework built around legal ownership, inspections, fleet intelligence, and licensing, not a true business-model pivot into a neo-cloud.",
+      "Ben Bajarin says export controls remain a perpetual \u201cwhack-a-mole,\u201d with U.S. firms and regulators both adapting while Chinese progress is slowed but not stopped.",
+      "Jay Goldberg says the new BIS rules from two weeks ago likely increase KYC scrutiny on hyperscalers in Asia, and that compliance obligations may propagate beyond NVIDIA.",
+      "Jay Goldberg says Zhipu\u2019s model reportedly cuts HBM requirements by 70%, showing that Chinese labs are adapting to memory constraints rather than relying solely on leading-edge lithography.",
+      "Ben Bajarin says TSMC\u2019s November revenue looked a little bit light against normal seasonality and that pockets of softness across the Taiwanese supply chain are worth watching."
+    ],
+    "investment_thesis": "Broadcom looks resilient because strong networking demand and OpEx discipline are offsetting supply-chain-driven gross margin pressure.",
+    "key_tickers": [
+      "AVGO",
+      "NVDA",
+      "TSM"
+    ]
+  },
+  {
     "id": 787,
     "podcast_name": "The a16z Show",
     "episode_title": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
