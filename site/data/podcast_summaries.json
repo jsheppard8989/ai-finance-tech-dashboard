@@ -1,5 +1,23 @@
 [
   {
+    "id": 785,
+    "podcast_name": "Latent Space: The AI Engineer Podcast",
+    "episode_title": "\u26a1 Silicon Valley Is Reward Hacking \u2014 Jessy Huang",
+    "episode_date": "2026-12-13",
+    "summary": "Jessy Huang argues that \u201creward hacking\u201d in Silicon Valley is a recurring incentive game across funding cycles, where founders, investors, and employees learn to optimize the metric that is being rewarded. Jessy says some traction numbers can be technically true but misleading, such as taking a 2-week lab order, multiplying it by 26, and presenting it as annual recurring revenue, or timing signatures and staged rounds to create the appearance of rapid growth.\n\nJessy says investors can also be incentivized to reduce diligence because social signaling and reputation matter, including being able to say a deal was marked up by Sequoia. Jessy contrasts signal, mind share, and traction with durable PMF, arguing that without real unit economics a company becomes a short-horizon asset and may eventually be marked to zero. Jessy adds that this dynamic is likely to show up in more AI companies because AI unit economics are \u201csuper tricky\u201d and often subsidized by short-term VC money.\n\nThe conversation turns to career strategy and power dynamics. Jessy describes a framework for judging early-company opportunities based on power, agency, and inflection points, and warns that hiring powerful people under you can make you effectively unfireable or even allow them to kick you out if alignment is weak. Jessy also discusses \u201cmissionaries vs mercenaries,\u201d emphasizing that power can be zero-sum when people are focused on splitting the pie rather than growing it.\n\nFinally, Jessy lays out a three-curve model for AI: a \u201cGod\u201d curve for jackpots, a \u201cProd\u201d or production curve for compounding reliability and correctness, and a \u201cPlot\u201d curve where models become infrastructure and one company can dominate a vertical. Jessy says long-term profitability depends on the third curve, but it is bottlenecked because the production curve has not caught up, and Jessy says their own work is focused on formal verification as a way to improve software correctness and AI performance.",
+    "key_takeaways": [
+      "Jessy Huang says startup and fundraising \u201creward hacking\u201d is a recurring game every VC cycle, not a one-off abuse.",
+      "Jessy Huang says some headline traction metrics are technically true but misleading, including annualizing a 2-week lab order by multiplying it by 26.",
+      "Jessy Huang says investors can prefer the reputational upside of a hot deal, including being able to say a round was marked up by Sequoia, over deeper diligence.",
+      "Jessy Huang says signal, mind share, and traction do not equal PMF, and without durable economics a company is only a short-horizon asset.",
+      "Jessy Huang says AI unit economics are \u201csuper tricky\u201d compared with the SaaS era because usage-linked costs and subsidization make profitability fragile.",
+      "Jessy Huang says career outcomes depend on power, agency, and timing, and a powerful hire who is not aligned can eventually create a company and kick you out.",
+      "Jessy Huang says long-term AI profitability depends on a third curve where models become infrastructure and vertical dominance matters, but the production curve is still the bottleneck."
+    ],
+    "investment_thesis": "Jessy Huang\u2019s central claim is that in AI and startups, headline traction can be manufactured while durable value depends on real unit economics and the unresolved production curve.",
+    "key_tickers": null
+  },
+  {
     "id": 784,
     "podcast_name": "The a16z Show",
     "episode_title": "The Five Worlds of Computing | Tim Roughgarden on P vs. NP",
