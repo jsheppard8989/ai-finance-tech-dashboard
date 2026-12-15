@@ -1,5 +1,27 @@
 [
   {
+    "id": 790,
+    "podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "episode_title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
+    "episode_date": "2026-12-15",
+    "summary": "Todd Combs frames the episode around lessons from 15 years at Berkshire Hathaway and how those lessons translate into his current work at JPMorgan\u2019s Strategic Investment Group. He emphasizes Warren Buffett\u2019s idea that \u201cprice is my diligence,\u201d and says Berkshire\u2019s process was overwhelmingly qualitative, with deal judgments often reduced to simple scores rather than heavy modeling. He also says Berkshire\u2019s opportunity set narrowed over time as the portfolio got larger, making alpha harder and leaving fewer names that could move the needle.\n\nCombs argues that underwriting durable businesses has become materially harder because the future changes faster than it used to. He says that in earlier years they could reasonably underwrite something like \u201cseven out of ten\u201d five-year outcomes, but later that may have fallen to \u201cone out of ten.\u201d He extends that thinking to large technology incumbents, saying the enemy is rate of change, and uses Walmart and Amazon as an example of how incumbent inertia can create openings for new businesses.\n\nA large part of the conversation is about his current mandate and the kinds of opportunities JPMorgan is pursuing. Combs says the Strategic Investment Group sits inside a $1.5 trillion, 10-year initiative and has an initial $10 billion balance-sheet allocation. He highlights frontier technology, defense, energy, biopharma, and reindustrialization, and says the U.S. outsourced hard-to-make capabilities in a self-inflicted way.\n\nHe spends considerable time on how path dependency and vertical integration matter in capital-intensive businesses. He describes the \u201cvalley of death\u201d between zero-to-one proof and scaling production, and says the hardest part is often not invention but building the chain of handoffs that lets a company scale. He also says defense tech needs volume and velocity, not just perfect accuracy, and that the economics of supply chains and production matter as much as the technology itself. The episode closes with an anecdote about Elon Musk criticizing Charlie Munger\u2019s BYD thesis, only for Munger to double down because he believed BYD had the engineering depth to figure it out.",
+    "key_takeaways": [
+      "Todd Combs says Warren Buffett\u2019s core diligence principle was, \u201cprice is my diligence,\u201d because Buffett assumed the diligence file would contain problems and priced for the downside.",
+      "Todd Combs says Berkshire\u2019s investment process was about 95 percent qualitative, with simple shorthand scores for business quality, management, and valuation.",
+      "Todd Combs says it became much harder to underwrite five-year outcomes over time, falling from roughly \u201cseven out of ten\u201d confidence to about \u201cone out of ten\u201d by the late 2010s.",
+      "Todd Combs says JPMorgan\u2019s Strategic Investment Group sits inside a $1.5 trillion, 10-year initiative and began with an initial $10 billion balance-sheet allocation.",
+      "Todd Combs says the U.S. outsourcing of hard capabilities was \u201cself-inflicted,\u201d and he links reindustrialization opportunities to defense, energy, biopharma, and supply-chain rebuilding.",
+      "Todd Combs says the biggest challenge in many capital-intensive businesses is moving from zero-to-one proof to scalable production, which he calls the \u201cvalley of death.\u201d"
+    ],
+    "investment_thesis": "Todd Combs argues that durable returns come from backing scarce, scalable businesses where path dependency, vertical integration, and capital discipline can survive the valley of death.",
+    "key_tickers": [
+      "JPM",
+      "AMZN",
+      "PLTR",
+      "COP"
+    ]
+  },
+  {
     "id": 789,
     "podcast_name": "The a16z Show",
     "episode_title": "AI Needs a New Capital Playbook | Alan Waxman",

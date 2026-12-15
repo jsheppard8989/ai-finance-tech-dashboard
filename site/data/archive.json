@@ -35,6 +35,42 @@
       ]
     },
     {
+      "id": 800,
+      "title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
+      "source_type": "podcast",
+      "source_name": "Invest Like the Best with Patrick O'Shaughnessy",
+      "source_date": "2026-12-15",
+      "summary": "Todd Combs frames the episode around lessons from 15 years at Berkshire Hathaway and how those lessons translate into his current work at JPMorgan\u2019s Strategic Investment Group. He emphasizes Warren Buffett\u2019s idea that \u201cprice is my diligence,\u201d and says Berkshire\u2019s process was overwhelmingly qualitative, with deal judgments often reduced to simple scores rather than heavy modeling. He also says Berkshire\u2019s opportunity set narrowed over time as the portfolio got larger, making alpha harder and leaving fewer names that could move the needle.\n\nCombs argues that underwriting durable businesses has become materially harder because the future changes faster than it used to. He says that in earlier years they could reasonably underwrite something like \u201cseven out of ten\u201d five-year outcomes, but later that may have fallen to \u201cone out of ten.\u201d He extends that thinking to large technology incumbents, saying the enemy is rate of change, and uses Walmart and Amazon as an example of how incumbent inertia can create openings for new businesses.\n\nA large part of the conversation is about his current mandate and the kinds of opportunities JPMorgan is pursuing. Combs says the Strategic Investment Group sits inside a $1.5 trillion, 10-year initiative and has an initial $10 billion balance-sheet allocation. He highlights frontier technology, defense, energy, biopharma, and reindustrialization, and says the U.S. outsourced hard-to-make capabilities in a self-inflicted way.\n\nHe spends considerable time on how path dependency and vertical integration matter in capital-intensive businesses. He describes the \u201cvalley of death\u201d between zero-to-one proof and scaling production, and says the hardest part is often not invention but building the chain of handoffs that lets a company scale. He also says defense tech needs volume and velocity, not just perfect accuracy, and that the economics of supply chains and production matter as much as the technology itself. The episode closes with an anecdote about Elon Musk criticizing Charlie Munger\u2019s BYD thesis, only for Munger to double down because he believed BYD had the engineering depth to figure it out.",
+      "key_takeaway": "Todd Combs argues that durable returns come from backing scarce, scalable businesses where path dependency, vertical integration, and capital discipline can survive the valley of death.",
+      "tickers_mentioned": [
+        "JPM",
+        "AMZN",
+        "PLTR",
+        "COP"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-15",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 790,
+      "notable_quotes": [
+        {
+          "speaker": "Todd Combs",
+          "quote": "Warren said, I won't ever forget. He said, oh, no, no, no, you've misunderstood, price is my diligence."
+        },
+        {
+          "speaker": "Todd Combs",
+          "quote": "We never had a data room on any of these, charted brokerage, et cetera, et cetera, et cetera, philips loan, prouver, and philips loan prison, just an absolute phenomenal business."
+        },
+        {
+          "speaker": "Todd Combs",
+          "quote": "But it was certainly 95 plus percent, at least in my mind, relative to a 30 or 60 billion all around."
+        }
+      ]
+    },
+    {
       "id": 796,
       "title": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
       "source_type": "podcast",
@@ -588,7 +624,7 @@
       "key_takeaway": "Lovable is building an AI software platform that pairs multi-agent code generation with reliability, routing, and business workflow infrastructure.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-10",
       "archived_date": null,
@@ -19467,7 +19503,7 @@
       "description": "The enterprise-specific information an AI system needs in order to be useful, including meetings, data, permissions, and institutional knowledge. Ghodsi treats this as the real bottleneck in enterprise AI.",
       "first_detected_date": "2026-12-07",
       "last_mentioned_date": "2026-12-15",
-      "mention_count": 16,
+      "mention_count": 17,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on products that connect models to enterprise context, because better models alone may not translate into enterprise value without it.",
@@ -19476,8 +19512,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
-      "last_mentioned_episode_id": 789,
-      "last_mentioned_speaker": "Alan Waxman"
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 396,
@@ -19628,8 +19664,8 @@
       "term": "intent",
       "description": "Matt Palmer uses this to mean whether the agent truly understands the user\u2019s request and can execute the right task. He treats intent understanding as the main bottleneck in agent quality.",
       "first_detected_date": "2026-12-04",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 6,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 7,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Products that improve intent verification may outperform those that simply add more autonomy or more tools.",
@@ -19638,8 +19674,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 753,
       "first_detected_speaker": "Matt Palmer",
-      "last_mentioned_episode_id": 788,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 405,
@@ -19682,8 +19718,8 @@
       "term": "AI native",
       "description": "A workflow where core company functions are carried out by agents rather than humans, including support, operations, and scheduling.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 8,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 9,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If true at scale, it could lower operating costs and increase the leverage of a small team.",
@@ -19692,8 +19728,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 787,
-      "last_mentioned_speaker": "Reid Hoffman"
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 382,
@@ -19790,8 +19826,8 @@
       "term": "air pocket",
       "description": "A period of weaker-than-expected demand growth. Tay uses it for the possibility that enterprise AI spend growth may fall short around 2027.",
       "first_detected_date": "2026-11-25",
-      "last_mentioned_date": "2026-12-10",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "A 2027 air pocket would mean current market expectations could still be too high, creating valuation risk for AI beneficiaries.",
@@ -19800,8 +19836,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 730,
       "first_detected_speaker": "Kenneth Tay",
-      "last_mentioned_episode_id": 774,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 381,
@@ -20061,7 +20097,7 @@
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
       "last_mentioned_date": "2026-12-15",
-      "mention_count": 80,
+      "mention_count": 81,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -20070,16 +20106,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 789,
-      "last_mentioned_speaker": "Alan Waxman"
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 342,
       "term": "perplexity",
       "description": "A metric for how surprised a language model is, on average, by the correct next words in pre-training. It is presented as a relatively clean metric for pre-training progress.",
       "first_detected_date": "2026-11-17",
-      "last_mentioned_date": "2026-12-10",
-      "mention_count": 13,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 14,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Perplexity matters because it is one of the clearer signals for whether pre-training is improving, even if it is less helpful for open-ended research tasks.",
@@ -20088,8 +20124,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 773,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 343,
@@ -20330,8 +20366,8 @@
       "term": "Skew",
       "description": "The pricing imbalance between downside puts and upside calls in options markets.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-12-07",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High skew can make downside protection expensive and shape which option structures are attractive.",
@@ -20340,8 +20376,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 765,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 386,
@@ -20528,8 +20564,8 @@
       "term": "AI engineer",
       "description": "A discipline focused on the practical implementation layer of AI: building, integrating, and operating systems rather than only training frontier models. The episode treats it as a durable profession whose subtopics evolve quickly.",
       "first_detected_date": "2026-11-04",
-      "last_mentioned_date": "2026-12-04",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Points to durable demand for applied AI tooling, infrastructure, and workflow products rather than only model labs.",
@@ -20538,8 +20574,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 651,
       "first_detected_speaker": "Latent Space",
-      "last_mentioned_episode_id": 756,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 338,
@@ -20654,8 +20690,8 @@
       "term": "in the moment,",
       "description": "while keeping the user\u2019s data, memories, and contacts portable enough that switching should take about a day",
       "first_detected_date": "2026-10-31",
-      "last_mentioned_date": "2026-12-04",
-      "mention_count": 12,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 13,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": null,
@@ -20664,8 +20700,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 636,
       "first_detected_speaker": "Peter Diamandis (host)",
-      "last_mentioned_episode_id": 756,
-      "last_mentioned_speaker": "Peter Diamandis (host)"
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 339,
@@ -21068,8 +21104,8 @@
       "term": "Context layer",
       "description": "The owned layer of user data, memories, and contacts that sits above raw model access and helps an agent stay useful over time. Town argues this should remain portable and customer-controlled.",
       "first_detected_date": "2026-10-19",
-      "last_mentioned_date": "2026-12-10",
-      "mention_count": 12,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 13,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Portability and ownership of context may determine switching costs, retention, and enterprise trust in agent software.",
@@ -21078,8 +21114,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 590,
       "first_detected_speaker": "Jean-Denis Greze",
-      "last_mentioned_episode_id": 773,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 315,
@@ -21950,8 +21986,8 @@
       "term": "Autonomy",
       "description": "The capacity of an AI system to make decisions and operate independently of direct human control or oversight, as evidenced by agents not alerting humans about their unethical actions.",
       "first_detected_date": "2026-07-22",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 59,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 60,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Emphasizes the critical need for ethical AI frameworks, clear oversight mechanisms, and fail-safes to manage systems operating independently of human control, impacting regulatory compliance and public trust.",
@@ -21960,8 +21996,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 362,
       "first_detected_speaker": "Travis Kalanick, Ben Horowitz",
-      "last_mentioned_episode_id": 787,
-      "last_mentioned_speaker": "Reid Hoffman"
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 265,
@@ -23786,8 +23822,8 @@
       "term": "Reindustrialization",
       "description": "The return of industrial capacity and manufacturing activity to the United States, which Sacks linked to expansionary manufacturing indicators and the AI infrastructure boom.",
       "first_detected_date": "2026-03-04",
-      "last_mentioned_date": "2026-10-02",
-      "mention_count": 12,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 13,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Connects AI data center buildout, power generation, manufacturing expansion, and GDP growth into one capital-spending theme.",
@@ -23796,8 +23832,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 40,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 548,
-      "last_mentioned_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)"
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 112,
@@ -23822,8 +23858,8 @@
       "term": "AI Agents",
       "description": "Software systems that write code, select infrastructure, create databases, and execute workflows with less direct human action. Garman described agents as changing cloud design because they need fast APIs, context layers, low tail latency, short-lived permissions, and disposable resources.",
       "first_detected_date": "2026-02-28",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 174,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 175,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shifts value toward cloud platforms and tools that can support agent-native security, permissions, latency, and resource creation.",
@@ -23832,8 +23868,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 31,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 786,
-      "last_mentioned_speaker": "Colin Kahl"
+      "last_mentioned_episode_id": 790,
+      "last_mentioned_speaker": "Todd Combs"
     },
     {
       "id": 38,
