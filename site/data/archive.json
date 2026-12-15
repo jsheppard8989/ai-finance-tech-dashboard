@@ -1,6 +1,40 @@
 {
   "insights": [
     {
+      "id": 799,
+      "title": "AI Needs a New Capital Playbook | Alan Waxman",
+      "source_type": "podcast",
+      "source_name": "The a16z Show",
+      "source_date": "2026-12-15",
+      "summary": "Alan Waxman argues that AI is forcing a break from the last 25 years of Silicon Valley's low marginal cost playbook because compute, power, data center construction, and chip procurement all require large capital commitments years before revenue arrives. He says the result is \"indigestion\" across the AI infrastructure buildout, with bottlenecks in power, construction financing, and chip financing all colliding at once.\n\nWaxman says the pressure is visible in data center construction finance, where banks typically fund about 80% and developers fund about 20%, then expect takeout financing later from investment-grade markets. He says that structure breaks down when power is delayed, because hyperscaler tenants can walk away if delays run about six months, and that can force sales of stressed portfolios. He also says the same congestion shows up in chip finance, where everyone is chasing the same small set of credits.\n\nOn the chip side, Waxman says roughly $200 billion of chips are sitting in warehouses, which could become economically painful if depreciation lives are short. He frames this as a timing mismatch: chips are often procured about three years in advance, while data centers may not be ready, leaving inventory stranded and capital tied up. He also says this is not a healthy market for broad credit exposure because unit economics across the chain are hard to see.\n\nSixth Street's conclusion, according to Waxman, is to avoid some of the infrastructure credit and favor data center equity and parts of the application layer instead. He says the firm made a big investment in EdgeConneX and finds the application layer more attractive than data center credit or chip credit. Beyond AI, he also describes Sixth Street as a firm built to invest across asset classes with a shared culture, common language, and operating model rather than a collection of siloed funds.",
+      "key_takeaway": "Waxman's core claim is that AI infrastructure is suffering from financing and timing congestion, making application-layer and data center equity more attractive than data center credit or chip credit.",
+      "tickers_mentioned": [
+        "MSFT",
+        "GOOGL"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-15",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 789,
+      "notable_quotes": [
+        {
+          "speaker": "Alan Waxman",
+          "quote": "But if the power is delayed in a lot of the contracts by six months, the hyperscale of the tenant has to walk, they have the right to walk away."
+        },
+        {
+          "speaker": "Alan Waxman",
+          "quote": "All send chips are ready to go, but there's not a data center that's ready. Right now, there's about $200 billion of chips sitting in warehouses."
+        },
+        {
+          "speaker": "Alan Waxman",
+          "quote": "So, we looked at data center credit, chip credit, and it's just on a relative basis, this is on the credit, just wasn't interesting to us."
+        }
+      ]
+    },
+    {
       "id": 796,
       "title": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
       "source_type": "podcast",
@@ -523,7 +557,7 @@
         "AMZN"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-10",
       "archived_date": null,
@@ -19432,8 +19466,8 @@
       "term": "context",
       "description": "The enterprise-specific information an AI system needs in order to be useful, including meetings, data, permissions, and institutional knowledge. Ghodsi treats this as the real bottleneck in enterprise AI.",
       "first_detected_date": "2026-12-07",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 15,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 16,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on products that connect models to enterprise context, because better models alone may not translate into enterprise value without it.",
@@ -19442,8 +19476,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
-      "last_mentioned_episode_id": 786,
-      "last_mentioned_speaker": "Colin Kahl"
+      "last_mentioned_episode_id": 789,
+      "last_mentioned_speaker": "Alan Waxman"
     },
     {
       "id": 396,
@@ -20026,8 +20060,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 79,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 80,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -20036,8 +20070,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 787,
-      "last_mentioned_speaker": "Reid Hoffman"
+      "last_mentioned_episode_id": 789,
+      "last_mentioned_speaker": "Alan Waxman"
     },
     {
       "id": 342,
@@ -20170,8 +20204,8 @@
       "term": "Network effects",
       "description": "A product becomes more or less valuable as the number or types of users change. The episode emphasizes that these effects can be positive or negative and are not the same thing as a generic feedback loop.",
       "first_detected_date": "2026-11-14",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 6,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 7,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This helps distinguish real moats from slogans and improves underwriting of pricing power and retention.",
@@ -20180,8 +20214,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 681,
       "first_detected_speaker": "James Gleick",
-      "last_mentioned_episode_id": 787,
-      "last_mentioned_speaker": "Reid Hoffman"
+      "last_mentioned_episode_id": 789,
+      "last_mentioned_speaker": "Alan Waxman"
     },
     {
       "id": 347,
@@ -22114,8 +22148,8 @@
       "term": "Hyperscalers",
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 96,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 97,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -22124,8 +22158,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 788,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 789,
+      "last_mentioned_speaker": "Alan Waxman"
     },
     {
       "id": 256,
@@ -23518,8 +23552,8 @@
       "term": "AI Infrastructure",
       "description": "The compute, chips, data centers, energy, and financing required to train and run advanced AI systems. The episode emphasized scarcity in NVL72 systems, GPUs, and access paths through major chip vendors and political channels.",
       "first_detected_date": "2026-03-17",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 71,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 72,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because bottlenecks in compute supply can redirect value toward chip suppliers, alternative accelerators, data centers, and financing platforms.",
@@ -23528,8 +23562,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 71,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 788,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 789,
+      "last_mentioned_speaker": "Alan Waxman"
     },
     {
       "id": 26,
