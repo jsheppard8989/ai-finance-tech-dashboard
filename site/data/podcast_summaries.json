@@ -1,5 +1,23 @@
 [
   {
+    "id": 789,
+    "podcast_name": "The a16z Show",
+    "episode_title": "AI Needs a New Capital Playbook | Alan Waxman",
+    "episode_date": "2026-12-15",
+    "summary": "Alan Waxman argues that AI is forcing a break from the last 25 years of Silicon Valley's low marginal cost playbook because compute, power, data center construction, and chip procurement all require large capital commitments years before revenue arrives. He says the result is \"indigestion\" across the AI infrastructure buildout, with bottlenecks in power, construction financing, and chip financing all colliding at once.\n\nWaxman says the pressure is visible in data center construction finance, where banks typically fund about 80% and developers fund about 20%, then expect takeout financing later from investment-grade markets. He says that structure breaks down when power is delayed, because hyperscaler tenants can walk away if delays run about six months, and that can force sales of stressed portfolios. He also says the same congestion shows up in chip finance, where everyone is chasing the same small set of credits.\n\nOn the chip side, Waxman says roughly $200 billion of chips are sitting in warehouses, which could become economically painful if depreciation lives are short. He frames this as a timing mismatch: chips are often procured about three years in advance, while data centers may not be ready, leaving inventory stranded and capital tied up. He also says this is not a healthy market for broad credit exposure because unit economics across the chain are hard to see.\n\nSixth Street's conclusion, according to Waxman, is to avoid some of the infrastructure credit and favor data center equity and parts of the application layer instead. He says the firm made a big investment in EdgeConneX and finds the application layer more attractive than data center credit or chip credit. Beyond AI, he also describes Sixth Street as a firm built to invest across asset classes with a shared culture, common language, and operating model rather than a collection of siloed funds.",
+    "key_takeaways": [
+      "Alan Waxman says AI capital intensity forces a new playbook because compute, power, and data center decisions are made years before revenue.",
+      "Alan Waxman says power, data center construction financing, and chip financing are creating \"indigestion\" across the AI infrastructure buildout.",
+      "Alan Waxman says roughly $200 billion of chips are sitting in warehouses, creating risk if the chips depreciate before data centers are ready.",
+      "Alan Waxman says data center construction financing typically uses about 80% bank debt and about 20% developer capital, with takeout financing later from investment-grade markets.",
+      "Alan Waxman says hyperscaler tenants can walk away if power is delayed by about six months, which raises lender risk and can force portfolio sales.",
+      "Alan Waxman says Sixth Street found data center credit and chip credit less interesting on a relative basis and prefers data center equity and the application layer.",
+      "Alan Waxman says the best investment organizations are firms, not just collections of funds, because culture, incentives, and cross-disciplinary expertise create durable advantage."
+    ],
+    "investment_thesis": "Waxman's core claim is that AI infrastructure is suffering from financing and timing congestion, making application-layer and data center equity more attractive than data center credit or chip credit.",
+    "key_tickers": null
+  },
+  {
     "id": 788,
     "podcast_name": "The Circuit",
     "episode_title": "Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's November Softness",
