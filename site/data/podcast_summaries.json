@@ -1,5 +1,23 @@
 [
   {
+    "id": 794,
+    "podcast_name": "The a16z Show",
+    "episode_title": "The Big Ideas Shaping 2027",
+    "episode_date": "2026-12-16",
+    "summary": "The episode\u2019s central argument is that AI in 2027 will move from screen-based output toward closed-loop interaction with the physical world. Christian Keil says the biggest near-term hardware breakthrough is translating CAD into CNC instructions and that this should be \u201cfully doable with an AI\u201d by the end of 2027. He and other speakers also frame manufacturing as a loop of design, build, test, and iterate, with examples like diode and etched showing why owning the loop can create speed and yield advantages.\n\nSheng Deshu argues that SpaceX is the clearest example of extreme cost-down execution, pointing to Starlink hardware that started at about $3,000 and a goal of $500 for consumers. That section uses hardware cost compression as the template for what AI-assisted engineering could unlock in other industries. Shangda Xu adds that etched\u2019s testing line runs 24 hours a day in California and that this can shrink the post tape-out portion of the process for months.\n\nLisha Li says the next leap in science is not just better models, but \u201cmodeling the scientist,\u201d meaning systems that learn scientific judgment from expert traces and workflows rather than only published papers. The episode suggests this could let AI reuse historical experiments, including archival knowledge such as NASA-style records, and make research more efficient by capturing how experts actually reason and experiment.\n\nSeema Amble, Britsia Serafini, and Guy Wuollet extend the same loop logic into business software, bio-computing, and adaptive applications. Seema Amble says test/iterate/experiment/simulate approaches will move beyond coding into marketing, finance, sales, and customer support. Guy Wuollet says early commercial bio-computing use may appear in drug testing, while Eva Steinman argues robotics could expand clinical access if robots save 15-20 minutes by doing suturing at the end of surgery or automate imaging workflows such as ultrasound and MRI.\n\nIn security, Joel de la Garza, Owen Colby, and Stephanie Zing argue that as companies deploy more autonomous systems, security becomes a core business function and continuous testing matters more than adding tools. Stephanie Zing\u2019s contrarian point is that \u201cmore layers is more coverage\u201d can actually increase risk because more tools and applications expand the attack surface. The episode\u2019s broader thesis is that the winners in 2027 will be the systems that can continuously learn from physical reality, scientific experiments, customer-specific behavior, and adversarial testing.",
+    "key_takeaways": [
+      "Christian Keil says the key hardware inflection is AI that can translate CAD into CNC machine instructions, and he says that should be fully doable by the end of 2027.",
+      "Christian Keil says diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
+      "Shangda Xu says etched runs a full testing line 24 hours a day in California and is building a California factory to control yield and shrink post tape-out time for months.",
+      "Sheng Deshu says SpaceX is the best example of executing cost down, citing Starlink dish cost starting at maybe $3,000 and a goal of $500 for almost every consumer.",
+      "Lisha Li says the next big step in science is to model scientific judgment, not just train on published papers.",
+      "Seema Amble says test/iterate/experiment/simulate methods will spread from coding into marketing, finance, sales, and customer support.",
+      "Eva Steinman says robotics could expand clinical care if robots can handle tasks like suturing and imaging workflows, with one example being a robot saving 15-20 minutes at the end of surgery."
+    ],
+    "investment_thesis": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
+    "key_tickers": null
+  },
+  {
     "id": 793,
     "podcast_name": "Moonshots with Peter Diamandis",
     "episode_title": "OpenAI's GPT-6.3 Astra: The Model That Works for a Full Day at 1/10th the Cost | EP #322",
