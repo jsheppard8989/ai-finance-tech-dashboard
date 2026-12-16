@@ -1,5 +1,41 @@
 [
   {
+    "id": 792,
+    "podcast_name": "Latent Space: The AI Engineer Podcast",
+    "episode_title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+    "episode_date": "2026-12-15",
+    "summary": "Alex Shaw says Manifest is being launched around the work behind Harbor, which he describes as an open source framework for building RL environments and running them for training and evaluation. He says Manifest exists to help turn companies' challenges into problems that AI can solve and hill climb, and that the company is building infrastructure and tools for eval-driven development.\n\nShaw says Harbor has become the de facto standard for agent evals, and he ties that claim to scale and workflow. He says Harbor now processes over six hundred trillion tokens and over four hundred million dollars in token spend per week, and elsewhere says Harbor is up to 500 trillion tokens per week and about two times Open Router in token processing based on open source telemetry.\n\nShaw argues that the real bottleneck is not building datasets with a fixed number of tasks, because \"there is no way that you can build a dataset of eighty tasks at the time that represents everything you can do on a computer.\" He says success in Harbor depends on encoding what is good into a verification process that can be agentic, programmatic, or a mixture of both, and he frames eval-driven development as an iterative loop where teams keep testing combinations against the evaluation.\n\nHe also describes Harbor Hub as an API-first product with the workflow Publish, Run, Inspect, Compare, Rank, and says all of Terminal Bench runs on Harbor Hub. Shaw says Harbor Hub stores results as the system of record for the Terminal Bench leaderboard, and he emphasizes that the platform is meant to be auditable, reproducible, and usable across teams, organizations, and companies.\n\nOn the broader market, Shaw says public benchmarks may lose importance as companies move evaluations in-house, though third-party checks still matter. He also cites Brandon Foody's heuristic that if you spend less than 10 million on inference, you do not need to think too much about it, while if you spend more than 100 million on inference you should be building evaluations and post-training certain models.",
+    "key_takeaways": [
+      "Alex Shaw says Manifest is being launched around Harbor and is meant to supply the infrastructure and tools for eval-driven development.",
+      "Alex Shaw says Harbor has become the de facto standard for agent evals, and he ties that view to very large token-processing and token-spend figures.",
+      "Alex Shaw says there is no way to build a dataset of eighty tasks that represents everything you can do on a computer.",
+      "Alex Shaw says success in Harbor depends on encoding what is good into a verification process that may be agentic, programmatic, or a mixture of both.",
+      "Alex Shaw says Harbor Hub uses the workflow Publish, Run, Inspect, Compare, Rank, and that all of Terminal Bench runs on Harbor Hub.",
+      "Alex Shaw says Harbor Hub stores results as the system of record for the Terminal Bench leaderboard and is intended to be auditable and reproducible.",
+      "Alex Shaw says public benchmarks may become less valuable as companies build internal evaluations, while third-party common checks still remain necessary."
+    ],
+    "investment_thesis": "Alex Shaw argues that AI advantage is shifting toward eval-driven development, where the winner is the platform that can encode business outcomes into trustworthy verifiers and iteration loops.",
+    "key_tickers": null
+  },
+  {
+    "id": 791,
+    "podcast_name": "Monetary Matters with Jack Farley",
+    "episode_title": "AI Credit Isn\u2019t Distressed (Yet) Why Spreads Are Going Wider | Andrew West | Oaktree",
+    "episode_date": "2026-12-15",
+    "summary": "Andrew West says AI infrastructure credit is re-pricing wider even when the ratings look strong, and he views that as a spread dislocation more than a broad distress event. He argues the opportunity set spans hyperscalers, power shells, and GPU financing, but he is most constructive where investment-grade backing supports high single-digit yields.\n\nWest says the key underwriting question is not just the borrower but the off-taker and the operating track record of the neocloud or data-center cluster. He explains that GPU-backed loans are usually fully amortizing within the contract period, often about five years, with a roughly 3 to 3.5 year weighted average life, so lenders are mainly underwriting rent payment over the term rather than GPU residual value alone.\n\nOn spread widening and CDS, West says the market is reacting to uncertainty about terminal GPU value and the future equity cash flows sitting above the debt. He characterizes the risk as the equity of the clusters, effectively the residual value of GPUs, and says the CDS market is less liquid and can move on spread and flow dynamics.\n\nWest is also constructive on convertibles, saying they can provide downside protection with equity optionality when straight credit is not distressed enough to offer the right return. By contrast, he is cautious on private credit and software loans, describing a \"SaaSpocalypse\" environment where disruption risk, covenant pressure, and liability management make the return profile less attractive. He also says public BDC discounts to NAV can look cheaper than they really are on a look-through basis.",
+    "key_takeaways": [
+      "Andrew West says credit spreads for AI-related borrowers are widening faster than the ratings would suggest, creating a dislocation in pockets of capital that can buy the debt.",
+      "Andrew West says investment-grade-backed AI debt can offer relatively high yields, and he views that part of the market as increasingly compelling.",
+      "Andrew West says the central underwriting issue in GPU-backed financing is the off-taker and the neocloud\u2019s operating record, not only the nominal borrower label.",
+      "Andrew West says GPU-backed loans typically amortize fully within the contract period, often about five years, with about a 3 to 3.5 year weighted average life.",
+      "Andrew West says CDS widening is being driven largely by uncertainty over residual GPU value and the equity value above the debt, rather than by imminent default.",
+      "Andrew West says convertibles are attractive because they combine bond downside protection with equity upside, especially when equity volatility is above 100 percent and the option component is capped around 60 percent.",
+      "Andrew West says software and private credit are less attractive because the upside is capped while AI-driven disruption, covenants, and liability management can still hurt lenders."
+    ],
+    "investment_thesis": "Andrew West\u2019s main claim is that AI credit is widening on uncertainty, not distress, making investment-grade-backed structures and convertibles more attractive than software loans.",
+    "key_tickers": null
+  },
+  {
     "id": 790,
     "podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "episode_title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
