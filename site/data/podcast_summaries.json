@@ -1,5 +1,27 @@
 [
   {
+    "id": 793,
+    "podcast_name": "Moonshots with Peter Diamandis",
+    "episode_title": "OpenAI's GPT-6.3 Astra: The Model That Works for a Full Day at 1/10th the Cost | EP #322",
+    "episode_date": "2026-12-15",
+    "summary": "The episode centers on OpenAI\u2019s reported leap with GPT-6.3 Astra and Skydive, with one host and the other hosts emphasizing that the frontier has shifted toward lower cost, longer autonomous persistence, and agentic computer use. The discussion repeatedly returns to the claim that GPT-6.3 Astra can handle a single problem for hours and sometimes up to a day, while also being priced at roughly one-tenth a comparable model.\n\nThe hosts also frame Skydive as a major workflow shift because it can see a user\u2019s screen, follow instructions, and navigate software in real time. They treat that as evidence that traditional software interfaces and some software engineering workflows are being compressed by agentic systems. The episode further argues that AI capability is moving so quickly that governance and institutional structures are lagging badly behind.\n\nOne host is central to the policy and political discussion around \u201csoft nationalization,\u201d which the hosts present as a serious and emerging theme in which governments seek more control over advanced AI deployment. The conversation includes a warning that overly rigid regulation could set AI back decades, but also that national-security pressure could lead to approval regimes, embedded security staff, and tighter logging around model deployment.\n\nA second major thread is the economic and strategic impact on large technology firms and compute providers. The hosts argue that Apple remains hardware-first and strategically behind an AI-first world, though one contrarian view says Apple could still win by using on-device silicon and a home mesh to run frontier-ish models. Nvidia is discussed as moving toward a landlord-like compute model, while broader political questions come up around ownership, wages, UBI, and whether productivity gains will actually translate into broad prosperity.",
+    "key_takeaways": [
+      "One host says GPT-6.3 Astra can work on a single problem for hours and sometimes for as much as a day.",
+      "The hosts say GPT-6.3 Astra is priced at about one-tenth the cost of a comparable model while offering the same or better performance.",
+      "One host says OpenAI\u2019s Skydive can see the screen, understand instructions, and click, type, and navigate across applications in real time.",
+      "The hosts argue that AI governance is falling behind, and one host frames \u201csoft nationalization\u201d as an emerging reality rather than a distant possibility.",
+      "Peter Diamandis says Nvidia will supply complete integrated computer systems and retain ownership for their entire useful life, which the hosts interpret as a landlord-style model.",
+      "The hosts say Apple is still approaching AI as a lever rather than the centerpiece, but one host argues Apple could still build a Jarvis-like experience on edge devices within about a year.",
+      "The discussion says that if AI productivity rises without broader wage or ownership gains, the political response could become angry and unstable.",
+      "The hosts argue that compute, not just model research, is becoming the key national-security bottleneck because control of GPUs and related infrastructure matters most."
+    ],
+    "investment_thesis": "GPT-6.3 Astra and Skydive signal that persistent, low-cost agentic AI is shifting value from model access to orchestration, compute control, and AI-native software layers.",
+    "key_tickers": [
+      "AAPL",
+      "NVDA"
+    ]
+  },
+  {
     "id": 792,
     "podcast_name": "Latent Space: The AI Engineer Podcast",
     "episode_title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
