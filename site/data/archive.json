@@ -71,6 +71,68 @@
       ]
     },
     {
+      "id": 801,
+      "title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+      "source_type": "podcast",
+      "source_name": "Latent Space: The AI Engineer Podcast",
+      "source_date": "2026-12-15",
+      "summary": "Alex Shaw says Manifest is being launched around the work behind Harbor, which he describes as an open source framework for building RL environments and running them for training and evaluation. He says Manifest exists to help turn companies' challenges into problems that AI can solve and hill climb, and that the company is building infrastructure and tools for eval-driven development.\n\nShaw says Harbor has become the de facto standard for agent evals, and he ties that claim to scale and workflow. He says Harbor now processes over six hundred trillion tokens and over four hundred million dollars in token spend per week, and elsewhere says Harbor is up to 500 trillion tokens per week and about two times Open Router in token processing based on open source telemetry.\n\nShaw argues that the real bottleneck is not building datasets with a fixed number of tasks, because \"there is no way that you can build a dataset of eighty tasks at the time that represents everything you can do on a computer.\" He says success in Harbor depends on encoding what is good into a verification process that can be agentic, programmatic, or a mixture of both, and he frames eval-driven development as an iterative loop where teams keep testing combinations against the evaluation.\n\nHe also describes Harbor Hub as an API-first product with the workflow Publish, Run, Inspect, Compare, Rank, and says all of Terminal Bench runs on Harbor Hub. Shaw says Harbor Hub stores results as the system of record for the Terminal Bench leaderboard, and he emphasizes that the platform is meant to be auditable, reproducible, and usable across teams, organizations, and companies.\n\nOn the broader market, Shaw says public benchmarks may lose importance as companies move evaluations in-house, though third-party checks still matter. He also cites Brandon Foody's heuristic that if you spend less than 10 million on inference, you do not need to think too much about it, while if you spend more than 100 million on inference you should be building evaluations and post-training certain models.",
+      "key_takeaway": "Alex Shaw argues that AI advantage is shifting toward eval-driven development, where the winner is the platform that can encode business outcomes into trustworthy verifiers and iteration loops.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-15",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 792,
+      "notable_quotes": [
+        {
+          "speaker": "Alex Shaw",
+          "quote": "There is no way that you can build a dataset of eighty tasks at the time that represents everything you can do on a computer."
+        },
+        {
+          "speaker": "Alex Shaw",
+          "quote": "So I think a big part of being successful creating tasks in Harbor and evaluations is being able to encode what is good into some verification process, which might be agentic or might be programmatic or a mixture of both."
+        }
+      ]
+    },
+    {
+      "id": 802,
+      "title": "AI Credit Isn\u2019t Distressed (Yet) Why Spreads Are Going Wider | Andrew West | Oaktree",
+      "source_type": "podcast",
+      "source_name": "Monetary Matters with Jack Farley",
+      "source_date": "2026-12-15",
+      "summary": "Andrew West says AI infrastructure credit is re-pricing wider even when the ratings look strong, and he views that as a spread dislocation more than a broad distress event. He argues the opportunity set spans hyperscalers, power shells, and GPU financing, but he is most constructive where investment-grade backing supports high single-digit yields.\n\nWest says the key underwriting question is not just the borrower but the off-taker and the operating track record of the neocloud or data-center cluster. He explains that GPU-backed loans are usually fully amortizing within the contract period, often about five years, with a roughly 3 to 3.5 year weighted average life, so lenders are mainly underwriting rent payment over the term rather than GPU residual value alone.\n\nOn spread widening and CDS, West says the market is reacting to uncertainty about terminal GPU value and the future equity cash flows sitting above the debt. He characterizes the risk as the equity of the clusters, effectively the residual value of GPUs, and says the CDS market is less liquid and can move on spread and flow dynamics.\n\nWest is also constructive on convertibles, saying they can provide downside protection with equity optionality when straight credit is not distressed enough to offer the right return. By contrast, he is cautious on private credit and software loans, describing a \"SaaSpocalypse\" environment where disruption risk, covenant pressure, and liability management make the return profile less attractive. He also says public BDC discounts to NAV can look cheaper than they really are on a look-through basis.",
+      "key_takeaway": "Andrew West\u2019s main claim is that AI credit is widening on uncertainty, not distress, making investment-grade-backed structures and convertibles more attractive than software loans.",
+      "tickers_mentioned": [
+        "OAKT",
+        "MU",
+        "ANTR"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-15",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 791,
+      "notable_quotes": [
+        {
+          "speaker": "Andrew West",
+          "quote": "This is debt that amortizes fully typically within the contract period. So we're talking five years to full pay down about a three to half year weighted average life."
+        },
+        {
+          "speaker": "Andrew West",
+          "quote": "So the credit risk up here again is equity of all those different clusters which is to say effectively the residual value of GPUs."
+        },
+        {
+          "speaker": "Andrew West",
+          "quote": "We found interesting is the convertible market when they price these converts they typically cap the volatility component of the equity option to 60 percent and as I mentioned the equity volatility that you see in the options market or the equity itself has been north of 100 percent."
+        }
+      ]
+    },
+    {
       "id": 796,
       "title": "The New Theory of the Game | Reid Hoffman on Building in the AI Era",
       "source_type": "podcast",
@@ -343,7 +405,7 @@
         "ANTR"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-11",
       "archived_date": null,
@@ -381,7 +443,7 @@
         "ANET"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-11",
       "archived_date": null,
@@ -19390,6 +19452,24 @@
   "definitions": [],
   "overton": [
     {
+      "id": 418,
+      "term": "land power shell",
+      "description": "The physical site, power, and shell capacity needed to bring data center infrastructure online. The hosts treat it as a key bottleneck in the 2028 build-out narrative.",
+      "first_detected_date": "2026-12-14",
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If land, power, or shell timelines slip, the expected data center capacity build-out could be delayed and capex timing may move out.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 788,
+      "first_detected_speaker": "Ben Bajarin",
+      "last_mentioned_episode_id": 791,
+      "last_mentioned_speaker": "Andrew West"
+    },
+    {
       "id": 415,
       "term": "KYC",
       "description": "Know-your-customer controls applied to open model access or distribution. The panel treats it as a proposed way to restrict open-source use and development.",
@@ -19426,12 +19506,30 @@
       "last_mentioned_speaker": "George Robertson"
     },
     {
+      "id": 417,
+      "term": "CLOs",
+      "description": "Collateralized loan obligations, which Khoda says dominate the loan market and have structural limits on buying or retaining triple Cs.",
+      "first_detected_date": "2026-12-10",
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If CLOs cannot support triple Cs, the riskiest part of the loan market may stay weak even when broader loan demand improves.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 777,
+      "first_detected_speaker": "Neha Khoda",
+      "last_mentioned_episode_id": 791,
+      "last_mentioned_speaker": "Andrew West"
+    },
+    {
       "id": 404,
       "term": "North star",
       "description": "The episode uses this as the internal business metric a company prioritizes most. Here, it refers to OpenAI shifting focus toward top-line revenue.",
       "first_detected_date": "2026-12-09",
-      "last_mentioned_date": "2026-12-10",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "A change in the North Star often signals a real shift in product strategy, monetization, and capital priorities.",
@@ -19440,8 +19538,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 771,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 778,
-      "last_mentioned_speaker": "Nicole Fitzgerald"
+      "last_mentioned_episode_id": 792,
+      "last_mentioned_speaker": "Alex Shaw"
     },
     {
       "id": 413,
@@ -19466,8 +19564,8 @@
       "term": "CAPS",
       "description": "Katzenberg describes CAPS as a computer animation process that his team built and that was starting to have real value within their own work. It is presented as an early example of technology becoming part of the creative pipeline.",
       "first_detected_date": "2026-12-08",
-      "last_mentioned_date": "2026-12-12",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shows how studio-owned tooling can become a bridge between creative labor and new technology, a useful model for AI workflow products.",
@@ -19476,8 +19574,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 768,
       "first_detected_speaker": "Jeffrey Katzenberg",
-      "last_mentioned_episode_id": 783,
-      "last_mentioned_speaker": "George Robertson"
+      "last_mentioned_episode_id": 791,
+      "last_mentioned_speaker": "Andrew West"
     },
     {
       "id": 403,
@@ -19503,7 +19601,7 @@
       "description": "The enterprise-specific information an AI system needs in order to be useful, including meetings, data, permissions, and institutional knowledge. Ghodsi treats this as the real bottleneck in enterprise AI.",
       "first_detected_date": "2026-12-07",
       "last_mentioned_date": "2026-12-15",
-      "mention_count": 17,
+      "mention_count": 18,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on products that connect models to enterprise context, because better models alone may not translate into enterprise value without it.",
@@ -19512,8 +19610,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
-      "last_mentioned_episode_id": 790,
-      "last_mentioned_speaker": "Todd Combs"
+      "last_mentioned_episode_id": 792,
+      "last_mentioned_speaker": "Alex Shaw"
     },
     {
       "id": 396,
@@ -19610,8 +19708,8 @@
       "term": "Proof of Human",
       "description": "A system or method to verify that an online account or interaction is conducted by a human being, rather than an AI or bot.",
       "first_detected_date": "2026-12-04",
-      "last_mentioned_date": "2026-12-04",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should consider companies developing technologies to authenticate human interactions in a digital world increasingly populated by AI.",
@@ -19620,8 +19718,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 754,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 754,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 792,
+      "last_mentioned_speaker": "Alex Shaw"
     },
     {
       "id": 388,
@@ -19696,6 +19794,24 @@
       "last_mentioned_speaker": "Neha Khoda"
     },
     {
+      "id": 416,
+      "term": "modular data centers",
+      "description": "Michael Dell describes containerized, Lego-like data center deployment built from prefabricated pieces rather than fully custom construction. He says this can shorten delivery to 6 months or 18 months if the site already has the slab, power, and permits.",
+      "first_detected_date": "2026-12-03",
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Faster deployment can unlock AI infrastructure spend sooner and reduce bottlenecks in power-constrained markets.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 751,
+      "first_detected_speaker": "Michael Dell",
+      "last_mentioned_episode_id": 791,
+      "last_mentioned_speaker": "Andrew West"
+    },
+    {
       "id": 368,
       "term": "Feedback loop",
       "description": "The time between making a change and seeing it inside the playable game. In this episode, it refers to collapsing the old build-test cycle into minutes.",
@@ -19719,7 +19835,7 @@
       "description": "A workflow where core company functions are carried out by agents rather than humans, including support, operations, and scheduling.",
       "first_detected_date": "2026-12-01",
       "last_mentioned_date": "2026-12-15",
-      "mention_count": 9,
+      "mention_count": 11,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If true at scale, it could lower operating costs and increase the leverage of a small team.",
@@ -19728,8 +19844,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 790,
-      "last_mentioned_speaker": "Todd Combs"
+      "last_mentioned_episode_id": 792,
+      "last_mentioned_speaker": "Alex Shaw"
     },
     {
       "id": 382,
@@ -19754,8 +19870,8 @@
       "term": "RL environments",
       "description": "Task environments used for reinforcement learning, where models learn by interacting with structured problems and receiving feedback. Greenberg says the work is increasingly about building these environments and training staff-level engineers to do so.",
       "first_detected_date": "2026-11-27",
-      "last_mentioned_date": "2026-12-04",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Tools that make RL environments easier to design, validate, and scale may benefit from rising post-training spend.",
@@ -19764,8 +19880,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 736,
       "first_detected_speaker": "Gabe Greenberg",
-      "last_mentioned_episode_id": 754,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 792,
+      "last_mentioned_speaker": "Alex Shaw"
     },
     {
       "id": 364,
@@ -20006,8 +20122,8 @@
       "term": "circular financing",
       "description": "A funding pattern where capital circulates through related parties or arrangements in a way that can make demand or growth look stronger than it truly is. In the episode, it is raised as a risk to the quality of AI-sector earnings and growth.",
       "first_detected_date": "2026-11-22",
-      "last_mentioned_date": "2026-12-12",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If circular financing is widespread, reported revenue growth may overstate real end demand and inflate valuations.",
@@ -20016,8 +20132,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 716,
       "first_detected_speaker": "Carson Block",
-      "last_mentioned_episode_id": 783,
-      "last_mentioned_speaker": "George Robertson"
+      "last_mentioned_episode_id": 791,
+      "last_mentioned_speaker": "Andrew West"
     },
     {
       "id": 408,
@@ -20097,7 +20213,7 @@
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
       "last_mentioned_date": "2026-12-15",
-      "mention_count": 81,
+      "mention_count": 83,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -20106,8 +20222,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 790,
-      "last_mentioned_speaker": "Todd Combs"
+      "last_mentioned_episode_id": 792,
+      "last_mentioned_speaker": "Alex Shaw"
     },
     {
       "id": 342,
@@ -20115,7 +20231,7 @@
       "description": "A metric for how surprised a language model is, on average, by the correct next words in pre-training. It is presented as a relatively clean metric for pre-training progress.",
       "first_detected_date": "2026-11-17",
       "last_mentioned_date": "2026-12-15",
-      "mention_count": 14,
+      "mention_count": 15,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Perplexity matters because it is one of the clearer signals for whether pre-training is improving, even if it is less helpful for open-ended research tasks.",
@@ -20124,16 +20240,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 790,
-      "last_mentioned_speaker": "Todd Combs"
+      "last_mentioned_episode_id": 792,
+      "last_mentioned_speaker": "Alex Shaw"
     },
     {
       "id": 343,
       "term": "RSI",
       "description": "Recursive self-improvement, meaning AI helping accelerate the AI research process. In the episode it is treated as a spectrum from AI-assisted research interns to more autonomous systems.",
       "first_detected_date": "2026-11-17",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 18,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 20,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If RSI accelerates, it could shorten model-development cycles and raise the value of tooling, evaluation, and compute infrastructure.",
@@ -20142,8 +20258,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 787,
-      "last_mentioned_speaker": "Reid Hoffman"
+      "last_mentioned_episode_id": 792,
+      "last_mentioned_speaker": "Alex Shaw"
     },
     {
       "id": 392,
@@ -20258,8 +20374,8 @@
       "term": "neoclouds",
       "description": "A shorthand used for AI infrastructure/cloud providers that depend on NVIDIA GPUs, financing support, or partnership structures to build data-center capacity.",
       "first_detected_date": "2026-11-12",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 8,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 9,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If NVIDIA reduces support, these businesses could face higher capital costs and slower buildouts.",
@@ -20268,8 +20384,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 699,
       "first_detected_speaker": "Huang Resigns",
-      "last_mentioned_episode_id": 788,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 791,
+      "last_mentioned_speaker": "Andrew West"
     },
     {
       "id": 366,
@@ -20330,8 +20446,8 @@
       "term": "Dispersion",
       "description": "The degree to which individual stocks move differently from one another; high dispersion means low correlation and more idiosyncratic behavior.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-12-10",
-      "mention_count": 8,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 9,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High dispersion changes the payoff profile for structured products and can make index-level hedging less effective.",
@@ -20340,8 +20456,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 777,
-      "last_mentioned_speaker": "Neha Khoda"
+      "last_mentioned_episode_id": 791,
+      "last_mentioned_speaker": "Andrew West"
     },
     {
       "id": 351,
@@ -20868,20 +20984,20 @@
     {
       "id": 318,
       "term": "Neocloud",
-      "description": "A GPU-as-a-service provider that rents AI compute rather than operating as a traditional hyperscaler. In the episode, these firms are discussed as a fragile part of the AI supply chain because they face financing pressure and may struggle to pre-fund inventory.",
+      "description": "An AI data-center operator or cluster operator that provides GPU capacity and related infrastructure. In West\u2019s framing, the neocloud carries operational and SLA risk that can sit between the off-taker and the capital provider.",
       "first_detected_date": "2026-10-23",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 13,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 14,
       "source_podcasts": null,
       "status": "active",
-      "investment_implications": "If Neoclouds consolidate or fail, GPU demand and bargaining power may shift toward hyperscalers and away from smaller rental providers.",
+      "investment_implications": "It matters because underwriting depends on whether the operator can reliably deliver contracted compute and protect the lender against performance shortfalls.",
       "display_on_main": 0,
       "archived_date": null,
       "archived_reason": null,
       "first_detected_episode_id": 608,
       "first_detected_speaker": "George Noble",
-      "last_mentioned_episode_id": 788,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 791,
+      "last_mentioned_speaker": "Andrew West"
     },
     {
       "id": 320,
@@ -21176,8 +21292,8 @@
       "term": "Reward hacking",
       "description": "A recurring incentive pattern where people optimize the metric or narrative that is being rewarded rather than the underlying business reality. Jessy Huang uses it to describe fundraising, traction reporting, and startup storytelling.",
       "first_detected_date": "2026-10-14",
-      "last_mentioned_date": "2026-12-13",
-      "mention_count": 7,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 8,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because reported growth can diverge from durable economics, so investors need to test whether metrics reflect real cash, retention, and unit economics.",
@@ -21186,8 +21302,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 576,
       "first_detected_speaker": "Nathan Lambert",
-      "last_mentioned_episode_id": 785,
-      "last_mentioned_speaker": "Jessy Huang"
+      "last_mentioned_episode_id": 792,
+      "last_mentioned_speaker": "Alex Shaw"
     },
     {
       "id": 380,
@@ -21788,8 +21904,8 @@
       "term": "Simulation",
       "description": "The use of models and computer programs to represent and analyze real or imagined systems or situations.",
       "first_detected_date": "2026-08-21",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 60,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 61,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Simulation technology can provide significant insights for decision-making, making investments in this area potentially valuable.",
@@ -21798,8 +21914,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 420,
       "first_detected_speaker": "June",
-      "last_mentioned_episode_id": 786,
-      "last_mentioned_speaker": "Colin Kahl"
+      "last_mentioned_episode_id": 792,
+      "last_mentioned_speaker": "Alex Shaw"
     },
     {
       "id": 272,
@@ -22148,8 +22264,8 @@
       "term": "AI Boom",
       "description": "A period characterized by rapid technological advancement, significant investment, and widespread adoption of artificial intelligence, leading to substantial economic growth and wealth creation.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-12-10",
-      "mention_count": 31,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 32,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This era presents unparalleled opportunities for investors to back innovative startups and capitalize on transformative industry shifts.",
@@ -22158,8 +22274,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 320,
       "first_detected_speaker": "Liaquat Ahamed",
-      "last_mentioned_episode_id": 776,
-      "last_mentioned_speaker": "Jim Bianco"
+      "last_mentioned_episode_id": 791,
+      "last_mentioned_speaker": "Andrew West"
     },
     {
       "id": 279,
@@ -22185,7 +22301,7 @@
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
       "last_mentioned_date": "2026-12-15",
-      "mention_count": 97,
+      "mention_count": 98,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -22194,8 +22310,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 789,
-      "last_mentioned_speaker": "Alan Waxman"
+      "last_mentioned_episode_id": 791,
+      "last_mentioned_speaker": "Andrew West"
     },
     {
       "id": 256,
@@ -22434,20 +22550,20 @@
     {
       "id": 128,
       "term": "SaaS Apocalypse",
-      "description": "A term describing the decline in the SaaS market, which Almeida predicts will reverse due to AI integration.",
+      "description": "West\u2019s shorthand for the pressure facing private equity software loans as AI disruption, covenant stress, and liability management make returns look less appealing. He treats it as a genuine risk in the software loan market.",
       "first_detected_date": "2026-06-03",
-      "last_mentioned_date": "2026-12-12",
-      "mention_count": 49,
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 50,
       "source_podcasts": null,
       "status": "active",
-      "investment_implications": "The resurgence of SaaS value through AI could create significant investment opportunities.",
+      "investment_implications": "It matters because it points to a credit area where spreads may not compensate for the structural disruption risk.",
       "display_on_main": 0,
       "archived_date": null,
       "archived_reason": null,
       "first_detected_episode_id": 257,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 780,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 791,
+      "last_mentioned_speaker": "Andrew West"
     },
     {
       "id": 275,
