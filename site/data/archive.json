@@ -1,6 +1,37 @@
 {
   "insights": [
     {
+      "id": 804,
+      "title": "The Big Ideas Shaping 2027",
+      "source_type": "podcast",
+      "source_name": "The a16z Show",
+      "source_date": "2026-12-16",
+      "summary": "The episode\u2019s central argument is that AI in 2027 will move from screen-based output toward closed-loop interaction with the physical world. Christian Keil says the biggest near-term hardware breakthrough is translating CAD into CNC instructions and that this should be \u201cfully doable with an AI\u201d by the end of 2027. He and other speakers also frame manufacturing as a loop of design, build, test, and iterate, with examples like diode and etched showing why owning the loop can create speed and yield advantages.\n\nSheng Deshu argues that SpaceX is the clearest example of extreme cost-down execution, pointing to Starlink hardware that started at about $3,000 and a goal of $500 for consumers. That section uses hardware cost compression as the template for what AI-assisted engineering could unlock in other industries. Shangda Xu adds that etched\u2019s testing line runs 24 hours a day in California and that this can shrink the post tape-out portion of the process for months.\n\nLisha Li says the next leap in science is not just better models, but \u201cmodeling the scientist,\u201d meaning systems that learn scientific judgment from expert traces and workflows rather than only published papers. The episode suggests this could let AI reuse historical experiments, including archival knowledge such as NASA-style records, and make research more efficient by capturing how experts actually reason and experiment.\n\nSeema Amble, Britsia Serafini, and Guy Wuollet extend the same loop logic into business software, bio-computing, and adaptive applications. Seema Amble says test/iterate/experiment/simulate approaches will move beyond coding into marketing, finance, sales, and customer support. Guy Wuollet says early commercial bio-computing use may appear in drug testing, while Eva Steinman argues robotics could expand clinical access if robots save 15-20 minutes by doing suturing at the end of surgery or automate imaging workflows such as ultrasound and MRI.\n\nIn security, Joel de la Garza, Owen Colby, and Stephanie Zing argue that as companies deploy more autonomous systems, security becomes a core business function and continuous testing matters more than adding tools. Stephanie Zing\u2019s contrarian point is that \u201cmore layers is more coverage\u201d can actually increase risk because more tools and applications expand the attack surface. The episode\u2019s broader thesis is that the winners in 2027 will be the systems that can continuously learn from physical reality, scientific experiments, customer-specific behavior, and adversarial testing.",
+      "key_takeaway": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-16",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 794,
+      "notable_quotes": [
+        {
+          "speaker": "Christian Keil (pronounced_kyle)",
+          "quote": "That's 100% for sure by the end of 2027 going to be fully doable with an AI."
+        },
+        {
+          "speaker": "Lisha Li (sotwe)",
+          "quote": "What I'm most excited about is carrying the lessons of why we've progressed in coding capabilities, which is how do we model scientific judgment."
+        },
+        {
+          "speaker": "Stephanie Zing (steph_zhang)",
+          "quote": "Which actually, ironically, also puts you a little bit more at risk."
+        }
+      ]
+    },
+    {
       "id": 799,
       "title": "AI Needs a New Capital Playbook | Alan Waxman",
       "source_type": "podcast",
@@ -373,7 +404,7 @@
       "key_takeaway": "Vincent Weisser argues that open, broadly accessible superintelligence infrastructure will accelerate progress more than centralized model ownership.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-12",
       "archived_date": null,
@@ -19558,6 +19589,24 @@
       "last_mentioned_speaker": "Andrew West"
     },
     {
+      "id": 419,
+      "term": "process data",
+      "description": "Data about how science is actually done, including experimental design, evidence integration, debugging, and choosing next steps. Fitzgerald says this kind of data is scarce and mostly absent from the public internet.",
+      "first_detected_date": "2026-12-10",
+      "last_mentioned_date": "2026-12-16",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If process data becomes a core training asset for scientific agents, companies that capture or structure it could have a major edge in agentic drug discovery.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 778,
+      "first_detected_speaker": "Nicole Fitzgerald",
+      "last_mentioned_episode_id": 794,
+      "last_mentioned_speaker": "Nicole Fitzgerald"
+    },
+    {
       "id": 404,
       "term": "North star",
       "description": "The episode uses this as the internal business metric a company prioritizes most. Here, it refers to OpenAI shifting focus toward top-line revenue.",
@@ -20246,8 +20295,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 84,
+      "last_mentioned_date": "2026-12-16",
+      "mention_count": 85,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -20256,7 +20305,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 793,
+      "last_mentioned_episode_id": 794,
       "last_mentioned_speaker": null
     },
     {
@@ -21938,8 +21987,8 @@
       "term": "Simulation",
       "description": "The use of models and computer programs to represent and analyze real or imagined systems or situations.",
       "first_detected_date": "2026-08-21",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 62,
+      "last_mentioned_date": "2026-12-16",
+      "mention_count": 63,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Simulation technology can provide significant insights for decision-making, making investments in this area potentially valuable.",
@@ -21948,7 +21997,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 420,
       "first_detected_speaker": "June",
-      "last_mentioned_episode_id": 793,
+      "last_mentioned_episode_id": 794,
       "last_mentioned_speaker": null
     },
     {
@@ -22838,8 +22887,8 @@
       "term": "Distillation",
       "description": "A training technique where a model learns from another model\u2019s outputs or reasoning traces. Lambert argues it is often oversimplified as the main way open models can catch frontier systems.",
       "first_detected_date": "2026-05-15",
-      "last_mentioned_date": "2026-12-12",
-      "mention_count": 81,
+      "last_mentioned_date": "2026-12-16",
+      "mention_count": 82,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If distillation is less effective than assumed, open-model catch-up may take longer and favor integrated frontier labs over open ecosystems.",
@@ -22848,7 +22897,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 221,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 780,
+      "last_mentioned_episode_id": 794,
       "last_mentioned_speaker": null
     },
     {
@@ -24008,8 +24057,8 @@
       "term": "AI Agents",
       "description": "Software systems that write code, select infrastructure, create databases, and execute workflows with less direct human action. Garman described agents as changing cloud design because they need fast APIs, context layers, low tail latency, short-lived permissions, and disposable resources.",
       "first_detected_date": "2026-02-28",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 176,
+      "last_mentioned_date": "2026-12-16",
+      "mention_count": 177,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shifts value toward cloud platforms and tools that can support agent-native security, permissions, latency, and resource creation.",
@@ -24018,7 +24067,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 31,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 793,
+      "last_mentioned_episode_id": 794,
       "last_mentioned_speaker": null
     },
     {
