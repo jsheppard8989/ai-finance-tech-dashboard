@@ -6,7 +6,7 @@ front-matter date, and writes site/data/commentary/latest.json:
   {"title", "date", "author", "html"}  or  {"empty": true} when there is no post.
 
 The body is rendered as plain HTML from a small Markdown subset (paragraphs, #/##/###
-headings, "- " lists, **bold**, *italic*, [text](https://...) links). ALL text from the
+headings, "- " lists, GFM pipe tables, **bold**, *italic*, [text](https://...) links). ALL text from the
 file is HTML-escaped first, so raw HTML in a post is shown as text, never rendered.
 Stdlib only: also runs in the Pages deploy workflow.
 """
@@ -57,14 +57,64 @@ def _inline(escaped: str) -> str:
     return s
 
 
+_TABLE_SEP_CELL_RE = re.compile(r"^:?-{3,}:?$")
+
+
+def _table_cells(line: str) -> list[str]:
+    """Split one GFM pipe-table row into cells (outer pipes optional, \\| is a literal pipe)."""
+    s = line.strip()
+    cells, cur, i = [], "", 0
+    while i < len(s):
+        c = s[i]
+        if c == "\\" and i + 1 < len(s) and s[i + 1] == "|":
+            cur += "|"; i += 2; continue
+        if c == "|":
+            cells.append(cur); cur = ""
+        else:
+            cur += c
+        i += 1
+    cells.append(cur)
+    if s.startswith("|") and cells:
+        cells = cells[1:]
+    if s.endswith("|") and not s.endswith("\\|") and cells:
+        cells = cells[:-1]
+    return [c.strip() for c in cells]
+
+
+def _is_table(lines: list[str]) -> bool:
+    if len(lines) < 2 or not all("|" in l for l in lines):
+        return False
+    sep = _table_cells(lines[1])
+    return bool(sep) and all(_TABLE_SEP_CELL_RE.match(c) for c in sep) and len(sep) == len(_table_cells(lines[0]))
+
+
+def _render_table(lines: list[str]) -> str:
+    def cell(text: str, tag: str) -> str:
+        return f"<{tag}>" + _inline(html.escape(text, quote=False)) + f"</{tag}>"
+    head = _table_cells(lines[0])
+    n = len(head)
+    out = ['<div class="table-wrap"><table><thead><tr>' + "".join(cell(c, "th") for c in head) + "</tr></thead><tbody>"]
+    for l in lines[2:]:
+        row = (_table_cells(l) + [""] * n)[:n]
+        out.append("<tr>" + "".join(cell(c, "td") for c in row) + "</tr>")
+    out.append("</tbody></table></div>")
+    return "".join(out)
+
+
 def render_markdown(body: str) -> str:
     """Markdown subset -> HTML. Input is escaped before any tag is added."""
     out = []
-    for block in re.split(r"\n\s*\n", body.strip()):
+    # A heading on its own line starts a new block even when the next line follows
+    # directly (e.g. "## Sources" right above its list), as standard Markdown does.
+    body = re.sub(r"^(#{1,3} [^\n]+)\n(?=\S)", r"\1\n\n", body.strip(), flags=re.M)
+    for block in re.split(r"\n\s*\n", body):
         lines = [l.rstrip() for l in block.strip().splitlines() if l.strip()]
         if not lines:
             continue
         esc = [html.escape(l, quote=False) for l in lines]
+        if _is_table(lines):  # GFM pipe table (Dec 17 2026)
+            out.append(_render_table(lines))
+            continue
         if all(re.match(r"^\s*[-*] ", l) for l in lines):
             items = "".join("<li>" + _inline(_BULLET_RE.sub("", e)) + "</li>" for e in esc)
             out.append(f"<ul>{items}</ul>")

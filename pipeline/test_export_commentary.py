@@ -148,3 +148,45 @@ def test_signup_section_is_dropped_but_disclaimer_kept():
     out = ec.strip_signup_section(body)
     assert "Get new research by email" not in out and "signup form" not in out
     assert "## Sources" in out and "*Disclaimer: info only.*" in out
+
+
+TABLE_MD = """| Group | Fits? | Why |
+|---|:---:|---:|
+| GPU loans | **Yes** | see [West](https://example.com/w) |
+| Chips <b>x</b> & y | No | a \\| b |
+"""
+
+
+def test_pipe_table_renders_header_body_and_inline():
+    h = ec.render_markdown(TABLE_MD)
+    assert h.startswith('<div class="table-wrap"><table><thead><tr>')
+    assert "<th>Group</th><th>Fits?</th><th>Why</th>" in h
+    assert "<tr><td>GPU loans</td><td><strong>Yes</strong></td><td>see <a href=\"https://example.com/w\" target=\"_blank\" rel=\"noopener noreferrer\">West</a></td></tr>" in h
+    assert "<td>Chips &lt;b&gt;x&lt;/b&gt; &amp; y</td>" in h and "<b>" not in h
+    assert "<td>a | b</td>" in h
+    assert h.count("<tr>") == 3 and "|---" not in h
+    assert "<p>" not in h
+
+
+def test_non_table_pipe_lines_stay_paragraphs():
+    h = ec.render_markdown("a | b\nc | d")
+    assert h == "<p>a | b<br>c | d</p>"
+
+
+def test_dec17_recap_exports_both_tables_without_raw_pipes():
+    src = Path(__file__).resolve().parents[1] / "commentary" / "2026-12-17.md"
+    if not src.exists():
+        import pytest
+        pytest.skip("commentary/2026-12-17.md not present")
+    h = ec.build(src.parent)["html"]
+    assert h.count('<div class="table-wrap"><table>') == 2
+    assert "|---" not in h and "<p>|" not in h
+    assert "<th>Group</th><th>Fits the thesis?</th><th>Why</th>" in h
+    assert "<th>We are wrong if</th><th>Dated test</th><th>Weakens the thesis</th><th>Supports it</th>" in h
+
+
+def test_heading_directly_above_list_still_renders_as_heading():
+    h = ec.render_markdown("## Sources\n- one\n- two\n\n## Angles\n1. first\n2. second")
+    assert "<h5>Sources</h5>\n<ul><li>one</li><li>two</li></ul>" in h
+    assert '<h5>Angles</h5>\n<ol><li>first</li><li>second</li></ol>' in h
+    assert "##" not in h
