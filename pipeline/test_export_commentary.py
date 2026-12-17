@@ -138,7 +138,7 @@ def test_numbered_items_render_as_ordered_lists(tmp_path):
 def test_home_card_has_modal_and_no_signup_hook():
     """Dec 16 2026: signups retired; the modal footer keeps only Close."""
     html = (Path(__file__).resolve().parents[1] / "site" / "index.html").read_text()
-    assert 'id="commentary-modal"' in html and "Read the full commentary" in html
+    assert 'id="commentary-modal"' in html and "Read the full recap" in html
     assert "showModal" in html and 'id="commentary-close2"' in html
     assert 'id="commentary-to-signup"' not in html
 

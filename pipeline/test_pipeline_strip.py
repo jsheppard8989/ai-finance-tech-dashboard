@@ -33,32 +33,33 @@ EXPECTED = [
 
 LEAD = (
     "Jared questions and signs off; AI bot team finds podcasts worth hearing, writes summaries worth reading, "
-    "and researches topics worth understanding. Work checked and published here. The focus is where AI, energy and finance meet: "
-    "what is getting scarce, and what is getting abundant. Who wins next?"
+    "and researches topics worth understanding. Work checked and published here. The focus is where People meet the future "
+    "and navigate the scarce and distribute the abundance. Who wins next?"
 )
 
 PANELS = {
+    # Dec 16 2026 11:46 PM CT voice pass (Jared): panel text / meta line. The "Cadence:"/"Output:" labels were dropped.
     "wendy": ("Wendy · Chief of staff",
-              "Runs the team for Jared. Sets priorities, routes work between the bots and brings Jared the decisions only he can make.",
-              "every day", "the team's plan and Jared's approvals log."),
+              "Runs the team. Sets priorities, routes the work, brings Jared only his calls.",
+              "Daily. The plan and the approvals log."),
     "ditka": ("Ditka89 · Podcast finder",
-              "Scans the podcast feeds, picks the episodes worth reading and writes the summaries, so a long episode becomes a few-minute read.",
-              "as new episodes come out", "podcast cards and deep dives."),
+              "Scans the feeds. Picks what's worth hearing. Turns hours into minutes.",
+              "As episodes drop. Cards and deep dives."),
     "ric": ("Ric Rations · Weekly recap",
-            "Writes a plain-English recap of the week in markets and what the podcasts said about it, ending with a few angles worth researching.",
-            "weekly", "the weekly market recap."),
+            "The week in markets, in plain English. What the podcasts said. Angles worth digging into.",
+            "Weekly. The market recap."),
     "scout": ("Scout · Deep research",
-              "Takes an angle Jared picks from the recap and builds a sourced research piece on it.",
-              "when Jared picks an angle", "dated research pieces."),
+              "Jared picks the angle. Scout digs, sources, dates it.",
+              "On Jared's pick. Research pieces."),
     "gandolf": ("G(ai)ndolf · Editor",
-                "Edits everything before it ships: real speaker names, plain language, correct dates and quotes, no sponsor reads or transcript leftovers.",
-                "every piece, plus a daily sweep of the site", "edits and fix lists for publishing."),
+                "Edits everything before it ships. Real names, plain words, right dates. No filler.",
+                "Every piece, plus a daily sweep. Edits and fix lists."),
     "redteam": ("Red Team · Scores and checks",
-                "Scores each episode on its own, separately from the bot that picked it, and checks facts, names and sources before anything goes live.",
-                "before every publish", "episode scores and a pass/fix verdict."),
+                "Grades what Ditka picks. Checks facts, names, sources. The picker never grades.",
+                "Before every publish. A score and a pass or fix."),
     "tony": ("Tony B · Publisher",
-             "The only bot that ships. Merges the checked changes and keeps the site's plumbing running.",
-             "nightly batch, urgent fixes same day", "the live site."),
+             "The only bot that ships. Merges checked work. Keeps the lights on.",
+             "Nightly; urgent fixes same day. The live site."),
 }
 
 
@@ -181,11 +182,12 @@ def test_chips_are_accessible_buttons_with_detail_panels():
 
 def test_detail_panel_copy_is_verbatim():
     for panel in _parse().panels:
-        title, what, cadence, output = PANELS[panel["bot"]]
+        title, what, meta = PANELS[panel["bot"]]
         assert panel["title"] == title
         text = re.sub(r"\s+", " ", panel["text"])
         assert what in text, panel["bot"]
-        assert f"Cadence: {cadence}. Output: {output}" in text, panel["bot"]
+        assert meta in text, panel["bot"]
+        assert "Cadence:" not in text and "Output:" not in text, panel["bot"]
 
 
 def test_live_counts_stay_on_the_chips_that_had_them():

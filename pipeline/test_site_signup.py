@@ -25,7 +25,7 @@ HERO = "AI, finance and tech research, built and run by a team of bots."
 ABOUT = (
     "This site is Jared Sheppard's research desk, run by a team of AI bots he directs. The bots find the podcasts worth reading, write the summaries and research, check each other's work and publish it here; Jared sets the questions and signs off. The focus is where AI, energy and finance meet: what is getting scarce, and what is getting abundant."
 )
-CONNECT_HEADING = "Building with bots, or chasing the same questions? Let's connect."
+CONNECT_HEADING = "Same questions? Different bots? Let's compare notes."
 
 FROZEN_PAGES = ["power-bottleneck.html"]
 RETIRED_PAGES = [

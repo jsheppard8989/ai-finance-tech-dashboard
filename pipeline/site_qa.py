@@ -87,8 +87,8 @@ def run_checks() -> dict[str, Any]:
 
     if INDEX_HTML.is_file():
         html = INDEX_HTML.read_text(encoding="utf-8", errors="replace")
-        if "Latest insights" not in html:
-            add("fail", "homepage", "Homepage missing Latest insights section", "")
+        if "From the feed" not in html:
+            add("fail", "homepage", "Homepage missing From the feed (Latest insights) section", "")
         if "debait.html" not in html or "home-debate-listen" not in html:
             add("warn", "homepage", "Homepage missing debate listen links", "Restore Long & Short nav + home-debate-listen")
     else:
