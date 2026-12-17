@@ -9,7 +9,7 @@
   },
   "counts": {
     "feeds": {
-      "value": 12,
+      "value": 11,
       "as_of": "2026-11-19T11:01:19-06:00",
       "source": "podcast_feeds.txt"
     },
@@ -125,7 +125,7 @@
       "source": "podcast_feeds.txt",
       "method": "number of active feed URLs (lines starting with http)",
       "label": "podcast feeds checked",
-      "value": 12,
+      "value": 11,
       "as_of": "2026-11-19T11:01:19-06:00",
       "status": "fresh"
     },

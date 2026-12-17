@@ -11,12 +11,12 @@
       "changed_or_contrarian_view"
     ],
     "home_page_sort": "top_pick desc, score desc",
-    "applies_to": "every show, Moonshots included (supersedes the Nov 23 Moonshots exemption)",
+    "applies_to": "every show except Moonshots and any episode featuring Lyn Alden, which are never blocked (Jared, 2026-12-17 1:10 PM CT)",
     "score_source": "score, insight_marks, publish, publish_block_reason and top_pick use Red Team 2.0's score and marks when present, else Ditka's (gate_score_source). total_score and ditka_score are Ditka's score."
   },
-  "exported_at": "2026-12-16T21:23:50-06:00",
+  "exported_at": "2026-12-17T13:11:47-06:00",
   "source": "/workspace/cos/showrunner/ledger.db",
-  "episode_count": 208,
+  "episode_count": 214,
   "episodes": [
     {
       "guid": "017e25c6-d8aa-11f1-8784-4f489f5233d2",
@@ -521,20 +521,26 @@
       "published_summary_id": null,
       "run_date": "2026-12-03_late",
       "is_replay": false,
-      "insight_marks": [],
-      "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 2,
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-30",
       "replay_status": "clear",
       "ditka_score": 35.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 35.0,
+      "redteam_score": 51.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 16.0,
+      "score": 51.0,
       "ditka_insight_marks": []
     },
     {
@@ -585,11 +591,13 @@
       "week_ct": "2026-11-30",
       "replay_status": "clear",
       "ditka_score": 54.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
+      "redteam_score": 54.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 0.0,
       "score": 54.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
@@ -614,12 +622,12 @@
       "week_ct": "2026-11-30",
       "replay_status": "clear",
       "ditka_score": 33.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 33.0,
+      "redteam_score": 47.0,
+      "redteam_insight_marks": [],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 14.0,
+      "score": 47.0,
       "ditka_insight_marks": []
     },
     {
@@ -643,12 +651,14 @@
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 52.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 52.0,
+      "redteam_score": 51.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -1.0,
+      "score": 51.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -665,21 +675,25 @@
       "run_date": "2026-12-08_midday",
       "is_replay": false,
       "insight_marks": [
+        "original_data",
         "practitioner_firsthand"
       ],
-      "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "insight_mark_count": 2,
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 42.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 42.0,
+      "redteam_score": 52.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 10.0,
+      "score": 52.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -705,12 +719,14 @@
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 37.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 37.0,
+      "redteam_score": 47.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 10.0,
+      "score": 47.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -737,12 +753,15 @@
       "week_ct": "2026-12-14",
       "replay_status": "clear",
       "ditka_score": 51.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 51.0,
+      "redteam_score": 50.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -1.0,
+      "score": 50.0,
       "ditka_insight_marks": [
         "original_data",
         "practitioner_firsthand"
@@ -760,24 +779,58 @@
       "run_date": "2026-12-16_evening",
       "is_replay": false,
       "insight_marks": [
-        "original_data",
         "practitioner_firsthand"
       ],
-      "insight_mark_count": 2,
+      "insight_mark_count": 1,
       "publish": false,
-      "publish_block_reason": "show_cap",
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
       "week_ct": "2026-12-14",
       "replay_status": "clear",
       "ditka_score": 51.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 51.0,
+      "redteam_score": 47.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -4.0,
+      "score": 47.0,
       "ditka_insight_marks": [
         "original_data",
+        "practitioner_firsthand"
+      ]
+    },
+    {
+      "guid": "01a2835b-59cc-71fb-b937-bf1c3a7c9c7c",
+      "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2835b-59cc-7dc2-a1a2-5f6ea259a626/01a2835b-5bda-7f20-a395-11e0ba440259.mp3",
+      "feed_name": "Latent Space: The AI Engineer Podcast",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "published_at": "2026-12-17T14:07:52+00:00",
+      "total_score": 45.0,
+      "decision": "DEFER",
+      "published_summary_id": null,
+      "run_date": "2026-12-17_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
+      "top_pick": false,
+      "week_ct": "2026-12-14",
+      "replay_status": "clear",
+      "ditka_score": 45.0,
+      "redteam_score": 46.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 1.0,
+      "score": 46.0,
+      "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
     },
@@ -897,12 +950,14 @@
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 45.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 45.0,
+      "redteam_score": 47.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 2.0,
+      "score": 47.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -984,8 +1039,8 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "show_cap",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-23",
       "replay_status": "clear",
@@ -1042,22 +1097,20 @@
       "published_summary_id": null,
       "run_date": "2026-12-09_evening",
       "is_replay": false,
-      "insight_marks": [
-        "practitioner_firsthand"
-      ],
-      "insight_mark_count": 1,
+      "insight_marks": [],
+      "insight_mark_count": 0,
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 53.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 53.0,
+      "redteam_score": 41.0,
+      "redteam_insight_marks": [],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -12.0,
+      "score": 41.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -1444,8 +1497,8 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-09",
       "replay_status": "clear",
@@ -1504,8 +1557,8 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-16",
       "replay_status": "clear",
@@ -1575,12 +1628,14 @@
       "week_ct": "2026-11-30",
       "replay_status": "clear",
       "ditka_score": 38.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 38.0,
+      "redteam_score": 44.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 6.0,
+      "score": 44.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -1654,20 +1709,24 @@
       "published_summary_id": null,
       "run_date": "2026-12-13_midday",
       "is_replay": false,
-      "insight_marks": [],
-      "insight_mark_count": 0,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
       "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish_block_reason": "show_cap",
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 47.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 47.0,
+      "redteam_score": 51.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 4.0,
+      "score": 51.0,
       "ditka_insight_marks": []
     },
     {
@@ -1739,8 +1798,8 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "show_cap",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-02",
       "replay_status": "clear",
@@ -1768,17 +1827,17 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-14",
       "replay_status": "clear",
       "ditka_score": 39.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
+      "redteam_score": 39.0,
+      "redteam_insight_marks": [],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 0.0,
       "score": 39.0,
       "ditka_insight_marks": []
     },
@@ -1863,12 +1922,14 @@
       "week_ct": "2026-12-14",
       "replay_status": "clear",
       "ditka_score": 75.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 75.0,
+      "redteam_score": 68.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -7.0,
+      "score": 68.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -1888,8 +1949,8 @@
         "original_data"
       ],
       "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-10-12",
       "replay_status": "clear",
@@ -1916,21 +1977,27 @@
       "run_date": "2026-12-09_evening",
       "is_replay": false,
       "insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
         "dated_testable_claim"
       ],
-      "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "insight_mark_count": 3,
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 47.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 47.0,
+      "redteam_score": 60.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 13.0,
+      "score": 60.0,
       "ditka_insight_marks": [
         "dated_testable_claim"
       ]
@@ -1981,18 +2048,20 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 39.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 39.0,
+      "redteam_score": 52.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 13.0,
+      "score": 52.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -2055,6 +2124,45 @@
       "ditka_insight_marks": [
         "original_data",
         "practitioner_firsthand"
+      ]
+    },
+    {
+      "guid": "41a674a8-fa2b-11f1-a2f7-0bc1368394c2",
+      "url": "https://traffic.megaphone.fm/EWWMN2364078394.mp3",
+      "feed_name": "Monetary Matters with Jack Farley",
+      "title": "Michael Howell: AI CapEx is Sucking Global Liquidity Out of The Monetary System, Q2 2027 is When I Think Liquidity Will Bottom",
+      "published_at": "2026-12-17T15:05:00+00:00",
+      "total_score": 69.0,
+      "decision": "PROCESS",
+      "published_summary_id": null,
+      "run_date": "2026-12-17_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
+      ],
+      "insight_mark_count": 3,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "week_ct": "2026-12-14",
+      "replay_status": "clear",
+      "ditka_score": 69.0,
+      "redteam_score": 75.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 6.0,
+      "score": 75.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
       ]
     },
     {
@@ -2161,20 +2269,24 @@
       "published_summary_id": null,
       "run_date": "2026-12-05_evening",
       "is_replay": false,
-      "insight_marks": [],
-      "insight_mark_count": 0,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
       "publish": false,
       "publish_block_reason": "score_lt_50",
       "top_pick": false,
       "week_ct": "2026-11-30",
       "replay_status": "clear",
       "ditka_score": 35.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 35.0,
+      "redteam_score": 45.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 10.0,
+      "score": 45.0,
       "ditka_insight_marks": []
     },
     {
@@ -2322,12 +2434,12 @@
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 44.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 44.0,
+      "redteam_score": 48.0,
+      "redteam_insight_marks": [],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 4.0,
+      "score": 48.0,
       "ditka_insight_marks": []
     },
     {
@@ -2536,18 +2648,18 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 34.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 34.0,
+      "redteam_score": 28.0,
+      "redteam_insight_marks": [],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -6.0,
+      "score": 28.0,
       "ditka_insight_marks": []
     },
     {
@@ -2629,18 +2741,18 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 51.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 51.0,
+      "redteam_score": 49.0,
+      "redteam_insight_marks": [],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -2.0,
+      "score": 49.0,
       "ditka_insight_marks": []
     },
     {
@@ -2656,8 +2768,8 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-23",
       "replay_status": "clear",
@@ -2774,8 +2886,8 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "show_cap",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-09",
       "replay_status": "clear",
@@ -2864,21 +2976,22 @@
       "run_date": "2026-12-11_midday",
       "is_replay": false,
       "insight_marks": [
-        "practitioner_firsthand",
-        "changed_or_contrarian_view"
+        "practitioner_firsthand"
       ],
-      "insight_mark_count": 2,
+      "insight_mark_count": 1,
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 56.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
+      "redteam_score": 56.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 0.0,
       "score": 56.0,
       "ditka_insight_marks": [
         "practitioner_firsthand",
@@ -2898,8 +3011,8 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-23",
       "replay_status": "clear",
@@ -2935,12 +3048,16 @@
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 70.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 70.0,
+      "redteam_score": 72.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 2.0,
+      "score": 72.0,
       "ditka_insight_marks": [
         "original_data",
         "practitioner_firsthand",
@@ -2959,21 +3076,25 @@
       "run_date": "2026-12-15_midday",
       "is_replay": false,
       "insight_marks": [
-        "practitioner_firsthand"
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
       ],
-      "insight_mark_count": 1,
+      "insight_mark_count": 2,
       "publish": true,
       "publish_block_reason": null,
-      "top_pick": false,
+      "top_pick": true,
       "week_ct": "2026-12-14",
       "replay_status": "clear",
       "ditka_score": 59.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 59.0,
+      "redteam_score": 66.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 7.0,
+      "score": 66.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -3064,18 +3185,21 @@
         "dated_testable_claim"
       ],
       "insight_mark_count": 2,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-14",
       "replay_status": "clear",
       "ditka_score": 47.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 47.0,
+      "redteam_score": 54.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 7.0,
+      "score": 54.0,
       "ditka_insight_marks": [
         "practitioner_firsthand",
         "dated_testable_claim"
@@ -3222,12 +3346,16 @@
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 72.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 72.0,
+      "redteam_score": 73.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 1.0,
+      "score": 73.0,
       "ditka_insight_marks": [
         "original_data",
         "practitioner_firsthand",
@@ -3274,8 +3402,8 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-10-26",
       "replay_status": "clear",
@@ -3301,18 +3429,18 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
       "week_ct": "2026-11-30",
       "replay_status": "clear",
       "ditka_score": 55.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 55.0,
+      "redteam_score": 39.0,
+      "redteam_insight_marks": [],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -16.0,
+      "score": 39.0,
       "ditka_insight_marks": []
     },
     {
@@ -3330,8 +3458,8 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-10-19",
       "replay_status": "clear",
@@ -3358,21 +3486,25 @@
       "run_date": "2026-12-06_midday",
       "is_replay": false,
       "insight_marks": [
-        "practitioner_firsthand"
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
       ],
-      "insight_mark_count": 1,
-      "publish": true,
-      "publish_block_reason": null,
+      "insight_mark_count": 2,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
       "week_ct": "2026-11-30",
       "replay_status": "clear",
       "ditka_score": 52.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 52.0,
+      "redteam_score": 47.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -5.0,
+      "score": 47.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -3396,12 +3528,12 @@
       "week_ct": "2026-11-30",
       "replay_status": "clear",
       "ditka_score": 53.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 53.0,
+      "redteam_score": 39.0,
+      "redteam_insight_marks": [],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -14.0,
+      "score": 39.0,
       "ditka_insight_marks": []
     },
     {
@@ -3450,8 +3582,8 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-09",
       "replay_status": "clear",
@@ -3518,12 +3650,14 @@
       "week_ct": "2026-11-30",
       "replay_status": "clear",
       "ditka_score": 65.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 65.0,
+      "redteam_score": 54.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -11.0,
+      "score": 54.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -3660,9 +3794,9 @@
         "dated_testable_claim"
       ],
       "insight_mark_count": 2,
-      "publish": false,
-      "publish_block_reason": "show_cap",
-      "top_pick": false,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
       "week_ct": "2026-10-26",
       "replay_status": "clear",
       "ditka_score": 71.0,
@@ -3932,8 +4066,8 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-23",
       "replay_status": "clear",
@@ -3961,8 +4095,8 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-30",
       "replay_status": "clear",
@@ -4027,11 +4161,13 @@
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 35.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
+      "redteam_score": 35.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 0.0,
       "score": 35.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
@@ -4050,8 +4186,8 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-10-26",
       "replay_status": "clear",
@@ -4108,8 +4244,8 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-02",
       "replay_status": "clear",
@@ -4220,6 +4356,39 @@
       ]
     },
     {
+      "guid": "9981a65a-f9b5-11f1-89c1-5f9c84ad95e3",
+      "url": "https://traffic.megaphone.fm/DVVTS5964902709.mp3",
+      "feed_name": "Moonshots with Peter Diamandis",
+      "title": "2027 Predictions: AI Cracks Physics, Quantum Computing Is Cooked, and Bitcoin Hits $200K | EP #323",
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "total_score": 34.0,
+      "decision": "DEFER",
+      "published_summary_id": null,
+      "run_date": "2026-12-17_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "dated_testable_claim"
+      ],
+      "insight_mark_count": 1,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-14",
+      "replay_status": "clear",
+      "ditka_score": 34.0,
+      "redteam_score": 43.0,
+      "redteam_insight_marks": [
+        "dated_testable_claim"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 9.0,
+      "score": 43.0,
+      "ditka_insight_marks": [
+        "dated_testable_claim"
+      ]
+    },
+    {
       "guid": "9a0c3816-f464-11f1-a41e-030d6bcb9ed5",
       "url": "https://traffic.megaphone.fm/EWWMN9208636085.mp3",
       "feed_name": "Monetary Matters with Jack Farley",
@@ -4240,12 +4409,14 @@
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 51.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 51.0,
+      "redteam_score": 50.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -1.0,
+      "score": 50.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -4393,12 +4564,14 @@
       "week_ct": "2026-12-14",
       "replay_status": "clear",
       "ditka_score": 35.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 35.0,
+      "redteam_score": 44.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 9.0,
+      "score": 44.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -4509,18 +4682,20 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 38.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 38.0,
+      "redteam_score": 50.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 12.0,
+      "score": 50.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -4666,8 +4841,8 @@
         "original_data"
       ],
       "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-10-19",
       "replay_status": "clear",
@@ -4778,6 +4953,33 @@
       ]
     },
     {
+      "guid": "bf960f1c-f8ce-11f1-b7e1-532c7acec546",
+      "url": "https://pscrb.fm/rss/p/traffic.megaphone.fm/CHTAL9433959777.mp3",
+      "feed_name": "ChinaTalk",
+      "title": "Grand Theft Auto",
+      "published_at": "2026-12-17T11:00:00+00:00",
+      "total_score": 25.0,
+      "decision": "SKIP",
+      "published_summary_id": null,
+      "run_date": "2026-12-17_midday",
+      "is_replay": false,
+      "insight_marks": [],
+      "insight_mark_count": 0,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
+      "top_pick": false,
+      "week_ct": "2026-12-14",
+      "replay_status": "clear",
+      "ditka_score": 25.0,
+      "redteam_score": 30.0,
+      "redteam_insight_marks": [],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 5.0,
+      "score": 30.0,
+      "ditka_insight_marks": []
+    },
+    {
       "guid": "c0e9f8b0-e7f8-4d73-81d1-4d5f716aa0d0",
       "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/65c31d12-4c73-4ae4-a90a-e1ddd5eca777/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=65c31d12-4c73-4ae4-a90a-e1ddd5eca777&feed=JGE3yC0V",
       "feed_name": "The a16z Show",
@@ -4798,12 +5000,14 @@
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 34.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 34.0,
+      "redteam_score": 35.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 1.0,
+      "score": 35.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -4821,8 +5025,8 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-16",
       "replay_status": "clear",
@@ -4848,8 +5052,8 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-02",
       "replay_status": "clear",
@@ -4877,8 +5081,8 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-11-16",
       "replay_status": "clear",
@@ -4937,8 +5141,8 @@
       "is_replay": false,
       "insight_marks": [],
       "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "show_cap",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-10-26",
       "replay_status": "clear",
@@ -4999,21 +5203,27 @@
       "run_date": "2026-12-07_midday",
       "is_replay": false,
       "insight_marks": [
-        "practitioner_firsthand"
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
       ],
-      "insight_mark_count": 1,
+      "insight_mark_count": 3,
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 52.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 52.0,
+      "redteam_score": 54.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 2.0,
+      "score": 54.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -5304,6 +5514,42 @@
       ]
     },
     {
+      "guid": "ef3e56c3-32f4-412c-8d66-566c6ae2ae1f",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/df8bf331-93b9-4c1d-be7a-1d25363ee11f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=df8bf331-93b9-4c1d-be7a-1d25363ee11f&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "Why Venture Is Still Undersized | StepStone’s Brian Borton",
+      "published_at": "2026-12-17T16:45:07+00:00",
+      "total_score": 60.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-17_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "insight_mark_count": 2,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-14",
+      "replay_status": "clear",
+      "ditka_score": 60.0,
+      "redteam_score": 59.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -1.0,
+      "score": 59.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ]
+    },
+    {
       "guid": "efea2084-e124-11f1-9a6a-c305f690e3fe",
       "url": "https://traffic.megaphone.fm/EWWMN6618780928.mp3",
       "feed_name": "Monetary Matters with Jack Farley",
@@ -5390,12 +5636,12 @@
       "week_ct": "2026-11-30",
       "replay_status": "clear",
       "ditka_score": 37.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 37.0,
+      "redteam_score": 31.0,
+      "redteam_insight_marks": [],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -6.0,
+      "score": 31.0,
       "ditka_insight_marks": []
     },
     {
@@ -5674,6 +5920,39 @@
       ]
     },
     {
+      "guid": "macrovoices.podbean.com/92f319b9-b59a-3139-8da5-bf8465ba647f",
+      "url": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/57nzb54cdyy5gbur/Macrovoices-2026-12-17-Lyn-Alden.mp3",
+      "feed_name": "Macro Voices",
+      "title": "MacroVoices #563 Lyn Alden: The AI Arms Race & its Implications",
+      "published_at": "2026-12-17T11:44:13-05:00",
+      "total_score": 68.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-17_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-14",
+      "replay_status": "clear",
+      "ditka_score": 68.0,
+      "redteam_score": 51.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -17.0,
+      "score": 51.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand"
+      ]
+    },
+    {
       "guid": "macrovoices.podbean.com/aa197283-e036-3ccb-a2ef-e98806213193",
       "url": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/7wfizfuq2uynm59z/Macrovoices-2026-11-10-Jim-Bianco.mp3",
       "feed_name": "Macro Voices",
@@ -5688,18 +5967,20 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 1,
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 66.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 66.0,
+      "redteam_score": 45.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -21.0,
+      "score": 45.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -6253,20 +6534,24 @@
       "published_summary_id": null,
       "run_date": "2026-12-13_evening",
       "is_replay": false,
-      "insight_marks": [],
-      "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 33.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 33.0,
+      "redteam_score": 54.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-17T12:57:06-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 21.0,
+      "score": 54.0,
       "ditka_insight_marks": []
     },
     {

@@ -99,12 +99,16 @@ def test_new_episode_score_below_50_is_held_everywhere(scores_file):
     assert 1001 not in [i["id"] for i in main["insights"]]
 
 
-def test_moonshots_below_50_is_not_exempt(scores_file):
+def test_moonshots_below_50_is_never_blocked(scores_file):
+    # Jared, Dec 17, 2026, 1:10 PM CT: "and don't block Moonshots or Lyn Alden ever."
+    # (supersedes the Dec 16 removal of the Moonshots exemption)
     rows = [row(3, MOON, "Moonshots weekly roundup", 39, False, "score_lt_50")]
     S = [summary(3, MOON, "Moonshots weekly roundup")]
     stats, arch, main, dd = run(rows, S, prev=set(), scores_file=scores_file)
-    assert stats["held_new_episode_ids"] == [3]
-    assert S == [] and arch["insights"] == [] and main["insights"] == []
+    assert stats["held_new_episode_ids"] == []
+    assert [s["id"] for s in S] == [3]
+    assert S[0]["publish"] is True and S[0]["publish_block_reason"] is None
+    assert [i["podcast_episode_id"] for i in arch["insights"]] == [3]
 
 
 def test_score_exactly_50_publishes(scores_file):
@@ -480,8 +484,9 @@ def test_old_snapshot_without_publish_field_derives_from_score(scores_file):
     S = [summary(92, MOON, "Old format moon"), summary(93, MM, "Old format good")]
     logs = []
     g.apply_publish_gate(summaries=S, previously_published=set(), scores_path=scores_file(rows), log=logs.append)
-    assert [s["id"] for s in S] == [93]
-    assert S[0]["top_pick"] is True
+    # 92 is Moonshots: never blocked (Dec 17, 2026, 1:10 PM CT), even in an old snapshot.
+    assert [s["id"] for s in S] == [92, 93]
+    assert S[1]["top_pick"] is True
     assert any("no publish field" in m for m in logs)
 
 
