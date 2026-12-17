@@ -119,10 +119,11 @@ def test_home_header_nav_links_linkedin():
     source = _read(SITE / "index.html")
     nav = source.split('<nav class="site-nav"', 1)[1].split("</nav>", 1)[0]
     assert f'href="{LINKEDIN}"' in nav
-    # hero wording untouched
+    # hero wording: h1 kept. Dec 16 2026, 9:49 PM CT (Jared): hero tagline and About block removed;
+    # the About text is merged into the "How this site is built" blurb (checked in test_pipeline_strip.py).
     assert "<h1>AI, Finance, Tech: Scarcity &amp; Abundance</h1>" in source
-    assert f'<p class="subtitle">{HERO}</p>' in source
-    assert ABOUT in source
+    assert f'<p class="subtitle">{HERO}</p>' not in source
+    assert 'id="about"' not in source
 
 
 def test_no_kit_embed_script_on_any_site_page():
