@@ -2054,6 +2054,41 @@
     .site-nav a.nav-linkedin { color: #00d4ff; }
   </style>
   <link rel="stylesheet" href="./css/liquidity-chart.css?v=20261210">
+  <style>
+    /* How this site is built: pipeline strip (concept 1, Jared approved Dec 16, 2026) */
+    .built h2 { font-size: 1.15rem; }
+    .built .lead { color: #a8b2d1; font-size: 0.86rem; margin: -0.3rem 0 0.8rem; }
+    .built .asof { color: #8892b0; font-size: 0.7rem; margin-top: 0.7rem; }
+    .built .av { border-radius: 50%; object-fit: cover; border: 2px solid rgba(0,212,255,.45); background: #0b1020; }
+    .built .pipe { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.9rem; }
+    .built .step { position: relative; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.08); border-radius: 10px; padding: 0.7rem 0.5rem 0.6rem; text-align: center; }
+    .built .step .n { position: absolute; top: 0.35rem; left: 0.5rem; font-size: 0.65rem; color: #8892b0; }
+    .built .step img.av { width: 52px; height: 52px; }
+    .built .step .verb { font-weight: 700; color: #e8e8e8; font-size: 0.92rem; margin-top: 0.35rem; }
+    .built .step .who { color: #00d4ff; font-size: 0.74rem; }
+    .built .step .num { margin-top: 0.4rem; font-size: 1.35rem; font-weight: 700; color: #fff; line-height: 1.1; }
+    .built .step .lbl { font-size: 0.7rem; color: #a8b2d1; line-height: 1.3; }
+    .built .step .step-asof { font-size: 0.62rem; color: #8892b0; margin-top: 0.2rem; line-height: 1.25; }
+    .built .step:not(:last-child)::after { content: "\203A"; position: absolute; right: -0.72rem; top: 50%; transform: translate(0, -50%); color: #7b2cbf; font-size: 1.3rem; z-index: 2; }
+    .built .signoff { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.7rem; padding: 0.5rem 0.7rem; border-radius: 10px; background: rgba(123,44,191,.10); border: 1px solid rgba(123,44,191,.28); font-size: 0.82rem; color: #dfe5f5; }
+    .built .signoff b { color: #fff; }
+    @media (max-width: 768px) {
+      .built .pipe { grid-template-columns: repeat(3, 1fr); gap: 0.9rem 0.45rem; }
+      .built .step:not(:last-child)::after { display: none; }
+      .built .step img.av { width: 42px; height: 42px; }
+      .built .step .num { font-size: 1.15rem; }
+      .built { padding: 0.75rem 0.7rem; }
+      .built h2 { font-size: 1.05rem; margin-bottom: 0.35rem; }
+      .built .lead { font-size: 0.8rem; margin-bottom: 0.55rem; }
+      .built .asof { margin-top: 0.45rem; font-size: 0.64rem; }
+      .built .pipe { gap: 0.4rem; }
+      .built .step { padding: 0.45rem 0.35rem 0.4rem; }
+      .built .step img.av { width: 36px; height: 36px; }
+      .built .step .verb { font-size: 0.85rem; margin-top: 0.2rem; }
+      .built .step .num { font-size: 1.05rem; margin-top: 0.2rem; }
+      .built .signoff { margin-top: 0.5rem; padding: 0.4rem 0.55rem; font-size: 0.76rem; }
+    }
+  </style>
 </head>
 <body>
   <div class="container">
@@ -2077,6 +2112,60 @@
       <h2 id="about-heading" style="font-size: 0.95rem; color: #00d4ff; margin: 0 0 0.3rem;">About</h2>
       <p style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.55; margin: 0;">This site is Jared Sheppard's research desk, run by a team of AI bots he directs. The bots find the podcasts worth reading, write the summaries and research, check each other's work and publish it here; Jared sets the questions and signs off. The focus is where AI, energy and finance meet: what is getting scarce, and what is getting abundant.</p>
     </section>
+    <!-- How this site is built: concept 1 pipeline strip (Jared approved Dec 16, 2026, 7:16 PM CT; roles per his feedback + Wendy). Counts from site/data/pipeline_strip.json. -->
+    <section class="card built" id="how-built" aria-labelledby="how-built-heading">
+      <h2 id="how-built-heading">How this site is built</h2>
+      <p class="lead">Jared Sheppard runs a desk of AI bots. Each episode passes through six steps before it lands here.</p>
+      <div class="pipe">
+      <div class="step" data-stage="find"><span class="n">1</span><img class="av" src="./img/avatars/av_ditka.webp" width="52" height="52" alt="Ditka89" loading="lazy" decoding="async"><div class="verb">Find</div><div class="who">Ditka89</div><div class="num" data-ps="find">12</div><div class="lbl" data-ps-lbl="find">podcast feeds checked</div>
+        <div class="step-asof" data-ps-asof="find">feed list as of Nov 19</div></div>
+      <div class="step" data-stage="summarize"><span class="n">2</span><img class="av" src="./img/avatars/av_ditka.webp" width="52" height="52" alt="Ditka89" loading="lazy" decoding="async"><div class="verb">Summarize</div><div class="who">Ditka89 · automated pipeline</div><div class="num" data-ps="summarize">23</div><div class="lbl" data-ps-lbl="summarize">summaries live, Dec 10–16 episodes</div>
+        <div class="step-asof" data-ps-asof="summarize">as of Dec 16</div></div>
+      <div class="step" data-stage="score"><span class="n">3</span><img class="av" src="./img/avatars/av_redteam.webp" width="52" height="52" alt="Red Team" loading="lazy" decoding="async"><div class="verb">Score</div><div class="who">Red Team</div><div class="num" data-ps="score">24</div><div class="lbl" data-ps-lbl="score">episodes scored, Dec 10–16</div>
+        <div class="step-asof" data-ps-asof="score">ledger as of Dec 16</div></div>
+      <div class="step" data-stage="edit"><span class="n">4</span><img class="av" src="./img/avatars/av_gandolf.webp" width="52" height="52" alt="G(ai)ndolf" loading="lazy" decoding="async"><div class="verb">Edit</div><div class="who">G(ai)ndolf</div><div class="num" data-ps="edit">591</div><div class="lbl" data-ps-lbl="edit">summaries in the library</div>
+        <div class="step-asof" data-ps-asof="edit">as of Dec 16</div></div>
+      <div class="step" data-stage="check"><span class="n">5</span><img class="av" src="./img/avatars/av_redteam.webp" width="52" height="52" alt="Red Team" loading="lazy" decoding="async"><div class="verb">Check</div><div class="who">Red Team</div><div class="num" data-ps="check">✓</div><div class="lbl" data-ps-lbl="check">facts, names, sources before publish</div></div>
+      <div class="step" data-stage="publish"><span class="n">6</span><img class="av" src="./img/avatars/av_tony.webp" width="52" height="52" alt="Tony B" loading="lazy" decoding="async"><div class="verb">Publish</div><div class="who">Tony B</div><div class="num" data-ps="publish">16</div><div class="lbl" data-ps-lbl="publish">site publishes, Dec 10–16</div>
+        <div class="step-asof" data-ps-asof="publish">as of Dec 16</div></div>
+      </div>
+      <div class="signoff"><img class="av" src="./img/avatars/av_wendy.webp" width="34" height="34" alt="Wendy" loading="lazy" decoding="async"><span><b>Wendy</b> runs the desk. <b>Jared Sheppard</b> sets the questions and approves what ships.</span></div>
+      <p class="asof" id="how-built-asof">Counts as of Dec 16, 2026. Week = episodes dated Dec 10–16. Sources: podcast feed list, Ditka89 scoring ledger, site summary library, repo publish history.</p>
+    </section>
+    <script>
+    // Refresh the strip's counts from site/data/pipeline_strip.json (rewritten by every export).
+    (function () {
+      var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+      function p(s) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || '')); return m ? { y: +m[1], mo: +m[2], d: +m[3] } : null; }
+      function md(s) { var x = p(s); return x ? MON[x.mo - 1] + ' ' + x.d : ''; }
+      function mdy(s) { var x = p(s); return x ? MON[x.mo - 1] + ' ' + x.d + ', ' + x.y : ''; }
+      function win(w) {
+        var a = p(w && w.start), b = p(w && w.end);
+        if (!a || !b) return '';
+        return MON[a.mo - 1] + ' ' + a.d + '–' + (a.mo === b.mo ? b.d : MON[b.mo - 1] + ' ' + b.d);
+      }
+      function set(sel, txt) { var el = document.querySelector(sel); if (el && txt != null && txt !== '') el.textContent = txt; }
+      fetch('./data/pipeline_strip.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        if (!j || !j.counts) return;
+        var c = j.counts, W = win(j.window);
+        var map = {
+          find: [c.feeds, null, 'feed list as of '],
+          summarize: [c.summaries_week, W ? 'summaries live, ' + W + ' episodes' : null, 'as of '],
+          score: [c.scored_week, W ? 'episodes scored, ' + W : null, 'ledger as of '],
+          edit: [c.summaries_library, null, 'as of '],
+          publish: [c.publishes_week, W ? 'site publishes, ' + W : null, 'as of ']
+        };
+        Object.keys(map).forEach(function (k) {
+          var v = map[k][0];
+          if (!v || v.value == null) return;
+          set('.built [data-ps="' + k + '"]', String(v.value));
+          if (map[k][1]) set('.built [data-ps-lbl="' + k + '"]', map[k][1]);
+          set('.built [data-ps-asof="' + k + '"]', map[k][2] + md(v.as_of));
+        });
+        if (j.generated_at) set('#how-built-asof', 'Counts as of ' + mdy(j.generated_at) + '.' + (W ? ' Week = episodes dated ' + W + '.' : '') + ' Sources: podcast feed list, Ditka89 scoring ledger, site summary library, repo publish history.');
+      }).catch(function () { /* keep the values rendered at publish time */ });
+    })();
+    </script>
     <div class="landing-spill" aria-hidden="true"></div>
 
     <!-- Market Plumbing Widgets (compact band between header and grid) -->
