@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-17T04:31:23-06:00",
+  "generated_at": "2026-12-17T13:38:12-06:00",
   "as_of_date": "2026-12-17",
   "window": {
     "start": "2026-12-11",
@@ -10,12 +10,12 @@
   "counts": {
     "feeds": {
       "value": 11,
-      "as_of": "2026-12-17T13:27:37-06:00",
+      "as_of": "2026-12-17T13:28:33-06:00",
       "source": "podcast_feeds.txt"
     },
     "scored_week": {
-      "value": 18,
-      "as_of": "2026-12-16T21:23:50-06:00",
+      "value": 24,
+      "as_of": "2026-12-17T13:11:47-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
         "2026-12-11",
@@ -55,7 +55,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "4h ago",
+      "when": "Dec 16",
       "carried_forward": true
     },
     "ditka": {
@@ -69,14 +69,14 @@
       "when": "Dec 15"
     },
     "ric": {
-      "now": "recap for week of Dec 10 is out.",
-      "now_as_of": "2026-12-10T20:09:00-06:00",
-      "now_source": "commentary/2026-12-10.md: latest weekly recap (Published line)",
+      "now": "recap for week of Dec 17 is out.",
+      "now_as_of": "2026-12-17T11:31:00-06:00",
+      "now_source": "commentary/2026-12-17.md: latest weekly recap (Published line)",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 10"
+      "when": "2h ago"
     },
     "scout": {
       "now": "published \"Which AI Borrowers Feel Tighter Money First? The Ones Whose\u2026\".",
@@ -86,7 +86,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 12:00 PM CT"
+      "when": "1h ago"
     },
     "gandolf": {
       "now": "edited 3 pages. Names, dates, sources checked.",
@@ -99,24 +99,24 @@
       "when": "Dec 16"
     },
     "redteam": {
-      "now": "scored 4 episodes. 3 matched Ditka.",
-      "now_as_of": "2026-12-16T19:22:38-06:00",
+      "now": "scored 24 episodes. 18 matched Ditka.",
+      "now_as_of": "2026-12-17T12:57:06-06:00",
       "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
       "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 16"
+      "when": "41m ago"
     },
     "tony": {
-      "now": "shipped #1133.",
-      "now_as_of": "2026-12-17T00:12:49-06:00",
+      "now": "shipped #1138.",
+      "now_as_of": "2026-12-17T13:28:33-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "4h ago"
+      "when": "9m ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -126,7 +126,7 @@
       "method": "number of active feed URLs (lines starting with http)",
       "label": "podcast feeds checked",
       "value": 11,
-      "as_of": "2026-12-17T13:27:37-06:00",
+      "as_of": "2026-12-17T13:28:33-06:00",
       "status": "fresh"
     },
     "summaries_week": {
@@ -153,8 +153,8 @@
       "source": "showrunner_scores.json (episode scoring ledger)",
       "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
       "label": "episodes scored (window)",
-      "value": 18,
-      "as_of": "2026-12-16T21:23:50-06:00",
+      "value": 24,
+      "as_of": "2026-12-17T13:11:47-06:00",
       "status": "fresh",
       "window": [
         "2026-12-11",
