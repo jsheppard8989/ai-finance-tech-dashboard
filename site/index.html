@@ -2355,6 +2355,12 @@
       #commentary-modal .mc-scroll ul, #commentary-modal .mc-scroll ol { margin: 0 0 0.85rem; padding-left: 1.4rem; }
       #commentary-modal .mc-scroll li { margin-bottom: 0.6rem; }
       #commentary-modal .mc-scroll a { color: #7dd3fc; text-decoration: underline; }
+      /* Commentary tables (GFM pipe tables rendered by pipeline/export_commentary.py, Dec 17 2026) */
+      #commentary-modal .mc-scroll .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; margin: 0 0 0.85rem; }
+      #commentary-modal .mc-scroll table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: 0.9rem; line-height: 1.45; }
+      #commentary-modal .mc-scroll th, #commentary-modal .mc-scroll td { border: 1px solid rgba(255, 255, 255, 0.14); padding: 0.45rem 0.6rem; text-align: left; vertical-align: top; overflow-wrap: break-word; }
+      #commentary-modal .mc-scroll thead th { background: rgba(0, 212, 255, 0.08); color: #00d4ff; font-weight: 600; }
+      #commentary-modal .mc-scroll td:first-child { color: #e6f1ff; }
       #commentary-modal .mc-foot { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: space-between; align-items: center; padding: 0.75rem 1rem; border-top: 1px solid rgba(255, 255, 255, 0.12); background: rgba(0, 0, 0, 0.2); }
       #commentary-modal .mc-foot span { color: #9ca3af; font-size: 0.85rem; }
       body.mc-open { overflow: hidden; }
