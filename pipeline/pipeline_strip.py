@@ -130,7 +130,7 @@ def count_scored(as_of: date, scores_path: Optional[Path] = None) -> Optional[di
             ts = ts.replace(tzinfo=CT)
     except Exception:
         ts = _mtime_ct(p)
-    return {"value": n, "as_of": _iso(ts), "source": "showrunner_scores.json (Ditka89 scoring ledger)",
+    return {"value": n, "as_of": _iso(ts), "source": "showrunner_scores.json (episode scoring ledger)",
             "window": [start.isoformat(), end.isoformat()]}
 
 

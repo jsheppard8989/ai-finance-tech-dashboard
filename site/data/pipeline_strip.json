@@ -16,7 +16,7 @@
     "scored_week": {
       "value": 24,
       "as_of": "2026-12-16T19:18:02-06:00",
-      "source": "showrunner_scores.json (Ditka89 scoring ledger)",
+      "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
         "2026-12-10",
         "2026-12-16"

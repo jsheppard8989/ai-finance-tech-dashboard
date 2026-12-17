@@ -2130,7 +2130,7 @@
         <div class="step-asof" data-ps-asof="publish">as of Dec 16</div></div>
       </div>
       <div class="signoff"><img class="av" src="./img/avatars/av_wendy.webp" width="34" height="34" alt="Wendy" loading="lazy" decoding="async"><span><b>Wendy</b> runs the desk. <b>Jared Sheppard</b> sets the questions and approves what ships.</span></div>
-      <p class="asof" id="how-built-asof">Counts as of Dec 16, 2026. Week = episodes dated Dec 10–16. Sources: podcast feed list, Ditka89 scoring ledger, site summary library, repo publish history.</p>
+      <p class="asof" id="how-built-asof">Counts as of Dec 16, 2026. Week = episodes dated Dec 10–16. Sources: podcast feed list, episode scoring ledger, site summary library, repo publish history.</p>
     </section>
     <script>
     // Refresh the strip's counts from site/data/pipeline_strip.json (rewritten by every export).
@@ -2162,7 +2162,7 @@
           if (map[k][1]) set('.built [data-ps-lbl="' + k + '"]', map[k][1]);
           set('.built [data-ps-asof="' + k + '"]', map[k][2] + md(v.as_of));
         });
-        if (j.generated_at) set('#how-built-asof', 'Counts as of ' + mdy(j.generated_at) + '.' + (W ? ' Week = episodes dated ' + W + '.' : '') + ' Sources: podcast feed list, Ditka89 scoring ledger, site summary library, repo publish history.');
+        if (j.generated_at) set('#how-built-asof', 'Counts as of ' + mdy(j.generated_at) + '.' + (W ? ' Week = episodes dated ' + W + '.' : '') + ' Sources: podcast feed list, episode scoring ledger, site summary library, repo publish history.');
       }).catch(function () { /* keep the values rendered at publish time */ });
     })();
     </script>
