@@ -668,6 +668,16 @@
       letter-spacing: 0.02em;
       margin-bottom: 0.15rem;
     }
+    /* Dec 16 2026 (homepage trim): pundit cards clamp the proof quote and thesis on the
+       homepage; tapping a card opens the full evidence in the modal as before. */
+    #guests-list .last-proof-snippet,
+    #guests-list .last-thesis {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    #guests-list .last-proof-snippet { -webkit-line-clamp: 2; line-clamp: 2; }
+    #guests-list .last-thesis { -webkit-line-clamp: 4; line-clamp: 4; }
     .guest-extra {
       max-height: 0;
       overflow: hidden;
@@ -1805,6 +1815,30 @@
       line-height: 1.5;
     }
 
+    /* Dec 16 2026 (homepage trim): cards open compact (title, source/date, thesis, first lines of
+       the recap). Tap a card for the full recap and quotes; Deep Dive opens from there. */
+    #insights-container .insight-item:not(.active) .insight-recap p:not(:first-child),
+    #insights-container .insight-item:not(.active) .insight-quotes,
+    #insights-container .insight-item:not(.active) .insight-paraphrase {
+      display: none;
+    }
+    #insights-container .insight-item:not(.active) .insight-recap p:first-child {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+      line-clamp: 3;
+      overflow: hidden;
+      margin-bottom: 0.35rem !important;
+    }
+    #insights-container .insight-more {
+      font-size: 0.78rem;
+      color: #00d4ff;
+      margin-top: 0.2rem;
+    }
+    #insights-container .insight-item.active .insight-more {
+      display: none;
+    }
+
     .insight-expanded {
       max-height: 0;
       overflow: hidden;
@@ -2514,7 +2548,9 @@
   </div>
 
   <!-- Load dashboard data from pipeline (if available) -->
-  <script src="./data/data.js?v=1797444908"></script>
+  <!-- Dec 16 2026: homepage loads only home_data.js (its cards, their deep dives, top pundits).
+       The full data.js (archive, every deep dive, full pundit roster) loads on archive.html. -->
+  <script src="./data/home_data.js?v=1797444908"></script>
   <script src="./js/common.js?v=20261023b"></script>
   
   <script>
@@ -3483,6 +3519,7 @@
         html += '<div class="insight-item" onclick="toggleInsight(this)">';
         html += '<div class="source">' + sourceLine + '</div>';
         html += '<div class="text">' + renderInsightRecapHTML(insight) + '</div>';
+        html += '<div class="insight-more">Tap for the full recap' + (hasDeepDive ? ' and Deep Dive' : '') + ' ▾</div>';
         html += '<div class="insight-expanded"><div style="font-size: 0.85rem; color: #a8b2d1; display: flex; justify-content: space-between; align-items: flex-end; gap: 0.5rem;">';
         html += (tickerArr.length > 0 ? '<span><strong>Key Tickers:</strong> ' + tickerDisplay + '</span>' : '<span></span>') + deepDiveBtn;
         html += '</div></div></div>';

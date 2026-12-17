@@ -56,6 +56,27 @@ def _write_attempt(ok: bool, detail: str, extra: dict | None = None) -> None:
     path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
 
 
+def _validate_home_bundle(site_data: Path, data_js_text: str) -> tuple[bool, str]:
+    import re as _re
+    sys.path.insert(0, str(PIPELINE))
+    from home_bundle import MAX_HOME_BUNDLE_BYTES
+    home = site_data / "home_data.js"
+    if not home.is_file():
+        return False, f"Missing {home} (run export_data.py or pipeline/home_bundle.py)"
+    raw = home.read_bytes()
+    if len(raw) > MAX_HOME_BUNDLE_BYTES:
+        return False, f"home_data.js too big ({len(raw)} bytes > {MAX_HOME_BUNDLE_BYTES})"
+    htext = raw.decode("utf-8", errors="replace")
+    missing = [m for m in REQUIRED_MARKERS if m not in htext]
+    if missing:
+        return False, "home_data.js missing markers: " + ", ".join(missing)
+    gen = _re.compile(r'generatedAt:\s*"([^"]*)"')
+    a, b = gen.search(data_js_text), gen.search(htext)
+    if not a or not b or a.group(1) != b.group(1):
+        return False, "home_data.js is stale (generatedAt differs from data.js); rerun pipeline/home_bundle.py"
+    return True, "ok"
+
+
 def validate_site_bundle(site_data: Path) -> tuple[bool, str]:
     """Return (ok, message). Structural checks only — no JS execution."""
     data_js = site_data / "data.js"
@@ -82,6 +103,12 @@ def validate_site_bundle(site_data: Path) -> tuple[bool, str]:
     pundits_path = site_data / "pundits.json"
     if not pundits_path.is_file():
         return False, f"Missing {pundits_path}"
+
+    # Dec 16 2026: index.html loads home_data.js (homepage subset of data.js). It must exist,
+    # stay under the size cap, and come from the same export as data.js.
+    ok_home, home_msg = _validate_home_bundle(site_data, text)
+    if not ok_home:
+        return False, home_msg
 
     # Banner contract: data.js priceSnapshot must include QQQ + BTC (or BTC-USD)
     try:
@@ -128,7 +155,7 @@ def validate_site_bundle(site_data: Path) -> tuple[bool, str]:
     except Exception as e:
         return False, f"site conflict/JSON scan failed: {e}"
 
-    return True, "Bundle OK (data.js + status.json + pundits.json + QQQ/BTC + no conflict markers)"
+    return True, "Bundle OK (data.js + home_data.js + status.json + pundits.json + QQQ/BTC + no conflict markers)"
 
 
 def run_export() -> None:

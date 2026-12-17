@@ -6,6 +6,7 @@ Since the database is empty, this script works on the exported data.js file.
 """
 
 import argparse
+import sys
 import json
 import re
 from pathlib import Path
@@ -211,6 +212,10 @@ def main():
         print("Run with --fix to apply changes.")
     else:
         print("Changes applied to data.js.")
+        # Dec 16 2026: index.html reads home_data.js (subset of data.js); rebuild it from the fixed file.
+        sys.path.insert(0, str(Path(__file__).parent))
+        from home_bundle import main as regen_home_bundle
+        regen_home_bundle(["home_bundle", str(SITE_DATA_JS)])
 
 
 if __name__ == "__main__":

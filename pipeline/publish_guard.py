@@ -130,7 +130,8 @@ def parse_data_js(text: str) -> dict:
 
 
 def _public_rel_files(site: Path) -> list[str]:
-    rel = ["data/data.js"] + sorted(f"data/{p.name}" for p in (site / "data").glob("*.json"))
+    rel = ["data/data.js"] + (["data/home_data.js"] if (site / "data" / "home_data.js").is_file() else [])
+    rel += sorted(f"data/{p.name}" for p in (site / "data").glob("*.json"))
     return rel + sorted(p.name for p in site.glob("*.html"))
 
 

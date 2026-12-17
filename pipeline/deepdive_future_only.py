@@ -156,5 +156,7 @@ if __name__ == "__main__":
     for iid, line in dropped:
         print(f"{iid}: {line}")
     if dropped and not a.dry_run:
+        from home_bundle import main as regen_home_bundle
+        regen_home_bundle(["home_bundle", str(SITE_DATA_DIR / "data.js")])  # keep home_data.js in step
         from export_data import bump_data_js_cache_in_site_html
         bump_data_js_cache_in_site_html()  # same cache bump export_data does after writing data.js

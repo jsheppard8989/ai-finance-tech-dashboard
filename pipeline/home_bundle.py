@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+"""Homepage data bundle (Dec 16 2026, Jared: "Trim the homepage, way too heavy").
+
+index.html used to load the full site/data/data.js (~8.6 MB: the whole archive, every deep dive
+and the full pundit roster) just to show 12 cards. This module writes site/data/home_data.js with
+only what the homepage renders:
+
+  * mainContent (the main cards, Overton terms, definitions)
+  * deep dives for the main-page cards only (opened from the card's Deep Dive button)
+  * the top HOME_PUNDITS pundits (the homepage shows 12; the full roster stays on archive.html)
+  * priceSnapshot, suggestedTerms, podcastGuests, generatedAt/chartsVersion, portfolio ({})
+
+The full data.js, archive.json and pundits.json are still written unchanged for archive.html,
+debait.html and the pipeline checks. home_data.js has the same "const dashboardData = {...};"
+shape as data.js, so publish_guard.parse_data_js reads both.
+
+CLI (regenerate from an existing data.js, no DB needed):
+    python3 pipeline/home_bundle.py [site/data/data.js] [site/data/home_data.js]
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+HOME_PUNDITS = 12
+HOME_CARDS = 12
+# Hard cap; test_home_bundle.py and publish_site.validate_site_bundle enforce it.
+MAX_HOME_BUNDLE_BYTES = 400_000
+
+KEY_ORDER = (
+    "schemaVersion", "generatedAt", "chartsVersion", "homeBundle", "priceSnapshot", "tickerScores",
+    "mainContent", "deepDives", "suggestedTerms", "podcastGuests", "pundits", "portfolio",
+)
+
+
+def _date_key(item: dict) -> str:
+    for k in ("episode_release_date", "source_date", "added_date"):
+        v = item.get(k)
+        if v:
+            return str(v)[:10]
+    return ""
+
+
+def home_insight_ids(main_content: dict) -> list[str]:
+    """Ids of the cards index.html shows: display_on_main == 1, newest first, first HOME_CARDS."""
+    insights = [i for i in (main_content or {}).get("insights") or [] if isinstance(i, dict)]
+    shown = [i for i in insights if i.get("display_on_main") == 1]
+    shown.sort(key=_date_key, reverse=True)
+    return [str(i.get("id")) for i in shown[:HOME_CARDS]]
+
+
+def build_home_bundle(data: dict) -> dict:
+    """Return the homepage subset of a full dashboardData dict."""
+    main = data.get("mainContent") or {}
+    deep = data.get("deepDives") or {}
+    # Every main-page card keeps its deep dive (not just the top 12) so a card is never left
+    # without its Deep Dive button if index.html's slice changes.
+    main_ids = {str(i.get("id")) for i in (main.get("insights") or [])
+                if isinstance(i, dict) and i.get("display_on_main") == 1}
+    main_ids.update(home_insight_ids(main))
+    pundits = data.get("pundits") or []
+    return {
+        "schemaVersion": data.get("schemaVersion", 2),
+        "generatedAt": data.get("generatedAt") or "",
+        "chartsVersion": data.get("chartsVersion"),
+        "homeBundle": True,
+        "priceSnapshot": data.get("priceSnapshot") or {},
+        "tickerScores": [],
+        "mainContent": main,
+        "deepDives": {k: v for k, v in deep.items() if str(k) in main_ids},
+        "suggestedTerms": data.get("suggestedTerms") or [],
+        "podcastGuests": data.get("podcastGuests") or [],
+        "pundits": list(pundits[:HOME_PUNDITS]) if isinstance(pundits, list) else [],
+        "portfolio": data.get("portfolio") or {},
+    }
+
+
+def render_home_js(bundle: dict) -> str:
+    lines = []
+    for k in KEY_ORDER:
+        if k not in bundle:
+            continue
+        lines.append(f"  {k}: {json.dumps(bundle[k], ensure_ascii=False, separators=(',', ':'))}")
+    body = ",\n".join(lines)
+    return (
+        "// Auto-generated homepage data (subset of data.js; see pipeline/home_bundle.py)\n"
+        "// DO NOT EDIT MANUALLY\n\n"
+        "const dashboardData = {\n" + body + "\n};\n\n"
+        "if (typeof module !== 'undefined' && module.exports) {\n"
+        "  module.exports = dashboardData;\n"
+        "}\n"
+    )
+
+
+def write_home_bundle(data: dict, out_path: Path) -> int:
+    js = render_home_js(build_home_bundle(data))
+    size = len(js.encode("utf-8"))
+    if size > MAX_HOME_BUNDLE_BYTES:
+        raise RuntimeError(
+            f"Refuse to write {out_path.name}: {size} bytes > cap {MAX_HOME_BUNDLE_BYTES}. "
+            "The homepage bundle must stay small; check what grew in home_bundle.build_home_bundle."
+        )
+    out_path.write_text(js, encoding="utf-8")
+    return size
+
+
+def parse_dashboard_js(text: str) -> dict:
+    """Parse a "const dashboardData = {...};" file (data.js or home_data.js)."""
+    a = text.index("{", text.index("const dashboardData"))
+    b = text.index("\n};", a)
+    body = re.sub(r"(?m)^\s*//.*$", "", text[a:b + 2])
+    body = re.sub(r"(?m)^(\s*)([A-Za-z_]\w*):", r'\g<1>"\g<2>":', body)
+    return json.loads(body)
+
+
+def main(argv: list[str]) -> int:
+    here = Path(__file__).resolve().parents[1]
+    src = Path(argv[1]) if len(argv) > 1 else here / "site" / "data" / "data.js"
+    dst = Path(argv[2]) if len(argv) > 2 else src.with_name("home_data.js")
+    data = parse_dashboard_js(src.read_text(encoding="utf-8"))
+    size = write_home_bundle(data, dst)
+    print(f"✓ Wrote {dst} ({size:,} bytes; full {src.name} is {src.stat().st_size:,} bytes)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv))
