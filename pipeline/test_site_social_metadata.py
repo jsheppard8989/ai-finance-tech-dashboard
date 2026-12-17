@@ -41,6 +41,11 @@ PAGES = {
         "Why owning the sieve beats guessing the gold nugget",
         "article",
     ),
+    "ai-borrowers.html": (
+        "Through 2028, tighter money hits the AI-buildout borrowers whose debt depends on the company itself "
+        "rather than on a ring-fenced loan repaid from a named customer's contract.",
+        "article",
+    ),
 }
 
 
