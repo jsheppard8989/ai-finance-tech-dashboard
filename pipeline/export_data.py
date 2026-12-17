@@ -32,12 +32,13 @@ SITE_ROOT = SITE_DIR
 
 
 def bump_data_js_cache_in_site_html() -> None:
-    """Keep data.js cache-buster in sync across all site/*.html that reference it."""
+    """Keep data.js / home_data.js cache-busters in sync across all site/*.html that reference them."""
     cache_ver = int(datetime.now().timestamp())
-    pat = re.compile(r"\./data/data\.js(\?v=\d+)?")
+    # Dec 16 2026: index.html loads the small home_data.js; other pages load data.js.
+    pat = re.compile(r"\./data/(home_data|data)\.js(\?v=\d+)?")
 
-    def _repl(_m) -> str:
-        return f"./data/data.js?v={cache_ver}"
+    def _repl(m) -> str:
+        return f"./data/{m.group(1)}.js?v={cache_ver}"
 
     for html_path in sorted(SITE_ROOT.glob("*.html")):
         try:
@@ -2247,13 +2248,14 @@ def generate_website_js():
     pundits_json = json.dumps(pundits, indent=2)
 
     schema_version = 2
+    generated_at = datetime.now().isoformat()
 
     js_content = f"""// Auto-generated data file
 // DO NOT EDIT MANUALLY
 
 const dashboardData = {{
   schemaVersion: {schema_version},
-  generatedAt: "{datetime.now().isoformat()}",
+  generatedAt: "{generated_at}",
   chartsVersion: {json.dumps(charts_version) if 'charts_version' in locals() else 'null'},
   priceSnapshot: {price_json},
   tickerScores: [],
@@ -2278,6 +2280,23 @@ if (typeof module !== 'undefined' && module.exports) {{
 
     with open(site_dir / 'data.js', 'w') as f:
         f.write(js_content)
+
+    # Dec 16 2026 (Jared: "Trim the homepage, way too heavy"): index.html loads only this
+    # small subset (main cards + their deep dives + top pundits), not the 8+ MB data.js.
+    from home_bundle import write_home_bundle
+    home_bytes = write_home_bundle({
+        "schemaVersion": schema_version,
+        "generatedAt": generated_at,
+        "chartsVersion": charts_version,
+        "priceSnapshot": price_snapshot,
+        "mainContent": main_content,
+        "deepDives": deepdives,
+        "suggestedTerms": suggested_terms,
+        "podcastGuests": podcast_guests,
+        "pundits": pundits,
+        "portfolio": portfolio_data,
+    }, site_dir / 'home_data.js')
+    print(f"  ✓ Wrote home_data.js for index.html ({home_bytes:,} bytes)")
 
     # Jared 2026-11-24: FLAG ONLY, after the publish artifact is written. The
     # checker sees final overridden cards but cannot gate or alter data.js.

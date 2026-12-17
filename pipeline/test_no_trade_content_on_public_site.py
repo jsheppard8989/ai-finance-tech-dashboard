@@ -30,7 +30,7 @@ TRADE_COPY = re.compile(
     re.I,
 )
 # Third-party guest views in the podcast data are not our trades; only our own surfaces are scanned.
-SCANNED_DATA = ("data/data.js", "data/archive.json")
+SCANNED_DATA = ("data/data.js", "data/home_data.js", "data/archive.json")
 
 
 def _visible(html: str) -> str:
@@ -76,6 +76,9 @@ def test_basket_is_not_embedded_in_data_js():
     src = (SITE / "data" / "data.js").read_text(encoding="utf-8")
     assert re.search(r"\n\s*portfolio:\s*\{\}\s*\n", src)
     assert "healthcare-abundance-five" not in src
+    home = (SITE / "data" / "home_data.js").read_text(encoding="utf-8")
+    assert re.search(r"\n\s*portfolio:\s*\{\}\s*\n", home)
+    assert "healthcare-abundance-five" not in home
 
 
 def test_retired_urls_are_stubs_with_home_link_and_kit_form():
