@@ -135,6 +135,89 @@ def _public_rel_files(site: Path) -> list[str]:
     return rel + sorted(p.name for p in site.glob("*.html"))
 
 
+def _scoped_rules(overrides: dict) -> list[tuple[str, dict, str, str]]:
+    """Per-card (summaries[]) replacement pairs with their rule, for the per-card check."""
+    out = []
+    for rule in overrides.get("summaries") or []:
+        if not isinstance(rule, dict):
+            continue
+        for pair in rule.get("replacements") or []:
+            if isinstance(pair, (list, tuple)) and len(pair) == 2:
+                old, new = str(pair[0]), str(pair[1])
+                if old and old not in new:
+                    out.append((f"summaries[{rule.get('insight_id', '?')}]", rule, old, new))
+    return out
+
+
+# Card identity, mirroring export_data._rule_matches_episode_id / title matching.
+def _is_episode_record(o: dict, episode_id) -> bool:
+    return o.get("id") == episode_id and "podcast_name" in o and "episode_title" in o
+
+
+def _card_matches_rule(card: tuple, rule: dict) -> bool:
+    """card = (insight_id, podcast_episode_id, own_id, titles)."""
+    c_iid, c_pe, c_id, titles = card
+    pe, iid, et = rule.get("podcast_episode_id"), rule.get("insight_id"), rule.get("episode_title")
+    if pe is not None:
+        if c_pe == pe or (c_id == pe and c_pe is None and titles.get("episode_title")):
+            return True
+        return iid is not None and (c_iid == iid or c_id == iid)
+    if et:
+        return any(isinstance(v, str) and et in v for v in titles.values())
+    if iid is not None:
+        return c_iid == iid or c_id == iid
+    return False
+
+
+def _card_identity(o: dict):
+    """Return a card tuple if dict o is a card/episode/insight/deep-dive record, else None."""
+    titles = {k: o.get(k) for k in ("episode_title", "title", "insight_title") if isinstance(o.get(k), str)}
+    if "podcast_episode_id" in o or "insight_id" in o:
+        return (o.get("insight_id"), o.get("podcast_episode_id"), o.get("id"), titles)
+    if "podcast_name" in o and "episode_title" in o and "id" in o:
+        return (None, None, o.get("id"), titles)  # podcast_summaries episode record
+    if "id" in o and ("summary" in o or "key_takeaway" in o) and titles:
+        return (None, None, o.get("id"), titles)
+    return None
+
+
+def _count_scoped(obj, rules, acc_match, acc_unattr, card=None, attributed=False):
+    """Count each rule's `old` inside its own card (acc_match) and in text that belongs to no
+    card at all (acc_unattr). Text inside a different card is ignored."""
+    if isinstance(obj, dict):
+        ident = _card_identity(obj)
+        if ident is not None:
+            card, attributed = ident, True
+        elif "id" in obj and not attributed:
+            attributed = True  # some other identified record (pundit, Overton term, guest...)
+        for v in obj.values():
+            _count_scoped(v, rules, acc_match, acc_unattr, card, attributed)
+    elif isinstance(obj, list):
+        for v in obj:
+            _count_scoped(v, rules, acc_match, acc_unattr, card, attributed)
+    elif isinstance(obj, str):
+        for i, (_key, rule, old, _new) in enumerate(rules):
+            if old not in obj:
+                continue
+            n = obj.count(old)
+            if card is not None:
+                if _card_matches_rule(card, rule):
+                    acc_match[i] += n
+            elif not attributed:
+                acc_unattr[i] += n
+
+
+def _parse_public(rel: str, text: str):
+    try:
+        if rel.endswith(".js"):
+            return parse_data_js(text) if "dashboardData" in text else None
+        if rel.endswith(".json"):
+            return json.loads(text)
+    except Exception:
+        return None
+    return None
+
+
 def _pairs(overrides: dict) -> list[tuple[str, str, str]]:
     out = []
     for key in ("name_replacements", "global_replacements", "global_name_replacements"):
@@ -379,10 +462,61 @@ def check_overrides(site: Path, pipeline: Path, baselines: dict[str, dict[str, s
             if not base_texts:
                 continue
             for key, old, _new in pairs:
+                if key.startswith("summaries["):
+                    continue  # per-card rules: checked per card below
                 c = cand.count(old)
                 if c and c > min(t.count(old) for t in base_texts):
                     line = f"{key} {old!r} back in site/{rel}"
                     (undone if is_accuracy_pair(key, old, _new) else wording).append(line)
+        scoped = _scoped_rules(ov)
+        if scoped:
+            n = len(scoped)
+            names = list(baselines)
+            cand_m, cand_u = [0] * n, [0] * n
+            base_m = {b: [0] * n for b in names}
+            base_u = {b: [0] * n for b in names}
+            seen = {b: False for b in names}
+            for rel in _public_rel_files(site):
+                try:
+                    cand_text = (site / rel).read_text(encoding="utf-8", errors="replace")
+                except Exception:
+                    continue
+                present = [b for b in names if baselines[b].get(rel) is not None]
+                if not present:
+                    continue
+                cand_obj = _parse_public(rel, cand_text)
+                if cand_obj is None:
+                    # HTML or unparsable: file-wide count, as before
+                    for i, (_k, _r, old, _n) in enumerate(scoped):
+                        cand_u[i] += cand_text.count(old)
+                    for b in present:
+                        seen[b] = True
+                        for i, (_k, _r, old, _n) in enumerate(scoped):
+                            base_u[b][i] += baselines[b][rel].count(old)
+                    continue
+                _count_scoped(cand_obj, scoped, cand_m, cand_u)
+                for b in present:
+                    seen[b] = True
+                    bt = baselines[b][rel]
+                    bo = _parse_public(rel, bt)
+                    if bo is None:
+                        for i, (_k, _r, old, _n) in enumerate(scoped):
+                            base_u[b][i] += bt.count(old)
+                    else:
+                        _count_scoped(bo, scoped, base_m[b], base_u[b])
+            used = [b for b in names if seen[b]]
+            for i, (key, _rule, old, _new) in enumerate(scoped):
+                if not used:
+                    break
+                bm = min(base_m[b][i] for b in used)
+                bu = min(base_u[b][i] for b in used)
+                hit = None
+                if cand_m[i] > bm:
+                    hit = f"{key} {old!r} back on its own card"
+                elif cand_u[i] > bu:
+                    hit = f"{key} {old!r} back in unattributed site text"
+                if hit:
+                    (undone if is_accuracy_pair(key, old, _new) else wording).append(hit)
         if undone:
             reasons.append(f"override fix undone ({len(undone)}): " + "; ".join(undone[:8]))
         LAST_WORDING_WARNINGS.extend(wording)

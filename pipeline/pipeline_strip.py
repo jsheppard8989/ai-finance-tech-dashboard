@@ -191,7 +191,25 @@ def count_publishes(as_of: date, repo: Optional[Path] = None) -> Optional[dict]:
         d = datetime.fromisoformat(ts).astimezone(CT).date()
         if _in(d, start, end):
             n += 1
-    return {"value": n, "as_of": _iso(_now_ct()), "source": f"git history of {ref}",
+    # as-of = the newest publish counted (stable between refreshes), else the ref's last commit
+    newest = None
+    for line in out.stdout.splitlines():
+        if "\t" not in line:
+            continue
+        ts, subj = line.split("\t", 1)
+        if "publish/dashboard-export-" not in subj and not subj.startswith("Publish site"):
+            continue
+        d = datetime.fromisoformat(ts).astimezone(CT)
+        if _in(d.date(), start, end) and (newest is None or d > newest):
+            newest = d
+    if newest is None:
+        try:
+            tip = subprocess.run(["git", "log", "-1", "--format=%cI", ref], cwd=repo,
+                                 capture_output=True, text=True, timeout=20).stdout.strip()
+            newest = datetime.fromisoformat(tip) if tip else _now_ct()
+        except Exception:
+            newest = _now_ct()
+    return {"value": n, "as_of": _iso(newest), "source": f"git history of {ref}",
             "window": [start.isoformat(), end.isoformat()]}
 
 

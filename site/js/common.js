@@ -247,7 +247,7 @@ function renderInsightRecapHTML(item) {
 
 
 /* ------------------------------------------------------------------------------------------
- * Dec 16 2026 (Jared, 7:16 PM CT; mockups /workspace/cos/proposals/mockups_1216 b_*):
+ * Dec 16 2026 (Jared, 7:16 PM CT; approved mockups, variant b):
  * new podcast card + deep dive for the home page.
  *   Card: show + named speaker, score badge, thesis line, 3-4 bullets with numbers, one quote,
  *         Deep dive button.
