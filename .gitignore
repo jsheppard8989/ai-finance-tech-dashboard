@@ -71,7 +71,9 @@ memory/
 bip39.txt
 
 # Pipeline state & inbox (hide from explorer; keep in local git if needed)
-pipeline/state/
+pipeline/state/*
+# Exception: Show Runner scores snapshot, committed so the Mac picks it up on git pull
+!pipeline/state/showrunner_scores.json
 pipeline/inbox/
 
 # Generated site data (JSON/JS exported from pipeline)

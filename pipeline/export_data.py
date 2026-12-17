@@ -1106,7 +1106,7 @@ def export_website_data():
     except Exception as e:
         ditka_publish_gate = None
         _ditka_prev_ids = None
-        print(f"  ⚠ Ditka publish gate unavailable: {e}")
+        print(f"  ✖ Ditka publish gate unavailable ({e}); new episodes cannot be checked")
 
     stats = db.export_for_website(site_dir)
     print(f"✓ Exported: {stats}")
@@ -2153,7 +2153,19 @@ def generate_website_js():
             current_summary_ids=getattr(ditka_publish_gate, "_EXPORT_CURRENT_IDS", None),
         )
     except Exception as e:
-        print(f"  ⚠ Ditka publish gate skipped ({type(e).__name__}: {e})")
+        # Fail closed: hold episodes that were not in the previous export and keep
+        # the last good homepage list from the existing data.js / home_data.js.
+        print(f"  ✖ Ditka publish gate skipped ({type(e).__name__}: {e}); failing closed")
+        try:
+            import ditka_publish_gate as _dpg
+            if _dpg.gate_enabled():
+                _prev = getattr(_dpg, "_EXPORT_PREV_IDS", None)
+                _dpg.fail_closed(archive=archive, main_content=main_content, deepdives=deepdives,
+                                 previously_published=_prev,
+                                 current_summary_ids=getattr(_dpg, "_EXPORT_CURRENT_IDS", None),
+                                 site_dir=site_dir, reason=f"gate unavailable: {e}")
+        except Exception as e2:
+            print(f"  ✖ Ditka publish gate fail-closed fallback failed ({type(e2).__name__}: {e2})")
     _apply_term_overrides(suggested_terms, [r for r in _load_override_rules().get("terms", [])
                                             if r.get("scope", "suggested") == "suggested"])
     # Nov 18 2026: suggested_terms were skipped by the global_replacements pass, so a

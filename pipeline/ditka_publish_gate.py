@@ -46,9 +46,20 @@ If a source has no publish field at all (old snapshot), publish is derived from
 score / is_replay with the approved thresholds and the show cap is not applied
 (logged).
 
-Fail open, never crash the export: if no source can be read, nothing is held or
-removed and the home page is left as exported (logged).
-Disable with DITKA_PUBLISH_GATE=0.
+Fail closed (Dec 16, 2026 plumbing task; was fail open): if no source can be
+read, every source is stale/invalid, or the gate itself errors, the gate holds
+every NEW episode (not in the previously exported podcast_summaries.json) out
+of podcast_summaries.json, archive.json, data.js and home_data.js, and keeps
+the last good homepage list (mainContent.insights from the existing data.js,
+else home_data.js) instead of the unfiltered export. Older, already-published
+episodes stay in the archive. It logs an error saying why, and never crashes
+the export.
+
+Stale: a scores JSON whose exported_at / generated_at (or, if it has neither,
+its file mtime) is older than DITKA_SCORES_MAX_AGE_HOURS (default 72). A stale
+source is skipped and the next candidate is tried. Set
+DITKA_SCORES_MAX_AGE_HOURS=0 to turn the staleness check off.
+Disable with DITKA_PUBLISH_GATE=0 (explicit emergency off-switch).
 """
 
 from __future__ import annotations
@@ -63,7 +74,7 @@ import sqlite3
 import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Optional
 
@@ -72,6 +83,7 @@ PIPELINE_DIR = Path(__file__).resolve().parent
 MIN_PUBLISH_SCORE = 50.0
 TOP_PICK_SCORE = 65.0
 HOME_SLOTS = 12
+DEFAULT_MAX_AGE_HOURS = 72.0
 
 BOX_SCORES = Path("/workspace/cos/showrunner/runs/showrunner_scores.json")
 BOX_LEDGER = Path("/workspace/cos/showrunner/ledger.db")
@@ -293,8 +305,77 @@ def candidate_sources(ledger_path: Optional[Path] = None, scores_path: Optional[
     return out
 
 
+def max_age_hours() -> float:
+    raw = os.environ.get("DITKA_SCORES_MAX_AGE_HOURS", "").strip()
+    if not raw:
+        return DEFAULT_MAX_AGE_HOURS
+    try:
+        v = float(raw)
+    except ValueError:
+        return DEFAULT_MAX_AGE_HOURS
+    return v if math.isfinite(v) else DEFAULT_MAX_AGE_HOURS
+
+
+def _parse_ts(v: Any) -> Optional[datetime]:
+    s = str(v or "").strip()
+    if not s:
+        return None
+    if s.endswith("Z"):
+        s = s[:-1] + "+00:00"
+    try:
+        dt = datetime.fromisoformat(s)
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt
+
+
+def source_age(path: Path, kind: str, now: Optional[datetime] = None) -> tuple:
+    """Return (age_hours or None, basis). JSON exported_at/generated_at first, else mtime."""
+    now = now or datetime.now(timezone.utc)
+    basis = "mtime"
+    ts = None
+    if kind == "scores":
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            data = None
+        if isinstance(data, dict):
+            for key in ("exported_at", "generated_at"):
+                if data.get(key):
+                    ts = _parse_ts(data.get(key))
+                    basis = key
+                    if ts is None:
+                        return None, f"{key} unparseable"
+                    break
+    if ts is None:
+        ts = datetime.fromtimestamp(path.stat().st_mtime, tz=timezone.utc)
+        basis = "mtime"
+    return (now - ts).total_seconds() / 3600.0, basis
+
+
+def stale_reason(path: Path, kind: str) -> Optional[str]:
+    """Reason string if the source is stale, else None."""
+    limit = max_age_hours()
+    if limit <= 0:
+        return None
+    try:
+        age, basis = source_age(path, kind)
+    except Exception as e:
+        return f"age unknown ({type(e).__name__}: {e})"
+    if age is None:
+        return basis
+    if age > limit:
+        return f"{basis} is {age:.1f}h old (> {limit:g}h)"
+    return None
+
+
 def load_gate_source(ledger_path: Optional[Path] = None, scores_path: Optional[Path] = None) -> tuple:
-    """Return (GateSource or None, notes). Re-reads the file on every call."""
+    """Return (GateSource or None, notes). Re-reads the file on every call.
+
+    Stale sources are skipped (see stale_reason).
+    """
     notes: list = []
     for kind, path in candidate_sources(ledger_path, scores_path):
         try:
@@ -304,6 +385,10 @@ def load_gate_source(ledger_path: Optional[Path] = None, scores_path: Optional[P
             rows = _read_ledger(path) if kind == "ledger" else _read_scores_json(path)
             if not rows:
                 notes.append(f"{kind} has no episodes: {path}")
+                continue
+            why = stale_reason(path, kind)
+            if why:
+                notes.append(f"{kind} stale: {path} ({why})")
                 continue
             src = GateSource(rows=rows, source=str(path))
             if _derive_missing_publish(rows):
@@ -628,6 +713,110 @@ def rebuild_home(main_content: dict, archive: Any, deepdives: Any, verdicts: dic
     return {"home_before": before, "home_after": [r.get("id") for r in new_home]}
 
 
+# ---------------------------------------------------------------- fail closed
+
+
+def _default_site_dir() -> Path:
+    return PIPELINE_DIR.parent / "site" / "data"
+
+
+def _parse_dashboard_js(text: str) -> Any:
+    try:
+        from home_bundle import parse_dashboard_js
+    except ImportError:  # pragma: no cover
+        from pipeline.home_bundle import parse_dashboard_js  # type: ignore
+    return parse_dashboard_js(text)
+
+
+def last_good_home(site_dir: Optional[Path] = None) -> tuple:
+    """(insights list, file name) of the homepage list already on disk, or (None, None)."""
+    site_dir = Path(site_dir) if site_dir is not None else _default_site_dir()
+    for name in ("data.js", "home_data.js"):
+        p = site_dir / name
+        try:
+            if not p.is_file():
+                continue
+            d = _parse_dashboard_js(p.read_text(encoding="utf-8"))
+            ins = (d.get("mainContent") or {}).get("insights")
+            if isinstance(ins, list):
+                hs = (d.get("mainContent") or {}).get("homeSort")
+                return copy.deepcopy(ins), name, hs
+        except Exception:
+            continue
+    return None, None, None
+
+
+def _base_episodes(summaries, archive, main_content) -> list:
+    if isinstance(summaries, list) and summaries:
+        return [s for s in summaries if isinstance(s, dict) and _is_summary(s)]
+    base, seen = [], set()
+    for part in (archive, main_content):
+        for i in (part.get("insights") if isinstance(part, dict) else None) or []:
+            if isinstance(i, dict) and i.get("podcast_episode_id") is not None:
+                eid = _as_int(i.get("podcast_episode_id"))
+                if eid in seen:
+                    continue
+                seen.add(eid)
+                base.append({"id": eid, "podcast_name": i.get("source_name"),
+                             "episode_title": i.get("title"), "episode_date": i.get("source_date")})
+    return base
+
+
+def fail_closed(summaries=None, archive=None, main_content=None, deepdives=None, *,
+                previously_published=None, current_summary_ids=None,
+                site_dir: Optional[Path] = None, reason: str = "", log=print) -> dict:
+    """Scores unusable: hold every new episode and keep the last good homepage."""
+    base = _base_episodes(summaries, archive, main_content)
+    ids = {_as_int(s.get("id")) for s in base} - {None}
+    held: set = set()
+    history_known = previously_published is not None
+    if history_known:
+        prev = {_as_int(x) for x in previously_published} - {None}
+        held = ids - prev
+        if current_summary_ids is not None:
+            held &= {_as_int(x) for x in current_summary_ids}
+        elif not (isinstance(summaries, list) and summaries):
+            # Judged from archive insights alone: cannot tell new from old.
+            held = set()
+    i2e = _insight_episode_map(archive, main_content)
+    held_insights = {iid for iid, eid in i2e.items() if eid in held}
+
+    if isinstance(summaries, list):
+        summaries[:] = [s for s in summaries
+                        if not (isinstance(s, dict) and _is_summary(s) and _as_int(s.get("id")) in held)]
+    for part in (archive, main_content):
+        if part is not None:
+            _drop_held(part, held, held_insights)
+    if deepdives is not None:
+        _drop_held(deepdives, held, held_insights)
+
+    home_kept = None
+    if isinstance(main_content, dict) and isinstance(main_content.get("insights"), list):
+        ins, name, hs = last_good_home(site_dir)
+        if ins is not None:
+            ins = [i for i in ins if not (isinstance(i, dict) and _held_record(i, held, held_insights))]
+            main_content["insights"] = ins
+            if hs:
+                main_content["homeSort"] = hs
+            home_kept = f"{len(ins)} cards from existing {name}"
+        else:
+            home_kept = f"no previous homepage on disk; export list kept minus held ({len(main_content['insights'])} cards)"
+
+    stats = {
+        "fail_closed": True,
+        "reason": reason,
+        "history_known": history_known,
+        "held_new_episode_ids": sorted(held),
+        "home_kept": home_kept,
+    }
+    log(f"  ✖ Ditka publish gate FAIL-CLOSED: {reason}. Held {len(held)} new episode(s) "
+        f"{sorted(held)} out of all exports"
+        + ("" if history_known else " (previous export history unknown: nothing held)")
+        + (f"; kept last good homepage: {home_kept}" if home_kept else "")
+        + ". Older published episodes stay in the archive.")
+    return stats
+
+
 def apply_publish_gate(
     summaries: Optional[list] = None,
     archive: Any = None,
@@ -640,17 +829,23 @@ def apply_publish_gate(
     scores_path: Optional[Path] = None,
     skips: Optional[set] = None,
     log=print,
+    site_dir: Optional[Path] = None,
 ) -> Optional[dict]:
-    """Apply Ditka's gate to exported podcast data in place. Never raises."""
+    """Apply Ditka's gate to exported podcast data in place. Never raises.
+
+    Fails closed (see module docstring) when scores are missing, stale or invalid.
+    """
     try:
         if not gate_enabled():
             log("  Ditka publish gate: disabled (DITKA_PUBLISH_GATE=0)")
             return None
         src, notes = load_gate_source(ledger_path, scores_path)
         if src is None:
-            log("  ⚠ Ditka publish gate: no Ditka scores file readable; nothing held or removed, "
-                "home page left as exported. " + "; ".join(notes[-4:]))
-            return None
+            why = "no usable Ditka scores file (missing, unreadable, empty or stale)"
+            return fail_closed(summaries, archive, main_content, deepdives,
+                               previously_published=previously_published,
+                               current_summary_ids=current_summary_ids, site_dir=site_dir,
+                               reason=why + ": " + "; ".join(notes[-4:]), log=log)
         for n in notes:
             if "derived" in n:
                 log(f"  ⚠ Ditka publish gate: {n}")
@@ -727,8 +922,14 @@ def apply_publish_gate(
                 "(not cleared: kept in archive only if already published, never on home)")
         return stats
     except Exception as e:  # never break the export
-        log(f"  ⚠ Ditka publish gate failed open ({type(e).__name__}: {e}); nothing held or removed")
-        return None
+        try:
+            return fail_closed(summaries, archive, main_content, deepdives,
+                               previously_published=previously_published,
+                               current_summary_ids=current_summary_ids, site_dir=site_dir,
+                               reason=f"gate error {type(e).__name__}: {e}", log=log)
+        except Exception as e2:  # pragma: no cover
+            log(f"  ✖ Ditka publish gate FAIL-CLOSED cleanup also failed ({type(e2).__name__}: {e2})")
+            return {"fail_closed": True, "reason": str(e)}
 
 
 def _read_json(p: Path) -> Any:
@@ -780,15 +981,35 @@ def apply_publish_gate_to_files(site_dir: Path, previously_published: Optional[s
         stats = apply_publish_gate(summaries=loaded.get("podcast_summaries.json"),
                                    archive=loaded.get("archive.json"),
                                    previously_published=previously_published,
-                                   current_summary_ids=current_summary_ids, log=log)
+                                   current_summary_ids=current_summary_ids, log=log,
+                                   site_dir=site_dir)
         if stats is None:
             return None
         for name, data in loaded.items():
             _write_if_changed(site_dir / name, data, before[name])
         return stats
     except Exception as e:
-        log(f"  ⚠ Ditka publish gate (files) failed open ({type(e).__name__}: {e})")
-        return None
+        log(f"  ✖ Ditka publish gate (files) error ({type(e).__name__}: {e}); holding new episodes")
+        try:
+            loaded = {}
+            for name in ("podcast_summaries.json", "archive.json"):
+                p = site_dir / name
+                if p.is_file():
+                    d = _read_json(p)
+                    if d is not None:
+                        loaded[name] = d
+            before = {k: json.dumps(v, sort_keys=True, default=str) for k, v in loaded.items()}
+            stats = fail_closed(summaries=loaded.get("podcast_summaries.json"),
+                                archive=loaded.get("archive.json"),
+                                previously_published=previously_published,
+                                current_summary_ids=current_summary_ids, site_dir=site_dir,
+                                reason=f"files hook error {type(e).__name__}: {e}", log=log)
+            for name, data in loaded.items():
+                _write_if_changed(site_dir / name, data, before[name])
+            return stats
+        except Exception as e2:  # pragma: no cover
+            log(f"  ✖ Ditka publish gate (files) FAIL-CLOSED cleanup failed ({type(e2).__name__}: {e2})")
+            return {"fail_closed": True, "reason": str(e)}
 
 
 # ---------------------------------------------------------------- dry run CLI
