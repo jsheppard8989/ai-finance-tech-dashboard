@@ -1096,10 +1096,27 @@ def export_website_data():
     db = get_db()
     site_dir = SITE_DATA_DIR
     site_dir.mkdir(parents=True, exist_ok=True)
-    
+
+    # Ditka publish gate: remember which episodes were already exported, so
+    # older failing summaries stay in the archive while new ones are held.
+    try:
+        import ditka_publish_gate
+        _ditka_prev_ids = ditka_publish_gate.previously_published_ids(site_dir)
+        ditka_publish_gate._EXPORT_PREV_IDS = _ditka_prev_ids
+    except Exception as e:
+        ditka_publish_gate = None
+        _ditka_prev_ids = None
+        print(f"  ⚠ Ditka publish gate unavailable: {e}")
+
     stats = db.export_for_website(site_dir)
     print(f"✓ Exported: {stats}")
     _apply_summary_overrides_to_files(site_dir)
+    if ditka_publish_gate is not None:
+        # Episode ids in this export's summaries, before the gate holds new ones.
+        ditka_publish_gate._EXPORT_CURRENT_IDS = ditka_publish_gate.summary_ids_in_file(site_dir)
+        ditka_publish_gate.apply_publish_gate_to_files(
+            site_dir, previously_published=_ditka_prev_ids,
+            current_summary_ids=ditka_publish_gate._EXPORT_CURRENT_IDS)
 
     # Main-page section counts (same content that feeds the three dashboard sections)
     main_content = db.get_main_page_content()
@@ -2121,6 +2138,22 @@ def generate_website_js():
     for _iid, _line in drop_past_falsifiers(deepdives, date.today()):
         print(f"  ✓ Deep Dive {_iid}: dropped past-dated 'what would change our view' line: {_line[:80]}")
     _apply_summary_overrides(podcast_guests)
+    # Ditka publish gate (Jared, Dec 16 2026): hold new episodes with publish=false
+    # or not yet cleared, keep older failing ones in the archive, and build the
+    # home list from publish=true only, top_pick desc then score desc.
+    try:
+        import ditka_publish_gate
+        _prev = getattr(ditka_publish_gate, "_EXPORT_PREV_IDS", None)
+        if _prev is None:
+            # generate_website_js run on its own: the exported summaries file is the last export.
+            _prev = ditka_publish_gate.previously_published_ids(site_dir) or None
+        ditka_publish_gate.apply_publish_gate(
+            archive=archive, main_content=main_content, deepdives=deepdives,
+            previously_published=_prev,
+            current_summary_ids=getattr(ditka_publish_gate, "_EXPORT_CURRENT_IDS", None),
+        )
+    except Exception as e:
+        print(f"  ⚠ Ditka publish gate skipped ({type(e).__name__}: {e})")
     _apply_term_overrides(suggested_terms, [r for r in _load_override_rules().get("terms", [])
                                             if r.get("scope", "suggested") == "suggested"])
     # Nov 18 2026: suggested_terms were skipped by the global_replacements pass, so a
