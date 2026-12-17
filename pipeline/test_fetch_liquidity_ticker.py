@@ -320,53 +320,28 @@ def test_total_failure_without_prior_never_invents_file():
     assert not flt.OUTPUT_FILE.exists()
 
 
-def test_no_bet_or_grading_copy_in_ticker_script_or_ui():
+def test_no_bet_or_grading_copy_in_ticker_script_or_history_chart():
     script_text = Path(flt.__file__).read_text(encoding="utf-8")
     assert style_gate_hits(script_text) == []
 
+    # The history chart (kept for later) stays clean too.
+    for name in ("js/liquidity-model.js", "js/liquidity-chart.js"):
+        assert style_gate_hits((ROOT / "site" / name).read_text(encoding="utf-8")) == []
+
+
+def test_liquidity_pulse_strip_is_off_the_home_page():
+    """Dec 16, 2026: Jared approved taking the Liquidity Pulse ticker off the homepage.
+    The chart files and data stay, so it can come back later."""
     html_text = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
-    # Extract liquidity-ticker HTML + CSS + JS sections
-    aside_m = re.search(r'<aside id="liquidity-ticker".*?</aside>', html_text, re.S)
-    assert aside_m is not None
-    aside_html = aside_m.group(0)
-    assert "model, not advice" in aside_html
-    assert style_gate_hits(aside_html) == []
-
-    js_m = re.search(r'async function loadLiquidityTicker\(\).*?\n    \}\n', html_text, re.S)
-    assert js_m is not None
-    assert style_gate_hits(js_m.group(0)) == []
-
-    # Placement: directly after </header>, before .landing-spill and .plumbing-widgets
-    hdr_end = html_text.index("</header>")
-    aside_pos = html_text.index('<aside id="liquidity-ticker"')
-    spill_pos = html_text.index('<div class="landing-spill"')
-    plumb_pos = html_text.index('<div class="plumbing-widgets"')
-    assert hdr_end < aside_pos < spill_pos < plumb_pos
-    assert "prefers-reduced-motion: reduce" in html_text
-    assert "animation-play-state: paused" in html_text
-    # Composite stays pinned in the left rail. Desktop loops one 6-input set
-    # plus a tape-width/6 gap; the dup copy is aria-hidden and for animation only.
-    assert aside_html.count('id="lt-group-primary"') == 1
-    assert 'id="lt-pad"' in aside_html
-    assert 'id="lt-group-dup"' in aside_html
-    assert 'aria-hidden="true"' in aside_html
-    assert "LT_PX_PER_SEC" in js_m.group(0)
-    assert "layoutTicker" in js_m.group(0)
-    assert "viewW / 6" in js_m.group(0)
-    assert "--lt-from" in html_text and "--lt-to" in html_text
-    assert "border-radius: 12px" in html_text
-    # Full-bleed 100vw is mobile-only; the default desktop rule is width: 100%.
-    ticker_css = html_text.split("/* Liquidity Pulse strip")[1].split("</style>")[0]
-    desktop_css, mobile_and_rest = ticker_css.split("@media (max-width: 768px)", 1)
-    mobile_css = mobile_and_rest.split("@media (prefers-reduced-motion")[0]
-    assert "width: 100vw" not in desktop_css
-    assert "border-radius: 12px" in desktop_css
-    assert "width: 100vw" in mobile_css
-    assert "border-radius: 0" in mobile_css
-    assert ".lt-risk-on { color: #34d399; }" in desktop_css
-    assert ".lt-risk-off { color: #f87171; }" in desktop_css
-    assert "s >= 15" in js_m.group(0)
-    assert "s <= -15" in js_m.group(0)
+    assert '<aside id="liquidity-ticker"' not in html_text
+    assert "loadLiquidityTicker" not in html_text
+    assert "./data/liquidity_ticker.json" not in html_text
+    # History chart assets stay wired on the page (opens via #liquidity-chart).
+    for needle in ("js/liquidity-model.js", "js/liquidity-chart.js", "css/liquidity-chart.css"):
+        assert needle in html_text
+    for rel in ("data/liquidity_ticker.json", "data/_raw/liquidity_ticker_history.csv",
+                "js/liquidity-model.js", "js/liquidity-chart.js", "css/liquidity-chart.css"):
+        assert (ROOT / "site" / rel).is_file(), rel
 
 
 def test_tests_never_touch_real_site_data():
