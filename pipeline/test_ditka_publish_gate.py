@@ -248,26 +248,204 @@ def _no_sources(monkeypatch):
     pass
 
 
-def test_missing_scores_file_fails_open_without_crashing(tmp_path):
-    S = [summary(80, A16Z, "Anything")]
-    arch = {"insights": [insight(1080, 80, A16Z, "Anything")]}
-    main = {"insights": [insight(1080, 80, A16Z, "Anything", main=1)]}
+def _write_prev_home(site, insights, name="data.js"):
+    site.mkdir(parents=True, exist_ok=True)
+    body = json.dumps({"insights": insights, "homeSort": "top_pick desc, score desc"}, indent=2)
+    (site / name).write_text("// Auto-generated data file\n\nconst dashboardData = {\n  schemaVersion: 2,\n"
+                             f"  mainContent: {body},\n  deepDives: {{}}\n}};\n\n"
+                             "if (typeof module !== 'undefined' && module.exports) {\n"
+                             "  module.exports = dashboardData;\n}\n", encoding="utf-8")
+
+
+def _home(iid, eid, score=60.0):
+    rec = insight(iid, eid, MM, f"Last good {iid}", "2026-12-10", main=1)
+    rec.update({"publish": True, "score": score, "top_pick": False})
+    return rec
+
+
+def test_missing_scores_file_fails_closed_and_holds_new(tmp_path):
+    S = [summary(80, A16Z, "New unscored"), summary(79, MM, "Old one")]
+    arch = {"insights": [insight(1080, 80, A16Z, "New unscored"), insight(1079, 79, MM, "Old one")]}
+    main = {"insights": [insight(1080, 80, A16Z, "New unscored", main=1)]}
+    dd = {"1080": {"insight_id": 1080, "podcast_episode_id": 80}}
     logs = []
-    stats = g.apply_publish_gate(summaries=S, archive=arch, main_content=main,
-                                 previously_published=set(), scores_path=tmp_path / "missing.json",
-                                 log=logs.append)
-    assert stats is None
-    assert [s["id"] for s in S] == [80]
-    assert len(main["insights"]) == 1 and "publish" not in S[0]
-    assert any("no Ditka scores file readable" in m for m in logs)
+    stats = g.apply_publish_gate(summaries=S, archive=arch, main_content=main, deepdives=dd,
+                                 previously_published={79}, scores_path=tmp_path / "missing.json",
+                                 site_dir=tmp_path / "nosite", log=logs.append)
+    assert stats["fail_closed"] is True
+    assert stats["held_new_episode_ids"] == [80]
+    assert [s["id"] for s in S] == [79]
+    assert [i["id"] for i in arch["insights"]] == [1079]
+    assert "1080" not in dd
+    assert any("FAIL-CLOSED" in m for m in logs)
 
 
-def test_corrupt_scores_file_fails_open(tmp_path):
+def test_corrupt_scores_file_fails_closed(tmp_path):
     p = tmp_path / "bad.json"
     p.write_text("{not json", encoding="utf-8")
-    S = [summary(81, A16Z, "Anything")]
-    assert g.apply_publish_gate(summaries=S, previously_published=set(), scores_path=p, log=lambda m: None) is None
+    S = [summary(81, A16Z, "New"), summary(70, MM, "Old")]
+    stats = g.apply_publish_gate(summaries=S, previously_published={70}, scores_path=p,
+                                 site_dir=tmp_path / "nosite", log=lambda m: None)
+    assert stats["fail_closed"] is True
+    assert [s["id"] for s in S] == [70]
+
+
+def test_empty_scores_file_fails_closed(tmp_path):
+    p = tmp_path / "empty.json"
+    p.write_text(json.dumps({"episodes": []}), encoding="utf-8")
+    S = [summary(82, A16Z, "New"), summary(70, MM, "Old")]
+    stats = g.apply_publish_gate(summaries=S, previously_published={70}, scores_path=p,
+                                 site_dir=tmp_path / "nosite", log=lambda m: None)
+    assert stats["fail_closed"] is True and [s["id"] for s in S] == [70]
+
+
+def _stamp(hours_ago):
+    from datetime import datetime, timedelta, timezone
+    return (datetime.now(timezone.utc) - timedelta(hours=hours_ago)).isoformat()
+
+
+def test_stale_scores_fail_closed(tmp_path, monkeypatch):
+    p = tmp_path / "stale.json"
+    p.write_text(json.dumps({"exported_at": _stamp(100),
+                             "episodes": [row(83, A16Z, "New good", 80, True)]}), encoding="utf-8")
+    S = [summary(83, A16Z, "New good"), summary(70, MM, "Old")]
+    logs = []
+    stats = g.apply_publish_gate(summaries=S, previously_published={70}, scores_path=p,
+                                 site_dir=tmp_path / "nosite", log=logs.append)
+    assert stats["fail_closed"] is True and "stale" in stats["reason"]
+    assert [s["id"] for s in S] == [70]  # new episode held even though its stale score passes
+    # fresh file is used normally
+    p.write_text(json.dumps({"exported_at": _stamp(2),
+                             "episodes": [row(83, A16Z, "New good", 80, True)]}), encoding="utf-8")
+    S = [summary(83, A16Z, "New good"), summary(70, MM, "Old")]
+    stats = g.apply_publish_gate(summaries=S, previously_published={70}, scores_path=p,
+                                 site_dir=tmp_path / "nosite", log=lambda m: None)
+    assert not stats.get("fail_closed") and [s["id"] for s in S] == [83, 70]
+
+
+def test_stale_limit_configurable_and_generated_at(tmp_path, monkeypatch):
+    p = tmp_path / "s.json"
+    p.write_text(json.dumps({"generated_at": _stamp(30),
+                             "episodes": [row(84, A16Z, "Ep", 80, True)]}), encoding="utf-8")
+    assert g.stale_reason(p, "scores") is None  # default 72h
+    monkeypatch.setenv("DITKA_SCORES_MAX_AGE_HOURS", "24")
+    assert "stale" not in (g.stale_reason(p, "scores") or "") and g.stale_reason(p, "scores")
+    monkeypatch.setenv("DITKA_SCORES_MAX_AGE_HOURS", "0")
+    assert g.stale_reason(p, "scores") is None  # 0 disables the staleness check
+
+
+def test_scores_without_timestamp_use_mtime(tmp_path, scores_file):
+    import os
+    p = scores_file([row(85, A16Z, "Ep", 80, True)])
+    assert g.stale_reason(p, "scores") is None  # freshly written fixture
+    old = __import__("time").time() - 200 * 3600
+    os.utime(p, (old, old))
+    assert "mtime" in g.stale_reason(p, "scores")
+
+
+def test_stale_first_source_falls_through_to_fresh_one(tmp_path, monkeypatch):
+    stale = tmp_path / "state_copy.json"
+    stale.write_text(json.dumps({"exported_at": _stamp(90),
+                                 "episodes": [row(86, A16Z, "Ep", 20, False, "score_lt_50")]}),
+                     encoding="utf-8")
+    fresh = tmp_path / "fresh.json"
+    fresh.write_text(json.dumps({"exported_at": _stamp(1),
+                                 "episodes": [row(86, A16Z, "Ep", 80, True)]}), encoding="utf-8")
+    monkeypatch.setenv("DITKA_SCORES_PATH", str(stale))
+    monkeypatch.setenv("SHOWRUNNER_SCORES_PATH", str(fresh))
+    src, notes = g.load_gate_source()
+    assert src is not None and src.source == str(fresh)
+    assert any("stale" in n for n in notes)
+
+
+def test_fail_closed_preserves_last_good_homepage(tmp_path):
+    site = tmp_path / "site"
+    last_good = [_home(1799, 789, 73.0), _home(1793, 783, 72.0)]
+    _write_prev_home(site, last_good)
+    S = [summary(90, A16Z, "New low")]
+    main = {"insights": [insight(1090, 90, A16Z, "New low", main=1),
+                         insight(1500, 50, MM, "Unfiltered export card", main=1)]}
+    stats = g.apply_publish_gate(summaries=S, main_content=main, previously_published=set(),
+                                 scores_path=tmp_path / "missing.json", site_dir=site,
+                                 log=lambda m: None)
+    assert stats["fail_closed"] is True
+    assert [i["id"] for i in main["insights"]] == [1799, 1793]
+    assert main["homeSort"] == "top_pick desc, score desc"
+    assert S == []
+
+
+def test_fail_closed_reads_home_data_js_when_no_data_js(tmp_path):
+    site = tmp_path / "site"
+    _write_prev_home(site, [_home(1799, 789)], name="home_data.js")
+    main = {"insights": [insight(1500, 50, MM, "Unfiltered", main=1)]}
+    g.apply_publish_gate(main_content=main, previously_published=set(), current_summary_ids=set(),
+                         scores_path=tmp_path / "missing.json", site_dir=site, log=lambda m: None)
+    assert [i["id"] for i in main["insights"]] == [1799]
+
+
+def test_fail_closed_on_gate_error(tmp_path, scores_file, monkeypatch):
+    def boom(*a, **k):
+        raise RuntimeError("boom")
+    monkeypatch.setattr(g, "build_verdicts", boom)
+    site = tmp_path / "site"
+    _write_prev_home(site, [_home(1799, 789)])
+    S = [summary(91, A16Z, "New"), summary(70, MM, "Old")]
+    main = {"insights": [insight(1091, 91, A16Z, "New", main=1)]}
+    stats = g.apply_publish_gate(summaries=S, main_content=main, previously_published={70},
+                                 scores_path=scores_file([row(91, A16Z, "New", 90, True)]),
+                                 site_dir=site, log=lambda m: None)
+    assert stats["fail_closed"] is True
+    assert [s["id"] for s in S] == [70]
+    assert [i["id"] for i in main["insights"]] == [1799]
+
+
+def test_fail_closed_unknown_history_keeps_archive(tmp_path):
+    S = [summary(92, A16Z, "Unknown")]
+    stats = g.apply_publish_gate(summaries=S, previously_published=None,
+                                 scores_path=tmp_path / "missing.json",
+                                 site_dir=tmp_path / "nosite", log=lambda m: None)
+    assert stats["fail_closed"] is True and stats["history_known"] is False
+    assert [s["id"] for s in S] == [92]
+
+
+def test_files_hook_fail_closed_holds_new_and_keeps_old(tmp_path):
+    site = tmp_path / "site"
+    site.mkdir()
+    S = [summary(95, A16Z, "Old weak"), summary(96, MM, "New unscored")]
+    (site / "podcast_summaries.json").write_text(json.dumps(S), encoding="utf-8")
+    (site / "archive.json").write_text(json.dumps({"insights": [
+        insight(1095, 95, A16Z, "Old weak"), insight(1096, 96, MM, "New unscored")]}), encoding="utf-8")
+    stats = g.apply_publish_gate_to_files(site, previously_published={95}, log=lambda m: None)
+    assert stats["fail_closed"] is True
+    out = json.loads((site / "podcast_summaries.json").read_text())
+    assert [s["id"] for s in out] == [95]
+    arch = json.loads((site / "archive.json").read_text())
+    assert [i["id"] for i in arch["insights"]] == [1095]
+
+
+def test_disabled_gate_still_off_when_scores_missing(monkeypatch, tmp_path):
+    monkeypatch.setenv("DITKA_PUBLISH_GATE", "0")
+    S = [summary(98, A16Z, "New")]
+    assert g.apply_publish_gate(summaries=S, previously_published=set(),
+                                scores_path=tmp_path / "missing.json", log=lambda m: None) is None
     assert len(S) == 1
+
+
+def test_sync_script_validates(tmp_path):
+    import sync_showrunner_scores as sync
+    src = tmp_path / "src.json"
+    dst = tmp_path / "out" / "showrunner_scores.json"
+    good = {"exported_at": _stamp(1), "episodes": [row(1, MM, "A", 60, True)]}
+    src.write_text(json.dumps(good), encoding="utf-8")
+    assert sync.main(["--source", str(src), "--dest", str(dst)]) == 0
+    assert json.loads(dst.read_text()) == good
+    for bad in ("{nope", json.dumps({"episodes": []}),
+                json.dumps({"episodes": [{"publish": True}]}),
+                json.dumps({"episodes": [{"score": 55}]})):
+        src.write_text(bad, encoding="utf-8")
+        assert sync.main(["--source", str(src), "--dest", str(dst)]) != 0
+        assert json.loads(dst.read_text()) == good  # repo copy untouched
+    assert sync.main(["--source", str(tmp_path / "nope.json"), "--dest", str(dst)]) != 0
 
 
 def test_ledger_sqlite_with_gate_columns(tmp_path):
