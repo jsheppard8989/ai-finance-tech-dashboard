@@ -1815,29 +1815,46 @@
       line-height: 1.5;
     }
 
-    /* Dec 16 2026 (homepage trim): cards open compact (title, source/date, thesis, first lines of
-       the recap). Tap a card for the full recap and quotes; Deep Dive opens from there. */
-    #insights-container .insight-item:not(.active) .insight-recap p:not(:first-child),
-    #insights-container .insight-item:not(.active) .insight-quotes,
-    #insights-container .insight-item:not(.active) .insight-paraphrase {
-      display: none;
+    /* Dec 16 2026 (Jared, 7:16 PM CT; mockups_1216 b_card / b_deepdive_phone): podcast card.
+       Compact by design: thesis + 3-4 bullets + one quote; the rest lives in the Deep dive. */
+    #insights-container .pc { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07); border-radius: 10px; padding: 0.85rem 0.95rem; margin-bottom: 0.75rem; position: relative; transition: border-color 0.3s ease, box-shadow 0.3s ease; }
+    #insights-container .pc:hover { border-color: rgba(0,212,255,0.3); box-shadow: 0 6px 24px rgba(0,212,255,0.1); }
+    #insights-container .pc-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.6rem; }
+    #insights-container .pc-source { font-size: 0.72rem; color: #00d4ff; text-transform: uppercase; letter-spacing: 1.4px; font-weight: 600; line-height: 1.4; }
+    #insights-container .pc-score { flex: 0 0 auto; display: inline-flex; flex-direction: column; align-items: center; padding: 0.2rem 0.5rem; border-radius: 8px; background: rgba(76,175,80,0.12); border: 1px solid rgba(76,175,80,0.45); line-height: 1.05; }
+    #insights-container .pc-score b { color: #7ee08a; font-size: 1rem; }
+    #insights-container .pc-score span { color: #a8b2d1; font-size: 0.58rem; text-transform: uppercase; letter-spacing: 0.8px; }
+    #insights-container .pc-score.pc-top-pick { background: rgba(0,212,255,0.12); border-color: rgba(0,212,255,0.55); }
+    #insights-container .pc-score.pc-top-pick b { color: #00d4ff; }
+    #insights-container .pc-title { font-size: 1.02rem; color: #e8e8e8; margin: 0.25rem 0 0.35rem; line-height: 1.3; }
+    #insights-container .pc-thesis { color: #e8e8e8; font-size: 0.95rem; line-height: 1.5; margin: 0 0 0.5rem; }
+    #insights-container .pc-meat { margin: 0 0 0.55rem; padding-left: 1.1rem; }
+    #insights-container .pc-meat li { color: #c5cde0; font-size: 0.88rem; line-height: 1.45; margin-bottom: 0.3rem; }
+    #insights-container .pc-quote { margin: 0.2rem 0 0.6rem; padding: 0.3rem 0.7rem; border-left: 2px solid rgba(0,212,255,0.45); color: #e8e8e8; font-size: 0.84rem; line-height: 1.45; }
+    #insights-container .pc-quote b { color: #00d4ff; }
+    #insights-container .pc-quote.pc-paraphrase { border-left-color: rgba(156,163,175,0.45); color: #c5cde0; }
+    #insights-container .pc-foot { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+    #insights-container .pc-meta { color: #8892b0; font-size: 0.74rem; }
+    #insights-container .pc-dd-btn { background: linear-gradient(90deg, #00d4ff, #7b2cbf); color: #fff; border: none; padding: 0.42rem 0.9rem; border-radius: 5px; font-size: 0.8rem; white-space: nowrap; cursor: pointer; }
+    #insights-container .pc-dd-btn:hover { filter: brightness(1.1); }
+    @media (max-width: 480px) {
+      #insights-container .pc { padding: 0.75rem 0.8rem; }
+      #insights-container .pc-meat li { font-size: 0.85rem; }
+      #insights-container .pc-meta { display: none; }
+      #insights-container .pc-foot { justify-content: flex-end; }
     }
-    #insights-container .insight-item:not(.active) .insight-recap p:first-child {
-      display: -webkit-box;
-      -webkit-box-orient: vertical;
-      -webkit-line-clamp: 3;
-      line-clamp: 3;
-      overflow: hidden;
-      margin-bottom: 0.35rem !important;
-    }
-    #insights-container .insight-more {
-      font-size: 0.78rem;
-      color: #00d4ff;
-      margin-top: 0.2rem;
-    }
-    #insights-container .insight-item.active .insight-more {
-      display: none;
-    }
+    /* New deep dive sections */
+    #deepDiveContent .dd-sec { margin-bottom: 1.1rem; }
+    #deepDiveContent .dd-sec h4 { margin: 0 0 0.45rem; font-size: 1rem; color: #00d4ff; }
+    #deepDiveContent .dd-sec p, #deepDiveContent .dd-sec li { color: #c5cde0; font-size: 0.92rem; line-height: 1.6; }
+    #deepDiveContent .dd-sec p { margin: 0 0 0.6rem; }
+    #deepDiveContent .dd-sec ul { margin: 0; padding-left: 1.2rem; }
+    #deepDiveContent .dd-sec li { margin-bottom: 0.4rem; }
+    #deepDiveContent .dd-box { padding: 0.7rem 0.85rem; border-radius: 8px; background: rgba(0,212,255,0.05); border-left: 3px solid #00d4ff; }
+    #deepDiveContent .dd-box p:last-child { margin-bottom: 0; }
+    #deepDiveContent .dd-src div { color: #dfe5f5; font-size: 0.88rem; line-height: 1.5; margin-bottom: 0.4rem; padding-left: 0.6rem; border-left: 2px solid rgba(0,212,255,0.35); }
+    #deepDiveContent .dd-src b { color: #00d4ff; }
+    #deepDiveContent .dd-change h4 { color: #fbbf24; }
 
     .insight-expanded {
       max-height: 0;
@@ -2054,6 +2071,41 @@
     .site-nav a.nav-linkedin { color: #00d4ff; }
   </style>
   <link rel="stylesheet" href="./css/liquidity-chart.css?v=20261210">
+  <style>
+    /* How this site is built: pipeline strip (concept 1, Jared approved Dec 16, 2026) */
+    .built h2 { font-size: 1.15rem; }
+    .built .lead { color: #a8b2d1; font-size: 0.86rem; margin: -0.3rem 0 0.8rem; }
+    .built .asof { color: #8892b0; font-size: 0.7rem; margin-top: 0.7rem; }
+    .built .av { border-radius: 50%; object-fit: cover; border: 2px solid rgba(0,212,255,.45); background: #0b1020; }
+    .built .pipe { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.9rem; }
+    .built .step { position: relative; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.08); border-radius: 10px; padding: 0.7rem 0.5rem 0.6rem; text-align: center; }
+    .built .step .n { position: absolute; top: 0.35rem; left: 0.5rem; font-size: 0.65rem; color: #8892b0; }
+    .built .step img.av { width: 52px; height: 52px; }
+    .built .step .verb { font-weight: 700; color: #e8e8e8; font-size: 0.92rem; margin-top: 0.35rem; }
+    .built .step .who { color: #00d4ff; font-size: 0.74rem; }
+    .built .step .num { margin-top: 0.4rem; font-size: 1.35rem; font-weight: 700; color: #fff; line-height: 1.1; }
+    .built .step .lbl { font-size: 0.7rem; color: #a8b2d1; line-height: 1.3; }
+    .built .step .step-asof { font-size: 0.62rem; color: #8892b0; margin-top: 0.2rem; line-height: 1.25; }
+    .built .step:not(:last-child)::after { content: "\203A"; position: absolute; right: -0.72rem; top: 50%; transform: translate(0, -50%); color: #7b2cbf; font-size: 1.3rem; z-index: 2; }
+    .built .signoff { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.7rem; padding: 0.5rem 0.7rem; border-radius: 10px; background: rgba(123,44,191,.10); border: 1px solid rgba(123,44,191,.28); font-size: 0.82rem; color: #dfe5f5; }
+    .built .signoff b { color: #fff; }
+    @media (max-width: 768px) {
+      .built .pipe { grid-template-columns: repeat(3, 1fr); gap: 0.9rem 0.45rem; }
+      .built .step:not(:last-child)::after { display: none; }
+      .built .step img.av { width: 42px; height: 42px; }
+      .built .step .num { font-size: 1.15rem; }
+      .built { padding: 0.75rem 0.7rem; }
+      .built h2 { font-size: 1.05rem; margin-bottom: 0.35rem; }
+      .built .lead { font-size: 0.8rem; margin-bottom: 0.55rem; }
+      .built .asof { margin-top: 0.45rem; font-size: 0.64rem; }
+      .built .pipe { gap: 0.4rem; }
+      .built .step { padding: 0.45rem 0.35rem 0.4rem; }
+      .built .step img.av { width: 36px; height: 36px; }
+      .built .step .verb { font-size: 0.85rem; margin-top: 0.2rem; }
+      .built .step .num { font-size: 1.05rem; margin-top: 0.2rem; }
+      .built .signoff { margin-top: 0.5rem; padding: 0.4rem 0.55rem; font-size: 0.76rem; }
+    }
+  </style>
 </head>
 <body>
   <div class="container">
@@ -2077,6 +2129,60 @@
       <h2 id="about-heading" style="font-size: 0.95rem; color: #00d4ff; margin: 0 0 0.3rem;">About</h2>
       <p style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.55; margin: 0;">This site is Jared Sheppard's research desk, run by a team of AI bots he directs. The bots find the podcasts worth reading, write the summaries and research, check each other's work and publish it here; Jared sets the questions and signs off. The focus is where AI, energy and finance meet: what is getting scarce, and what is getting abundant.</p>
     </section>
+    <!-- How this site is built: concept 1 pipeline strip (Jared approved Dec 16, 2026, 7:16 PM CT; roles per his feedback + Wendy). Counts from site/data/pipeline_strip.json. -->
+    <section class="card built" id="how-built" aria-labelledby="how-built-heading">
+      <h2 id="how-built-heading">How this site is built</h2>
+      <p class="lead">Jared Sheppard runs a desk of AI bots. Each episode passes through six steps before it lands here.</p>
+      <div class="pipe">
+      <div class="step" data-stage="find"><span class="n">1</span><img class="av" src="./img/avatars/av_ditka.webp" width="52" height="52" alt="Ditka89" loading="lazy" decoding="async"><div class="verb">Find</div><div class="who">Ditka89</div><div class="num" data-ps="find">12</div><div class="lbl" data-ps-lbl="find">podcast feeds checked</div>
+        <div class="step-asof" data-ps-asof="find">feed list as of Nov 19</div></div>
+      <div class="step" data-stage="summarize"><span class="n">2</span><img class="av" src="./img/avatars/av_ditka.webp" width="52" height="52" alt="Ditka89" loading="lazy" decoding="async"><div class="verb">Summarize</div><div class="who">Ditka89 · automated pipeline</div><div class="num" data-ps="summarize">23</div><div class="lbl" data-ps-lbl="summarize">summaries live, Dec 10–16 episodes</div>
+        <div class="step-asof" data-ps-asof="summarize">as of Dec 16</div></div>
+      <div class="step" data-stage="score"><span class="n">3</span><img class="av" src="./img/avatars/av_redteam.webp" width="52" height="52" alt="Red Team" loading="lazy" decoding="async"><div class="verb">Score</div><div class="who">Red Team</div><div class="num" data-ps="score">24</div><div class="lbl" data-ps-lbl="score">episodes scored, Dec 10–16</div>
+        <div class="step-asof" data-ps-asof="score">ledger as of Dec 16</div></div>
+      <div class="step" data-stage="edit"><span class="n">4</span><img class="av" src="./img/avatars/av_gandolf.webp" width="52" height="52" alt="G(ai)ndolf" loading="lazy" decoding="async"><div class="verb">Edit</div><div class="who">G(ai)ndolf</div><div class="num" data-ps="edit">591</div><div class="lbl" data-ps-lbl="edit">summaries in the library</div>
+        <div class="step-asof" data-ps-asof="edit">as of Dec 16</div></div>
+      <div class="step" data-stage="check"><span class="n">5</span><img class="av" src="./img/avatars/av_redteam.webp" width="52" height="52" alt="Red Team" loading="lazy" decoding="async"><div class="verb">Check</div><div class="who">Red Team</div><div class="num" data-ps="check">✓</div><div class="lbl" data-ps-lbl="check">facts, names, sources before publish</div></div>
+      <div class="step" data-stage="publish"><span class="n">6</span><img class="av" src="./img/avatars/av_tony.webp" width="52" height="52" alt="Tony B" loading="lazy" decoding="async"><div class="verb">Publish</div><div class="who">Tony B</div><div class="num" data-ps="publish">16</div><div class="lbl" data-ps-lbl="publish">site publishes, Dec 10–16</div>
+        <div class="step-asof" data-ps-asof="publish">as of Dec 16</div></div>
+      </div>
+      <div class="signoff"><img class="av" src="./img/avatars/av_wendy.webp" width="34" height="34" alt="Wendy" loading="lazy" decoding="async"><span><b>Wendy</b> runs the desk. <b>Jared Sheppard</b> sets the questions and approves what ships.</span></div>
+      <p class="asof" id="how-built-asof">Counts as of Dec 16, 2026. Week = episodes dated Dec 10–16. Sources: podcast feed list, episode scoring ledger, site summary library, repo publish history.</p>
+    </section>
+    <script>
+    // Refresh the strip's counts from site/data/pipeline_strip.json (rewritten by every export).
+    (function () {
+      var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+      function p(s) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || '')); return m ? { y: +m[1], mo: +m[2], d: +m[3] } : null; }
+      function md(s) { var x = p(s); return x ? MON[x.mo - 1] + ' ' + x.d : ''; }
+      function mdy(s) { var x = p(s); return x ? MON[x.mo - 1] + ' ' + x.d + ', ' + x.y : ''; }
+      function win(w) {
+        var a = p(w && w.start), b = p(w && w.end);
+        if (!a || !b) return '';
+        return MON[a.mo - 1] + ' ' + a.d + '–' + (a.mo === b.mo ? b.d : MON[b.mo - 1] + ' ' + b.d);
+      }
+      function set(sel, txt) { var el = document.querySelector(sel); if (el && txt != null && txt !== '') el.textContent = txt; }
+      fetch('./data/pipeline_strip.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        if (!j || !j.counts) return;
+        var c = j.counts, W = win(j.window);
+        var map = {
+          find: [c.feeds, null, 'feed list as of '],
+          summarize: [c.summaries_week, W ? 'summaries live, ' + W + ' episodes' : null, 'as of '],
+          score: [c.scored_week, W ? 'episodes scored, ' + W : null, 'ledger as of '],
+          edit: [c.summaries_library, null, 'as of '],
+          publish: [c.publishes_week, W ? 'site publishes, ' + W : null, 'as of ']
+        };
+        Object.keys(map).forEach(function (k) {
+          var v = map[k][0];
+          if (!v || v.value == null) return;
+          set('.built [data-ps="' + k + '"]', String(v.value));
+          if (map[k][1]) set('.built [data-ps-lbl="' + k + '"]', map[k][1]);
+          set('.built [data-ps-asof="' + k + '"]', map[k][2] + md(v.as_of));
+        });
+        if (j.generated_at) set('#how-built-asof', 'Counts as of ' + mdy(j.generated_at) + '.' + (W ? ' Week = episodes dated ' + W + '.' : '') + ' Sources: podcast feed list, episode scoring ledger, site summary library, repo publish history.');
+      }).catch(function () { /* keep the values rendered at publish time */ });
+    })();
+    </script>
     <div class="landing-spill" aria-hidden="true"></div>
 
     <!-- Market Plumbing Widgets (compact band between header and grid) -->
@@ -2189,7 +2295,7 @@
         <!-- Latest Insights -->
         <div class="card">
           <h2>Latest insights</h2>
-          <p style="color: #6b7280; font-size: 0.8rem; margin-bottom: 1rem;">Short takeaways from recent podcast episodes — tickers called out in the underlying analysis (up to twelve shown).</p>
+          <p style="color: #6b7280; font-size: 0.8rem; margin-bottom: 1rem;">Short takeaways from recent podcast episodes (up to twelve shown). Deep dive opens the full summary and sources.</p>
           <div id="insights-container">
             <!-- Insights loaded dynamically from database -->
           </div>
@@ -2361,7 +2467,7 @@
   <!-- Dec 16 2026: homepage loads only home_data.js (its cards, their deep dives, top pundits).
        The full data.js (archive, every deep dive, full pundit roster) loads on archive.html. -->
   <script src="./data/home_data.js?v=1797444908"></script>
-  <script src="./js/common.js?v=20261023b"></script>
+  <script src="./js/common.js?v=20261216pc"></script>
   
   <script>
     var DEBUG_SITE = !!window.DEBUG_SITE;
@@ -2998,46 +3104,11 @@
       if (DEBUG_SITE) console.log('✓ Initialized podcast summaries from embedded data');
     }
     
-    // Generate HTML for insight modal - uses Deep Dive content if available
+    // Generate HTML for insight modal (Dec 16 2026: new deep dive format; no investment implication or tickers)
     function generateInsightHTML(insight) {
-      // Try to find matching deep dive by title
-      let deepDive = null;
-      if (typeof dashboardData !== 'undefined' && dashboardData.deepDives) {
-        deepDive = dashboardData.deepDives[String(insight.id)];
-      }
-      
-      if (deepDive) {
-        return generateDeepDiveHTML(deepDive);
-      }
-      
-      // Fallback to basic HTML if no Deep Dive content. Use key_tickers from AI JSON only (no fallback tickers).
-      let fallbackTickers = insight.key_tickers;
-      if (typeof fallbackTickers === 'string') {
-        try { fallbackTickers = JSON.parse(fallbackTickers); } catch (e) { fallbackTickers = []; }
-      }
-      if (!Array.isArray(fallbackTickers)) fallbackTickers = [];
-      const tickerHtml = fallbackTickers.map(t =>
-        `<span style="background: rgba(0,212,255,0.15); color: #00d4ff; padding: 0.25rem 0.75rem; border-radius: 4px; font-size: 0.9rem; margin-right: 0.5rem;">${t}</span>`
-      ).join('');
-      
-      return `
-        ${insight.key_takeaway && !/^\s*(?:[\w-]+\s+){0,3}investors?\s+(?:should|must|need to|may want to)\b/i.test(insight.key_takeaway) ? `<div style="margin-bottom: 1.5rem;">
-          <h4 style="color: #00d4ff; margin-bottom: 0.75rem; font-size: 1.1rem;">🎯 Key Takeaway</h4>
-          <p style="color: #e8e8e8; line-height: 1.6; font-size: 1rem;">${insight.key_takeaway}</p>
-        </div>` : ''}
-        <div style="margin-bottom: 1.5rem;">
-          <h4 style="color: #00d4ff; margin-bottom: 0.75rem; font-size: 1.1rem;">📝 Summary</h4>
-          <p style="color: #a8b2d1; line-height: 1.6;">${insight.summary}</p>
-        </div>
-        ${tickerHtml ? `<div style="margin-bottom: 1.5rem;">
-          <h4 style="color: #00d4ff; margin-bottom: 0.75rem; font-size: 1.1rem;">📈 Key Tickers</h4>
-          <div style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.5rem;">${tickerHtml}</div>
-        </div>` : ''}
-        <div>
-          <h4 style="color: #00d4ff; margin-bottom: 0.75rem; font-size: 1.1rem;">💭 Sentiment</h4>
-          <span style="${insight.sentiment === 'bullish' ? 'color: #4caf50;' : insight.sentiment === 'bearish' ? 'color: #f44336;' : 'color: #ffc107;'} font-weight: 600; font-size: 1rem;">${(insight.sentiment || 'neutral').toUpperCase()}</span>
-        </div>
-      `;
+      const deepDive = (typeof dashboardData !== 'undefined' && dashboardData.deepDives)
+        ? dashboardData.deepDives[String(insight.id)] : null;
+      return generatePodcastDeepDiveHTML(insight, deepDive);
     }
     
     // Load insights dynamically from database
@@ -3086,39 +3157,17 @@
         return;
       }
       
-      // Render insights with Deep Dive buttons (use episode release date when available for consistency with pundits)
+      // Dec 16 2026 (Jared, 7:16 PM CT): new podcast card. Show + named speaker, score badge (when
+      // Ditka's score is on the card), thesis, 3-4 bullets with numbers, one quote, Deep dive button.
+      // No ticker line and no investment implication. Episode release date matches the pundits list.
       const dateOpts = { month: 'short', day: 'numeric', year: 'numeric' };
+      window.homeInsightsById = {};
       let html = '';
       for (const insight of insights) {
         const episodeDate = insight.episode_release_date || insight.source_date;
-        const dateStr = episodeDate ? formatSiteCalendarDate(episodeDate, dateOpts) : '—';
-        // Key tickers come directly from structured AI output (podcast_episodes.key_tickers)
-        // Parse tickers — handle array, JSON string, or plain string
-        let tickerArr = insight.key_tickers;
-        if (typeof tickerArr === 'string') {
-          try { tickerArr = JSON.parse(tickerArr); } catch(e) { tickerArr = tickerArr ? [tickerArr] : []; }
-        }
-        if (!Array.isArray(tickerArr)) tickerArr = [];
-        const tickerDisplay = tickerArr.length > 0 ? tickerArr.join(' · ') : 'None';
-
-        const sentimentColor = insight.sentiment === 'bullish' ? '#4caf50' : insight.sentiment === 'bearish' ? '#f44336' : '#ffc107';
-        
-        let sourceLine = insight.source_name + ' • ' + dateStr;
-        if (insight.guest_name) sourceLine += ' • ' + insight.guest_name + (insight.guest_org ? ', ' + insight.guest_org : '');
-
-        // Check for deep dive
-        const hasDeepDive = typeof dashboardData !== 'undefined' && dashboardData.deepDives && 
-          !!dashboardData.deepDives[String(insight.id)];
-        const deepDiveBtn = hasDeepDive ? 
-          '<button onclick="event.stopPropagation(); showDeepDiveModal(' + insight.id + ')" style="background: linear-gradient(90deg, #00d4ff, #7b2cbf); color: white; border: none; padding: 0.4rem 0.9rem; border-radius: 4px; cursor: pointer; font-size: 0.8rem; white-space: nowrap;">🔍 Deep Dive</button>' : '';
-        
-        html += '<div class="insight-item" onclick="toggleInsight(this)">';
-        html += '<div class="source">' + sourceLine + '</div>';
-        html += '<div class="text">' + renderInsightRecapHTML(insight) + '</div>';
-        html += '<div class="insight-more">Tap for the full recap' + (hasDeepDive ? ' and Deep Dive' : '') + ' ▾</div>';
-        html += '<div class="insight-expanded"><div style="font-size: 0.85rem; color: #a8b2d1; display: flex; justify-content: space-between; align-items: flex-end; gap: 0.5rem;">';
-        html += (tickerArr.length > 0 ? '<span><strong>Key Tickers:</strong> ' + tickerDisplay + '</span>' : '<span></span>') + deepDiveBtn;
-        html += '</div></div></div>';
+        const dateStr = episodeDate ? formatSiteCalendarDate(episodeDate, dateOpts) : '';
+        window.homeInsightsById[String(insight.id)] = insight;
+        html += renderPodcastCardHTML(insight, dateStr);
       }
       container.innerHTML = html;
     }
@@ -3156,29 +3205,15 @@
       return formatted;
     }
     
-    // Generate default summary if none provided
+    // Generate default summary if none provided (Dec 16 2026: takeaways only; no tickers,
+    // investment implications or positioning on the home page)
     function generateDefaultSummary(episode) {
-      const tickers = episode.key_tickers || [];
-      const tickerHtml = tickers.map(t => 
-        `<span class="ticker-box-inline"><span class="symbol">${t}</span></span>`
-      ).join('');
-      
       return `
         <div class="podcast-section">
           <h4>🎯 Key Takeaways</h4>
           ${(episode.key_takeaways || []).map(takeaway => 
-            `<div class="key-point-box">${takeaway}</div>`
+            `<div class="key-point-box">${escapeDeepDiveText(takeaway)}</div>`
           ).join('')}
-        </div>
-        <div class="podcast-section">
-          <h4>📈 Investment Implications</h4>
-          <div style="margin-top: 0.5rem;">${tickerHtml}</div>
-        </div>
-        <div class="podcast-section">
-          <h4>🎲 Positioning</h4>
-          <div class="implication-box">
-            <p style="color: #a8b2d1; font-size: 0.9rem;">${episode.investment_thesis || 'No thesis available.'}</p>
-          </div>
         </div>
       `;
     }
@@ -3229,31 +3264,31 @@
       }
     });
 
-    // Show Deep Dive modal with full analysis
+    // Show Deep Dive modal (Dec 16 2026 format: full summary, What's new, From the source,
+    // What would change the view; no investment implication or ticker blocks)
     function showDeepDiveModal(insightId) {
       const modal = document.getElementById('deepDiveModal');
       const title = document.getElementById('deepDiveTitle');
       const source = document.getElementById('deepDiveSource');
       const content = document.getElementById('deepDiveContent');
-      
-      // Look up deep dive by numeric insight id
-      const deepDive = (typeof dashboardData !== 'undefined' && dashboardData.deepDives)
-        ? dashboardData.deepDives[String(insightId)]
-        : null;
-        
-      if (deepDive) {
-        title.textContent = deepDive.insight_title || 'Deep Dive Analysis';
-        source.textContent = deepDive.source_name ? `${deepDive.source_name} • Deep Dive` : 'AI-Powered Analysis';
-        content.innerHTML = generateDeepDiveHTML(deepDive);
-        modal.style.display = 'flex';
-        modal.classList.add('active');
-        return;
+      const key = String(insightId);
+      let insight = (window.homeInsightsById && window.homeInsightsById[key]) || null;
+      if (!insight && typeof dashboardData !== 'undefined' && dashboardData.mainContent && dashboardData.mainContent.insights) {
+        insight = dashboardData.mainContent.insights.find(i => String(i.id) === key) || null;
       }
-      
-      // Fallback if no deep dive found
-      title.textContent = 'Deep Dive';
-      source.textContent = 'Analysis';
-      content.innerHTML = '<div style="padding: 2rem; text-align: center; color: #8892b0;">Deep dive content not available for this insight.</div>';
+      const deepDive = (typeof dashboardData !== 'undefined' && dashboardData.deepDives) ? dashboardData.deepDives[key] : null;
+      if (!insight && deepDive) insight = { title: deepDive.insight_title, source_name: deepDive.source_name };
+      if (insight) {
+        const episodeDate = insight.episode_release_date || insight.source_date;
+        const dateStr = episodeDate ? formatSiteCalendarDate(episodeDate, { month: 'short', day: 'numeric', year: 'numeric' }) : '';
+        title.textContent = insight.title || 'Deep dive';
+        source.textContent = podcastDeepDiveSourceLine(insight, dateStr) || 'Deep dive';
+        content.innerHTML = generatePodcastDeepDiveHTML(insight, deepDive);
+      } else {
+        title.textContent = 'Deep dive';
+        source.textContent = '';
+        content.innerHTML = '<div style="padding: 2rem; text-align: center; color: #8892b0;">Deep dive content not available for this insight.</div>';
+      }
       modal.style.display = 'flex';
       modal.classList.add('active');
     }
@@ -3277,6 +3312,8 @@
       if (e.key === 'Escape') {
         closeChart();
         closePodcastSummary();
+        const ddModal = document.getElementById('deepDiveModal');
+        if (ddModal && ddModal.style.display !== 'none') closeDeepDive();
         // Also close any expanded cards
         document.querySelectorAll('.ticker-card.active, .insight-item.active, .overton-window-item.active').forEach(card => {
           card.classList.remove('active');
