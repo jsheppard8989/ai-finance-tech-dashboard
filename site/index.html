@@ -3119,11 +3119,28 @@
       let insights = [];
       if (typeof dashboardData !== 'undefined' && dashboardData.mainContent && dashboardData.mainContent.insights) {
         insights = dashboardData.mainContent.insights.filter(i => i.display_on_main === 1);
-        insights.sort((a, b) => {
+        const byDate = (a, b) => {
           const dateA = parseSiteDateForSort(a.episode_release_date || a.source_date || a.added_date);
           const dateB = parseSiteDateForSort(b.episode_release_date || b.source_date || b.added_date);
           return dateB - dateA;
-        });
+        };
+        // Ditka publish gate (Dec 16, 2026): once the export tags cards with Ditka's
+        // fields, home shows top picks first, then highest score. Older data.js
+        // without those fields keeps the newest-first order.
+        const hasDitka = insights.some(i => typeof i.top_pick === 'boolean' || typeof i.score === 'number');
+        if (hasDitka) {
+          insights.sort((a, b) => {
+            const topA = a.top_pick === true ? 1 : 0;
+            const topB = b.top_pick === true ? 1 : 0;
+            if (topA !== topB) return topB - topA;
+            const scoreA = typeof a.score === 'number' ? a.score : -1;
+            const scoreB = typeof b.score === 'number' ? b.score : -1;
+            if (scoreA !== scoreB) return scoreB - scoreA;
+            return byDate(a, b);
+          });
+        } else {
+          insights.sort(byDate);
+        }
         insights = insights.slice(0, 12);
       }
       
