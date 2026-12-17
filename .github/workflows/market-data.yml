@@ -41,6 +41,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0  # full history: pipeline strip counts site publishes from git log
 
       - uses: actions/setup-python@v5
         with:
@@ -67,6 +68,15 @@ jobs:
 
       # Trap Map retired Nov 5, 2026; its frozen archive is not refreshed or published.
 
+      # Site Flow strip counts (Dec 16 2026 plumbing): recompute from repo sources so the
+      # homepage counts stay fresh even when a Mac export is skipped. The scoring ledger
+      # (showrunner_scores.json) is not in the repo; when absent the previous sourced value
+      # is kept with its own as-of. The script leaves the file alone if only stamps changed.
+      - name: Refresh Site Flow strip counts
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: python pipeline/refresh_pipeline_strip.py
+
       - name: Validate market JSON files
         if: ${{ !cancelled() }}
         run: |
@@ -76,7 +86,7 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           set -euo pipefail
-          if git diff --quiet -- site/data/market_data.json site/data/liquidity_ticker.json site/data/_raw/liquidity_ticker_history.csv; then
+          if git diff --quiet -- site/data/market_data.json site/data/liquidity_ticker.json site/data/_raw/liquidity_ticker_history.csv site/data/pipeline_strip.json; then
             echo "No market data change."; exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -84,7 +94,7 @@ jobs:
           ts=$(date +%Y-%m-%d-%H%M)
           branch="data/market-data-${ts}"
           git checkout -b "$branch"
-          git add -u -- site/data/market_data.json site/data/liquidity_ticker.json site/data/_raw/liquidity_ticker_history.csv
+          git add -u -- site/data/market_data.json site/data/liquidity_ticker.json site/data/_raw/liquidity_ticker_history.csv site/data/pipeline_strip.json
           git commit -m "Market data refresh ${ts} CT (Actions: GPU spot + forwards, Liquidity Ticker)"
           git push origin "$branch"
           url=$(gh pr create --base main --head "$branch"             --title "Market data refresh ${ts} CT"             --body "Automated by .github/workflows/market-data.yml (run ${GITHUB_RUN_ID}).")

@@ -2333,7 +2333,7 @@ if (typeof module !== 'undefined' && module.exports) {{
 
     # Dec 16 2026: "How this site is built" pipeline strip counts (fail-open; never blocks export).
     try:
-        from pipeline_strip import build as _build_pipeline_strip
+        from refresh_pipeline_strip import refresh as _build_pipeline_strip
         _ps = _build_pipeline_strip()
         print(f"  ✓ Wrote pipeline_strip.json ({ {k: (v or {}).get('value') for k, v in _ps['counts'].items()} })")
     except Exception as _ps_err:  # pragma: no cover

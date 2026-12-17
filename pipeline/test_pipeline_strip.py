@@ -266,3 +266,62 @@ def test_no_bet_or_trade_words_in_strip():
     assert not re.search(r"\bbets?\b", sec, re.I)
     assert "price target" not in sec.lower()
     assert "/workspace/" not in html
+
+
+# ---- Dec 16 2026 plumbing: refresh_pipeline_strip.py sources metadata + refresh hook ----
+REFRESH = PIPELINE / "refresh_pipeline_strip.py"
+WORKFLOW = REPO / ".github" / "workflows" / "market-data.yml"
+COUNT_KEYS = ("feeds", "summaries_week", "summaries_library", "scored_week", "publishes_week")
+
+
+def test_refresh_script_writes_sources_for_every_count(tmp_path):
+    import refresh_pipeline_strip as rps
+    out = tmp_path / "pipeline_strip.json"
+    res = rps.refresh(as_of=date(2026, 12, 16), out_path=out)
+    assert set(res["sources"]) == set(COUNT_KEYS)
+    for k in COUNT_KEYS:
+        s = res["sources"][k]
+        assert s["source"] and s["method"], k
+        assert s["value"] == res["counts"][k]["value"], k
+    assert json.loads(out.read_text())["sources"]["feeds"]["source"] == "podcast_feeds.txt"
+
+
+def test_committed_strip_sources_match_counts():
+    data = json.loads(STRIP.read_text(encoding="utf-8"))
+    assert "sources" in data, "run pipeline/refresh_pipeline_strip.py"
+    for k in COUNT_KEYS:
+        assert data["sources"][k]["value"] == data["counts"][k]["value"], k
+
+
+def test_refresh_is_deterministic_ignoring_stamps(tmp_path):
+    import refresh_pipeline_strip as rps
+    a = rps.refresh(as_of=date(2026, 12, 16), out_path=tmp_path / "a.json")
+    b = rps.refresh(as_of=date(2026, 12, 16), out_path=tmp_path / "b.json")
+    assert rps._without_stamps(a) == rps._without_stamps(b)
+    before = (tmp_path / "a.json").read_text()
+    rps.refresh(as_of=date(2026, 12, 16), out_path=tmp_path / "a.json")
+    assert (tmp_path / "a.json").read_text() == before  # no timestamp-only rewrite
+
+
+def test_unsourced_count_is_marked_unavailable_not_faked(tmp_path, monkeypatch):
+    import pipeline_strip as ps
+    import refresh_pipeline_strip as rps
+    monkeypatch.setattr(ps, "count_scored", lambda *a, **k: None)
+    res = rps.refresh(as_of=date(2026, 12, 16), out_path=tmp_path / "none.json")
+    assert res["counts"]["scored_week"]["value"] is None
+    assert res["counts"]["scored_week"]["unavailable"] is True
+    assert res["sources"]["scored_week"]["status"] == "unavailable"
+
+
+def test_refresh_hook_is_wired():
+    assert REFRESH.exists()
+    assert "refresh_pipeline_strip" in (PIPELINE / "export_data.py").read_text()
+    wf = WORKFLOW.read_text()
+    assert "pipeline/refresh_pipeline_strip.py" in wf
+    assert "site/data/pipeline_strip.json" in wf
+    assert "fetch-depth: 0" in wf
+
+
+def test_homepage_hides_unavailable_counts():
+    html = INDEX.read_text(encoding="utf-8")
+    assert "v.value == null" in html and "box.hidden = true" in html

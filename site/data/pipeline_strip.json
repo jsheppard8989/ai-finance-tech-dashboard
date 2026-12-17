@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-16T19:18:43-06:00",
+  "generated_at": "2026-12-16T23:06:31-06:00",
   "as_of_date": "2026-12-16",
   "window": {
     "start": "2026-12-10",
@@ -15,7 +15,7 @@
     },
     "scored_week": {
       "value": 24,
-      "as_of": "2026-12-16T19:18:02-06:00",
+      "as_of": "2026-12-16T21:23:50-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
         "2026-12-10",
@@ -38,12 +38,67 @@
     },
     "publishes_week": {
       "value": 16,
-      "as_of": "2026-12-16T19:18:43-06:00",
+      "as_of": "2026-12-16T12:15:50-06:00",
       "source": "git history of origin/main",
       "window": [
         "2026-12-10",
         "2026-12-16"
       ]
     }
-  }
+  },
+  "sources": {
+    "feeds": {
+      "source": "podcast_feeds.txt",
+      "method": "number of active feed URLs (lines starting with http)",
+      "label": "podcast feeds checked",
+      "value": 12,
+      "as_of": "2026-11-19T11:01:19-06:00",
+      "status": "fresh"
+    },
+    "summaries_week": {
+      "source": "site/data/podcast_summaries.json",
+      "method": "summaries whose episode_date falls in the trailing 7-day window",
+      "label": "summaries live (window episodes)",
+      "value": 23,
+      "as_of": "2026-12-16T12:14:31-06:00",
+      "status": "fresh",
+      "window": [
+        "2026-12-10",
+        "2026-12-16"
+      ]
+    },
+    "summaries_library": {
+      "source": "site/data/podcast_summaries.json",
+      "method": "total number of summaries in the library",
+      "label": "summaries in the library",
+      "value": 591,
+      "as_of": "2026-12-16T12:14:31-06:00",
+      "status": "fresh"
+    },
+    "scored_week": {
+      "source": "showrunner_scores.json (episode scoring ledger)",
+      "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
+      "label": "episodes scored (window)",
+      "value": 24,
+      "as_of": "2026-12-16T21:23:50-06:00",
+      "status": "fresh",
+      "window": [
+        "2026-12-10",
+        "2026-12-16"
+      ]
+    },
+    "publishes_week": {
+      "source": "git history of origin/main",
+      "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
+      "label": "site publishes (window)",
+      "value": 16,
+      "as_of": "2026-12-16T12:15:50-06:00",
+      "status": "fresh",
+      "window": [
+        "2026-12-10",
+        "2026-12-16"
+      ]
+    }
+  },
+  "sources_note": "Each count is computed by pipeline/refresh_pipeline_strip.py from the listed source; as_of is when that source was last updated."
 }

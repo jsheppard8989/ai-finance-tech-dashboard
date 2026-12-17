@@ -1194,6 +1194,28 @@ def git_push(commit_msg: str, pathspecs=None) -> bool:
                 )
                 return False
 
+        # Dec 16 2026 plumbing: skip empty Mac export PRs. If site/ differs from HEAD only by
+        # volatile churn (timestamps, cache busters, renumbered podcast guest ids), restore
+        # site/ to HEAD and do not commit, push or open a publish PR.
+        if pathspecs and all(str(p).rstrip("/") == "site" for p in pathspecs):
+            try:
+                from export_semantic_diff import semantic_changes, discard_site_churn
+                _sem_changed, _sem_paths = semantic_changes(WORKSPACE, ("site",))
+            except Exception as e:
+                _sem_changed, _sem_paths = True, [f"semantic diff unavailable: {e}"]
+            if not _sem_changed:
+                _dirty = subprocess.run(["git", "status", "--porcelain", "--", "site"],
+                                        capture_output=True, text=True, cwd=WORKSPACE).stdout.strip()
+                if _dirty:
+                    discard_site_churn(WORKSPACE, ("site",))
+                    print("Nothing changed: site/ export only touched timestamps/cache busters; "
+                          "reverted that churn and skipped commit/PR.")
+                    return True
+                # Clean tree: fall through so any earlier unpushed local commit still gets pushed.
+            elif _sem_paths and not str(_sem_paths[0]).startswith("semantic diff"):
+                print(f"  Semantic site changes in: {', '.join(_sem_paths[:12])}"
+                      + (" ..." if len(_sem_paths) > 12 else ""))
+
         status_cmd = ["git", "status", "--porcelain"]
         if pathspecs:
             status_cmd.extend(["--"] + list(pathspecs))

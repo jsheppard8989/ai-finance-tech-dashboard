@@ -2230,7 +2230,14 @@
         };
         Object.keys(map).forEach(function (k) {
           var v = map[k][0];
-          if (!v || v.value == null) return;
+          if (!v) return;
+          if (v.value == null) {
+            // Count could not be sourced (refresh_pipeline_strip.py marked it unavailable): hide it.
+            document.querySelectorAll('.built [data-ps="' + k + '"], .built [data-ps-lbl="' + k + '"], .built [data-ps-asof="' + k + '"]').forEach(function (el) {
+              var box = el.closest('.cnt') || el; box.hidden = true;
+            });
+            return;
+          }
           set('.built [data-ps="' + k + '"]', String(v.value));
           if (map[k][1]) set('.built [data-ps-lbl="' + k + '"]', map[k][1]);
           set('.built [data-ps-asof="' + k + '"]', map[k][2] + md(v.as_of));
