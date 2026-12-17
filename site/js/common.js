@@ -288,7 +288,7 @@ function podcastNamedSpeaker(item) {
 /** Ditka89's showrunner score, when the export has attached one; null otherwise. */
 function podcastCardScore(item) {
   if (!item) return null;
-  var keys = ['score', 'showrunner_score', 'ditka_score', 'total_score'];
+  var keys = ['score', 'showrunner_score', 'redteam_score', 'ditka_score', 'total_score'];
   for (var i = 0; i < keys.length; i++) {
     var v = item[keys[i]];
     if (v === null || v === undefined || v === '') continue;
@@ -307,7 +307,7 @@ function podcastScoreBadgeHTML(item) {
   var s = podcastCardScore(item);
   if (s === null) return '';
   var top = isPodcastTopPick(item);
-  return '<div class="pc-score' + (top ? ' pc-top-pick' : '') + '" title="Ditka89 insight score, 0-100' +
+  return '<div class="pc-score' + (top ? ' pc-top-pick' : '') + '" title="Insight score, 0-100' +
     (top ? ' (top pick)' : '') + '"><b>' + s + '</b><span>' + (top ? 'Top pick' : 'Score') + '</span></div>';
 }
 
@@ -453,7 +453,7 @@ function podcastDeepDiveSourceLine(item, dateStr) {
   var who = podcastNamedSpeaker(item);
   if (who) bits.push(who);
   var s = podcastCardScore(item);
-  if (s !== null) bits.push('Ditka score ' + s + (isPodcastTopPick(item) ? ' (top pick)' : ''));
+  if (s !== null) bits.push('Score ' + s + (isPodcastTopPick(item) ? ' (top pick)' : ''));
   return bits.join(' \u2022 ');
 }
 
@@ -475,7 +475,10 @@ function generatePodcastDeepDiveHTML(item, dd) {
       var m = l.match(/^([^:]{2,80}):\s+([\s\S]+)$/);
       if (m) {
         var who = cleanSpeakerName(m[1]);
-        return '<div><b>' + escapeDeepDiveText(who) + ':</b> ' + escapeDeepDiveText(m[2]) + '</div>';
+        if (who && !isGenericSpeaker(who)) {
+          return '<div><b>' + escapeDeepDiveText(who) + ':</b> ' + escapeDeepDiveText(m[2]) + '</div>';
+        }
+        return '<div>' + escapeDeepDiveText(m[2]) + '</div>';
       }
       return '<div>' + escapeDeepDiveText(l) + '</div>';
     });
