@@ -52,7 +52,7 @@ PRIVATE_RE = re.compile(
 )
 QUOTE_RE = re.compile(r"[\"“”]")
 INTERNAL_RE = re.compile(r"\b(contradiction|shallow|broken|bug|error|wrong|fail\w*|plumbing|hotfix|revert|complaint|audit)\b", re.I)  # Red Team (PR #1132): internal-critique headings are not public product calls.
-RESEARCH_PAGES = ("power-bottleneck.html", "compute-thesis.html", "healthcare.html", "qqq-filter.html")
+RESEARCH_PAGES = ("ai-borrowers.html", "power-bottleneck.html", "compute-thesis.html", "healthcare.html", "qqq-filter.html")  # ai-borrowers.html published Dec 17, 2026
 
 
 # ---------------------------------------------------------------- helpers
@@ -265,7 +265,7 @@ def now_ric(now: datetime, cdir: Optional[Path] = None) -> Optional[dict]:
 def _page_date(html: str) -> Optional[tuple[date, str]]:
     """Newest dated 'Updated/Revised/As of/First published Mon D, YYYY' line on a research page."""
     best = None
-    for m in re.finditer(r"(Updated|Revised|As of|First published|Published)\s+([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2}),\s+(\d{4})", html):
+    for m in re.finditer(r"(Updated|Revised|As of|First published|Published):?\s+([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2}),\s+(\d{4})", html):
         try:
             d = date(int(m.group(4)), MON.index(m.group(2)) + 1, int(m.group(3)))
         except ValueError:

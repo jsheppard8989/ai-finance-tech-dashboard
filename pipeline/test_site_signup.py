@@ -35,7 +35,7 @@ RETIRED_PAGES = [
     "lrcx-paid-to-wait.html",
     "mu-memory-cycle.html",
 ]
-OTHER_PAGES = ["compute-thesis.html", "healthcare.html", "qqq-filter.html", "archive.html", "debait.html"] + RETIRED_PAGES
+OTHER_PAGES = ["ai-borrowers.html", "compute-thesis.html", "healthcare.html", "qqq-filter.html", "archive.html", "debait.html"] + RETIRED_PAGES
 ALL_PAGES = ["index.html"] + FROZEN_PAGES + OTHER_PAGES
 NON_FROZEN_PAGES = ["index.html"] + OTHER_PAGES
 

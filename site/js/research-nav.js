@@ -6,6 +6,7 @@
  */
 (function () {
   var RESEARCH_PAGES = [
+    { label: 'Which AI Borrowers Feel Tighter Money First? The Ones Whose Debt Rests on the Company Itself', href: 'ai-borrowers.html' },
     { label: 'Who Owns the Energized Megawatt?', href: 'power-bottleneck.html' },
     { label: 'Who Keeps the Profit from the AI Compute Shortage', href: 'compute-thesis.html' },
     { label: 'Healthcare Abundance', href: 'healthcare.html' },
