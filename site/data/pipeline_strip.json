@@ -1,10 +1,10 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-17T00:06:16-06:00",
-  "as_of_date": "2026-12-16",
+  "generated_at": "2026-12-17T04:31:23-06:00",
+  "as_of_date": "2026-12-17",
   "window": {
-    "start": "2026-12-10",
-    "end": "2026-12-16",
+    "start": "2026-12-11",
+    "end": "2026-12-17",
     "days": 7
   },
   "counts": {
@@ -14,21 +14,21 @@
       "source": "podcast_feeds.txt"
     },
     "scored_week": {
-      "value": 24,
+      "value": 18,
       "as_of": "2026-12-16T21:23:50-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
-        "2026-12-10",
-        "2026-12-16"
+        "2026-12-11",
+        "2026-12-17"
       ]
     },
     "summaries_week": {
-      "value": 23,
+      "value": 16,
       "as_of": "2026-12-16T12:14:31-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
-        "2026-12-10",
-        "2026-12-16"
+        "2026-12-11",
+        "2026-12-17"
       ]
     },
     "summaries_library": {
@@ -41,8 +41,8 @@
       "as_of": "2026-12-16T12:15:50-06:00",
       "source": "git history of origin/main",
       "window": [
-        "2026-12-10",
-        "2026-12-16"
+        "2026-12-11",
+        "2026-12-17"
       ]
     }
   },
@@ -55,7 +55,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "20m ago"
+      "when": "4h ago",
+      "carried_forward": true
     },
     "ditka": {
       "now": "summarizing Latent Space: The AI Engineer Podcast: How Harbor Became the Standard for AI Agent Evals \u2014 Alex Sha\u2026",
@@ -95,27 +96,27 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "1h ago"
+      "when": "Dec 16"
     },
     "redteam": {
-      "now": "scored 5 episodes. 3 matched Ditka.",
+      "now": "scored 4 episodes. 3 matched Ditka.",
       "now_as_of": "2026-12-16T19:22:38-06:00",
       "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
       "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "4h ago"
+      "when": "Dec 16"
     },
     "tony": {
-      "now": "shipped #1131.",
-      "now_as_of": "2026-12-16T23:55:44-06:00",
+      "now": "shipped #1133.",
+      "now_as_of": "2026-12-17T00:12:49-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "10m ago"
+      "when": "4h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -132,12 +133,12 @@
       "source": "site/data/podcast_summaries.json",
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
-      "value": 23,
+      "value": 16,
       "as_of": "2026-12-16T12:14:31-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-10",
-        "2026-12-16"
+        "2026-12-11",
+        "2026-12-17"
       ]
     },
     "summaries_library": {
@@ -152,12 +153,12 @@
       "source": "showrunner_scores.json (episode scoring ledger)",
       "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
       "label": "episodes scored (window)",
-      "value": 24,
+      "value": 18,
       "as_of": "2026-12-16T21:23:50-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-10",
-        "2026-12-16"
+        "2026-12-11",
+        "2026-12-17"
       ]
     },
     "publishes_week": {
@@ -168,8 +169,8 @@
       "as_of": "2026-12-16T12:15:50-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-10",
-        "2026-12-16"
+        "2026-12-11",
+        "2026-12-17"
       ]
     }
   },
