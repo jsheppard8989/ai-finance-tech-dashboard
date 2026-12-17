@@ -67,7 +67,7 @@ SOURCE_DOCS = {
     },
 }
 
-STAMP_KEYS = {"generated_at", "as_of"}
+STAMP_KEYS = {"generated_at", "as_of", "when"}  # "when" is the relative stamp text, recomputed live on the page
 
 
 def _is_shallow(repo: Path) -> bool:

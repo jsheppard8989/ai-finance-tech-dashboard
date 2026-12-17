@@ -327,3 +327,148 @@ def test_refresh_hook_is_wired():
 def test_homepage_hides_unavailable_counts():
     html = INDEX.read_text(encoding="utf-8")
     assert "v.value == null" in html and "box.hidden = true" in html
+
+
+# ---- Dec 16 2026 11:48 PM CT (Jared): live "Now" lines on the 7 team cards and panels ----
+BOT_IDS = [b[0] for b in EXPECTED]
+
+
+def _tn():
+    import team_now
+    return team_now
+
+
+def test_now_fields_for_all_seven_bots():
+    data = json.loads(STRIP.read_text(encoding="utf-8"))
+    assert set(data["bots"]) == set(BOT_IDS)
+    for bot, e in data["bots"].items():
+        for k in ("now", "now_as_of", "now_source", "template", "show_now", "show_stamp", "inline_when"):
+            assert k in e, (bot, k)
+        assert e["now"] and e["now_source"], bot
+        assert e["template"] in ("primary", "second", "fallback"), bot
+        if e["template"] == "fallback":
+            assert e["show_now"] is False and e["show_stamp"] is False, bot
+        else:
+            assert e["show_now"] is True and e["now_as_of"], bot
+    tony = data["bots"]["tony"]
+    if tony["template"] == "primary":
+        assert tony["inline_when"] is True and tony["show_stamp"] is False
+
+
+def test_now_lines_rendered_on_every_card_and_panel():
+    html = INDEX.read_text(encoding="utf-8")
+    data = json.loads(STRIP.read_text(encoding="utf-8"))
+    for bot in BOT_IDS:
+        assert html.count(f'data-now="{bot}"') == 1, bot
+        assert html.count(f'data-now-panel="{bot}"') == 1, bot
+    for bot, e in data["bots"].items():
+        shown = e["now"].replace('"', "&quot;")
+        assert shown in html or e["now"] in html, bot
+        if not e["show_now"]:
+            m = re.search(r'data-now="' + bot + r'">(.*?)</span></button>', html, re.S)
+            assert m and "Now:" not in m.group(1), bot
+
+
+def test_title_cut_at_60_with_ellipsis():
+    tn = _tn()
+    long = "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest"
+    out = tn.cut_title(long)
+    assert out.endswith("…") and len(out) <= 61
+    assert tn.cut_title("Short title") == "Short title"
+    assert tn.cut_title("x" * 60) == "x" * 60
+
+
+def test_singular_and_plural():
+    tn = _tn()
+    assert tn.plural(1, "episode") == "1 episode"
+    assert tn.plural(3, "episode") == "3 episodes"
+    assert tn.plural(1, "page") == "1 page"
+    assert tn.plural(1, "angle") == "1 angle"
+    assert tn.plural(1, "update") == "1 update"
+
+
+def test_older_than_7_days_uses_fallback_without_now(tmp_path):
+    tn = _tn()
+    from datetime import datetime
+    cdir = tmp_path / "commentary"
+    cdir.mkdir()
+    (cdir / "2026-12-01.md").write_text("**Published Tue Dec 1, 2026, 6:00 PM CT.**\n", encoding="utf-8")
+    now = datetime(2026, 12, 16, 23, 0, tzinfo=tn.ps.CT)
+    e = tn.now_ric(now, cdir)
+    assert e["template"] == "fallback" and e["show_now"] is False
+    assert e["now"] == "reading the week's tape."
+    (cdir / "2026-12-10.md").write_text("**Published Thu Dec 10, 2026, 8:09 PM CT.**\n", encoding="utf-8")
+    e = tn.now_ric(now, cdir)
+    assert e["template"] == "second" and e["show_now"] is True
+    assert e["now"] == "recap for week of Dec 10 is out."
+
+
+def test_privacy_filter_blocks_private_and_trade_text():
+    tn = _tn()
+    for bad in ["JG trade desk page", "paper book reset", "positions update", "ticker call", "a bet on AI",
+                "/workspace/cos/decisions.md", "ANT stop hit", "100k cash"]:
+        assert not tn.safe_text(bad), bad
+        assert tn._entry("wendy", bad, None, "x", "second", tn.ps._now_ct()) is None, bad
+    assert tn.safe_text("logged Jared's call on Dec 10 thesis too shallow.")
+    blob = STRIP.read_text(encoding="utf-8") + INDEX.read_text(encoding="utf-8")
+    bots = json.loads(STRIP.read_text(encoding="utf-8"))["bots"]
+    for e in bots.values():
+        assert tn.safe_text(e["now"]) and tn.safe_text(e["now_source"]), e
+    assert "/workspace" not in json.dumps(bots)
+    assert not re.search(r"\bbets?\b", json.dumps(bots), re.I)
+
+
+def test_wendy_uses_latest_public_safe_heading_and_carries_forward_when_absent(tmp_path, monkeypatch):
+    tn = _tn()
+    from datetime import datetime
+    f = tmp_path / "decisions.md"
+    f.write_text(
+        "## 2026-12-16 10:00 PM CT — voice pass + focus line\n"
+        "## 2026-12-16 10:46 PM CT — JG trade desk page coming to Tony\n"
+        "## 2026-12-16 11:00 PM CT — Jared: \"quoted call\"\n",
+        encoding="utf-8")
+    now = datetime(2026, 12, 16, 23, 30, tzinfo=tn.ps.CT)
+    e = tn.now_wendy(now, f)
+    assert e["now"] == "logged Jared's call on voice pass + focus line."
+    assert tn.now_wendy(now, tmp_path / "missing.md") is None
+    prev = {"wendy": dict(e)}
+    bots = tn.build_bots(now=now, prev_bots=prev)
+    assert set(bots) == set(BOT_IDS)
+
+
+def test_when_text_relative_ct():
+    tn = _tn()
+    from datetime import datetime
+    now = datetime(2026, 12, 16, 23, 30, tzinfo=tn.ps.CT)
+    assert tn.when_text(datetime(2026, 12, 16, 21, 30, tzinfo=tn.ps.CT), now) == "2h ago"
+    assert tn.when_text(datetime(2026, 12, 16, 9, 40, tzinfo=tn.ps.CT), now) == "today 9:40 AM CT"
+    assert tn.when_text(datetime(2026, 12, 15, 22, 25, tzinfo=tn.ps.CT), now) == "Dec 15"
+
+
+def test_wendy_skips_internal_critique_headings(tmp_path):
+    tn = _tn()
+    from datetime import datetime
+    f = tmp_path / "decisions.md"
+    f.write_text(
+        "## 2026-12-16 11:30 PM CT — voice pass + focus line\n"
+        "## 2026-12-16 11:51 PM CT — Ric Dec 10 recap contradiction\n"
+        "## 2026-12-16 11:52 PM CT — Dec 10 thesis too shallow\n"
+        "## 2026-12-16 11:53 PM CT — Publish guard broken on homepage\n"
+        "## 2026-12-16 11:54 PM CT — Hotfix for failed deploy\n",
+        encoding="utf-8")
+    now = datetime(2026, 12, 16, 23, 59, tzinfo=tn.ps.CT)
+    e = tn.now_wendy(now, f)
+    assert e["now"] == "logged Jared's call on voice pass + focus line."
+    for word in ("contradiction", "Shallow", "broken", "bug", "error", "wrong", "failure", "plumbing",
+                 "hotfix", "revert", "complaint", "audit"):
+        assert tn.INTERNAL_RE.search(word), word
+    assert not tn.INTERNAL_RE.search("team cards live detail")
+    live = json.loads(STRIP.read_text(encoding="utf-8"))["bots"]["wendy"]["now"]
+    assert not tn.INTERNAL_RE.search(live), live
+
+
+def test_client_replaces_stale_now_line_with_fallback():
+    html = INDEX.read_text(encoding="utf-8")
+    assert "(now - t) > 7 * 86400e3)) {" in html
+    assert "FALLBACK[bot]" in html and "show_now: false" in html
+    assert "stale: keep the rendered line" not in html
