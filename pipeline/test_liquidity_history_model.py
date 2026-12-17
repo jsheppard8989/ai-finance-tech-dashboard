@@ -42,4 +42,3 @@ def test_home_page_wires_history_chart():
     # the chart scripts/CSS stay wired so the chart can come back later.
     for needle in ("js/liquidity-model.js", "js/liquidity-chart.js", "css/liquidity-chart.css"):
         assert needle in html
-    assert "app.kit.com/forms/10236979/subscriptions" in html

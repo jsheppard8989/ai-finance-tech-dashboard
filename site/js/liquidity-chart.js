@@ -53,17 +53,9 @@
       '<p class="lp-note" id="lp-short-note" hidden></p>' +
       '<p class="lp-note" id="lp-view-note"></p>' +
       '<p class="lp-note lp-fine">Each input is compared with its own past year (a z-score, capped at \u00b13). The score is the average of the six, flipped and scaled to \u00b1100, so negative means Risk-Off. Net Liquidity is flipped so that a higher line always means more Risk-Off. In-house model, not advice. Market liquidity gauge only.</p>' +
-      '</div>' +
-      '<div class="lp-foot"><span>Want new research in your inbox?</span><button type="button" class="lp-link" id="lp-to-signup">Sign up by email \u2193</button></div>';
+      '</div>';
     document.body.appendChild(dlg);
     dlg.querySelector('#lp-close').addEventListener('click', close);
-    dlg.querySelector('#lp-to-signup').addEventListener('click', function () {
-      close();
-      var t = document.getElementById('signup');
-      if (t) t.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      var f = document.getElementById('signup-email');
-      if (f) setTimeout(function () { f.focus({ preventScroll: true }); }, 400);
-    });
     dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
     dlg.addEventListener('close', function () {
       document.body.classList.remove('lp-open');
