@@ -3807,6 +3807,12 @@
       "set": {
         "term": "Genie"
       }
+    },
+    {
+      "id": 400,
+      "scope": "overton",
+      "drop": true,
+      "_note": "Dec 16 2026 G: 'Japanese paradox' = ASR error for 'Jevons paradox' (ep 611 Citrini; ep 778 host Lisha Li). Duplicate of Overton 11; drop."
     }
   ],
   "global_replacements": [

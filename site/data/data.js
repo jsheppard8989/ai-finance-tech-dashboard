@@ -22708,24 +22708,6 @@ const dashboardData = {
       "last_mentioned_speaker": "Ali Ghodsi"
     },
     {
-      "id": 400,
-      "term": "Japanese paradox",
-      "description": "A situation where lower task costs from better AI do not translate into proportionally higher usage. The guest uses this idea to argue token demand may be less elastic than investors expect.",
-      "first_detected_date": "2026-10-25",
-      "last_mentioned_date": "2026-12-10",
-      "mention_count": 4,
-      "source_podcasts": null,
-      "status": "active",
-      "investment_implications": "Weakens bull cases that assume cheaper AI automatically produces explosive demand growth.",
-      "display_on_main": 0,
-      "archived_date": null,
-      "archived_reason": null,
-      "first_detected_episode_id": 611,
-      "first_detected_speaker": "Citrini",
-      "last_mentioned_episode_id": 778,
-      "last_mentioned_speaker": "Nicole Fitzgerald"
-    },
-    {
       "id": 322,
       "term": "GPT wrapper",
       "description": "A product that mainly layers a user interface or workflow on top of a foundation model without creating meaningful proprietary differentiation.",
