@@ -96,10 +96,12 @@ def test_build_home_bundle_keeps_only_home_items():
 
 
 def test_homepage_cards_open_compact():
+    # Dec 16 2026 (Jared, 7:16 PM CT): the compact card is now the new podcast card (thesis,
+    # 3-4 bullets, one quote, Deep dive button); the full recap lives in the deep dive.
     html = _index()
-    assert ".insight-item:not(.active) .insight-recap p:not(:first-child)" in html
-    assert ".insight-item:not(.active) .insight-quotes" in html
-    assert "insight-more" in html
+    assert "renderPodcastCardHTML(insight, dateStr)" in html
+    assert "#insights-container .pc-meat" in html
+    assert "generatePodcastDeepDiveHTML(insight, deepDive)" in html
 
 
 def test_cache_bump_covers_home_bundle(tmp_path, monkeypatch):
