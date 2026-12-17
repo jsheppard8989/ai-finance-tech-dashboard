@@ -2298,6 +2298,14 @@ if (typeof module !== 'undefined' && module.exports) {{
     }, site_dir / 'home_data.js')
     print(f"  ✓ Wrote home_data.js for index.html ({home_bytes:,} bytes)")
 
+    # Dec 16 2026: "How this site is built" pipeline strip counts (fail-open; never blocks export).
+    try:
+        from pipeline_strip import build as _build_pipeline_strip
+        _ps = _build_pipeline_strip()
+        print(f"  ✓ Wrote pipeline_strip.json ({ {k: (v or {}).get('value') for k, v in _ps['counts'].items()} })")
+    except Exception as _ps_err:  # pragma: no cover
+        print(f"  ⚠ pipeline_strip.json not refreshed: {_ps_err}")
+
     # Jared 2026-11-24: FLAG ONLY, after the publish artifact is written. The
     # checker sees final overridden cards but cannot gate or alter data.js.
     run_publish_quote_check_fail_open(main_content, db)
