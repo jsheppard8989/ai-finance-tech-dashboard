@@ -38,5 +38,7 @@ def test_js_history_latest_score_matches_published_ticker():
 
 def test_home_page_wires_history_chart():
     html = (SITE / "index.html").read_text()
-    for needle in ("lt-history-btn", "js/liquidity-model.js", "js/liquidity-chart.js", "css/liquidity-chart.css"):
+    # The ticker strip (with its History button) left the home page on Dec 16, 2026;
+    # the chart scripts/CSS stay wired so the chart can come back later.
+    for needle in ("js/liquidity-model.js", "js/liquidity-chart.js", "css/liquidity-chart.css"):
         assert needle in html
