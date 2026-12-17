@@ -347,7 +347,11 @@ def test_now_fields_for_all_seven_bots():
         assert e["now"] and e["now_source"], bot
         assert e["template"] in ("primary", "second", "fallback"), bot
         if e["template"] == "fallback":
-            assert e["show_now"] is False and e["show_stamp"] is False, bot
+            assert e["show_now"] is False, bot
+            if bot == "scout" and e["now"].startswith("Last: "):
+                assert e["show_stamp"] is True and e["now_as_of"], bot  # Scout >7d shows the last piece's date
+            else:
+                assert e["show_stamp"] is False, bot
         else:
             assert e["show_now"] is True and e["now_as_of"], bot
     tony = data["bots"]["tony"]
@@ -472,3 +476,35 @@ def test_client_replaces_stale_now_line_with_fallback():
     assert "(now - t) > 7 * 86400e3)) {" in html
     assert "FALLBACK[bot]" in html and "show_now: false" in html
     assert "stale: keep the rendered line" not in html
+
+
+def test_scout_older_than_7_days_shows_last_published_piece(tmp_path):
+    # Wendy (Dec 17 2026, follow-up on PR #1132): Scout >7d shows 'Last: {title}' + date, not the data-less quiet line.
+    tn = _tn()
+    from datetime import datetime
+    site = tmp_path / "site"
+    site.mkdir()
+    (site / "power-bottleneck.html").write_text(
+        "<title>Who Owns the Energized Megawatt?</title><p>Updated Nov 30, 2026: lead fix</p>", encoding="utf-8")
+    (site / "compute-thesis.html").write_text(
+        "<title>Who Keeps the Profit from the AI Compute Shortage</title><p>Revised Oct 24, 2026</p>", encoding="utf-8")
+    now = datetime(2026, 12, 16, 23, 30, tzinfo=tn.ps.CT)
+    e = tn.now_scout(now, site)
+    assert e["template"] == "fallback" and e["show_now"] is False and e["show_stamp"] is True
+    assert e["now"] == "Last: Who Owns the Energized Megawatt?"
+    assert e["when"] == "Nov 30" and e["now_as_of"].startswith("2026-11-30")
+    assert "digging" not in e["now"]
+    # within 7 days the normal 'published' line is unchanged
+    e = tn.now_scout(datetime(2026, 12, 3, 12, 0, tzinfo=tn.ps.CT), site)
+    assert e["template"] == "second" and e["now"] == 'published "Who Owns the Energized Megawatt?".'
+    live = json.loads(STRIP.read_text(encoding="utf-8"))["bots"]["scout"]
+    if live["template"] == "fallback":
+        assert live["now"].startswith("Last: "), live
+    html = INDEX.read_text(encoding="utf-8")
+    assert "digging for the next piece." not in html.replace("Angles worth digging into.", "")
+
+
+def test_client_scout_stale_line_becomes_last_piece():
+    html = INDEX.read_text(encoding="utf-8")
+    assert "bot === 'scout'" in html
+    assert "'Last: ' + pm[1]" in html

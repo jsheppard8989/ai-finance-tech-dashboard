@@ -10,6 +10,7 @@ Rules
   (False for Tony's primary, where {when} sits inside the line), inline_when (Tony primary),
   when (static CT fallback text for the stamp; the page recomputes it live from now_as_of).
 - Newest event older than 7 days (or missing) -> the fallback line, no "Now".
+  Scout exception (Wendy, Dec 17 2026): >7 days -> 'Last: {latest published piece title}' with its date stamp.
 - Titles cut at 60 characters with "…". Singular when n = 1.
 - Privacy filter: anything mentioning JG, the trade desk, dragonfly, paper book, positions, tickers,
   ANT, stops, cash, the word "bet", quotes, or a box path is never used; the next template/fallback is.
@@ -295,10 +296,16 @@ def now_scout(now: datetime, site: Optional[Path] = None) -> Optional[dict]:
         return None
     ts = datetime(best[0].year, best[0].month, best[0].day, 12, 0, tzinfo=ps.CT)
     if not _fresh(ts, now):
-        fb = _fallback("scout", now)
-        fb["now_as_of"] = ps._iso(ts)
-        fb["now_source"] = f"fallback: newest research piece site/{best[2]} ({best[3]} {MON[best[0].month-1]} {best[0].day}, {best[0].year}) is more than 7 days old"
-        return fb
+        # Wendy (Dec 17 2026, follow-up on PR #1132): the >7d quiet line has no data behind it.
+        # Show the last real published piece and its date instead: 'Last: {title}' + ' · {date}', no "Now:".
+        e = _entry("scout", f"Last: {cut_title(best[1])}", ts,
+                   f"site/{best[2]}: newest research piece ({best[3]} {MON[best[0].month-1]} {best[0].day}, {best[0].year}), more than 7 days old",
+                   "fallback", now)
+        if e is None:
+            return None
+        e["show_stamp"] = True
+        e["when"] = f"{MON[best[0].month-1]} {best[0].day}"
+        return e
     return _entry("scout", f'published "{cut_title(best[1])}".', ts,
                   f"site/{best[2]}: newest research piece ({best[3]} date on the page)", "second", now)
 
