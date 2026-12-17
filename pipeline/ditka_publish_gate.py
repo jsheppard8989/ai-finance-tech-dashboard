@@ -11,7 +11,11 @@ scores, replays or the cap; it reads Ditka's fields:
   publish               false -> blocked (reasons: score_lt_50, replay, show_cap)
   publish_block_reason  why
   top_pick              published, score >= 65, >= 2 insight marks
-  score                 same as total_score
+  score                 the gate score: Red Team 2.0's score when it has scored
+                        the episode, otherwise Ditka's (see gate_score_source)
+  ditka_score           Ditka's own score (same as total_score)
+  redteam_score         Red Team 2.0's score, null until Red Team scores it
+  gate_score_source     'redteam' or 'ditka': whose score the gate used
   is_replay, week_ct, insight_marks, replay_status
 
 Where the gate applies at export:
@@ -28,7 +32,8 @@ Where the gate applies at export:
   * Older episodes already exported: they STAY in the archive and in
     podcast_summaries.json even if they now fail the gate. Nothing is deleted.
   * Every matched record gets publish, publish_block_reason, top_pick, score,
-    ditka_score, is_top_pick and ditka_replay so the site can sort/display.
+    is_top_pick and ditka_replay, plus ditka_score, redteam_score and
+    gate_score_source when Ditka's file carries them (never aliased from score).
 
 Score sources (re-read on every export; first readable wins):
   --ledger/--scores args, then env DITKA_SCORES_PATH, DITKA_LEDGER_PATH,
@@ -71,10 +76,13 @@ HOME_SLOTS = 12
 BOX_SCORES = Path("/workspace/cos/showrunner/runs/showrunner_scores.json")
 BOX_LEDGER = Path("/workspace/cos/showrunner/ledger.db")
 
+# The ledger stores the gate score as gate_score (the JSON snapshot calls it score).
 GATE_COLUMNS = (
     "guid, url, feed_name, title, published_at, total_score, decision, published_summary_id, "
-    "publish, publish_block_reason, top_pick, score, is_replay, week_ct"
+    "publish, publish_block_reason, top_pick, gate_score AS score, is_replay, week_ct, "
+    "ditka_score, redteam_score, gate_score_source"
 )
+GATE_COLUMNS_SCORE = GATE_COLUMNS.replace("gate_score AS score", "score")
 BASE_COLUMNS = (
     "guid, url, feed_name, title, published_at, total_score, decision, published_summary_id"
 )
@@ -154,6 +162,11 @@ class GateRow:
     is_replay: Optional[bool] = None
     week_ct: str = ""
     derived: bool = False
+    ditka_score: Optional[float] = None
+    redteam_score: Optional[float] = None
+    gate_score_source: Optional[str] = None
+    has_ditka_score: bool = False
+    has_redteam_score: bool = False
 
 
 @dataclass
@@ -195,6 +208,11 @@ def _row_from_mapping(d: Any) -> Optional[GateRow]:
         top_pick=_as_bool(d.get("top_pick")) if "top_pick" in d else None,
         is_replay=_as_bool(d.get("is_replay")) if "is_replay" in d else None,
         week_ct=str(d.get("week_ct") or ""),
+        ditka_score=_as_float(d.get("ditka_score")) if "ditka_score" in d else _as_float(d.get("total_score")),
+        redteam_score=_as_float(d.get("redteam_score")),
+        gate_score_source=(str(d.get("gate_score_source")).strip() or None) if d.get("gate_score_source") else None,
+        has_ditka_score="ditka_score" in d or d.get("total_score") is not None,
+        has_redteam_score="redteam_score" in d,
     )
 
 
@@ -224,9 +242,14 @@ def _read_ledger(path: Path) -> list:
     con = sqlite3.connect(path.resolve().as_uri() + "?mode=ro", uri=True)
     try:
         con.row_factory = sqlite3.Row
-        try:
-            raw = con.execute(f"SELECT {GATE_COLUMNS} FROM episodes").fetchall()
-        except sqlite3.OperationalError:
+        raw = None
+        for q in (GATE_COLUMNS, GATE_COLUMNS_SCORE):
+            try:
+                raw = con.execute(f"SELECT {q} FROM episodes").fetchall()
+                break
+            except sqlite3.OperationalError:
+                continue
+        if raw is None:
             raw = con.execute(f"SELECT {BASE_COLUMNS} FROM episodes").fetchall()
         return [r for r in (_row_from_mapping(dict(x)) for x in raw) if r]
     finally:
@@ -391,6 +414,11 @@ class Verdict:
     is_replay: Optional[bool]
     previously_published: bool
     match: str = ""
+    ditka_score: Optional[float] = None
+    redteam_score: Optional[float] = None
+    gate_score_source: Optional[str] = None
+    has_ditka_score: bool = False
+    has_redteam_score: bool = False
 
     @property
     def cleared(self) -> bool:
@@ -430,7 +458,10 @@ def build_verdicts(episodes: list, src: GateSource, previously_published: set) -
             reason = row.publish_block_reason if pub is False else (None if pub else "not_cleared")
             top = bool(row.top_pick) and pub is True
             v = Verdict(eid, str(s.get("podcast_name") or ""), str(s.get("episode_title") or ""),
-                        ds, row.score, pub, reason, top, row.is_replay, prev, how)
+                        ds, row.score, pub, reason, top, row.is_replay, prev, how,
+                        ditka_score=row.ditka_score, redteam_score=row.redteam_score,
+                        gate_score_source=row.gate_score_source,
+                        has_ditka_score=row.has_ditka_score, has_redteam_score=row.has_redteam_score)
         out[eid] = v
     return out
 
@@ -457,7 +488,14 @@ def _annotate(rec: dict, v: Optional[Verdict]) -> None:
     rec["publish_block_reason"] = v.reason
     rec["top_pick"] = bool(v.top_pick)
     rec["score"] = v.score
-    rec["ditka_score"] = v.score
+    # score is the gate score (Red Team when present, else Ditka). ditka_score,
+    # redteam_score and gate_score_source come from their own fields only.
+    if v.has_ditka_score:
+        rec["ditka_score"] = v.ditka_score
+    if v.has_redteam_score:
+        rec["redteam_score"] = v.redteam_score
+    if v.gate_score_source:
+        rec["gate_score_source"] = v.gate_score_source
     rec["is_top_pick"] = bool(v.top_pick)
     if v.is_replay is not None:
         rec["ditka_replay"] = bool(v.is_replay)

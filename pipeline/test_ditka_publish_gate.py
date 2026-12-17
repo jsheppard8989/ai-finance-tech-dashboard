@@ -368,3 +368,55 @@ def test_scores_file_is_reread_each_export(scores_file):
     S = [summary(12, MM, "Ep")]
     g.apply_publish_gate(summaries=S, previously_published=set(), scores_path=p, log=lambda m: None)
     assert S == []
+
+
+def test_redteam_scored_row_keeps_score_fields_distinct(scores_file):
+    r = row(98, A16Z, "Red Team rescored", 34.0, True)
+    r.update({"ditka_score": 49.0, "total_score": 49.0, "redteam_score": 34.0, "gate_score_source": "redteam"})
+    S = [summary(98, A16Z, "Red Team rescored")]
+    stats, arch, main, dd = run([r], S, prev={98}, scores_file=scores_file)
+    rec = S[0]
+    assert rec["score"] == 34.0
+    assert rec["ditka_score"] == 49.0
+    assert rec["redteam_score"] == 34.0
+    assert rec["gate_score_source"] == "redteam"
+    ins = arch["insights"][0]
+    assert (ins["score"], ins["ditka_score"], ins["redteam_score"], ins["gate_score_source"]) == (34.0, 49.0, 34.0, "redteam")
+    home = [i for i in main["insights"] if i["podcast_episode_id"] == 98]
+    assert home and home[0]["ditka_score"] == 49.0 and home[0]["score"] == 34.0
+
+
+def test_ditka_only_row_has_null_redteam_score(scores_file):
+    r = row(99, MM, "Ditka only", 71.0, True, top=True)
+    r.update({"ditka_score": 71.0, "redteam_score": None, "gate_score_source": "ditka"})
+    S = [summary(99, MM, "Ditka only")]
+    run([r], S, prev={99}, scores_file=scores_file)
+    assert S[0]["score"] == 71.0 and S[0]["ditka_score"] == 71.0
+    assert S[0]["redteam_score"] is None and S[0]["gate_score_source"] == "ditka"
+
+
+def test_old_row_without_ditka_score_field_uses_total_score(scores_file):
+    r = row(100, MM, "Old snapshot row", 58.0, True)
+    S = [summary(100, MM, "Old snapshot row")]
+    run([r], S, prev={100}, scores_file=scores_file)
+    assert S[0]["ditka_score"] == 58.0
+    assert "redteam_score" not in S[0] and "gate_score_source" not in S[0]
+
+
+def test_ledger_with_gate_score_column_reads_publish(tmp_path):
+    db = tmp_path / "ledger_gate.db"
+    con = sqlite3.connect(db)
+    con.execute("CREATE TABLE episodes (guid TEXT, url TEXT, feed_name TEXT, title TEXT, published_at TEXT,"
+                " total_score REAL, decision TEXT, published_summary_id INTEGER, publish INTEGER,"
+                " publish_block_reason TEXT, top_pick INTEGER, gate_score REAL, is_replay INTEGER, week_ct TEXT,"
+                " ditka_score REAL, redteam_score REAL, gate_score_source TEXT)")
+    con.execute("INSERT INTO episodes VALUES ('g2','u2',?, 'Ledger RT', '2026-12-18', 49, 'DEFER', 101, 0,"
+                " 'score_lt_50', 0, 34, 0, '2026-12-14', 49, 34, 'redteam')", (A16Z,))
+    con.commit()
+    con.close()
+    S = [summary(101, A16Z, "Ledger RT")]
+    stats = g.apply_publish_gate(summaries=S, previously_published=set(), ledger_path=db, log=lambda m: None)
+    assert stats["held_new_episode_ids"] == [101]
+    src, _ = g.load_gate_source(ledger_path=db)
+    assert src.has_publish_field is True
+    assert (src.rows[0].score, src.rows[0].ditka_score, src.rows[0].redteam_score) == (34.0, 49.0, 34.0)
