@@ -50,6 +50,7 @@ PRIVATE_RE = re.compile(
     re.I,
 )
 QUOTE_RE = re.compile(r"[\"“”]")
+INTERNAL_RE = re.compile(r"\b(contradiction|shallow|broken|bug|error|wrong|fail\w*|plumbing|hotfix|revert|complaint|audit)\b", re.I)  # Red Team (PR #1132): internal-critique headings are not public product calls.
 RESEARCH_PAGES = ("power-bottleneck.html", "compute-thesis.html", "healthcare.html", "qqq-filter.html")
 
 
@@ -166,6 +167,8 @@ def now_wendy(now: datetime, decisions: Optional[Path] = None) -> Optional[dict]
         try:
             ts = datetime.fromisoformat(d).replace(hour=hh, minute=int(mm), tzinfo=ps.CT)
         except ValueError:
+            continue
+        if INTERNAL_RE.search(topic):
             continue
         if QUOTE_RE.search(topic) or "'" in topic or not safe_text(topic) or "portfolio" in topic.lower():
             continue

@@ -443,3 +443,32 @@ def test_when_text_relative_ct():
     assert tn.when_text(datetime(2026, 12, 16, 21, 30, tzinfo=tn.ps.CT), now) == "2h ago"
     assert tn.when_text(datetime(2026, 12, 16, 9, 40, tzinfo=tn.ps.CT), now) == "today 9:40 AM CT"
     assert tn.when_text(datetime(2026, 12, 15, 22, 25, tzinfo=tn.ps.CT), now) == "Dec 15"
+
+
+def test_wendy_skips_internal_critique_headings(tmp_path):
+    tn = _tn()
+    from datetime import datetime
+    f = tmp_path / "decisions.md"
+    f.write_text(
+        "## 2026-12-16 11:30 PM CT — voice pass + focus line\n"
+        "## 2026-12-16 11:51 PM CT — Ric Dec 10 recap contradiction\n"
+        "## 2026-12-16 11:52 PM CT — Dec 10 thesis too shallow\n"
+        "## 2026-12-16 11:53 PM CT — Publish guard broken on homepage\n"
+        "## 2026-12-16 11:54 PM CT — Hotfix for failed deploy\n",
+        encoding="utf-8")
+    now = datetime(2026, 12, 16, 23, 59, tzinfo=tn.ps.CT)
+    e = tn.now_wendy(now, f)
+    assert e["now"] == "logged Jared's call on voice pass + focus line."
+    for word in ("contradiction", "Shallow", "broken", "bug", "error", "wrong", "failure", "plumbing",
+                 "hotfix", "revert", "complaint", "audit"):
+        assert tn.INTERNAL_RE.search(word), word
+    assert not tn.INTERNAL_RE.search("team cards live detail")
+    live = json.loads(STRIP.read_text(encoding="utf-8"))["bots"]["wendy"]["now"]
+    assert not tn.INTERNAL_RE.search(live), live
+
+
+def test_client_replaces_stale_now_line_with_fallback():
+    html = INDEX.read_text(encoding="utf-8")
+    assert "(now - t) > 7 * 86400e3)) {" in html
+    assert "FALLBACK[bot]" in html and "show_now: false" in html
+    assert "stale: keep the rendered line" not in html
