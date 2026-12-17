@@ -60,6 +60,16 @@ its file mtime) is older than DITKA_SCORES_MAX_AGE_HOURS (default 72). A stale
 source is skipped and the next candidate is tried. Set
 DITKA_SCORES_MAX_AGE_HOURS=0 to turn the staleness check off.
 Disable with DITKA_PUBLISH_GATE=0 (explicit emergency off-switch).
+
+Never-block exemption (Jared, Dec 17, 2026, 1:10 PM CT, decisions.md: "and don't
+block Moonshots or Lyn Alden ever."): Moonshots episodes (show/feed name contains
+"moonshots") and any episode featuring Lyn Alden ("lyn alden", case-insensitive,
+in the title, guest/speaker fields, summary or key takeaways) are always
+publish=true with publish_block_reason=null, whatever the score, replay flag,
+show cap, or whether the episode is in the scores file. This also holds when the
+scores file is missing, stale or invalid (fail closed): exempt new episodes are
+not held, while every other new episode still is. Supersedes the Dec 16 removal
+of the Moonshots exemption.
 """
 
 from __future__ import annotations
@@ -154,6 +164,64 @@ def _tokens(t: Any) -> set:
 
 def _norm_show(s: Any) -> str:
     return re.sub(r"\W+", " ", str(s or "").lower()).strip()
+
+
+# ---------------------------------------------------------------- never-block exemption
+
+# Jared, Dec 17, 2026, 1:10 PM CT (decisions.md): "and don't block Moonshots or
+# Lyn Alden ever."
+NEVER_BLOCK_SHOW_RE = re.compile(r"\bmoonshots\b")
+NEVER_BLOCK_PERSON_RE = re.compile(r"\blyn+e?\s+alden\b")
+_EXEMPT_SHOW_KEYS = ("podcast_name", "feed_name", "source_name", "show")
+_EXEMPT_TEXT_KEYS = ("episode_title", "title", "summary", "key_takeaway", "key_takeaways",
+                    "guests", "guest", "speakers", "speaker", "hosts")
+
+
+def _flat_text(v: Any) -> str:
+    if v is None:
+        return ""
+    if isinstance(v, dict):
+        return " ".join(_flat_text(x) for x in v.values())
+    if isinstance(v, (list, tuple, set)):
+        return " ".join(_flat_text(x) for x in v)
+    return str(v)
+
+
+def never_block_reason(*recs: Any) -> Optional[str]:
+    """'moonshots' or 'lyn_alden' if any record is exempt, else None."""
+    for rec in recs:
+        if rec is None:
+            continue
+        if isinstance(rec, GateRow):
+            shows, texts = [rec.feed_name], [rec.title]
+        elif isinstance(rec, dict):
+            shows = [_flat_text(rec.get(k)) for k in _EXEMPT_SHOW_KEYS]
+            texts = [_flat_text(rec.get(k)) for k in _EXEMPT_TEXT_KEYS]
+        else:
+            continue
+        if any(NEVER_BLOCK_SHOW_RE.search(_norm_show(x)) for x in shows if x):
+            return "moonshots"
+        blob = re.sub(r"\s+", " ", " ".join(texts).lower())
+        if NEVER_BLOCK_PERSON_RE.search(blob):
+            return "lyn_alden"
+    return None
+
+
+def _exempt_index(*parts: Any) -> dict:
+    """episode id -> exemption, from every summary/insight record (incl. summary text)."""
+    out: dict = {}
+    for part in parts:
+        recs = part if isinstance(part, list) else ((part.get("insights") if isinstance(part, dict) else None) or [])
+        for r in recs:
+            if not isinstance(r, dict):
+                continue
+            eid = _as_int(r.get("id")) if _is_summary(r) else _as_int(r.get("podcast_episode_id"))
+            if eid is None or eid in out:
+                continue
+            why = never_block_reason(r)
+            if why:
+                out[eid] = why
+    return out
 
 
 # ---------------------------------------------------------------- sources
@@ -504,6 +572,7 @@ class Verdict:
     gate_score_source: Optional[str] = None
     has_ditka_score: bool = False
     has_redteam_score: bool = False
+    never_block: Optional[str] = None  # 'moonshots' / 'lyn_alden' (Dec 17 exemption)
 
     @property
     def cleared(self) -> bool:
@@ -524,8 +593,10 @@ class Verdict:
         return f"held_new:{why}"
 
 
-def build_verdicts(episodes: list, src: GateSource, previously_published: set) -> dict:
+def build_verdicts(episodes: list, src: GateSource, previously_published: set,
+                   exempt: Optional[dict] = None) -> dict:
     matches = match_episodes(episodes, src)
+    exempt = exempt or {}
     out: dict = {}
     for s in episodes:
         eid = _as_int(s.get("id"))
@@ -547,6 +618,10 @@ def build_verdicts(episodes: list, src: GateSource, previously_published: set) -
                         ditka_score=row.ditka_score, redteam_score=row.redteam_score,
                         gate_score_source=row.gate_score_source,
                         has_ditka_score=row.has_ditka_score, has_redteam_score=row.has_redteam_score)
+        why = exempt.get(eid) or never_block_reason(s, row)
+        if why:
+            # Dec 17, 2026 never-block exemption: always publish, no block reason.
+            v.publish, v.reason, v.never_block = True, None, why
         out[eid] = v
     return out
 
@@ -758,7 +833,8 @@ def _base_episodes(summaries, archive, main_content) -> list:
                     continue
                 seen.add(eid)
                 base.append({"id": eid, "podcast_name": i.get("source_name"),
-                             "episode_title": i.get("title"), "episode_date": i.get("source_date")})
+                             "episode_title": i.get("title"), "episode_date": i.get("source_date"),
+                             "summary": i.get("summary"), "key_takeaway": i.get("key_takeaway")})
     return base
 
 
@@ -778,6 +854,15 @@ def fail_closed(summaries=None, archive=None, main_content=None, deepdives=None,
         elif not (isinstance(summaries, list) and summaries):
             # Judged from archive insights alone: cannot tell new from old.
             held = set()
+    exempt_kept: set = set()
+    if held:
+        # Dec 17, 2026 never-block exemption: Moonshots / Lyn Alden episodes are
+        # not held even when the scores are unusable. Everything else stays held.
+        exempt = _exempt_index(summaries, archive, main_content)
+        by_id = {_as_int(s.get("id")): s for s in base}
+        exempt_kept = {eid for eid in held
+                       if eid in exempt or never_block_reason(by_id.get(eid))}
+        held -= exempt_kept
     i2e = _insight_episode_map(archive, main_content)
     held_insights = {iid for iid, eid in i2e.items() if eid in held}
 
@@ -807,10 +892,12 @@ def fail_closed(summaries=None, archive=None, main_content=None, deepdives=None,
         "reason": reason,
         "history_known": history_known,
         "held_new_episode_ids": sorted(held),
+        "never_block_kept_episode_ids": sorted(exempt_kept),
         "home_kept": home_kept,
     }
     log(f"  ✖ Ditka publish gate FAIL-CLOSED: {reason}. Held {len(held)} new episode(s) "
         f"{sorted(held)} out of all exports"
+        + (f"; kept never-block (Moonshots / Lyn Alden) episode(s) {sorted(exempt_kept)}" if exempt_kept else "")
         + ("" if history_known else " (previous export history unknown: nothing held)")
         + (f"; kept last good homepage: {home_kept}" if home_kept else "")
         + ". Older published episodes stay in the archive.")
@@ -863,12 +950,14 @@ def apply_publish_gate(
                             continue
                         seen.add(eid)
                         base.append({"id": eid, "podcast_name": i.get("source_name"),
-                                     "episode_title": i.get("title"), "episode_date": i.get("source_date")})
+                                     "episode_title": i.get("title"), "episode_date": i.get("source_date"),
+                                     "summary": i.get("summary"), "key_takeaway": i.get("key_takeaway")})
         if previously_published is None:
             previously_published = {_as_int(s.get("id")) for s in base}
         previously_published = {x for x in previously_published if x is not None}
 
-        verdicts = build_verdicts(base, src, previously_published)
+        exempt = _exempt_index(summaries, archive, main_content)
+        verdicts = build_verdicts(base, src, previously_published, exempt=exempt)
         if current_summary_ids is None and not (isinstance(summaries, list) and summaries):
             # Judging from archive insights alone with no summary list: cannot tell
             # new episodes from old ones, so hold nothing (archive stays intact).
@@ -907,6 +996,7 @@ def apply_publish_gate(
         stats = summarize(verdicts.values())
         stats["source"] = src.source
         stats["held_new_episode_ids"] = sorted(held)
+        stats["never_block_episode_ids"] = sorted(eid for eid, v in verdicts.items() if v.never_block)
         stats["archive_only_episode_ids"] = sorted(
             eid for eid, v in verdicts.items() if v.previously_published and not v.cleared)
         if home:
