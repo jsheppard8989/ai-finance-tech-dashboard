@@ -32,9 +32,9 @@ EXPECTED = [
 ]
 
 LEAD = (
-    "Jared Sheppard sets the questions and signs off; a team of AI bots he directs finds the podcasts worth reading, "
-    "writes the summaries and research, checks the work and publishes it here. The focus is where AI, energy and finance meet: "
-    "what is getting scarce, and what is getting abundant."
+    "Jared questions and signs off; AI bot team finds podcasts worth hearing, writes summaries worth reading, "
+    "and researches topics worth understanding. Work checked and published here. The focus is where AI, energy and finance meet: "
+    "what is getting scarce, and what is getting abundant. Who wins next?"
 )
 
 PANELS = {
@@ -214,7 +214,9 @@ def test_tagline_and_about_removed_lead_merged_signoff_dropped():
     assert "six steps" not in sec
     assert "runs the desk" not in sec and "signoff" not in html
     assert "Long &amp; Short" in html
-    assert "How this site is built" in html
+    assert '<h2 id="how-built-heading">Site Flow</h2>' in html
+    # the old heading text survives only in 2 HTML/CSS comments, which stay unchanged
+    assert ">How this site is built<" not in html
 
 
 def test_live_counts_and_as_of_dates_present():
