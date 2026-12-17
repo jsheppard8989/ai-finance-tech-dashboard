@@ -1,4 +1,9 @@
-"""How this site is built: pipeline strip on index.html (Jared approved Dec 16, 2026, 7:16 PM CT)."""
+"""How this site is built: pipeline strip on index.html.
+
+Dec 16, 2026, 7:16 PM CT: concept 1 pipeline strip approved.
+Dec 16, 2026, 9:49 PM CT (Jared): drop the hero tagline and the About block, merge the About text
+into the strip blurb, one chip per bot starting with Wendy, each chip opens a detail panel.
+"""
 from __future__ import annotations
 
 import json
@@ -8,8 +13,6 @@ from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 
-import pytest
-
 PIPELINE = Path(__file__).resolve().parent
 sys.path.insert(0, str(PIPELINE))
 REPO = PIPELINE.parent
@@ -17,28 +20,67 @@ SITE = REPO / "site"
 INDEX = SITE / "index.html"
 STRIP = SITE / "data" / "pipeline_strip.json"
 
+# bot id, chip name, role, avatar
 EXPECTED = [
-    ("find", "Find", "Ditka89", "av_ditka.webp"),
-    ("summarize", "Summarize", "Ditka89", "av_ditka.webp"),
-    ("score", "Score", "Red Team", "av_redteam.webp"),
-    ("edit", "Edit", "G(ai)ndolf", "av_gandolf.webp"),
-    ("check", "Check", "Red Team", "av_redteam.webp"),
-    ("publish", "Publish", "Tony B", "av_tony.webp"),
+    ("wendy", "Wendy", "Chief of staff", "av_wendy.webp"),
+    ("ditka", "Ditka89", "Podcast finder", "av_ditka.webp"),
+    ("ric", "Ric Rations", "Weekly recap", "av_ric.webp"),
+    ("scout", "Scout", "Deep research", "av_scout.webp"),
+    ("gandolf", "G(ai)ndolf", "Editor", "av_gandolf.webp"),
+    ("redteam", "Red Team", "Scores and checks", "av_redteam.webp"),
+    ("tony", "Tony B", "Publisher", "av_tony.webp"),
 ]
 
+LEAD = (
+    "Jared Sheppard sets the questions and signs off; a team of AI bots he directs finds the podcasts worth reading, "
+    "writes the summaries and research, checks the work and publishes it here. The focus is where AI, energy and finance meet: "
+    "what is getting scarce, and what is getting abundant."
+)
 
-class _Steps(HTMLParser):
+PANELS = {
+    "wendy": ("Wendy · Chief of staff",
+              "Runs the team for Jared. Sets priorities, routes work between the bots and brings Jared the decisions only he can make.",
+              "every day", "the team's plan and Jared's approvals log."),
+    "ditka": ("Ditka89 · Podcast finder",
+              "Scans the podcast feeds, picks the episodes worth reading and writes the summaries, so a long episode becomes a few-minute read.",
+              "as new episodes come out", "podcast cards and deep dives."),
+    "ric": ("Ric Rations · Weekly recap",
+            "Writes a plain-English recap of the week in markets and what the podcasts said about it, ending with a few angles worth researching.",
+            "weekly", "the weekly market recap."),
+    "scout": ("Scout · Deep research",
+              "Takes an angle Jared picks from the recap and builds a sourced research piece on it.",
+              "when Jared picks an angle", "dated research pieces."),
+    "gandolf": ("G(ai)ndolf · Editor",
+                "Edits everything before it ships: real speaker names, plain language, correct dates and quotes, no sponsor reads or transcript leftovers.",
+                "every piece, plus a daily sweep of the site", "edits and fix lists for publishing."),
+    "redteam": ("Red Team · Scores and checks",
+                "Scores each episode on its own, separately from the bot that picked it, and checks facts, names and sources before anything goes live.",
+                "before every publish", "episode scores and a pass/fix verdict."),
+    "tony": ("Tony B · Publisher",
+             "The only bot that ships. Merges the checked changes and keeps the site's plumbing running.",
+             "nightly batch, urgent fixes same day", "the live site."),
+}
+
+
+class _Strip(HTMLParser):
+    """Collects the bot chips (button.step) and detail panels (div.bot-panel) inside #how-built."""
+
     def __init__(self):
         super().__init__()
-        self.steps = []
-        self._cur = None
+        self.chips = []
+        self.panels = []
+        self._chip = None
+        self._panel = None
         self._field = None
+        self._target = None
         self.in_section = False
-        self.section_imgs = []
         self.depth = 0
+        self.section_imgs = []
+        self.detail_hidden = None
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        cls = (a.get("class") or "").split()
         if tag == "section" and a.get("id") == "how-built":
             self.in_section = True
             self.depth = 1
@@ -47,24 +89,40 @@ class _Steps(HTMLParser):
             self.depth += 1
         if not self.in_section:
             return
-        if tag == "div" and "step" in (a.get("class") or "").split():
-            self._cur = {"stage": a.get("data-stage"), "img": None, "alt": None, "verb": "", "who": "", "num": ""}
-            self.steps.append(self._cur)
         if tag == "img":
             self.section_imgs.append(a.get("src", ""))
-            if self._cur is not None:
-                self._cur["img"] = a.get("src", "")
-                self._cur["alt"] = a.get("alt", "")
-        if tag == "div" and self._cur is not None and "step" not in (a.get("class") or "").split() and                 not set((a.get("class") or "").split()) & {"verb", "who", "num", "lbl", "step-asof", "n"}:
-            self._cur = None  # left the step (e.g. the Wendy sign-off)
-        if tag == "div" and self._cur is not None:
-            cls = (a.get("class") or "").split()
-            for f in ("verb", "who", "num"):
+        if tag == "button" and "step" in cls:
+            self._chip = {"tag": tag, "bot": a.get("data-bot"), "type": a.get("type"),
+                          "expanded": a.get("aria-expanded"), "controls": a.get("aria-controls"),
+                          "img": None, "who": "", "role": "", "counts": {}}
+            self.chips.append(self._chip)
+        if tag == "div" and "bot-detail" in cls:
+            self.detail_hidden = "hidden" in a
+        if tag == "div" and "bot-panel" in cls:
+            self._panel = {"bot": a.get("data-bot"), "hidden": "hidden" in a, "title": "", "text": ""}
+            self.panels.append(self._panel)
+        if self._chip is not None:
+            if tag == "img":
+                self._chip["img"] = a.get("src", "")
+            if "data-ps" in a:
+                self._chip["_ps"] = a["data-ps"]
+                self._chip["counts"].setdefault(a["data-ps"], "")
+            for f in ("who", "role"):
                 if f in cls:
-                    self._field = f
+                    self._field, self._target = f, self._chip
+        if self._panel is not None and tag == "h3":
+            self._field, self._target = "title", self._panel
 
     def handle_endtag(self, tag):
-        if tag == "div":
+        if tag in ("span", "h3", "div", "p"):
+            if self._chip is not None and tag == "span" and self._field in ("who", "role"):
+                self._field = None
+            if tag == "span" and self._chip is not None:
+                self._chip.pop("_ps", None)
+        if tag == "button":
+            self._chip = None
+            self._field = None
+        if tag == "h3" and self._panel is not None:
             self._field = None
         if self.in_section and tag == "section":
             self.depth -= 1
@@ -72,40 +130,89 @@ class _Steps(HTMLParser):
                 self.in_section = False
 
     def handle_data(self, data):
-        if self._cur is not None and self._field:
-            self._cur[self._field] += data.strip()
+        if self._chip is not None:
+            if self._field in ("who", "role") and self._target is self._chip:
+                self._chip[self._field] += data.strip()
+            if self._chip.get("_ps"):
+                self._chip["counts"][self._chip["_ps"]] += data.strip()
+        if self._panel is not None:
+            if self._field == "title":
+                self._panel["title"] += data.strip()
+            else:
+                self._panel["text"] += data
 
 
 def _parse():
-    p = _Steps()
+    p = _Strip()
     p.feed(INDEX.read_text(encoding="utf-8"))
     return p
 
 
-def test_six_stages_in_approved_order_with_roles():
-    steps = _parse().steps
-    assert len(steps) == 6
-    for step, (stage, verb, who, avatar) in zip(steps, EXPECTED):
-        assert step["stage"] == stage
-        assert step["verb"] == verb
-        assert step["who"].startswith(who), (stage, step["who"])
-        assert step["img"].endswith(avatar), (stage, step["img"])
-        assert (SITE / step["img"].lstrip("./")).exists(), step["img"]
+def _section(html):
+    i = html.index('id="how-built"')
+    return html[i:html.index("</section>", i)]
 
 
-def test_tony_avatar_only_on_publish():
+def test_seven_bot_chips_each_bot_once_wendy_first():
+    chips = _parse().chips
+    assert [c["bot"] for c in chips] == [e[0] for e in EXPECTED]
+    for chip, (bot, name, role, avatar) in zip(chips, EXPECTED):
+        assert chip["who"] == name, (bot, chip["who"])
+        assert chip["role"] == role, (bot, chip["role"])
+        assert chip["img"].endswith(avatar), (bot, chip["img"])
+        assert (SITE / chip["img"].lstrip("./")).exists(), chip["img"]
+    # each avatar appears on exactly one chip
+    chip_imgs = [c["img"] for c in chips]
+    assert len(set(chip_imgs)) == 7
+
+
+def test_chips_are_accessible_buttons_with_detail_panels():
     p = _parse()
-    tony_steps = [s["stage"] for s in p.steps if "av_tony" in (s["img"] or "")]
-    assert tony_steps == ["publish"]
-    assert sum("av_tony" in src for src in p.section_imgs) == 1
-    summarize = next(s for s in p.steps if s["stage"] == "summarize")
-    assert "Tony" not in summarize["who"] and "Tony" not in (summarize["alt"] or "")
-    assert "automated pipeline" in summarize["who"]
-
-
-def test_strip_sits_after_about_and_nav_keeps_long_and_short():
+    for c in p.chips:
+        assert c["type"] == "button", c["bot"]
+        assert c["expanded"] == "false", c["bot"]
+        assert c["controls"] == "bot-detail", c["bot"]
+    assert [x["bot"] for x in p.panels] == [e[0] for e in EXPECTED]
+    assert p.detail_hidden is True
+    assert all(x["hidden"] for x in p.panels)
     html = INDEX.read_text(encoding="utf-8")
-    assert html.index('id="about"') < html.index('id="how-built"')
+    assert "'Escape'" in html and "aria-expanded" in html
+
+
+def test_detail_panel_copy_is_verbatim():
+    for panel in _parse().panels:
+        title, what, cadence, output = PANELS[panel["bot"]]
+        assert panel["title"] == title
+        text = re.sub(r"\s+", " ", panel["text"])
+        assert what in text, panel["bot"]
+        assert f"Cadence: {cadence}. Output: {output}" in text, panel["bot"]
+
+
+def test_live_counts_stay_on_the_chips_that_had_them():
+    chips = {c["bot"]: c for c in _parse().chips}
+    assert set(chips["ditka"]["counts"]) == {"find", "summarize"}
+    assert set(chips["gandolf"]["counts"]) == {"edit"}
+    assert set(chips["redteam"]["counts"]) == {"score", "check"}
+    assert set(chips["tony"]["counts"]) == {"publish"}
+    for bot in ("wendy", "ric", "scout"):
+        assert chips[bot]["counts"] == {}
+
+
+def test_tony_avatar_only_on_tony_chip():
+    p = _parse()
+    assert [c["bot"] for c in p.chips if "av_tony" in (c["img"] or "")] == ["tony"]
+
+
+def test_tagline_and_about_removed_lead_merged_signoff_dropped():
+    html = INDEX.read_text(encoding="utf-8")
+    assert "built and run by a team of bots." not in html
+    assert 'id="about"' not in html and "about-block" not in html
+    assert '<header style="position: relative;">' in html
+    assert "<h1>AI, Finance, Tech: Scarcity &amp; Abundance</h1>" in html
+    sec = _section(html)
+    assert LEAD in sec
+    assert "six steps" not in sec
+    assert "runs the desk" not in sec and "signoff" not in html
     assert "Long &amp; Short" in html
     assert "How this site is built" in html
 
@@ -114,14 +221,14 @@ def test_live_counts_and_as_of_dates_present():
     data = json.loads(STRIP.read_text(encoding="utf-8"))
     assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", data["as_of_date"])
     assert data["generated_at"]
-    steps = {s["stage"]: s for s in _parse().steps}
-    keys = {"find": "feeds", "summarize": "summaries_week", "score": "scored_week",
-            "edit": "summaries_library", "publish": "publishes_week"}
-    for stage, key in keys.items():
+    chips = {c["bot"]: c for c in _parse().chips}
+    keys = {("ditka", "find"): "feeds", ("ditka", "summarize"): "summaries_week", ("redteam", "score"): "scored_week",
+            ("gandolf", "edit"): "summaries_library", ("tony", "publish"): "publishes_week"}
+    for (bot, ps), key in keys.items():
         c = data["counts"][key]
         assert isinstance(c["value"], int) and c["value"] > 0, key
         assert c["as_of"], key
-        assert steps[stage]["num"] == str(c["value"]), (stage, steps[stage]["num"], c["value"])
+        assert chips[bot]["counts"][ps] == str(c["value"]), (bot, ps, chips[bot]["counts"][ps], c["value"])
     html = INDEX.read_text(encoding="utf-8")
     assert 'id="how-built-asof"' in html and "Counts as of" in html
     assert html.count("step-asof") >= 5
@@ -153,6 +260,7 @@ def test_builder_keeps_previous_value_when_source_missing(tmp_path, monkeypatch)
 
 def test_no_bet_or_trade_words_in_strip():
     html = INDEX.read_text(encoding="utf-8")
-    sec = html[html.index('id="how-built"'):html.index("</section>", html.index('id="how-built"'))]
+    sec = _section(html)
     assert not re.search(r"\bbets?\b", sec, re.I)
     assert "price target" not in sec.lower()
+    assert "/workspace/" not in html

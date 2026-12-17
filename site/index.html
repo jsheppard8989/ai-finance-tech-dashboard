@@ -2072,38 +2072,63 @@
   </style>
   <link rel="stylesheet" href="./css/liquidity-chart.css?v=20261210">
   <style>
-    /* How this site is built: pipeline strip (concept 1, Jared approved Dec 16, 2026) */
+    /* How this site is built: pipeline strip (concept 1, Jared approved Dec 16, 2026).
+       Dec 16, 9:49 PM CT (Jared): one chip per bot, Wendy first; each chip opens a detail panel. */
     .built h2 { font-size: 1.15rem; }
     .built .lead { color: #a8b2d1; font-size: 0.86rem; margin: -0.3rem 0 0.8rem; }
     .built .asof { color: #8892b0; font-size: 0.7rem; margin-top: 0.7rem; }
     .built .av { border-radius: 50%; object-fit: cover; border: 2px solid rgba(0,212,255,.45); background: #0b1020; }
-    .built .pipe { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.9rem; }
-    .built .step { position: relative; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.08); border-radius: 10px; padding: 0.7rem 0.5rem 0.6rem; text-align: center; }
+    .built .pipe { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0.9rem; }
+    .built .step { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; width: 100%; margin: 0; font: inherit; color: inherit; cursor: pointer; -webkit-appearance: none; appearance: none; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.08); border-radius: 10px; padding: 0.7rem 0.4rem 0.6rem; text-align: center; min-height: 44px; transition: border-color .2s var(--ease-out), background-color .2s var(--ease-out); }
+    .built .step:hover { border-color: rgba(0,212,255,.45); background: rgba(0,212,255,.06); }
+    .built .step:focus-visible { outline: 2px solid #00d4ff; outline-offset: 2px; }
+    .built .step[aria-expanded="true"] { border-color: #00d4ff; background: rgba(0,212,255,.10); box-shadow: 0 0 0 1px rgba(0,212,255,.35); }
     .built .step .n { position: absolute; top: 0.35rem; left: 0.5rem; font-size: 0.65rem; color: #8892b0; }
-    .built .step img.av { width: 52px; height: 52px; }
-    .built .step .verb { font-weight: 700; color: #e8e8e8; font-size: 0.92rem; margin-top: 0.35rem; }
-    .built .step .who { color: #00d4ff; font-size: 0.74rem; }
-    .built .step .num { margin-top: 0.4rem; font-size: 1.35rem; font-weight: 700; color: #fff; line-height: 1.1; }
-    .built .step .lbl { font-size: 0.7rem; color: #a8b2d1; line-height: 1.3; }
-    .built .step .step-asof { font-size: 0.62rem; color: #8892b0; margin-top: 0.2rem; line-height: 1.25; }
-    .built .step:not(:last-child)::after { content: "\203A"; position: absolute; right: -0.72rem; top: 50%; transform: translate(0, -50%); color: #7b2cbf; font-size: 1.3rem; z-index: 2; }
-    .built .signoff { display: flex; align-items: center; gap: 0.6rem; margin-top: 0.7rem; padding: 0.5rem 0.7rem; border-radius: 10px; background: rgba(123,44,191,.10); border: 1px solid rgba(123,44,191,.28); font-size: 0.82rem; color: #dfe5f5; }
-    .built .signoff b { color: #fff; }
-    @media (max-width: 768px) {
-      .built .pipe { grid-template-columns: repeat(3, 1fr); gap: 0.9rem 0.45rem; }
+    .built .step img.av { display: block; margin: 0 auto; width: 52px; height: 52px; }
+    .built .step .who { display: block; font-weight: 700; color: #e8e8e8; font-size: 0.88rem; margin-top: 0.35rem; line-height: 1.2; }
+    .built .step .role { display: block; color: #00d4ff; font-size: 0.7rem; line-height: 1.25; }
+    .built .step .cnt { display: block; margin-top: 0.35rem; }
+    .built .step .num { display: block; font-size: 1.25rem; font-weight: 700; color: #fff; line-height: 1.1; }
+    .built .step .lbl { display: block; font-size: 0.68rem; color: #a8b2d1; line-height: 1.3; }
+    .built .step .step-asof { display: block; font-size: 0.6rem; color: #8892b0; margin-top: 0.15rem; line-height: 1.25; }
+    .built .step:not(:last-child)::after { content: "\203A"; position: absolute; right: -0.72rem; top: 50%; transform: translate(0, -50%); color: #7b2cbf; font-size: 1.3rem; z-index: 2; pointer-events: none; }
+    .built .bot-detail { margin-top: 0.8rem; padding: 0.75rem 0.9rem; border-radius: 10px; background: rgba(0,212,255,.05); border: 1px solid rgba(0,212,255,.28); }
+    .built .bot-detail[hidden] { display: none; }
+    .built .bot-panel { display: flex; gap: 0.8rem; align-items: flex-start; }
+    .built .bot-panel[hidden] { display: none; }
+    .built .bot-panel img.av { flex: 0 0 auto; width: 48px; height: 48px; }
+    .built .bot-panel .bp-body { flex: 1 1 auto; min-width: 0; }
+    .built .bot-panel h3 { margin: 0 0 0.3rem; font-size: 0.95rem; color: #fff; line-height: 1.3; }
+    .built .bot-panel p { margin: 0 0 0.35rem; font-size: 0.84rem; color: #dfe5f5; line-height: 1.5; }
+    .built .bot-panel p.bp-meta { margin: 0; font-size: 0.78rem; color: #a8b2d1; }
+    .built .bot-panel p.bp-meta b { color: #e8e8e8; font-weight: 600; }
+    .built .bot-detail .bp-close { float: right; margin: -0.25rem -0.35rem 0 0.5rem; min-width: 44px; min-height: 44px; background: none; border: 0; color: #a8b2d1; font-size: 1.3rem; line-height: 1; cursor: pointer; border-radius: 8px; }
+    .built .bot-detail .bp-close:hover { color: #fff; }
+    .built .bot-detail .bp-close:focus-visible { outline: 2px solid #00d4ff; outline-offset: 1px; }
+    @media (max-width: 900px) {
+      .built .pipe { grid-template-columns: repeat(4, 1fr); gap: 0.6rem 0.45rem; }
       .built .step:not(:last-child)::after { display: none; }
-      .built .step img.av { width: 42px; height: 42px; }
-      .built .step .num { font-size: 1.15rem; }
+    }
+    @media (max-width: 560px) {
+      .built .pipe { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 768px) {
       .built { padding: 0.75rem 0.7rem; }
       .built h2 { font-size: 1.05rem; margin-bottom: 0.35rem; }
       .built .lead { font-size: 0.8rem; margin-bottom: 0.55rem; }
       .built .asof { margin-top: 0.45rem; font-size: 0.64rem; }
-      .built .pipe { gap: 0.4rem; }
-      .built .step { padding: 0.45rem 0.35rem 0.4rem; }
-      .built .step img.av { width: 36px; height: 36px; }
-      .built .step .verb { font-size: 0.85rem; margin-top: 0.2rem; }
-      .built .step .num { font-size: 1.05rem; margin-top: 0.2rem; }
-      .built .signoff { margin-top: 0.5rem; padding: 0.4rem 0.55rem; font-size: 0.76rem; }
+      .built .pipe { gap: 0.45rem 0.4rem; }
+      .built .step { padding: 0.5rem 0.3rem 0.45rem; }
+      .built .step img.av { width: 40px; height: 40px; }
+      .built .step .who { font-size: 0.8rem; margin-top: 0.25rem; }
+      .built .step .role { font-size: 0.64rem; }
+      .built .step .num { font-size: 1.05rem; }
+      .built .step .lbl { font-size: 0.62rem; }
+      .built .bot-detail { margin-top: 0.6rem; padding: 0.6rem 0.65rem; }
+      .built .bot-panel { gap: 0.6rem; }
+      .built .bot-panel img.av { width: 40px; height: 40px; }
+      .built .bot-panel h3 { font-size: 0.9rem; }
+      .built .bot-panel p { font-size: 0.8rem; }
     }
   </style>
 </head>
@@ -2117,38 +2142,69 @@
     </nav>
     <header style="position: relative;">
       <h1>AI, Finance, Tech: Scarcity &amp; Abundance</h1>
-      <p class="subtitle">AI, finance and tech research, built and run by a team of bots.</p>
       <p style="color: #8892b0; font-size: 0.8rem; margin-top: 0.5rem;">
         <span id="last-updated">Last updated: —</span>
         <span id="last-updated-meta"></span>
       </p>
       <a class="hero-credit" href="https://commons.wikimedia.org/wiki/File:ORBCOMM-2_First-Stage_Landing_%2823271687254%29.jpg" target="_blank" rel="noopener">Photo: SpaceX (CC0), via Wikimedia Commons</a>
     </header>
-    <!-- About (G's copy, Dec 16 2026) -->
-    <section id="about" class="about-block" aria-labelledby="about-heading" style="margin: 0.75rem 0 1rem; padding: 0 0.25rem;">
-      <h2 id="about-heading" style="font-size: 0.95rem; color: #00d4ff; margin: 0 0 0.3rem;">About</h2>
-      <p style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.55; margin: 0;">This site is Jared Sheppard's research desk, run by a team of AI bots he directs. The bots find the podcasts worth reading, write the summaries and research, check each other's work and publish it here; Jared sets the questions and signs off. The focus is where AI, energy and finance meet: what is getting scarce, and what is getting abundant.</p>
-    </section>
-    <!-- How this site is built: concept 1 pipeline strip (Jared approved Dec 16, 2026, 7:16 PM CT; roles per his feedback + Wendy). Counts from site/data/pipeline_strip.json. -->
+    <!-- How this site is built: pipeline strip, one chip per bot (Jared approved Dec 16, 2026, 9:49 PM CT). Counts from site/data/pipeline_strip.json. -->
     <section class="card built" id="how-built" aria-labelledby="how-built-heading">
       <h2 id="how-built-heading">How this site is built</h2>
-      <p class="lead">Jared Sheppard runs a desk of AI bots. Each episode passes through six steps before it lands here.</p>
-      <div class="pipe">
-      <div class="step" data-stage="find"><span class="n">1</span><img class="av" src="./img/avatars/av_ditka.webp" width="52" height="52" alt="Ditka89" loading="lazy" decoding="async"><div class="verb">Find</div><div class="who">Ditka89</div><div class="num" data-ps="find">12</div><div class="lbl" data-ps-lbl="find">podcast feeds checked</div>
-        <div class="step-asof" data-ps-asof="find">feed list as of Nov 19</div></div>
-      <div class="step" data-stage="summarize"><span class="n">2</span><img class="av" src="./img/avatars/av_ditka.webp" width="52" height="52" alt="Ditka89" loading="lazy" decoding="async"><div class="verb">Summarize</div><div class="who">Ditka89 · automated pipeline</div><div class="num" data-ps="summarize">23</div><div class="lbl" data-ps-lbl="summarize">summaries live, Dec 10–16 episodes</div>
-        <div class="step-asof" data-ps-asof="summarize">as of Dec 16</div></div>
-      <div class="step" data-stage="score"><span class="n">3</span><img class="av" src="./img/avatars/av_redteam.webp" width="52" height="52" alt="Red Team" loading="lazy" decoding="async"><div class="verb">Score</div><div class="who">Red Team</div><div class="num" data-ps="score">24</div><div class="lbl" data-ps-lbl="score">episodes scored, Dec 10–16</div>
-        <div class="step-asof" data-ps-asof="score">ledger as of Dec 16</div></div>
-      <div class="step" data-stage="edit"><span class="n">4</span><img class="av" src="./img/avatars/av_gandolf.webp" width="52" height="52" alt="G(ai)ndolf" loading="lazy" decoding="async"><div class="verb">Edit</div><div class="who">G(ai)ndolf</div><div class="num" data-ps="edit">591</div><div class="lbl" data-ps-lbl="edit">summaries in the library</div>
-        <div class="step-asof" data-ps-asof="edit">as of Dec 16</div></div>
-      <div class="step" data-stage="check"><span class="n">5</span><img class="av" src="./img/avatars/av_redteam.webp" width="52" height="52" alt="Red Team" loading="lazy" decoding="async"><div class="verb">Check</div><div class="who">Red Team</div><div class="num" data-ps="check">✓</div><div class="lbl" data-ps-lbl="check">facts, names, sources before publish</div></div>
-      <div class="step" data-stage="publish"><span class="n">6</span><img class="av" src="./img/avatars/av_tony.webp" width="52" height="52" alt="Tony B" loading="lazy" decoding="async"><div class="verb">Publish</div><div class="who">Tony B</div><div class="num" data-ps="publish">16</div><div class="lbl" data-ps-lbl="publish">site publishes, Dec 10–16</div>
-        <div class="step-asof" data-ps-asof="publish">as of Dec 16</div></div>
+      <p class="lead">Jared Sheppard sets the questions and signs off; a team of AI bots he directs finds the podcasts worth reading, writes the summaries and research, checks the work and publishes it here. The focus is where AI, energy and finance meet: what is getting scarce, and what is getting abundant.</p>
+      <div class="pipe" role="group" aria-label="The bots, in order. Select a bot for details.">
+      <button type="button" class="step" data-bot="wendy" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">1</span><img class="av" src="./img/avatars/av_wendy.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Wendy</span><span class="role">Chief of staff</span></button>
+      <button type="button" class="step" data-bot="ditka" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">2</span><img class="av" src="./img/avatars/av_ditka.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Ditka89</span><span class="role">Podcast finder</span>
+        <span class="cnt"><span class="num" data-ps="find">12</span><span class="lbl" data-ps-lbl="find">podcast feeds checked</span><span class="step-asof" data-ps-asof="find">feed list as of Nov 19</span></span>
+        <span class="cnt"><span class="num" data-ps="summarize">23</span><span class="lbl" data-ps-lbl="summarize">summaries live, Dec 10–16 episodes</span><span class="step-asof" data-ps-asof="summarize">as of Dec 16</span></span></button>
+      <button type="button" class="step" data-bot="ric" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">3</span><img class="av" src="./img/avatars/av_ric.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Ric Rations</span><span class="role">Weekly recap</span></button>
+      <button type="button" class="step" data-bot="scout" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">4</span><img class="av" src="./img/avatars/av_scout.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Scout</span><span class="role">Deep research</span></button>
+      <button type="button" class="step" data-bot="gandolf" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">5</span><img class="av" src="./img/avatars/av_gandolf.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">G(ai)ndolf</span><span class="role">Editor</span>
+        <span class="cnt"><span class="num" data-ps="edit">591</span><span class="lbl" data-ps-lbl="edit">summaries in the library</span><span class="step-asof" data-ps-asof="edit">as of Dec 16</span></span></button>
+      <button type="button" class="step" data-bot="redteam" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">6</span><img class="av" src="./img/avatars/av_redteam.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Red Team</span><span class="role">Scores and checks</span>
+        <span class="cnt"><span class="num" data-ps="score">24</span><span class="lbl" data-ps-lbl="score">episodes scored, Dec 10–16</span><span class="step-asof" data-ps-asof="score">ledger as of Dec 16</span></span>
+        <span class="cnt"><span class="lbl" data-ps-lbl="check"><span data-ps="check">✓</span> facts, names, sources before publish</span></span></button>
+      <button type="button" class="step" data-bot="tony" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">7</span><img class="av" src="./img/avatars/av_tony.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Tony B</span><span class="role">Publisher</span>
+        <span class="cnt"><span class="num" data-ps="publish">16</span><span class="lbl" data-ps-lbl="publish">site publishes, Dec 10–16</span><span class="step-asof" data-ps-asof="publish">as of Dec 16</span></span></button>
       </div>
-      <div class="signoff"><img class="av" src="./img/avatars/av_wendy.webp" width="34" height="34" alt="Wendy" loading="lazy" decoding="async"><span><b>Wendy</b> runs the desk. <b>Jared Sheppard</b> sets the questions and approves what ships.</span></div>
+      <div class="bot-detail" id="bot-detail" hidden>
+        <button type="button" class="bp-close" aria-label="Close bot details">&times;</button>
+        <div class="bot-panel" id="bot-panel-wendy" data-bot="wendy" role="region" aria-labelledby="bot-panel-wendy-title" hidden><img class="av" src="./img/avatars/av_wendy.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-wendy-title">Wendy · Chief of staff</h3><p>Runs the team for Jared. Sets priorities, routes work between the bots and brings Jared the decisions only he can make.</p><p class="bp-meta"><b>Cadence:</b> every day. <b>Output:</b> the team's plan and Jared's approvals log.</p></div></div>
+        <div class="bot-panel" id="bot-panel-ditka" data-bot="ditka" role="region" aria-labelledby="bot-panel-ditka-title" hidden><img class="av" src="./img/avatars/av_ditka.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-ditka-title">Ditka89 · Podcast finder</h3><p>Scans the podcast feeds, picks the episodes worth reading and writes the summaries, so a long episode becomes a few-minute read.</p><p class="bp-meta"><b>Cadence:</b> as new episodes come out. <b>Output:</b> podcast cards and deep dives.</p></div></div>
+        <div class="bot-panel" id="bot-panel-ric" data-bot="ric" role="region" aria-labelledby="bot-panel-ric-title" hidden><img class="av" src="./img/avatars/av_ric.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-ric-title">Ric Rations · Weekly recap</h3><p>Writes a plain-English recap of the week in markets and what the podcasts said about it, ending with a few angles worth researching.</p><p class="bp-meta"><b>Cadence:</b> weekly. <b>Output:</b> the weekly market recap.</p></div></div>
+        <div class="bot-panel" id="bot-panel-scout" data-bot="scout" role="region" aria-labelledby="bot-panel-scout-title" hidden><img class="av" src="./img/avatars/av_scout.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-scout-title">Scout · Deep research</h3><p>Takes an angle Jared picks from the recap and builds a sourced research piece on it.</p><p class="bp-meta"><b>Cadence:</b> when Jared picks an angle. <b>Output:</b> dated research pieces.</p></div></div>
+        <div class="bot-panel" id="bot-panel-gandolf" data-bot="gandolf" role="region" aria-labelledby="bot-panel-gandolf-title" hidden><img class="av" src="./img/avatars/av_gandolf.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-gandolf-title">G(ai)ndolf · Editor</h3><p>Edits everything before it ships: real speaker names, plain language, correct dates and quotes, no sponsor reads or transcript leftovers.</p><p class="bp-meta"><b>Cadence:</b> every piece, plus a daily sweep of the site. <b>Output:</b> edits and fix lists for publishing.</p></div></div>
+        <div class="bot-panel" id="bot-panel-redteam" data-bot="redteam" role="region" aria-labelledby="bot-panel-redteam-title" hidden><img class="av" src="./img/avatars/av_redteam.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-redteam-title">Red Team · Scores and checks</h3><p>Scores each episode on its own, separately from the bot that picked it, and checks facts, names and sources before anything goes live.</p><p class="bp-meta"><b>Cadence:</b> before every publish. <b>Output:</b> episode scores and a pass/fix verdict.</p></div></div>
+        <div class="bot-panel" id="bot-panel-tony" data-bot="tony" role="region" aria-labelledby="bot-panel-tony-title" hidden><img class="av" src="./img/avatars/av_tony.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-tony-title">Tony B · Publisher</h3><p>The only bot that ships. Merges the checked changes and keeps the site's plumbing running.</p><p class="bp-meta"><b>Cadence:</b> nightly batch, urgent fixes same day. <b>Output:</b> the live site.</p></div></div>
+      </div>
       <p class="asof" id="how-built-asof">Counts as of Dec 16, 2026. Week = episodes dated Dec 10–16. Sources: podcast feed list, episode scoring ledger, site summary library, repo publish history.</p>
     </section>
+    <script>
+    // Bot chips: click/tap opens that bot's detail panel below the strip; click again, the close button or Escape closes it.
+    (function () {
+      var sec = document.getElementById('how-built');
+      if (!sec) return;
+      var chips = Array.prototype.slice.call(sec.querySelectorAll('button.step[data-bot]'));
+      var box = document.getElementById('bot-detail');
+      var panels = Array.prototype.slice.call(box.querySelectorAll('.bot-panel'));
+      var closeBtn = box.querySelector('.bp-close');
+      function show(bot) {
+        chips.forEach(function (c) { c.setAttribute('aria-expanded', bot && c.getAttribute('data-bot') === bot ? 'true' : 'false'); });
+        panels.forEach(function (p) { p.hidden = p.getAttribute('data-bot') !== bot; });
+        box.hidden = !bot;
+      }
+      function current() { return sec.querySelector('button.step[aria-expanded="true"]'); }
+      chips.forEach(function (c) {
+        c.addEventListener('click', function () {
+          show(c.getAttribute('aria-expanded') === 'true' ? null : c.getAttribute('data-bot'));
+        });
+      });
+      closeBtn.addEventListener('click', function () { var a = current(); show(null); if (a) a.focus(); });
+      sec.addEventListener('keydown', function (e) {
+        if ((e.key === 'Escape' || e.key === 'Esc') && !box.hidden) { var a = current(); show(null); if (a) a.focus(); }
+      });
+    })();
+    </script>
     <script>
     // Refresh the strip's counts from site/data/pipeline_strip.json (rewritten by every export).
     (function () {
