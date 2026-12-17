@@ -251,6 +251,21 @@ def build(as_of: Optional[date] = None, out_path: Optional[Path] = None,
         "window": {"start": start.isoformat(), "end": end.isoformat(), "days": WINDOW_DAYS},
         "counts": counts,
     }
+    try:
+        import team_now
+        prev_bots = {}
+        if out_path.exists():
+            try:
+                prev_bots = json.loads(out_path.read_text(encoding="utf-8")).get("bots", {})
+            except Exception:
+                prev_bots = {}
+        feeds_n = (counts.get("feeds") or {}).get("value")
+        data["bots"] = team_now.build_bots(now=now, prev_bots=prev_bots, feeds=feeds_n, as_of=as_of)
+        data["bots_note"] = ("Each bot's Now line is computed by pipeline/team_now.py from real activity data; "
+                             "now_as_of is when that activity happened. Fallback lines (show_now false) mean no "
+                             "fresh event in the last 7 days.")
+    except Exception as exc:  # never break the counts refresh
+        data["bots_error"] = str(exc)[:200]
     if write:
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")

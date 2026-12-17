@@ -2105,6 +2105,16 @@
     .built .bot-detail .bp-close { float: right; margin: -0.25rem -0.35rem 0 0.5rem; min-width: 44px; min-height: 44px; background: none; border: 0; color: #a8b2d1; font-size: 1.3rem; line-height: 1; cursor: pointer; border-radius: 8px; }
     .built .bot-detail .bp-close:hover { color: #fff; }
     .built .bot-detail .bp-close:focus-visible { outline: 2px solid #00d4ff; outline-offset: 1px; }
+    /* Live "Now" lines on the team cards and panels (Jared, Dec 16, 2026, 11:48 PM CT). Data: pipeline_strip.json "bots". */
+    .built .now-line { display: block; margin-top: 0.4rem; padding-top: 0.35rem; border-top: 1px solid rgba(255,255,255,.07); font-size: 0.66rem; line-height: 1.35; color: #c9d2ea; text-align: left; overflow-wrap: anywhere; hyphens: manual; max-width: 100%; }
+    .built .now-line .now-k { color: #00d4ff; font-weight: 700; }
+    .built .now-line .now-when { color: #8892b0; font-size: 0.6rem; white-space: nowrap; }
+    .built .bot-panel p.now-line { margin: 0.45rem 0 0; padding-top: 0.4rem; font-size: 0.8rem; color: #dfe5f5; }
+    .built .bot-panel p.now-line .now-when { font-size: 0.7rem; }
+    @media (max-width: 768px) {
+      .built .step .now-line { font-size: 0.62rem; margin-top: 0.3rem; }
+      .built .bot-panel p.now-line { font-size: 0.76rem; }
+    }
     @media (max-width: 900px) {
       .built .pipe { grid-template-columns: repeat(4, 1fr); gap: 0.6rem 0.45rem; }
       .built .step:not(:last-child)::after { display: none; }
@@ -2153,29 +2163,36 @@
       <h2 id="how-built-heading">Site Flow</h2>
       <p class="lead">Jared questions and signs off; AI bot team finds podcasts worth hearing, writes summaries worth reading, and researches topics worth understanding. Work checked and published here. The focus is where People meet the future and navigate the scarce and distribute the abundance. Who wins next?</p>
       <div class="pipe" role="group" aria-label="The bots, in order. Select a bot for details.">
-      <button type="button" class="step" data-bot="wendy" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">1</span><img class="av" src="./img/avatars/av_wendy.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Wendy</span><span class="role">Chief of staff</span></button>
+      <button type="button" class="step" data-bot="wendy" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">1</span><img class="av" src="./img/avatars/av_wendy.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Wendy</span><span class="role">Chief of staff</span>
+        <span class="now-line" data-now="wendy"><span class="now-k">Now:</span> <span class="now-t">logged Jared's call on Dec 10 thesis too shallow.</span> <span class="now-when">· 7m ago</span></span></button>
       <button type="button" class="step" data-bot="ditka" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">2</span><img class="av" src="./img/avatars/av_ditka.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Ditka89</span><span class="role">Podcast finder</span>
         <span class="cnt"><span class="num" data-ps="find">12</span><span class="lbl" data-ps-lbl="find">podcast feeds checked</span><span class="step-asof" data-ps-asof="find">feed list as of Nov 19</span></span>
-        <span class="cnt"><span class="num" data-ps="summarize">23</span><span class="lbl" data-ps-lbl="summarize">summaries live, Dec 10–16 episodes</span><span class="step-asof" data-ps-asof="summarize">as of Dec 16</span></span></button>
-      <button type="button" class="step" data-bot="ric" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">3</span><img class="av" src="./img/avatars/av_ric.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Ric Rations</span><span class="role">Weekly recap</span></button>
-      <button type="button" class="step" data-bot="scout" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">4</span><img class="av" src="./img/avatars/av_scout.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Scout</span><span class="role">Deep research</span></button>
+        <span class="cnt"><span class="num" data-ps="summarize">23</span><span class="lbl" data-ps-lbl="summarize">summaries live, Dec 10–16 episodes</span><span class="step-asof" data-ps-asof="summarize">as of Dec 16</span></span>
+        <span class="now-line" data-now="ditka"><span class="now-k">Now:</span> <span class="now-t">summarizing Latent Space: The AI Engineer Podcast: How Harbor Became the Standard for AI Agent Evals — Alex Sha…</span> <span class="now-when">· Dec 15</span></span></button>
+      <button type="button" class="step" data-bot="ric" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">3</span><img class="av" src="./img/avatars/av_ric.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Ric Rations</span><span class="role">Weekly recap</span>
+        <span class="now-line" data-now="ric"><span class="now-k">Now:</span> <span class="now-t">recap for week of Dec 10 is out.</span> <span class="now-when">· Dec 10</span></span></button>
+      <button type="button" class="step" data-bot="scout" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">4</span><img class="av" src="./img/avatars/av_scout.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Scout</span><span class="role">Deep research</span>
+        <span class="now-line" data-now="scout"><span class="now-t">digging for the next piece.</span></span></button>
       <button type="button" class="step" data-bot="gandolf" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">5</span><img class="av" src="./img/avatars/av_gandolf.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">G(ai)ndolf</span><span class="role">Editor</span>
-        <span class="cnt"><span class="num" data-ps="edit">591</span><span class="lbl" data-ps-lbl="edit">summaries in the library</span><span class="step-asof" data-ps-asof="edit">as of Dec 16</span></span></button>
+        <span class="cnt"><span class="num" data-ps="edit">591</span><span class="lbl" data-ps-lbl="edit">summaries in the library</span><span class="step-asof" data-ps-asof="edit">as of Dec 16</span></span>
+        <span class="now-line" data-now="gandolf"><span class="now-k">Now:</span> <span class="now-t">edited 3 pages. Names, dates, sources checked.</span> <span class="now-when">· 1h ago</span></span></button>
       <button type="button" class="step" data-bot="redteam" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">6</span><img class="av" src="./img/avatars/av_redteam.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Red Team</span><span class="role">Scores and checks</span>
         <span class="cnt"><span class="num" data-ps="score">24</span><span class="lbl" data-ps-lbl="score">episodes scored, Dec 10–16</span><span class="step-asof" data-ps-asof="score">ledger as of Dec 16</span></span>
-        <span class="cnt"><span class="lbl" data-ps-lbl="check"><span data-ps="check">✓</span> facts, names, sources before publish</span></span></button>
+        <span class="cnt"><span class="lbl" data-ps-lbl="check"><span data-ps="check">✓</span> facts, names, sources before publish</span></span>
+        <span class="now-line" data-now="redteam"><span class="now-k">Now:</span> <span class="now-t">scored 5 episodes. 3 matched Ditka.</span> <span class="now-when">· 4h ago</span></span></button>
       <button type="button" class="step" data-bot="tony" aria-expanded="false" aria-controls="bot-detail"><span class="n" aria-hidden="true">7</span><img class="av" src="./img/avatars/av_tony.webp" width="52" height="52" alt="" loading="lazy" decoding="async"><span class="who">Tony B</span><span class="role">Publisher</span>
-        <span class="cnt"><span class="num" data-ps="publish">16</span><span class="lbl" data-ps-lbl="publish">site publishes, Dec 10–16</span><span class="step-asof" data-ps-asof="publish">as of Dec 16</span></span></button>
+        <span class="cnt"><span class="num" data-ps="publish">16</span><span class="lbl" data-ps-lbl="publish">site publishes, Dec 10–16</span><span class="step-asof" data-ps-asof="publish">as of Dec 16</span></span>
+        <span class="now-line" data-now="tony"><span class="now-k">Now:</span> <span class="now-t">shipped #1131. 4m ago.</span></span></button>
       </div>
       <div class="bot-detail" id="bot-detail" hidden>
         <button type="button" class="bp-close" aria-label="Close bot details">&times;</button>
-        <div class="bot-panel" id="bot-panel-wendy" data-bot="wendy" role="region" aria-labelledby="bot-panel-wendy-title" hidden><img class="av" src="./img/avatars/av_wendy.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-wendy-title">Wendy · Chief of staff</h3><p>Runs the team. Sets priorities, routes the work, brings Jared only his calls.</p><p class="bp-meta">Daily. The plan and the approvals log.</p></div></div>
-        <div class="bot-panel" id="bot-panel-ditka" data-bot="ditka" role="region" aria-labelledby="bot-panel-ditka-title" hidden><img class="av" src="./img/avatars/av_ditka.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-ditka-title">Ditka89 · Podcast finder</h3><p>Scans the feeds. Picks what's worth hearing. Turns hours into minutes.</p><p class="bp-meta">As episodes drop. Cards and deep dives.</p></div></div>
-        <div class="bot-panel" id="bot-panel-ric" data-bot="ric" role="region" aria-labelledby="bot-panel-ric-title" hidden><img class="av" src="./img/avatars/av_ric.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-ric-title">Ric Rations · Weekly recap</h3><p>The week in markets, in plain English. What the podcasts said. Angles worth digging into.</p><p class="bp-meta">Weekly. The market recap.</p></div></div>
-        <div class="bot-panel" id="bot-panel-scout" data-bot="scout" role="region" aria-labelledby="bot-panel-scout-title" hidden><img class="av" src="./img/avatars/av_scout.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-scout-title">Scout · Deep research</h3><p>Jared picks the angle. Scout digs, sources, dates it.</p><p class="bp-meta">On Jared's pick. Research pieces.</p></div></div>
-        <div class="bot-panel" id="bot-panel-gandolf" data-bot="gandolf" role="region" aria-labelledby="bot-panel-gandolf-title" hidden><img class="av" src="./img/avatars/av_gandolf.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-gandolf-title">G(ai)ndolf · Editor</h3><p>Edits everything before it ships. Real names, plain words, right dates. No filler.</p><p class="bp-meta">Every piece, plus a daily sweep. Edits and fix lists.</p></div></div>
-        <div class="bot-panel" id="bot-panel-redteam" data-bot="redteam" role="region" aria-labelledby="bot-panel-redteam-title" hidden><img class="av" src="./img/avatars/av_redteam.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-redteam-title">Red Team · Scores and checks</h3><p>Grades what Ditka picks. Checks facts, names, sources. The picker never grades.</p><p class="bp-meta">Before every publish. A score and a pass or fix.</p></div></div>
-        <div class="bot-panel" id="bot-panel-tony" data-bot="tony" role="region" aria-labelledby="bot-panel-tony-title" hidden><img class="av" src="./img/avatars/av_tony.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-tony-title">Tony B · Publisher</h3><p>The only bot that ships. Merges checked work. Keeps the lights on.</p><p class="bp-meta">Nightly; urgent fixes same day. The live site.</p></div></div>
+        <div class="bot-panel" id="bot-panel-wendy" data-bot="wendy" role="region" aria-labelledby="bot-panel-wendy-title" hidden><img class="av" src="./img/avatars/av_wendy.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-wendy-title">Wendy · Chief of staff</h3><p>Runs the team. Sets priorities, routes the work, brings Jared only his calls.</p><p class="bp-meta">Daily. The plan and the approvals log.</p><p class="now-line" data-now-panel="wendy"><span class="now-k">Now:</span> <span class="now-t">logged Jared's call on Dec 10 thesis too shallow.</span> <span class="now-when">· 7m ago</span></p></div></div>
+        <div class="bot-panel" id="bot-panel-ditka" data-bot="ditka" role="region" aria-labelledby="bot-panel-ditka-title" hidden><img class="av" src="./img/avatars/av_ditka.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-ditka-title">Ditka89 · Podcast finder</h3><p>Scans the feeds. Picks what's worth hearing. Turns hours into minutes.</p><p class="bp-meta">As episodes drop. Cards and deep dives.</p><p class="now-line" data-now-panel="ditka"><span class="now-k">Now:</span> <span class="now-t">summarizing Latent Space: The AI Engineer Podcast: How Harbor Became the Standard for AI Agent Evals — Alex Sha…</span> <span class="now-when">· Dec 15</span></p></div></div>
+        <div class="bot-panel" id="bot-panel-ric" data-bot="ric" role="region" aria-labelledby="bot-panel-ric-title" hidden><img class="av" src="./img/avatars/av_ric.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-ric-title">Ric Rations · Weekly recap</h3><p>The week in markets, in plain English. What the podcasts said. Angles worth digging into.</p><p class="bp-meta">Weekly. The market recap.</p><p class="now-line" data-now-panel="ric"><span class="now-k">Now:</span> <span class="now-t">recap for week of Dec 10 is out.</span> <span class="now-when">· Dec 10</span></p></div></div>
+        <div class="bot-panel" id="bot-panel-scout" data-bot="scout" role="region" aria-labelledby="bot-panel-scout-title" hidden><img class="av" src="./img/avatars/av_scout.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-scout-title">Scout · Deep research</h3><p>Jared picks the angle. Scout digs, sources, dates it.</p><p class="bp-meta">On Jared's pick. Research pieces.</p><p class="now-line" data-now-panel="scout"><span class="now-t">digging for the next piece.</span></p></div></div>
+        <div class="bot-panel" id="bot-panel-gandolf" data-bot="gandolf" role="region" aria-labelledby="bot-panel-gandolf-title" hidden><img class="av" src="./img/avatars/av_gandolf.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-gandolf-title">G(ai)ndolf · Editor</h3><p>Edits everything before it ships. Real names, plain words, right dates. No filler.</p><p class="bp-meta">Every piece, plus a daily sweep. Edits and fix lists.</p><p class="now-line" data-now-panel="gandolf"><span class="now-k">Now:</span> <span class="now-t">edited 3 pages. Names, dates, sources checked.</span> <span class="now-when">· 1h ago</span></p></div></div>
+        <div class="bot-panel" id="bot-panel-redteam" data-bot="redteam" role="region" aria-labelledby="bot-panel-redteam-title" hidden><img class="av" src="./img/avatars/av_redteam.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-redteam-title">Red Team · Scores and checks</h3><p>Grades what Ditka picks. Checks facts, names, sources. The picker never grades.</p><p class="bp-meta">Before every publish. A score and a pass or fix.</p><p class="now-line" data-now-panel="redteam"><span class="now-k">Now:</span> <span class="now-t">scored 5 episodes. 3 matched Ditka.</span> <span class="now-when">· 4h ago</span></p></div></div>
+        <div class="bot-panel" id="bot-panel-tony" data-bot="tony" role="region" aria-labelledby="bot-panel-tony-title" hidden><img class="av" src="./img/avatars/av_tony.webp" width="48" height="48" alt="" loading="lazy" decoding="async"><div class="bp-body"><h3 id="bot-panel-tony-title">Tony B · Publisher</h3><p>The only bot that ships. Merges checked work. Keeps the lights on.</p><p class="bp-meta">Nightly; urgent fixes same day. The live site.</p><p class="now-line" data-now-panel="tony"><span class="now-k">Now:</span> <span class="now-t">shipped #1131. 4m ago.</span></p></div></div>
       </div>
       <p class="asof" id="how-built-asof">Counts as of Dec 16, 2026. Week = episodes dated Dec 10–16. Sources: podcast feed list, episode scoring ledger, site summary library, repo publish history.</p>
     </section>
@@ -2203,6 +2220,47 @@
       sec.addEventListener('keydown', function (e) {
         if ((e.key === 'Escape' || e.key === 'Esc') && !box.hidden) { var a = current(); show(null); if (a) a.focus(); }
       });
+    })();
+    </script>
+    <script>
+    // Live "Now" lines for the 7 team cards and their detail panels (Jared, Dec 16, 2026, 11:48 PM CT).
+    // Reads pipeline_strip.json "bots"; the {when} stamp is recomputed on page load in America/Chicago.
+    (function () {
+      var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+      var BAD = /\bJG\b|trade[ -]?desk|dragonfly|paper[ -]?book|\bpositions?\b|\btickers?\b|\bbets?\b|workspace/i;
+      function ctParts(d) {
+        var o = {};
+        new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: '2-digit', hour12: true })
+          .formatToParts(d).forEach(function (x) { o[x.type] = x.value; });
+        return o;
+      }
+      function whenText(iso, now) {
+        var t = new Date(iso); if (isNaN(t)) return '';
+        var age = now - t;
+        if (age >= 0 && age < 3600e3) return Math.max(1, Math.floor(age / 60e3)) + 'm ago';
+        if (age >= 0 && age < 6 * 3600e3) return Math.floor(age / 3600e3) + 'h ago';
+        var a = ctParts(t), b = ctParts(now);
+        if (a.year === b.year && a.month === b.month && a.day === b.day) return 'today ' + a.hour + ':' + a.minute + ' ' + a.dayPeriod + ' CT';
+        return MON[+a.month - 1] + ' ' + a.day;
+      }
+      function fill(el, b, now, tag) {
+        if (!el || !b || !b.now || BAD.test(b.now)) return;
+        var t = b.now_as_of ? new Date(b.now_as_of) : null;
+        if (b.template !== 'fallback' && t && !isNaN(t) && (now - t) > 7 * 86400e3) return; // stale: keep the rendered line
+        var w = b.now_as_of ? whenText(b.now_as_of, now) : (b.when || '');
+        var line = b.now + (b.inline_when && w ? ' ' + w + '.' : '');
+        while (el.firstChild) el.removeChild(el.firstChild);
+        if (b.show_now) { var k = document.createElement('span'); k.className = 'now-k'; k.textContent = 'Now:'; el.appendChild(k); el.appendChild(document.createTextNode(' ')); }
+        var tx = document.createElement('span'); tx.className = 'now-t'; tx.textContent = line; el.appendChild(tx);
+        if (b.show_stamp && w) { var s = document.createElement('span'); s.className = 'now-when'; s.textContent = '· ' + w; el.appendChild(document.createTextNode(' ')); el.appendChild(s); }
+      }
+      fetch('./data/pipeline_strip.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        if (!j || !j.bots) return;
+        var now = new Date();
+        Object.keys(j.bots).forEach(function (bot) {
+          document.querySelectorAll('.built [data-now="' + bot + '"], .built [data-now-panel="' + bot + '"]').forEach(function (el) { fill(el, j.bots[bot], now); });
+        });
+      }).catch(function () { /* keep the lines rendered at publish time */ });
     })();
     </script>
     <script>

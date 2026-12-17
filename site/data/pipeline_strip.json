@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-16T23:06:31-06:00",
+  "generated_at": "2026-12-17T00:02:34-06:00",
   "as_of_date": "2026-12-16",
   "window": {
     "start": "2026-12-10",
@@ -46,6 +46,79 @@
       ]
     }
   },
+  "bots": {
+    "wendy": {
+      "now": "logged Jared's call on Dec 10 thesis too shallow.",
+      "now_as_of": "2026-12-16T23:52:00-06:00",
+      "now_source": "decisions log: latest public-safe decision heading",
+      "template": "second",
+      "show_now": true,
+      "show_stamp": true,
+      "inline_when": false,
+      "when": "10m ago"
+    },
+    "ditka": {
+      "now": "summarizing Latent Space: The AI Engineer Podcast: How Harbor Became the Standard for AI Agent Evals \u2014 Alex Sha\u2026",
+      "now_as_of": "2026-12-15T22:25:35-06:00",
+      "now_source": "site/data/podcast_summaries.json: newest published summary (id 792); time = first commit on origin/main containing it",
+      "template": "primary",
+      "show_now": true,
+      "show_stamp": true,
+      "inline_when": false,
+      "when": "Dec 15"
+    },
+    "ric": {
+      "now": "recap for week of Dec 10 is out.",
+      "now_as_of": "2026-12-10T20:09:00-06:00",
+      "now_source": "commentary/2026-12-10.md: latest weekly recap (Published line)",
+      "template": "second",
+      "show_now": true,
+      "show_stamp": true,
+      "inline_when": false,
+      "when": "Dec 10"
+    },
+    "scout": {
+      "now": "digging for the next piece.",
+      "now_as_of": "2026-11-30T12:00:00-06:00",
+      "now_source": "fallback: newest research piece site/power-bottleneck.html (Updated Nov 30, 2026) is more than 7 days old",
+      "template": "fallback",
+      "show_now": false,
+      "show_stamp": false,
+      "inline_when": false,
+      "when": null
+    },
+    "gandolf": {
+      "now": "edited 3 pages. Names, dates, sources checked.",
+      "now_as_of": "2026-12-16T22:08:14-06:00",
+      "now_source": "git history of origin/main: latest commit changing pipeline/summary_overrides.json (243c0ea1); site pages it changed",
+      "template": "primary",
+      "show_now": true,
+      "show_stamp": true,
+      "inline_when": false,
+      "when": "1h ago"
+    },
+    "redteam": {
+      "now": "scored 5 episodes. 3 matched Ditka.",
+      "now_as_of": "2026-12-16T19:22:38-06:00",
+      "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
+      "template": "primary",
+      "show_now": true,
+      "show_stamp": true,
+      "inline_when": false,
+      "when": "4h ago"
+    },
+    "tony": {
+      "now": "shipped #1131.",
+      "now_as_of": "2026-12-16T23:55:44-06:00",
+      "now_source": "git history of origin/main: latest merged pull request on main",
+      "template": "primary",
+      "show_now": true,
+      "show_stamp": false,
+      "inline_when": true,
+      "when": "6m ago"
+    }
+  },
+  "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
   "sources": {
     "feeds": {
       "source": "podcast_feeds.txt",
