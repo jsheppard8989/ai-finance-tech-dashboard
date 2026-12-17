@@ -40,4 +40,3 @@ def test_home_page_wires_history_chart():
     html = (SITE / "index.html").read_text()
     for needle in ("lt-history-btn", "js/liquidity-model.js", "js/liquidity-chart.js", "css/liquidity-chart.css"):
         assert needle in html
-    assert "app.kit.com/forms/10236979/subscriptions" in html

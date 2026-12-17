@@ -84,6 +84,19 @@ def render_markdown(body: str) -> str:
     return "\n".join(out)
 
 
+# Dec 16 2026 (Jared): signups retired. Older posts end with a "Get new research by email"
+# section that points readers to the signup form. Drop that section (and only that section)
+# when rendering (keeping the disclaimer that follows it), so the public commentary never
+# shows an email-signup prompt. Source files under commentary/ are left as written.
+_SIGNUP_SECTION_RE = re.compile(
+    # the section runs to the next "## " heading, the trailing "*Disclaimer:" paragraph, or the end
+    r"^##[ \t]+Get new research by email[ \t]*\n.*?(?=^##[ \t]|^\*Disclaimer:|\Z)", re.S | re.M)
+
+
+def strip_signup_section(body: str) -> str:
+    return _SIGNUP_SECTION_RE.sub("", body).strip()
+
+
 def thesis_summary(body: str) -> str:
     """The Thesis section's bold sentence, verbatim (markers stripped), or '' if there is none.
     Used for the short homepage summary card; the full piece opens in a modal."""
@@ -115,8 +128,9 @@ def build(src_dir: Path = SRC_DIR) -> dict:
     post = latest_post(src_dir)
     if not post:
         return {"empty": True}
+    body = strip_signup_section(post["body"])
     out = {"title": html.escape(post["title"], quote=False), "date": post["date"],
-           "author": html.escape(post["author"], quote=False), "html": render_markdown(post["body"])}
+           "author": html.escape(post["author"], quote=False), "html": render_markdown(body)}
     summary = thesis_summary(post["body"])
     if summary:  # optional: the homepage card shows it above a "Read the full commentary" button
         out["summary"] = _inline(html.escape(summary, quote=False))

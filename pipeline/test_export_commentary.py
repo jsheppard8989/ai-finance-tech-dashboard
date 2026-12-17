@@ -135,7 +135,16 @@ def test_numbered_items_render_as_ordered_lists(tmp_path):
     assert "<ul><li>bullet</li></ul>" in h
 
 
-def test_home_card_has_modal_and_signup_hook():
+def test_home_card_has_modal_and_no_signup_hook():
+    """Dec 16 2026: signups retired; the modal footer keeps only Close."""
     html = (Path(__file__).resolve().parents[1] / "site" / "index.html").read_text()
     assert 'id="commentary-modal"' in html and "Read the full commentary" in html
-    assert 'id="commentary-to-signup"' in html and "showModal" in html
+    assert "showModal" in html and 'id="commentary-close2"' in html
+    assert 'id="commentary-to-signup"' not in html
+
+
+def test_signup_section_is_dropped_but_disclaimer_kept():
+    body = "## Sources\n\n- a\n\n## Get new research by email\n\nUse the signup form.\n\n*Disclaimer: info only.*\n"
+    out = ec.strip_signup_section(body)
+    assert "Get new research by email" not in out and "signup form" not in out
+    assert "## Sources" in out and "*Disclaimer: info only.*" in out

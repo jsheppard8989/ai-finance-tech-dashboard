@@ -78,12 +78,13 @@ def test_basket_is_not_embedded_in_data_js():
     assert "healthcare-abundance-five" not in src
 
 
-def test_retired_urls_are_stubs_with_home_link_and_kit_form():
+def test_retired_urls_are_stubs_with_home_link_and_no_kit_form():
     for name in RETIRED_STUBS:
         src = (SITE / name).read_text(encoding="utf-8")
         assert "This page has been retired" in src and 'name="robots" content="noindex, nofollow"' in src, name
         assert 'href="index.html"' in src, name
-        assert 'data-sv-form="10236979"' in src and 'data-uid="7ac38e24ff"' in src, name
+        # Dec 16 2026: signups retired; stubs no longer carry the Kit form.
+        assert "10236979" not in src and "app.kit.com" not in src, name
         assert not TRADE_COPY.search(_visible(src)), name
 
 
