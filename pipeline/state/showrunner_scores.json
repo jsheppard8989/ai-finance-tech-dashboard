@@ -14,9 +14,9 @@
     "applies_to": "every show except Moonshots and any episode featuring Lyn Alden, which are never blocked (Jared, 2026-12-17 1:10 PM CT)",
     "score_source": "score, insight_marks, publish, publish_block_reason and top_pick use Red Team 2.0's score and marks when present, else Ditka's (gate_score_source). total_score and ditka_score are Ditka's score."
   },
-  "exported_at": "2026-12-17T13:11:47-06:00",
+  "exported_at": "2026-12-17T21:30:20-06:00",
   "source": "/workspace/cos/showrunner/ledger.db",
-  "episode_count": 214,
+  "episode_count": 215,
   "episodes": [
     {
       "guid": "017e25c6-d8aa-11f1-8784-4f489f5233d2",
@@ -1982,22 +1982,22 @@
         "dated_testable_claim"
       ],
       "insight_mark_count": 3,
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 47.0,
-      "redteam_score": 60.0,
+      "redteam_score": null,
       "redteam_insight_marks": [
         "original_data",
         "practitioner_firsthand",
         "dated_testable_claim"
       ],
       "redteam_scored_at": "2026-12-17T12:57:06-06:00",
-      "gate_score_source": "redteam",
-      "score_delta": 13.0,
-      "score": 60.0,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 47.0,
       "ditka_insight_marks": [
         "dated_testable_claim"
       ]
@@ -3185,21 +3185,21 @@
         "dated_testable_claim"
       ],
       "insight_mark_count": 2,
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
       "week_ct": "2026-12-14",
       "replay_status": "clear",
       "ditka_score": 47.0,
-      "redteam_score": 54.0,
+      "redteam_score": null,
       "redteam_insight_marks": [
         "practitioner_firsthand",
         "dated_testable_claim"
       ],
       "redteam_scored_at": "2026-12-17T12:57:06-06:00",
-      "gate_score_source": "redteam",
-      "score_delta": 7.0,
-      "score": 54.0,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 47.0,
       "ditka_insight_marks": [
         "practitioner_firsthand",
         "dated_testable_claim"
@@ -3777,6 +3777,43 @@
       "score_delta": null,
       "score": 25.0,
       "ditka_insight_marks": []
+    },
+    {
+      "guid": "82db5db4-44d5-4921-bc74-b5230124cbe7",
+      "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/82db5db4-44d5-4921-bc74-b5230124cbe7/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894",
+      "feed_name": "The Credit Edge by Bloomberg Intelligence",
+      "title": "AI Bond Boom May Hit a Peak in 2027, Morgan Stanley’s Shah Says",
+      "published_at": "2026-12-17T21:00:00+00:00",
+      "total_score": 68.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-17_evening",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "insight_mark_count": 2,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-14",
+      "replay_status": "clear",
+      "ditka_score": 68.0,
+      "redteam_score": 63.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "redteam_scored_at": "2026-12-17T21:32:00-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -5.0,
+      "score": 63.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ]
     },
     {
       "guid": "83374264-d215-11f1-9fc7-4fad52c9ded2",
@@ -4682,20 +4719,20 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 1,
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 38.0,
-      "redteam_score": 50.0,
+      "redteam_score": null,
       "redteam_insight_marks": [
         "practitioner_firsthand"
       ],
       "redteam_scored_at": "2026-12-17T12:57:06-06:00",
-      "gate_score_source": "redteam",
-      "score_delta": 12.0,
-      "score": 50.0,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 38.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]

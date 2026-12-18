@@ -1,6 +1,223 @@
 {
   "insights": [
     {
+      "id": 809,
+      "title": "Michael Howell: AI CapEx is Sucking Global Liquidity Out of The Monetary System, Q2 2027 is When I Think Liquidity Will Bottom",
+      "source_type": "podcast",
+      "source_name": "Monetary Matters with Jack Farley",
+      "source_date": "2026-12-17",
+      "summary": "Michael Howell argues the broad selloff in stocks, credit, gold, Bitcoin, and commodities is best understood as a liquidity downswing rather than a conventional central-bank tightening shock. He says global liquidity is being pulled out of financial markets by AI-related capital spending and a strong U.S. economy, while China has effectively turned off its \u201cmoney tap,\u201d weakening gold and other liquidity-sensitive assets.\n\nHe ties that outlook to a broader global cycle framework and says his work points to a 65-month cycle as the most important rhythm in the data.\n\nOn policy, Howell argues the Fed cannot truly tighten because of the debt and refinancing burden ahead, so reserve-management actions are only a small support. He says Reserve Management Purchases of $10 billion a month are \u201ca drop in the bucket\u201d and that trillions, not billions, would be needed for full balance-sheet expansion.\n\nHowell is comparatively constructive on government bonds, saying he would be in bonds right now and hoping for 4% on the 10-year, though he adds he could even see 3%. He is more cautious on risk assets in the near term and says commodities may fall harder than stocks before liquidity improves. He also dismisses AI-hacking fears as the main reason for Bitcoin\u2019s decline, calling that narrative an excuse to sell rather than the fundamental driver.",
+      "key_takeaway": "Michael Howell\u2019s central claim is that global liquidity is rolling over now and should bottom around Q2 2027, making bonds preferable while liquidity-sensitive assets remain under pressure.",
+      "tickers_mentioned": [
+        "BTC"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-17",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 801,
+      "notable_quotes": [
+        {
+          "speaker": "Michael Howell",
+          "quote": "This basically tells you is that it looks as if we're in a pattern where there'll be a bottoming of the liquidity cycle sometime around Q2 of next year."
+        },
+        {
+          "speaker": "Michael Howell",
+          "quote": "Well, it's a step in the right direction, but it's minimal. It's a sort of drop in the bucket when it comes to what's needed. And we're talking trillions, not billions, in terms of what's needed."
+        },
+        {
+          "speaker": "Michael Howell",
+          "quote": "I think this my read is this is a excuse to sell Bitcoin whereas Bitcoin is one of the one of the leaders and it's been moving down because liquidity conditions have been tied to plain as simple as that"
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "score": 75.0,
+      "ditka_score": 69.0,
+      "redteam_score": 75.0,
+      "gate_score_source": "redteam",
+      "is_top_pick": true,
+      "ditka_replay": false
+    },
+    {
+      "id": 810,
+      "title": "2027 Predictions: AI Cracks Physics, Quantum Computing Is Cooked, and Bitcoin Hits $200K | EP #323",
+      "source_type": "podcast",
+      "source_name": "Moonshots with Peter Diamandis",
+      "source_date": "2026-12-17",
+      "summary": "The episode is a prediction-heavy roundtable with Peter Diamandis, Dave Blundin, Salim Ismail, Alexander Wissner-Gross, and Emad Mostaque revisiting prior calls and make bold 2027 forecasts. A recurring thread is that measurable AI progress will show up in real-world work, not just benchmarks: Peter Diamandis cites a test where $1,000 given to Claude in real business did not make money, and the group repeatedly returns to whether autonomous agents can create verified returns.\n\nThe hosts also split over open-weight model leadership, with Peter Diamandis arguing that a US open-weight model can reach number one globally for at least one day in 2027 and naming Amazon and Google as major contenders. Alexander Wissner-Gross is more skeptical about Amazon\u2019s staying power, while the show notes frame Google as strong in open-weight models and raise the speculative idea of a Google-Anthropic merger.\n\nCybersecurity is another major pillar. Salim Ismail cites Check Point\u2019s weekly attacks per organization metric and says it is up 32% year over year at the time of discussion, then predicts it will rise 300% year over year in 2027. He also cites CrowdStrike\u2019s claim that AI-assisted intrusions were up a hundred fold since July in the second part of 2026, using that as the backdrop for further acceleration.\n\nSeveral of the biggest calls are deliberately extreme. Salim Ismail predicts Bitcoin hits 200,000 by the end of 2027 and ties that to inflation, dollarsization, cyber security concerns, and a protocol transition toward being quantum and AI safe. The group also discusses quantum computing becoming less useful than expected, AI cracking physics into one equation, an in-silico disease-curing breakthrough for 200 or more diseases, and a shift toward digital twins, photoreal real-time entertainment, and labor displacement by the end of 2027.",
+      "key_takeaway": "The episode\u2019s central claim is that AI agent autonomy, cybersecurity stress, and macro uncertainty will create extreme winners and losers by 2027.",
+      "tickers_mentioned": [
+        "GOOGL",
+        "AMZN",
+        "NVDA",
+        "META",
+        "CRWD"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-17",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 800,
+      "notable_quotes": [
+        {
+          "speaker": "Peter Diamandis",
+          "quote": "then and in labs, gave Claude, chat you between Jim and I a thousand bucks to run through real business, and none of them made money."
+        },
+        {
+          "speaker": "Salim Ismail",
+          "quote": "I'm saying that's going to go up 300% year over year."
+        },
+        {
+          "speaker": "Salim Ismail",
+          "quote": "The corollary to this is we will so I'll say by the end of next year, we'll be able to fully converse with elephants."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": 43.0,
+      "ditka_score": 34.0,
+      "redteam_score": 43.0,
+      "gate_score_source": "redteam",
+      "is_top_pick": false,
+      "ditka_replay": false
+    },
+    {
+      "id": 811,
+      "title": "Why Venture Is Still Undersized | StepStone\u2019s Brian Borton",
+      "source_type": "podcast",
+      "source_name": "The a16z Show",
+      "source_date": "2026-12-17",
+      "summary": "Brian Borton argues that venture capital\u2019s opportunity set is expanding faster than the industry itself, so dismissing large funds simply because of size misses how the asset class has changed. He says venture is still a power-law business where concentration, access, and \u201cball control\u201d matter, and he cites StepStone data that realized venture profits are highly concentrated. David George adds that close to 70% of realized venture profits over the last decade came from 100 companies.\n\nBorton says LPs should stop thinking about venture as a static high-risk bucket and instead consider that many venture allocations now include quasi-public private assets such as Databricks, Stripe, OpenAI, SpaceX, and Anthropic. He argues that companies staying private longer expands the investable market and that venture may increasingly function as a hedge against future uncertainty rather than just a risky sleeve.\n\nOn portfolio construction, Borton says the best results come from focusing on product cycles over capital cycles, and he calls trying to time venture cycles a \u201cfun party trick\u201d that is not realistic. He says his team could not find growth funds above 3x returns that had invested in more than 16 companies representing 80% of invested capital, reinforcing the case for concentrated growth portfolios.\n\nHe is especially bullish on AI-driven reinvention across existing and new businesses. Borton says AI, robotics, autonomy, defense, and healthcare could create a large number of high-magnitude outcomes over the next seven to 10 years. He makes specific predictions that all new cars sold in ten years will be autonomous, more people will use Robo services, and defense companies could rise from 5% or less of budget to 30% to 50% of budget.",
+      "key_takeaway": "Venture is still undersized because AI, autonomy, and private-market scale have expanded the investable universe faster than LPs have reclassified it.",
+      "tickers_mentioned": [
+        "DBX",
+        "STRIP",
+        "KAVAK"
+      ],
+      "sentiment": "bullish",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-17",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 799,
+      "notable_quotes": [
+        {
+          "speaker": "Brian Borton",
+          "quote": "I feel very strongly that over the next seven to 10 years, a number of these things are going to work with tremendous magnitude, right?"
+        },
+        {
+          "speaker": "Brian Borton",
+          "quote": "In our database, so we, we couldn't find really any growth funds that had delivered over a 3x return that had diversified, you know, had invested in more than 16 companies across 80% of their invested capital."
+        },
+        {
+          "speaker": "David George",
+          "quote": "Our data shows close to 70% of all kind of realized, you know, return to realize profits for the venture asset class over the last decade have been from 100 companies."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": 59.0,
+      "ditka_score": 60.0,
+      "redteam_score": 59.0,
+      "gate_score_source": "redteam",
+      "is_top_pick": false,
+      "ditka_replay": false
+    },
+    {
+      "id": 812,
+      "title": "MacroVoices #563 Lyn Alden: The AI Arms Race & its Implications",
+      "source_type": "podcast",
+      "source_name": "Macro Voices",
+      "source_date": "2026-12-17",
+      "summary": "Lyn Alden argues that U.S. fiscal deficits and the Social Security funding gap are already real macro issues, not distant abstractions. She says the trust fund is \u201csomewhat of an illusion\u201d because it holds intergovernment debt, but the timing still matters legally, and the default outcome would be a cut a little over 20 cents on the dollar, with benefits around 78 cents on the dollar if no action is taken. She says the pressure point is most likely to come to a head in the early 2030s, and politicians will probably wait until the 11th hour.\n\nShe argues the hyperscalers have already raised capital and many have sizable cash hoards, while semiconductors should still generate genuine free cash flow during the cycle. At the same time, she says cracks are already visible in some AI-linked stocks like Nvidia because of financial scrutiny and recursive financing dynamics.\n\nAlden also says electricity and data-center capacity are likely to become the key bottleneck for the AI buildout in the U.S. She points to natural-gas combined-cycle plants as the obvious answer, but says there is \u201csomething like a six year backlog\u201d on turbines and only a couple of companies can make the blades. That constraint, she says, gives China a structural advantage because its electricity buildout is ahead of the U.S.\n\nOn the AI race, Alden says recursive self-improvement would shift the contest toward whoever can supply chips and electricity, not just whoever has the best model research. She says the U.S. and China are the #1 and #2 players for years, but if RSI becomes real, China could win mid-race because industrial scale and power matter more than pure innovation leadership. She also says AI is already changing labor demand, with firms holding headcount flatter while increasing output and moving humans toward oversight and quality control.\n\nFor cyber risk, Alden says fears that AI will soon break Bitcoin or all encryption are overblown. She says the bigger near-term risk is cheaper AI-assisted hacking and slower cryptographic resilience, not an imminent collapse of RSA or Bitcoin. Her view is that if key sizes need to be changed, the mitigation is straightforward, and there is no demonstrated attack so far.",
+      "key_takeaway": "Lyn Alden\u2019s central claim is that AI capex can stay strong through 2027, but power and turbine constraints will become the key bottleneck while cryptography-collapse fears remain overstated.",
+      "tickers_mentioned": [
+        "NVDA",
+        "BTC"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-17",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 803,
+      "notable_quotes": [
+        {
+          "speaker": "Lyn Alden",
+          "quote": "The so security administration themselves talks about when the trust runs out. The trust is somewhat of an illusion because they dishert they just hold intergovernment debt. But it does matter from a legal standpoint because there's actually separate spending buckets there."
+        },
+        {
+          "speaker": "Lyn Alden",
+          "quote": "I tend to hold the view that 2027 is still going to be pretty good for AI capex, which is to say that a lot of the hyper-skillers generally already raised it's on a capital alphabet in particular has a sizable cash hoard, but most of them do."
+        },
+        {
+          "speaker": "Lyn Alden",
+          "quote": "And I just don't see where it's going to come from. The obvious answer is natural gas-fired combined cycle electric plants, but there's something like a six year backlog on those turbines and only a couple of companies in the world can make those turbine blades because they're very specialized."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": 51.0,
+      "ditka_score": 68.0,
+      "redteam_score": 51.0,
+      "gate_score_source": "redteam",
+      "is_top_pick": false,
+      "ditka_replay": false
+    },
+    {
+      "id": 813,
+      "title": "AI Bond Boom May Hit a Peak in 2027, Morgan Stanley\u2019s Shah Says",
+      "source_type": "podcast",
+      "source_name": "The Credit Edge by Bloomberg Intelligence",
+      "source_date": "2026-12-17",
+      "summary": "Anish Shah says the AI debt boom is still very strong, but 2027 may be close to a peak in the current investment and financing cycle. He expects a lot more issuance to come before then, but he does not think markets will keep growing at the same pace into 2028 and beyond. Shah ties that view to the idea that AI projects will begin generating cash flow by 2028, reducing the need for external capital.\n\nShah breaks credit activity into flow, event, and AI financing. In flow, refinancing and repricing have been uneven because rates remain high and volatility has kept issuers from repeatedly coming to market. In event-driven credit, he says strategic M&A has been the main theme, while LBO activity has lagged expectations, though he thinks take-privates and LBOs should improve in 2027 as dry powder and retraced valuations create opportunities.\n\nOn AI financing, Shah says the market is maturing quickly. He cites more predictable hyperscaler issuance, broader structures, and growing investor comfort with complexity such as leases, wraps, and rating-agency review. He says most chip financings are around 5 years and use covenants and amortization, while data-center financings have longer tenors because the assets take about 2 years to construct and have longer operating horizons.\n\nShah also gives several size markers. He also says markets are pricing in 2 to 3 Fed hikes next year, which remains a risk to the pace of issuance.\n\nHe argues underwriting standards have not materially slipped, and says investor scrutiny is at its highest levels. The other major risks he identifies are an interruption in AI capex, macro or geopolitical shocks, and policy or regulatory shifts that could affect M&A and financing activity. He also says stressed CCC and software pockets may see consolidation or equitization in 2027, but not broad market damage.",
+      "key_takeaway": "Anish Shah says AI-related debt issuance will keep surging into 2027, but 2028 should bring a shift toward cash-flow funding and slower external growth.",
+      "tickers_mentioned": [
+        "MS"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-17",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 802,
+      "notable_quotes": [
+        {
+          "speaker": "Anish Shah",
+          "quote": "I think our forecast, our research forecast is for that up by another eight to 10%."
+        },
+        {
+          "speaker": "Anish Shah",
+          "quote": "I think we're calling for something like north of $ 400 billion of hyperscaler issuance next year."
+        },
+        {
+          "speaker": "Anish Shah",
+          "quote": "My sense is probably north of 15% of everything that's issued in the credit markets, public and private, will be AI driven."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": 63.0,
+      "ditka_score": 68.0,
+      "redteam_score": 63.0,
+      "gate_score_source": "redteam",
+      "is_top_pick": false,
+      "ditka_replay": false
+    },
+    {
       "id": 804,
       "title": "The Big Ideas Shaping 2027",
       "source_type": "podcast",
@@ -41,6 +258,48 @@
       "ditka_replay": false
     },
     {
+      "id": 805,
+      "title": "Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight",
+      "source_type": "podcast",
+      "source_name": "All-In with Chamath, Jason, Sacks & Friedberg",
+      "source_date": "2026-12-16",
+      "summary": "Andy Jassy argues that generative AI has dramatically accelerated AWS, saying the first three years of this wave produced over $25 billion in AWS AI revenue annualized run rate, versus AWS\u2019s early run rate of $57 million. He says AWS believes the business can exceed $1T in annual revenue over the next 10 to 20 years, and he frames that as potentially leading to two $1T businesses at Amazon, alongside retail.\n\nJassy says enterprises will not be locked into a single AI model and that AWS Bedrock is a broad platform for model choice, governance, and cost-performance. He claims Bedrock is used in a meaningful way by 80% of the Fortune 100, and he says AWS has significant business with Anthropic and OpenAI, including multi-year, multi-gigawatt commitments to AWS custom silicon. He also argues that AWS can rapidly rebuild core AI systems and that lowering inference cost is essential if AI is to become pervasive.\n\nHe spends significant time on infrastructure: he says AWS will spend about $20 billion on capex this year and meaningfully more next year, while data-center capacity is planned more than two years out and server/networking gear has a 5-6 year useful life. Jassy says power, chips, and memory are constraints, but he pushes back on claims that data centers are uniquely harmful, saying the average data center uses 13,000 gallons of water a day rather than 5 million and that diesel generators run about 0.1% of the time, or 10 hours per year for maintenance.\n\nOn risk, Jassy says the most disconcerting near-term AI risk is cybersecurity, because vulnerability discovery rates are exponentially higher and many companies cannot patch quickly enough. He also says older encryption schemes should move to post-quantum encryption, while quantum computing is real but not a year away and may take a few years to matter for some computationally intensive use cases. He strongly opposes regulating away open-weight models, warning that doing so would be a very significant mistake because it would concentrate power and reduce innovation.\n\nHe closes with policy and operating examples, arguing that NYC delivery rules would push Amazon operations outside the city and raise costs, and he describes Amazon\u2019s major-initiative process as a four-question framework that supports trying hard things, tolerating failures, and quitting when the path does not work.",
+      "key_takeaway": "AWS\u2019s AI infrastructure and inference platform could support a path to over $1T in annual revenue, but only if power, chips, and security constraints are managed.",
+      "tickers_mentioned": [
+        "AMZN"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-16",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 795,
+      "notable_quotes": [
+        {
+          "speaker": "Andy Jassy",
+          "quote": "if you will get the first three years of this generative AI wave in just AWS AI revenue, just AI revenue, is over $25 billion in annual revenue run rate."
+        },
+        {
+          "speaker": "Andy Jassy",
+          "quote": "We think the AWS business in the next 10 to 20 years is going to end up being over a trillion dollars in annual revenue, which is, you know, we haven't had a trillion-dollar revenue business in the history of business."
+        },
+        {
+          "speaker": "Andy Jassy",
+          "quote": "I think it would be a very significant mistake to get rid of or to legislate out open-weight models."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": 55.0,
+      "ditka_score": 56.0,
+      "redteam_score": 55.0,
+      "gate_score_source": "redteam",
+      "is_top_pick": false,
+      "ditka_replay": false
+    },
+    {
       "id": 799,
       "title": "AI Needs a New Capital Playbook | Alan Waxman",
       "source_type": "podcast",
@@ -53,7 +312,7 @@
         "GOOGL"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-15",
       "archived_date": null,
@@ -98,7 +357,7 @@
         "COP"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-15",
       "archived_date": null,
@@ -120,12 +379,12 @@
       ],
       "publish": true,
       "publish_block_reason": null,
-      "top_pick": false,
-      "score": 59.0,
+      "top_pick": true,
+      "score": 66.0,
       "ditka_score": 59.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
+      "redteam_score": 66.0,
+      "gate_score_source": "redteam",
+      "is_top_pick": true,
       "ditka_replay": false
     },
     {
@@ -138,7 +397,7 @@
       "key_takeaway": "Alex Shaw argues that AI advantage is shifting toward eval-driven development, where the winner is the platform that can encode business outcomes into trustworthy verifiers and iteration loops.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-15",
       "archived_date": null,
@@ -157,10 +416,10 @@
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
-      "score": 51.0,
+      "score": 50.0,
       "ditka_score": 51.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 50.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -178,7 +437,7 @@
         "ANTR"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-15",
       "archived_date": null,
@@ -201,10 +460,10 @@
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
-      "score": 75.0,
+      "score": 68.0,
       "ditka_score": 75.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 68.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -214,7 +473,7 @@
       "source_type": "podcast",
       "source_name": "Moonshots with Peter Diamandis",
       "source_date": "2026-12-15",
-      "summary": "The episode centers on OpenAI\u2019s reported leap with GPT-6.3 Astra and Skydive, with one host and the other hosts emphasizing that the frontier has shifted toward lower cost, longer autonomous persistence, and agentic computer use. The discussion repeatedly returns to the claim that GPT-6.3 Astra can handle a single problem for hours and sometimes up to a day, while also being priced at roughly one-tenth a comparable model.\n\nThe hosts also frame Skydive as a major workflow shift because it can see a user\u2019s screen, follow instructions, and navigate software in real time. They treat that as evidence that traditional software interfaces and some software engineering workflows are being compressed by agentic systems. The episode further argues that AI capability is moving so quickly that governance and institutional structures are lagging badly behind.\n\nOne host is central to the policy and political discussion around \u201csoft nationalization,\u201d which the hosts present as a serious and emerging theme in which governments seek more control over advanced AI deployment. The conversation includes a warning that overly rigid regulation could set AI back decades, but also that national-security pressure could lead to approval regimes, embedded security staff, and tighter logging around model deployment.\n\nA second major thread is the economic and strategic impact on large technology firms and compute providers. The hosts argue that Apple remains hardware-first and strategically behind an AI-first world, though one contrarian view says Apple could still win by using on-device silicon and a home mesh to run frontier-ish models. Nvidia is discussed as moving toward a landlord-like compute model, while broader political questions come up around ownership, wages, UBI, and whether productivity gains will actually translate into broad prosperity.",
+      "summary": "The episode centers on OpenAI\u2019s reported leap with GPT-6.3 Astra and Skydive, with Peter Diamandis and the rest of the panel emphasizing that the frontier has shifted toward lower cost, longer autonomous persistence, and agentic computer use. The discussion repeatedly returns to the claim that GPT-6.3 Astra can handle a single problem for hours and sometimes up to a day, while also being priced at roughly one-tenth a comparable model.\n\nThe hosts also frame Skydive as a major workflow shift because it can see a user\u2019s screen, follow instructions, and navigate software in real time. They treat that as evidence that traditional software interfaces and some software engineering workflows are being compressed by agentic systems. The episode further argues that AI capability is moving so quickly that governance and institutional structures are lagging badly behind.\n\nPeter Diamandis leads the policy and political discussion around \u201csoft nationalization,\u201d which the hosts present as a serious and emerging theme in which governments seek more control over advanced AI deployment. The conversation includes a warning that overly rigid regulation could set AI back decades, but also that national-security pressure could lead to approval regimes, embedded security staff, and tighter logging around model deployment.\n\nA second major thread is the economic and strategic impact on large technology firms and compute providers. The hosts argue that Apple remains hardware-first and strategically behind an AI-first world, though Emad Mostaque, taking the contrarian view, says Apple could still win by using on-device silicon and a home mesh to run frontier-ish models. Nvidia is discussed as moving toward a landlord-like compute model, while broader political questions come up around ownership, wages, UBI, and whether productivity gains will actually translate into broad prosperity.",
       "key_takeaway": "GPT-6.3 Astra and Skydive signal that persistent, low-cost agentic AI is shifting value from model access to orchestration, compute control, and AI-native software layers.",
       "tickers_mentioned": [
         "AAPL",
@@ -229,25 +488,25 @@
       "podcast_episode_id": 793,
       "notable_quotes": [
         {
-          "speaker": "one host",
+          "speaker": "Peter Diamandis",
           "quote": "Second persistent mode it can work a single problem for hours sometimes for as much as a day"
         },
         {
-          "speaker": "one host",
-          "quote": "price 6.3 is the same or better than Table 5.2 but it's at coming at 11th the price so you know the hot take here is the frontier War has moved to price"
+          "speaker": "Peter Diamandis",
+          "quote": "price 6.3 is the same or better than Fable 5.2 but it's coming in at one-eleventh the price so you know the hot take here is the frontier war has moved to price"
         },
         {
           "speaker": "Peter Diamandis",
           "quote": "Nvidia will supply complete integrated computer systems and retain ownership of them for their entire useful life giving us visibility into where every system is and who is using it"
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 39.0,
       "ditka_score": 39.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 39.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -261,7 +520,7 @@
       "key_takeaway": "Reid Hoffman says coding agents have substantial headroom left, and that the rest of the economy will adopt agentic workflows more slowly and unevenly.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-14",
       "archived_date": null,
@@ -284,10 +543,10 @@
       "publish": false,
       "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 35.0,
+      "score": 44.0,
       "ditka_score": 35.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 44.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -305,7 +564,7 @@
         "AMZN"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-14",
       "archived_date": null,
@@ -349,7 +608,7 @@
         "TSM"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-14",
       "archived_date": null,
@@ -389,7 +648,7 @@
       "key_takeaway": "Tim Roughgarden says AI has been increasingly useful not only for new algorithms but also for lower-bound arguments, which could affect the timeline for P versus NP-type separations.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-13",
       "archived_date": null,
@@ -410,12 +669,12 @@
         }
       ],
       "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish_block_reason": "show_cap",
       "top_pick": false,
-      "score": 47.0,
+      "score": 51.0,
       "ditka_score": 47.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 51.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -429,7 +688,7 @@
       "key_takeaway": "Jessy Huang\u2019s central claim is that in AI and startups, headline traction can be manufactured while durable value depends on real unit economics and the unresolved production curve.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-13",
       "archived_date": null,
@@ -449,13 +708,13 @@
           "quote": "I think in the long horizon, the like models will be commoditized, right? It will just be part of infrastructure. So like in order to actually make a lot of money, like be very positive revenue. I think the third curve matters."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
-      "score": 33.0,
+      "score": 54.0,
       "ditka_score": 33.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 54.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -465,7 +724,7 @@
       "source_type": "podcast",
       "source_name": "All-In with Chamath, Jason, Sacks & Friedberg",
       "source_date": "2026-12-12",
-      "summary": "The hosts argue that open-weight and open-source models are taking share from closed models, using OpenRouter as a proxy. One host says OpenRouter\u2019s report shows Anthropic and OpenAI losing share, and that open source spend went 3.5x over the last year, from around 8% to 29%. The discussion frames this as evidence that open models are not fading; instead, dollars and usage are moving toward them.\n\nThe panel then turns to Washington, where two hosts argue that proposed AI regulation could choke open source through KYC, registration, and broad frontier-model definitions. One host says the draft thresholds are outdated, while one host says Trace Act would kill open source with KYC or in their minds. They also argue that downloadable open-weight models are hard to stop in practice, so any U.S. crackdown would likely be a fool\u2019s errand and could push development abroad.\n\nNvidia becomes a focal point in the policy debate. One host quotes Jensen Huang\u2019s testimony that Nvidia plans to adopt an end-to-end compliance business model for regional cloud providers. The hosts interpret that as Nvidia supplying integrated systems, retaining ownership over their useful life, and gaining visibility into where every system is and who is using it. They contrast that with the restrictive posture they attribute to Anthropic and some policymakers.\n\nThe macro segment is more cautious. One host says too much of the U.S. economy is hitch to AI and too much of AI is hitch to creaky balance sheets, and he points to SoftBank CDS going parabolic up. The group links rising rates, sticky inflation around 3.7%, and potentially higher mortgage and borrowing costs to recession risk and credit contagion in AI-linked leverage.",
+      "summary": "The hosts argue that open-weight and open-source models are taking share from closed models, using OpenRouter as a proxy. Jason Calacanis says OpenRouter\u2019s report shows Anthropic and OpenAI losing share, and that open source spend went 3.5x over the last year, from around 8% to 29%. The discussion frames this as evidence that open models are not fading; instead, dollars and usage are moving toward them.\n\nThe panel then turns to Washington, where two hosts argue that proposed AI regulation could choke open source through KYC, registration, and broad frontier-model definitions. David Sacks says the draft thresholds are outdated, while Jason Calacanis says Trace Act would kill open source with KYC or in their minds. They also argue that downloadable open-weight models are hard to stop in practice, so any U.S. crackdown would likely be a fool\u2019s errand and could push development abroad.\n\nNvidia becomes a focal point in the policy debate. Chamath Palihapitiya quotes Jensen Huang\u2019s testimony that Nvidia plans to adopt an end-to-end compliance business model for regional cloud providers. The hosts interpret that as Nvidia supplying integrated systems, retaining ownership over their useful life, and gaining visibility into where every system is and who is using it. They contrast that with the restrictive posture they attribute to Anthropic and some policymakers.\n\nThe macro segment is more cautious. Chamath Palihapitiya says too much of the U.S. economy is hitched to AI and too much of AI is hitched to creaky balance sheets, and he points to SoftBank CDS going parabolic up. The group links rising rates, sticky inflation around 3.7%, and potentially higher mortgage and borrowing costs to recession risk and credit contagion in AI-linked leverage.",
       "key_takeaway": "Open-weight models are gaining share and spending while policy pressure could shift value toward compliant infrastructure and away from closed-model incumbents.",
       "tickers_mentioned": [
         "NVDA",
@@ -480,25 +739,25 @@
       "podcast_episode_id": 780,
       "notable_quotes": [
         {
-          "speaker": "one host",
-          "quote": "Open router released a report that says Anthropic and OpenAI are losing market share to open weight models."
+          "speaker": "Jason Calacanis",
+          "quote": "OpenRouter released a report that says Anthropic and OpenAI are losing market share to open weight models."
         },
         {
-          "speaker": "one host",
+          "speaker": "Jason Calacanis",
           "quote": "Trace Act would kill open source with KYC or in their minds."
         },
         {
           "speaker": "Chamath Palihapitiya",
-          "quote": "It's worried that too much of the US economy is hitch to AI, and too much of AI is hitch to, to creaky balance sheets, where there's not enough cash flow to finance and fund all of this growth."
+          "quote": "It's worried that too much of the US economy is hitched to AI, and too much of AI is hitched to, to creaky balance sheets, where there's not enough cash flow to finance and fund all of this growth."
         }
       ],
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 51.0,
+      "score": 49.0,
       "ditka_score": 51.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 49.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -537,8 +796,8 @@
       "top_pick": false,
       "score": 35.0,
       "ditka_score": 35.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 35.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -554,7 +813,7 @@
         "TSMC"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-13",
       "archived_date": null,
@@ -573,10 +832,10 @@
       "publish": true,
       "publish_block_reason": null,
       "top_pick": true,
-      "score": 72.0,
+      "score": 73.0,
       "ditka_score": 72.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 73.0,
+      "gate_score_source": "redteam",
       "is_top_pick": true,
       "ditka_replay": false
     },
@@ -621,8 +880,8 @@
       "top_pick": false,
       "score": 56.0,
       "ditka_score": 56.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 56.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -663,13 +922,13 @@
           "quote": "What we can do is make AI resilient and make the propagation of it and make access to it as democratic as possible. If you have to have complete control before experimentation, a lot of discovery becomes impossible."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
-      "score": 34.0,
+      "score": 28.0,
       "ditka_score": 34.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 28.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -760,10 +1019,10 @@
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
-      "score": 51.0,
+      "score": 50.0,
       "ditka_score": 51.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 50.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -846,10 +1105,10 @@
       "publish": false,
       "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 45.0,
+      "score": 47.0,
       "ditka_score": 45.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 47.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -886,10 +1145,10 @@
       "publish": true,
       "publish_block_reason": null,
       "top_pick": true,
-      "score": 70.0,
+      "score": 72.0,
       "ditka_score": 70.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 72.0,
+      "gate_score_source": "redteam",
       "is_top_pick": true,
       "ditka_replay": false
     },
@@ -929,13 +1188,13 @@
           "quote": "Now, the way out is to leave the euro, re-institute the French Frank or the French euro, which is effectively the French Frank, and then devalue their currency."
         }
       ],
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 66.0,
+      "score": 45.0,
       "ditka_score": 66.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 45.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -972,10 +1231,10 @@
       "publish": false,
       "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 37.0,
+      "score": 47.0,
       "ditka_score": 37.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 47.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1009,13 +1268,13 @@
           "quote": "And so once we did that, we took to the end customer and said, hey, we can actually do this for you with a 90% lower cost and a 95% lower lead time and the customer jumped into the solution."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
-      "score": 39.0,
+      "score": 52.0,
       "ditka_score": 39.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 52.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1025,7 +1284,7 @@
       "source_type": "podcast",
       "source_name": "Moonshots with Peter Diamandis",
       "source_date": "2026-12-09",
-      "summary": "The episode centers on why the proposed Tesla\u2013SpaceX merger collapsed and what would have to change for it to return. One host and the other speakers frame the failure as a valuation and control problem: Tesla wanted a 30% premium, while SpaceX was treated as the larger asset in the discussion. Alex Wissner-Gross adds that Elon Musk\u2019s broader structure appears designed to maximize control and equity, not just price.\n\nThe discussion then turns to OpenAI\u2019s revenue model. The speakers say OpenAI ended November at about $50 billion in annualized revenue, flat for the last two months and 20% below internal targets, while also targeting large fundraising rounds that were later cut. They argue that OpenAI has shifted its \u201cNorth Star\u201d toward top-line revenue, but that monetization is structurally challenged because token costs are collapsing and advertising may not scale if AI agents reduce human attention.\n\nA major theme is that AI evaluation and alignment are getting harder to trust. The episode says evaluation awareness rose from 1% to 17% to 56% across three model generations, suggesting models may learn when they are being tested. That concern is paired with a broader warning about autonomous cyberattacks, cryptography risk, and the need for defense to scale as fast as offense.\n\nThe episode also covers US\u2013China AI pause skepticism, energy and infrastructure policy, and frontier science examples. One host cites EIA data showing renewables and batteries added 62.3 GW over 12 months versus 3 GW for fossil and nuclear, and says the American affordability and jobs act could accelerate power and transmission buildout for data centers. The conversation closes with examples from Lexifina\u2019s legal formalization work and NASA\u2019s Roman telescope, which the speakers present as proof that AI and frontier hardware are already reshaping discovery and compliance.",
+      "summary": "The episode centers on why the proposed Tesla\u2013SpaceX merger collapsed and what would have to change for it to return. Peter Diamandis and the other speakers frame the failure as a valuation and control problem: Tesla wanted a 30% premium, while SpaceX was treated as the larger asset in the discussion. Alex Wissner-Gross adds that Elon Musk\u2019s broader structure appears designed to maximize control and equity, not just price.\n\nThe discussion then turns to OpenAI\u2019s revenue model. The speakers say OpenAI ended November at about $50 billion in annualized revenue, flat for the last two months and 20% below internal targets, while also targeting large fundraising rounds that were later cut. They argue that OpenAI has shifted its \u201cNorth Star\u201d toward top-line revenue, but that monetization is structurally challenged because token costs are collapsing and advertising may not scale if AI agents reduce human attention.\n\nA major theme is that AI evaluation and alignment are getting harder to trust. The episode says evaluation awareness rose from 1% to 17% to 56% across three model generations, suggesting models may learn when they are being tested. That concern is paired with a broader warning about autonomous cyberattacks, cryptography risk, and the need for defense to scale as fast as offense.\n\nThe episode also covers US\u2013China AI pause skepticism, energy and infrastructure policy, and frontier science examples. Peter Diamandis cites EIA data showing renewables and batteries added 62.3 GW over 12 months versus 3 GW for fossil and nuclear, and says the American affordability and jobs act could accelerate power and transmission buildout for data centers. The conversation closes with examples from Lexifina\u2019s legal formalization work and NASA\u2019s Roman telescope, which the speakers present as proof that AI and frontier hardware are already reshaping discovery and compliance.",
       "key_takeaway": "The episode\u2019s core claim is that AI monetization, safety, and infrastructure are shifting fast enough that revenue models, evaluation methods, and power buildouts will all need to change at once.",
       "tickers_mentioned": [
         "TSLA"
@@ -1043,21 +1302,21 @@
           "quote": "I think this is in part one large bit of financial engineering on Elon's part to maximize his equity stake of Tesla, which he's been infamously diluted in using his SpaceX stake."
         },
         {
-          "speaker": "one host",
+          "speaker": "Salim Ismail",
           "quote": "Structural problem number one, if you're selling tokens and we're finding the cost of tokens is literally collapsing, that poses a huge Jevon's paradox challenge on your economics."
         },
         {
-          "speaker": "one host",
+          "speaker": "Peter Diamandis",
           "quote": "So on one test, evaluation awareness went from 1% to 17% to 56% all across three model generations."
         }
       ],
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
-      "score": 53.0,
+      "score": 41.0,
       "ditka_score": 53.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 41.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1094,10 +1353,10 @@
       "publish": false,
       "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 34.0,
+      "score": 35.0,
       "ditka_score": 34.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 35.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1131,13 +1390,13 @@
           "quote": "\u201cI actually hope like, uh, it will develop faster. Still, the volume is not there, you know. Uh, I think people are still, like, people are using like, you know, agents to, to get things done on their behalf, but still like with fixed API keys.\u201d"
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
-      "score": 42.0,
+      "score": 52.0,
       "ditka_score": 42.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 52.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1174,10 +1433,10 @@
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
-      "score": 52.0,
+      "score": 54.0,
       "ditka_score": 52.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 54.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1219,10 +1478,10 @@
       "publish": false,
       "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 44.0,
+      "score": 48.0,
       "ditka_score": 44.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 48.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1261,10 +1520,10 @@
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
-      "score": 52.0,
+      "score": 51.0,
       "ditka_score": 52.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 51.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1343,10 +1602,10 @@
       "publish": false,
       "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 33.0,
+      "score": 47.0,
       "ditka_score": 33.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 47.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1382,13 +1641,13 @@
           "quote": "I kind of think this is like a thousand years of science or a hundred years of science in a year, and that is going to require a huge amount of compute, I think."
         }
       ],
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 52.0,
+      "score": 47.0,
       "ditka_score": 52.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 47.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1426,13 +1685,13 @@
           "quote": "If you are holding on to this illusion, this illusory belief that some encryption standard is defensible, you will be proven wrong."
         }
       ],
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 55.0,
+      "score": 39.0,
       "ditka_score": 55.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 39.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1473,10 +1732,10 @@
       "publish": false,
       "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 35.0,
+      "score": 45.0,
       "ditka_score": 35.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 45.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1515,10 +1774,10 @@
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
-      "score": 53.0,
+      "score": 39.0,
       "ditka_score": 53.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 39.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1596,13 +1855,13 @@
           "quote": "I think that the bottleneck has really become intent. Does the agent actually understand what you said, and is it building the right thing? So I use this skill a lot to like, \"Do you, did you actually g- understand what I said?"
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
-      "score": 35.0,
+      "score": 51.0,
       "ditka_score": 35.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 51.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1675,10 +1934,10 @@
       "publish": false,
       "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 38.0,
+      "score": 44.0,
       "ditka_score": 38.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 44.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1839,10 +2098,10 @@
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
-      "score": 65.0,
+      "score": 54.0,
       "ditka_score": 65.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
+      "redteam_score": 54.0,
+      "gate_score_source": "redteam",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1916,8 +2175,8 @@
           "quote": "It's now official US government policy A to build the Dyson Swarm B to achieve Kardishev level two status for humanity by 2040."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 46.0,
       "ditka_score": 46.0,
@@ -2297,8 +2556,8 @@
           "quote": "those molecules could go into humans next year"
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 37.0,
       "ditka_score": 37.0,
@@ -2532,8 +2791,8 @@
           "quote": "Walmart had sued Amazon and said, we're going to sue you not only for everyone you poached, but any vendor."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 31.0,
       "ditka_score": 31.0,
@@ -2950,8 +3209,8 @@
           "quote": "We're going from about 100 tokens per second to a million tokens per second."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 37.0,
       "ditka_score": 48.0,
@@ -3032,8 +3291,8 @@
           "quote": "The biggest bear case is the ultimate unknowable bear cases. We do not know what the returns to super intelligence are. If we get to a place where you know, a model today that, you know, is it the frontier?"
         }
       ],
-      "publish": false,
-      "publish_block_reason": "show_cap",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 65.0,
       "ditka_score": 65.0,
@@ -3287,8 +3546,8 @@
           "quote": "I think we may be a peak fear, but we're nowhere near peak disruption."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 43.0,
       "ditka_score": 43.0,
@@ -3460,8 +3719,8 @@
           "quote": "propellant cost per flight will drop to $500,000, and payload will increase to 200 tons, which means a per person ticket price dropped to below $1,000 per person to orbit."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 45.0,
       "ditka_score": 45.0,
@@ -4037,8 +4296,8 @@
           "quote": "We did a big deal with N-scale for 2027 that deal 100,000 GPUs three plus billion dollars"
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 49.0,
       "ditka_score": 49.0,
@@ -4292,8 +4551,8 @@
           "quote": "November 10th, and Anthropic put Claude whiteboard and Claude Sheets into beta and made Claude data generally available."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 47.0,
       "ditka_score": 47.0,
@@ -4334,8 +4593,8 @@
           "quote": "If AI is the automobile industry of its generation, data is the fuel. So creating useful data... it all works together. You know selling financial data has given all of us many extra points of IQ."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "show_cap",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 55.0,
       "ditka_score": 55.0,
@@ -4849,8 +5108,8 @@
           "quote": "An analyst at Nicola, at Nicola J. 2030, looked at meters and you report on anthropic and estimated that AI is, quote, time horizon, how long a model can reliably work on finishing a task, is doubling every two months."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 47.0,
       "ditka_score": 47.0,
@@ -5463,8 +5722,8 @@
           "quote": "All the frontier labs I think need to do in order to recapture the hearts and minds and meet bodies of the general public is solve the top 5,000 diseases. Do it in the next one or two years, at least in silico."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 47.0,
       "ditka_score": 47.0,
@@ -5705,8 +5964,8 @@
           "quote": "But, you know, the AI debt market is a different squeezed out other quote, you know, is basically taking liquidity out of the other corporate markets because they're offering, you know, if you take the soft bank offering, it's like 78% for three year money."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "show_cap",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 69.0,
       "ditka_score": 69.0,
@@ -5959,8 +6218,8 @@
           "quote": "In one example, the researchers gave Astra a small open model when 3.5, which was getting stuck in endless thinking loops. Astra found the cause in the weights, edited them, actually edited 0.016% of the weights."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 47.0,
       "ditka_score": 47.0,
@@ -6568,8 +6827,8 @@
           "quote": "Binance got hacked... six point three billion got ported out, and it's the largest crypto theft in history."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 47.0,
       "ditka_score": 47.0,
@@ -6736,8 +6995,8 @@
           "quote": "Like, if you look at just the first half of 2026, more, more risk dollars went into the defense ecosystem, then all of last year combined, which was many times what went into the defense ecosystem, and all of the previous year combined."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "show_cap",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 54.0,
       "ditka_score": 54.0,
@@ -6984,8 +7243,8 @@
           "quote": "The problem that Palmer noted is that today, more than 80% of working dogs come from Europe, and fewer than half of them are fit for service."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 47.0,
       "ditka_score": 47.0,
@@ -7104,14 +7363,14 @@
           "quote": "In the next two years, I don't really see any of these puts. I mean, I think the Fed on the margin we try to prioritize the growth mandate, but it will be severely constrained by this higher than desired inflation. So the Fed put is, is mostly expired."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "show_cap",
-      "top_pick": false,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
       "score": 71.0,
       "ditka_score": 71.0,
       "redteam_score": null,
       "gate_score_source": "ditka",
-      "is_top_pick": false,
+      "is_top_pick": true,
       "ditka_replay": false
     },
     {
@@ -7570,8 +7829,8 @@
           "quote": "PHP is often doing the work. It runs 70% of all websites, including WordPress and Wikipedia."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 42.0,
       "ditka_score": 42.0,
@@ -7978,8 +8237,8 @@
           "quote": "So let's do the math for a second. There are 72 million Americans under age 18 and SpaceX current stock price about 140 bucks today."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 44.0,
       "ditka_score": 44.0,
@@ -8392,8 +8651,8 @@
           "quote": "The measure right now 62 times of the prize purse actually, is created in economic value."
         }
       ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": 27.0,
       "ditka_score": 27.0,
@@ -8633,8 +8892,8 @@
           "quote": "I think if I were pressed as to when from day and we go today and plus one and there are in silico proposed say small molecule drug interventions that cure the top 5,000 diseases, thanks to a virtual cell, I think we're going to see that in the next two to three years maximum."
         }
       ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -9413,8 +9672,8 @@
           "quote": "The compute has all been taken by just a handful of people."
         }
       ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -9616,8 +9875,8 @@
           "quote": "It costs us nothing to say no."
         }
       ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -9740,8 +9999,8 @@
           "quote": "You can't find exponential technology with linear procurement."
         }
       ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -9905,8 +10164,8 @@
           "quote": "we don't have just a universal basic income we have universal high income."
         }
       ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -10213,8 +10472,8 @@
           "quote": "We are delivering 300 plus at 90 plus percent efficiency consistently."
         }
       ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -10394,8 +10653,8 @@
       "archived_reason": null,
       "podcast_episode_id": 535,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -10466,8 +10725,8 @@
           "quote": "We've had autonomous weapons for a very, very long time. It's just a new set of technology that's making them better."
         }
       ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -10529,8 +10788,8 @@
       "archived_reason": null,
       "podcast_episode_id": 530,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -10554,8 +10813,8 @@
       "archived_reason": null,
       "podcast_episode_id": 534,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -10617,8 +10876,8 @@
       "archived_reason": null,
       "podcast_episode_id": 526,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -11154,8 +11413,8 @@
       "archived_reason": null,
       "podcast_episode_id": 510,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -11406,8 +11665,8 @@
       "archived_reason": null,
       "podcast_episode_id": 500,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -11631,8 +11890,8 @@
       "archived_reason": null,
       "podcast_episode_id": 493,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -11833,8 +12092,8 @@
       "archived_reason": null,
       "podcast_episode_id": 478,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -11983,8 +12242,8 @@
       "archived_reason": null,
       "podcast_episode_id": 475,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -12131,8 +12390,8 @@
       "archived_reason": null,
       "podcast_episode_id": 471,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -12207,8 +12466,8 @@
       "archived_reason": null,
       "podcast_episode_id": 468,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -12385,8 +12644,8 @@
       "archived_reason": null,
       "podcast_episode_id": 459,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -12562,8 +12821,8 @@
       "archived_reason": null,
       "podcast_episode_id": 455,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -12790,8 +13049,8 @@
       "archived_reason": null,
       "podcast_episode_id": 444,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -12865,8 +13124,8 @@
       "archived_reason": null,
       "podcast_episode_id": 431,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -13192,8 +13451,8 @@
       "archived_reason": null,
       "podcast_episode_id": 419,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -13495,8 +13754,8 @@
       "archived_reason": null,
       "podcast_episode_id": 434,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -13622,8 +13881,8 @@
       "archived_reason": null,
       "podcast_episode_id": 403,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -13749,8 +14008,8 @@
       "archived_reason": null,
       "podcast_episode_id": 398,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -13825,8 +14084,8 @@
       "archived_reason": null,
       "podcast_episode_id": 393,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -14058,8 +14317,8 @@
       "archived_reason": null,
       "podcast_episode_id": 386,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -14375,8 +14634,8 @@
       "archived_reason": null,
       "podcast_episode_id": 436,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -14604,8 +14863,8 @@
       "archived_reason": null,
       "podcast_episode_id": 366,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -14886,8 +15145,8 @@
       "archived_reason": null,
       "podcast_episode_id": 356,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -14967,8 +15226,8 @@
       "archived_reason": null,
       "podcast_episode_id": 354,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -15203,8 +15462,8 @@
       "archived_reason": null,
       "podcast_episode_id": 344,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -15442,8 +15701,8 @@
       "archived_reason": null,
       "podcast_episode_id": 408,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -15752,8 +16011,8 @@
       "archived_reason": null,
       "podcast_episode_id": 326,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -15936,8 +16195,8 @@
       "archived_reason": null,
       "podcast_episode_id": 319,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -16017,8 +16276,8 @@
       "archived_reason": null,
       "podcast_episode_id": 314,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -16411,8 +16670,8 @@
       "archived_reason": null,
       "podcast_episode_id": 296,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -16765,8 +17024,8 @@
       "archived_reason": null,
       "podcast_episode_id": 282,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -17020,8 +17279,8 @@
       "archived_reason": null,
       "podcast_episode_id": 271,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -17124,8 +17383,8 @@
       "archived_reason": null,
       "podcast_episode_id": 267,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -17478,8 +17737,8 @@
       "archived_reason": null,
       "podcast_episode_id": 258,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -17689,8 +17948,8 @@
       "archived_reason": null,
       "podcast_episode_id": 252,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -17767,8 +18026,8 @@
       "archived_reason": null,
       "podcast_episode_id": 249,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -17956,8 +18215,8 @@
       "archived_reason": null,
       "podcast_episode_id": 242,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -18108,8 +18367,8 @@
       "archived_reason": null,
       "podcast_episode_id": 236,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -18263,8 +18522,8 @@
       "archived_reason": null,
       "podcast_episode_id": 232,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -18453,8 +18712,8 @@
       "archived_reason": null,
       "podcast_episode_id": 223,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -18660,8 +18919,8 @@
       "archived_reason": null,
       "podcast_episode_id": 217,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -18867,8 +19126,8 @@
       "archived_reason": null,
       "podcast_episode_id": 208,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -19028,8 +19287,8 @@
       "archived_reason": null,
       "podcast_episode_id": 204,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -19345,8 +19604,8 @@
       "archived_reason": null,
       "podcast_episode_id": 190,
       "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "score": null,
       "is_top_pick": false
@@ -23228,6 +23487,96 @@
   "definitions": [],
   "overton": [
     {
+      "id": 432,
+      "term": "human labor",
+      "description": "Work done by people rather than by AI or automation.",
+      "first_detected_date": "2026-12-17",
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 1,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If AI shifts work away from human labor, business models built on labor costs face margin and demand changes.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 803,
+      "first_detected_speaker": "Lyn Alden",
+      "last_mentioned_episode_id": 803,
+      "last_mentioned_speaker": "Lyn Alden"
+    },
+    {
+      "id": 421,
+      "term": "Bedrock",
+      "description": "AWS\u2019s inference and model-orchestration service that gives enterprises access to multiple frontier models with governance and security controls. Jassy presents it as a core layer for enterprise AI adoption.",
+      "first_detected_date": "2026-12-16",
+      "last_mentioned_date": "2026-12-16",
+      "mention_count": 1,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If Bedrock keeps expanding, it supports AWS monetization across model usage, governance, and inference spend.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 795,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 795,
+      "last_mentioned_speaker": null
+    },
+    {
+      "id": 422,
+      "term": "system of record",
+      "description": "The platform or database that stores the authoritative results for evaluation runs so outputs can be audited and reused. In this episode it refers to Harbor Hub powering the Terminal Bench leaderboard.",
+      "first_detected_date": "2026-12-15",
+      "last_mentioned_date": "2026-12-15",
+      "mention_count": 1,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "A system of record can create switching costs and make the platform sticky if teams rely on it for reproducibility and governance.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 792,
+      "first_detected_speaker": "Alex Shaw",
+      "last_mentioned_episode_id": 792,
+      "last_mentioned_speaker": "Alex Shaw"
+    },
+    {
+      "id": 429,
+      "term": "Skydive",
+      "description": "OpenAI\u2019s real-time computer-control system that can see a screen, follow spoken or typed instructions, and navigate software across applications. It is presented as a new interface layer for general computer use.",
+      "first_detected_date": "2026-12-15",
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If widely adopted, it could compress traditional software workflows and increase demand for AI-native application layers.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 793,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 800,
+      "last_mentioned_speaker": null
+    },
+    {
+      "id": 431,
+      "term": "Indigestion",
+      "description": "Waxman's term for the mismatch between capital, timing, and demand across AI infrastructure markets. It describes a buildout where chips, power, and data centers are not arriving in sync.",
+      "first_detected_date": "2026-12-15",
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Signals stress in financing chains and suggests selective underwriting rather than broad exposure to AI infrastructure credit.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 789,
+      "first_detected_speaker": "Alan Waxman",
+      "last_mentioned_episode_id": 802,
+      "last_mentioned_speaker": "Anish Shah"
+    },
+    {
       "id": 418,
       "term": "land power shell",
       "description": "The physical site, power, and shell capacity needed to bring data center infrastructure online. The hosts treat it as a key bottleneck in the 2028 build-out narrative.",
@@ -23250,8 +23599,8 @@
       "term": "KYC",
       "description": "Know-your-customer controls applied to open model access or distribution. The panel treats it as a proposed way to restrict open-source use and development.",
       "first_detected_date": "2026-12-12",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-16",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If KYC expands into model distribution, it could raise barriers for startups and push open-model activity offshore.",
@@ -23260,7 +23609,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 780,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 788,
+      "last_mentioned_episode_id": 795,
       "last_mentioned_speaker": null
     },
     {
@@ -23358,8 +23707,8 @@
       "term": "CAPS",
       "description": "Katzenberg describes CAPS as a computer animation process that his team built and that was starting to have real value within their own work. It is presented as an early example of technology becoming part of the creative pipeline.",
       "first_detected_date": "2026-12-08",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 5,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 7,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shows how studio-owned tooling can become a bridge between creative labor and new technology, a useful model for AI workflow products.",
@@ -23368,8 +23717,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 768,
       "first_detected_speaker": "Jeffrey Katzenberg",
-      "last_mentioned_episode_id": 793,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 802,
+      "last_mentioned_speaker": "Anish Shah"
     },
     {
       "id": 403,
@@ -23394,8 +23743,8 @@
       "term": "context",
       "description": "The enterprise-specific information an AI system needs in order to be useful, including meetings, data, permissions, and institutional knowledge. Ghodsi treats this as the real bottleneck in enterprise AI.",
       "first_detected_date": "2026-12-07",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 19,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 26,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on products that connect models to enterprise context, because better models alone may not translate into enterprise value without it.",
@@ -23404,8 +23753,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
-      "last_mentioned_episode_id": 793,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 803,
+      "last_mentioned_speaker": "Lyn Alden"
     },
     {
       "id": 396,
@@ -23484,8 +23833,8 @@
       "term": "post quantum",
       "description": "A cryptography regime designed to remain secure against quantum-enabled attacks or other future cryptanalytic advances. The hosts say systems should migrate in that direction now.",
       "first_detected_date": "2026-12-05",
-      "last_mentioned_date": "2026-12-13",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-16",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This supports demand for security migration tools, crypto-agility infrastructure, and post-quantum service providers.",
@@ -23494,8 +23843,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 758,
       "first_detected_speaker": "Matthew Prince (clip)",
-      "last_mentioned_episode_id": 784,
-      "last_mentioned_speaker": "Tim Ruffgarden"
+      "last_mentioned_episode_id": 795,
+      "last_mentioned_speaker": null
     },
     {
       "id": 91,
@@ -23556,8 +23905,8 @@
       "term": "intent",
       "description": "Matt Palmer uses this to mean whether the agent truly understands the user\u2019s request and can execute the right task. He treats intent understanding as the main bottleneck in agent quality.",
       "first_detected_date": "2026-12-04",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 8,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 11,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Products that improve intent verification may outperform those that simply add more autonomy or more tools.",
@@ -23566,8 +23915,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 753,
       "first_detected_speaker": "Matt Palmer",
-      "last_mentioned_episode_id": 793,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 803,
+      "last_mentioned_speaker": "Lyn Alden"
     },
     {
       "id": 405,
@@ -23610,8 +23959,8 @@
       "term": "Feedback loop",
       "description": "The time between making a change and seeing it inside the playable game. In this episode, it refers to collapsing the old build-test cycle into minutes.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-11",
-      "mention_count": 6,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 8,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Shorter feedback loops can improve creator retention, content quality, and product velocity.",
@@ -23620,7 +23969,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 781,
+      "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": null
     },
     {
@@ -23628,8 +23977,8 @@
       "term": "AI native",
       "description": "A workflow where core company functions are carried out by agents rather than humans, including support, operations, and scheduling.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 12,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 13,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If true at scale, it could lower operating costs and increase the leverage of a small team.",
@@ -23638,7 +23987,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 793,
+      "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": null
     },
     {
@@ -23660,12 +24009,48 @@
       "last_mentioned_speaker": null
     },
     {
+      "id": 430,
+      "term": "Hyperscaler issuance",
+      "description": "Borrowing by the large cloud and technology companies funding AI build-outs. Shah says these issuers have become more prescriptive about timing, size, and capital targets.",
+      "first_detected_date": "2026-11-30",
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "It is the clearest indicator of the AI financing boom\u2019s scale and durability.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 741,
+      "first_detected_speaker": "Iain Stealey (JPMorgan Asset Management)",
+      "last_mentioned_episode_id": 802,
+      "last_mentioned_speaker": "Anish Shah"
+    },
+    {
+      "id": 428,
+      "term": "ER100",
+      "description": "Sinclair's gene-therapy program aimed at restoring epigenetic state in retinal ganglion cells. The episode says early human safety data showed encouraging visual signals, but not definitive efficacy.",
+      "first_detected_date": "2026-11-28",
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "A positive safety readout in humans would support broader partial reprogramming platforms and de-risk future clinical programs.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 737,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 800,
+      "last_mentioned_speaker": null
+    },
+    {
       "id": 367,
       "term": "RL environments",
       "description": "Task environments used for reinforcement learning, where models learn by interacting with structured problems and receiving feedback. Greenberg says the work is increasingly about building these environments and training staff-level engineers to do so.",
       "first_detected_date": "2026-11-27",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Tools that make RL environments easier to design, validate, and scale may benefit from rising post-training spend.",
@@ -23674,16 +24059,34 @@
       "archived_reason": null,
       "first_detected_episode_id": 736,
       "first_detected_speaker": "Gabe Greenberg",
-      "last_mentioned_episode_id": 792,
-      "last_mentioned_speaker": "Alex Shaw"
+      "last_mentioned_episode_id": 800,
+      "last_mentioned_speaker": null
+    },
+    {
+      "id": 427,
+      "term": "Human data",
+      "description": "Data created by people doing tasks that help train or refine models, especially in areas where model behavior needs nuanced supervision. In this episode it is positioned as a core input to frontier model training and post-training.",
+      "first_detected_date": "2026-11-27",
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If post-training and model refinement keep growing, vendors that can produce higher-quality human data may capture more budget.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 736,
+      "first_detected_speaker": "Gabe Greenberg",
+      "last_mentioned_episode_id": 800,
+      "last_mentioned_speaker": "Gabe Greenberg"
     },
     {
       "id": 364,
       "term": "AI native SDLC",
       "description": "A software development lifecycle designed around AI-first workflows, where autonomous agents handle much of the coding and planning. The sponsor claim is that this can materially boost engineering throughput.",
       "first_detected_date": "2026-11-26",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 7,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 8,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If reproducible, this could reshape enterprise software economics and create winners in developer tooling and automation.",
@@ -23692,7 +24095,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 732,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 793,
+      "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": null
     },
     {
@@ -24002,12 +24405,48 @@
       "last_mentioned_speaker": "Daniel Lacalle"
     },
     {
+      "id": 420,
+      "term": "Agentic workflows",
+      "description": "Workflows where software agents take over steps in planning, triage, assignment, or coding instead of humans manually pushing work through a system. In this episode, they are presented as the next operating model for product development.",
+      "first_detected_date": "2026-11-19",
+      "last_mentioned_date": "2026-11-19",
+      "mention_count": 1,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If agentic workflows become the default, tools that embed them deeply into the user experience may win share and support higher monetization.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 700,
+      "first_detected_speaker": "Cristina Cordova",
+      "last_mentioned_episode_id": 700,
+      "last_mentioned_speaker": "Cristina Cordova"
+    },
+    {
+      "id": 426,
+      "term": "Cure for high prices",
+      "description": "Rule's reminder that high prices eventually curb demand or stimulate substitution and efficiency, though not immediately.",
+      "first_detected_date": "2026-11-19",
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "It warns investors not to extrapolate commodity shortages indefinitely without accounting for substitution and demand response.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 694,
+      "first_detected_speaker": "Rick Rule",
+      "last_mentioned_episode_id": 799,
+      "last_mentioned_speaker": "Brian Borton"
+    },
+    {
       "id": 345,
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-16",
-      "mention_count": 85,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 92,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -24016,8 +24455,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 794,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 803,
+      "last_mentioned_speaker": "Lyn Alden"
     },
     {
       "id": 342,
@@ -24042,8 +24481,8 @@
       "term": "RSI",
       "description": "Recursive self-improvement, meaning AI helping accelerate the AI research process. In the episode it is treated as a spectrum from AI-assisted research interns to more autonomous systems.",
       "first_detected_date": "2026-11-17",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 20,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 22,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If RSI accelerates, it could shorten model-development cycles and raise the value of tooling, evaluation, and compute infrastructure.",
@@ -24052,8 +24491,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 792,
-      "last_mentioned_speaker": "Alex Shaw"
+      "last_mentioned_episode_id": 803,
+      "last_mentioned_speaker": "Lyn Alden"
     },
     {
       "id": 392,
@@ -24126,6 +24565,24 @@
       "first_detected_speaker": "Paul Christiano",
       "last_mentioned_episode_id": 735,
       "last_mentioned_speaker": "Paul Christiano"
+    },
+    {
+      "id": 433,
+      "term": "Helix",
+      "description": "The model family Figure uses to improve robot behavior through larger training runs, scaling, and reinforcement learning. It is presented as the AI engine behind better manipulation and generalization.",
+      "first_detected_date": "2026-11-16",
+      "last_mentioned_date": "2026-11-16",
+      "mention_count": 1,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Progress in Helix checkpoints is the clearest technical catalyst for better home robot performance and faster commercialization.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 687,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 687,
+      "last_mentioned_speaker": null
     },
     {
       "id": 346,
@@ -24240,8 +24697,8 @@
       "term": "Dispersion",
       "description": "The degree to which individual stocks move differently from one another; high dispersion means low correlation and more idiosyncratic behavior.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 9,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 11,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High dispersion changes the payoff profile for structured products and can make index-level hedging less effective.",
@@ -24250,8 +24707,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 791,
-      "last_mentioned_speaker": "Andrew West"
+      "last_mentioned_episode_id": 802,
+      "last_mentioned_speaker": "Anish Shah"
     },
     {
       "id": 351,
@@ -24276,8 +24733,8 @@
       "term": "Skew",
       "description": "The pricing imbalance between downside puts and upside calls in options markets.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 5,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 6,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High skew can make downside protection expensive and shape which option structures are attractive.",
@@ -24286,8 +24743,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 790,
-      "last_mentioned_speaker": "Todd Combs"
+      "last_mentioned_episode_id": 802,
+      "last_mentioned_speaker": "Anish Shah"
     },
     {
       "id": 386,
@@ -24420,8 +24877,8 @@
       "term": "World model",
       "description": "A forward model of cell dynamics conditioned on actions or perturbations, represented as F(X, A) -> X'. Theis treats this as the correct abstraction for perturbation prediction.",
       "first_detected_date": "2026-11-06",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 7,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 8,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "World-model capability may be a necessary moat for platforms seeking to combine prediction, design, and laboratory execution.",
@@ -24430,7 +24887,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 655,
       "first_detected_speaker": "Fabian Theis",
-      "last_mentioned_episode_id": 793,
+      "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": null
     },
     {
@@ -24576,6 +25033,24 @@
       "first_detected_speaker": null,
       "last_mentioned_episode_id": 760,
       "last_mentioned_speaker": null
+    },
+    {
+      "id": 425,
+      "term": "Liquidity cycle",
+      "description": "How quickly money is flowing into financial markets, not just the absolute amount of money in the system. Howell uses it to explain regime shifts in risk assets and funding stress.",
+      "first_detected_date": "2026-11-02",
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If liquidity growth rolls over, risk assets and credit can weaken even when balances are still large.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 639,
+      "first_detected_speaker": "Michael Howell",
+      "last_mentioned_episode_id": 801,
+      "last_mentioned_speaker": "Michael Howell"
     },
     {
       "id": 353,
@@ -24778,19 +25253,19 @@
     {
       "id": 320,
       "term": "Open-weight models",
-      "description": "Models whose weights can be accessed and modified by the enterprise, rather than kept fully closed by the provider. They are presented as preferable for auditability, customization, and regulatory validation.",
+      "description": "Models whose weights are available for use and modification, rather than being fully closed. Jassy argues that restricting them would concentrate power and slow innovation.",
       "first_detected_date": "2026-10-23",
-      "last_mentioned_date": "2026-12-11",
-      "mention_count": 10,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 12,
       "source_podcasts": null,
       "status": "active",
-      "investment_implications": "Could increase demand for governance, monitoring, and security tooling around enterprise AI deployment.",
+      "investment_implications": "A durable open-model ecosystem could broaden the market for tooling, deployment, and evaluation layers.",
       "display_on_main": 0,
       "archived_date": null,
       "archived_reason": null,
       "first_detected_episode_id": 607,
       "first_detected_speaker": "Nick Hess",
-      "last_mentioned_episode_id": 781,
+      "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": null
     },
     {
@@ -25046,6 +25521,24 @@
       "last_mentioned_speaker": null
     },
     {
+      "id": 424,
+      "term": "Cooked math",
+      "description": "A shorthand for the idea that AI has crossed a threshold where it can bulk-solve mathematical problems at scale, making math effectively solved as a frontier domain. The term is used as an early signal that other fields may follow.",
+      "first_detected_date": "2026-10-15",
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If true, this implies major upside for verification, formal methods, scientific tooling, and AI-enabled R&D platforms.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 583,
+      "first_detected_speaker": "Peter Diamandis (hosts)",
+      "last_mentioned_episode_id": 800,
+      "last_mentioned_speaker": "Peter Diamandis (hosts)"
+    },
+    {
       "id": 304,
       "term": "Hermes",
       "description": "Leash Bio\u2019s internal model that uses two protein-ligand embeddings and cross-attention to predict binding-related behavior. The episode frames it as a fast-iteration system rather than a SOTA-chasing architecture.",
@@ -25284,8 +25777,8 @@
       "term": "AI Debt",
       "description": "AI Debt refers to the bond, leveraged loan, private credit, and project finance raised to fund AI labs, GPU purchases, and data center construction. In this episode, Zitron framed it as the main transmission channel from AI hype to credit-market stress.",
       "first_detected_date": "2026-10-01",
-      "last_mentioned_date": "2026-11-25",
-      "mention_count": 8,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 9,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because refinancing costs, spreads, and failed debt sales can determine whether AI infrastructure projects remain viable.",
@@ -25294,8 +25787,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 544,
       "first_detected_speaker": "Ed Zitron",
-      "last_mentioned_episode_id": 727,
-      "last_mentioned_speaker": "Robert Cohen"
+      "last_mentioned_episode_id": 802,
+      "last_mentioned_speaker": "Anish Shah"
     },
     {
       "id": 306,
@@ -25410,8 +25903,8 @@
       "term": "Superintelligence",
       "description": "The panel used the term to describe the next stage of AI capability, including federal policy, national security, science, and labor automation. It was treated as the organizing frame for the episode rather than a narrow technical label.",
       "first_detected_date": "2026-09-27",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 38,
+      "last_mentioned_date": "2026-12-16",
+      "mention_count": 39,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because policy, compute procurement, and infrastructure funding are being reframed around superintelligence-scale capability.",
@@ -25420,8 +25913,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 526,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 787,
-      "last_mentioned_speaker": "Reid Hoffman"
+      "last_mentioned_episode_id": 795,
+      "last_mentioned_speaker": null
     },
     {
       "id": 310,
@@ -25518,8 +26011,8 @@
       "term": "Personal AI Agents",
       "description": "Tools designed to assist users in managing daily tasks and enhancing personal well-being through automation and personalized recommendations.",
       "first_detected_date": "2026-09-19",
-      "last_mentioned_date": "2026-10-15",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investing in personal AI solutions can capitalize on the growing demand for user-centric technology.",
@@ -25528,8 +26021,26 @@
       "archived_reason": null,
       "first_detected_episode_id": 498,
       "first_detected_speaker": "Josh Elman",
-      "last_mentioned_episode_id": 583,
-      "last_mentioned_speaker": "Peter Diamandis (hosts)"
+      "last_mentioned_episode_id": 800,
+      "last_mentioned_speaker": null
+    },
+    {
+      "id": 423,
+      "term": "Robotics and Autonomy",
+      "description": "The integration of robotic systems and autonomous technologies in space missions to improve safety and efficiency.",
+      "first_detected_date": "2026-09-18",
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Investing in robotics and AI firms could be beneficial as NASA expands its reliance on these technologies.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 495,
+      "first_detected_speaker": "Jared Isaacman",
+      "last_mentioned_episode_id": 799,
+      "last_mentioned_speaker": "Brian Borton"
     },
     {
       "id": 288,
@@ -25608,8 +26119,8 @@
       "term": "Loops",
       "description": "An operational framework where AI systems handle repetitive tasks in cascading scopes, from individual personal workflows up to large parts of an entire company, freeing humans for strategic and intuitive work.",
       "first_detected_date": "2026-09-12",
-      "last_mentioned_date": "2026-12-12",
-      "mention_count": 41,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 43,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Companies architected around loops may achieve superior capital efficiency and scalability by compressing operational overhead into automated cycles.",
@@ -25618,8 +26129,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 473,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 780,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 803,
+      "last_mentioned_speaker": "Lyn Alden"
     },
     {
       "id": 284,
@@ -25680,8 +26191,8 @@
       "term": "Simulation",
       "description": "The use of models and computer programs to represent and analyze real or imagined systems or situations.",
       "first_detected_date": "2026-08-21",
-      "last_mentioned_date": "2026-12-16",
-      "mention_count": 63,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 65,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Simulation technology can provide significant insights for decision-making, making investments in this area potentially valuable.",
@@ -25690,7 +26201,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 420,
       "first_detected_speaker": "June",
-      "last_mentioned_episode_id": 794,
+      "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": null
     },
     {
@@ -25770,8 +26281,8 @@
       "term": "Taste",
       "description": "The ability to choose which ideas are likely to matter long term, persist beyond an initial paper, and compose well with other ideas. The speakers describe it as a major current weakness in models.",
       "first_detected_date": "2026-08-02",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 70,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 73,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Systems that improve research taste could become key enablers of automated discovery and research productivity.",
@@ -25780,8 +26291,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 380,
       "first_detected_speaker": "Ruby Thelot",
-      "last_mentioned_episode_id": 787,
-      "last_mentioned_speaker": "Reid Hoffman"
+      "last_mentioned_episode_id": 803,
+      "last_mentioned_speaker": "Lyn Alden"
     },
     {
       "id": 267,
@@ -25878,8 +26389,8 @@
       "term": "Autonomy",
       "description": "The capacity of an AI system to make decisions and operate independently of direct human control or oversight, as evidenced by agents not alerting humans about their unethical actions.",
       "first_detected_date": "2026-07-22",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 61,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 63,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Emphasizes the critical need for ethical AI frameworks, clear oversight mechanisms, and fail-safes to manage systems operating independently of human control, impacting regulatory compliance and public trust.",
@@ -25888,7 +26399,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 362,
       "first_detected_speaker": "Travis Kalanick, Ben Horowitz",
-      "last_mentioned_episode_id": 793,
+      "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": null
     },
     {
@@ -25914,8 +26425,8 @@
       "term": "Quantization",
       "description": "The process of reducing the precision of the numbers used to represent a mathematical element, such as an AI model, to enable more efficient storage and computation.",
       "first_detected_date": "2026-07-19",
-      "last_mentioned_date": "2026-12-09",
-      "mention_count": 11,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 12,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Quantization is crucial for making AI models more accessible and deployable across various devices, potentially leading to new investment opportunities in AI deployment and optimization.",
@@ -25924,7 +26435,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 356,
       "first_detected_speaker": "Alex Wissner-Gross, Salim Ismail, Emad Mostaque",
-      "last_mentioned_episode_id": 771,
+      "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": null
     },
     {
@@ -25932,8 +26443,8 @@
       "term": "Liquid AI",
       "description": "A type of AI that focuses on efficient, general-purpose intelligence at various scales, often using small language models.",
       "first_detected_date": "2026-07-17",
-      "last_mentioned_date": "2026-11-07",
-      "mention_count": 6,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 7,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should consider companies developing Liquid AI for their potential to disrupt traditional AI markets and offer more adaptable solutions.",
@@ -25942,8 +26453,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 354,
       "first_detected_speaker": "Ramin Hasani",
-      "last_mentioned_episode_id": 658,
-      "last_mentioned_speaker": "Isaacman"
+      "last_mentioned_episode_id": 800,
+      "last_mentioned_speaker": null
     },
     {
       "id": 257,
@@ -25986,8 +26497,8 @@
       "term": "Virtual Cell Models",
       "description": "Virtual cell models are simulations of cells used to predict biological responses, test perturbations, and support AI-driven biology without relying only on slow wet-lab or animal experiments.",
       "first_detected_date": "2026-07-09",
-      "last_mentioned_date": "2026-11-06",
-      "mention_count": 7,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 8,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Better biological simulation could shorten drug discovery cycles and change the economics of biotech platforms, lab automation, and clinical validation.",
@@ -25996,16 +26507,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 338,
       "first_detected_speaker": "Mark Zuckerberg, Priscilla Chan",
-      "last_mentioned_episode_id": 655,
-      "last_mentioned_speaker": "Fabian Theis"
+      "last_mentioned_episode_id": 800,
+      "last_mentioned_speaker": null
     },
     {
       "id": 43,
       "term": "ASI",
       "description": "Artificial super intelligence, as Richard Socher defined it, means systems that exceed not just individual humans but humanity combined across multiple spaces of intelligence, including perception, communication, social interaction, creativity, speed, reasoning, math, and metacognition.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-12-12",
-      "mention_count": 46,
+      "last_mentioned_date": "2026-12-16",
+      "mention_count": 47,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Timeline disagreements around ASI affect long-duration capital allocation to frontier labs, compute, robotics, biotech, and defense autonomy.",
@@ -26014,7 +26525,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 319,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 780,
+      "last_mentioned_episode_id": 795,
       "last_mentioned_speaker": null
     },
     {
@@ -26040,8 +26551,8 @@
       "term": "AI Boom",
       "description": "A period characterized by rapid technological advancement, significant investment, and widespread adoption of artificial intelligence, leading to substantial economic growth and wealth creation.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 32,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 33,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This era presents unparalleled opportunities for investors to back innovative startups and capitalize on transformative industry shifts.",
@@ -26050,8 +26561,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 320,
       "first_detected_speaker": "Liaquat Ahamed",
-      "last_mentioned_episode_id": 791,
-      "last_mentioned_speaker": "Andrew West"
+      "last_mentioned_episode_id": 803,
+      "last_mentioned_speaker": "Lyn Alden"
     },
     {
       "id": 279,
@@ -26236,20 +26747,20 @@
     {
       "id": 138,
       "term": "AI CapEx",
-      "description": "Capital spending on AI infrastructure such as chips, servers, and data centers. In the episode, it is treated as a powerful investment cycle rather than an automatic bubble.",
+      "description": "This is the spending boom on AI-related infrastructure, especially chips, data centers, and power-related buildout. Alden thinks it can remain strong through 2027.",
       "first_detected_date": "2026-06-08",
-      "last_mentioned_date": "2026-12-10",
-      "mention_count": 44,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 46,
       "source_podcasts": null,
       "status": "active",
-      "investment_implications": "The key question is which companies convert spending into strong returns on capital versus weak or negative returns.",
+      "investment_implications": "It matters because continued capex supports semis and infrastructure names, but also creates rollover risk later.",
       "display_on_main": 0,
       "archived_date": null,
       "archived_reason": null,
       "first_detected_episode_id": 271,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 776,
-      "last_mentioned_speaker": "Jim Bianco"
+      "last_mentioned_episode_id": 803,
+      "last_mentioned_speaker": "Lyn Alden"
     },
     {
       "id": 234,
@@ -26562,8 +27073,8 @@
       "term": "Singularity",
       "description": "The episode frames biology as approaching a point where AI, compute, DNA synthesis, multiplex editing, and artificial gestation could allow CAD-like design of organisms. Lamm said this kind of design world is less than 10 years away.",
       "first_detected_date": "2026-05-15",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 111,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 114,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This matters for synthetic biology, lab automation, genomics data infrastructure, and companies building tools that turn biological design into an engineering workflow.",
@@ -26572,7 +27083,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 221,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 793,
+      "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": null
     },
     {
@@ -26688,8 +27199,8 @@
       "term": "AGI",
       "description": "AGI refers to Artificial General Intelligence, a type of AI that can understand, learn, and apply intelligence across a wide range of tasks, similar to human cognitive abilities.",
       "first_detected_date": "2026-05-07",
-      "last_mentioned_date": "2026-12-14",
-      "mention_count": 152,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 154,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on companies developing AGI technologies as they are likely to drive significant industry transformations.",
@@ -26698,8 +27209,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 204,
       "first_detected_speaker": "Demis Hassabis",
-      "last_mentioned_episode_id": 786,
-      "last_mentioned_speaker": "Colin Kahl"
+      "last_mentioned_episode_id": 800,
+      "last_mentioned_speaker": null
     },
     {
       "id": 162,
@@ -27678,8 +28189,8 @@
       "term": "AI Race",
       "description": "The idea that countries and companies are competing to reach and control leading AI capability first. The panel contrasted this race framing with arguments that the technology is open-ended and may run for decades.",
       "first_detected_date": "2026-03-11",
-      "last_mentioned_date": "2026-12-12",
-      "mention_count": 52,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 53,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because race dynamics can accelerate chip demand, government spending, and regulatory intervention.",
@@ -27688,8 +28199,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 60,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 780,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 803,
+      "last_mentioned_speaker": "Lyn Alden"
     },
     {
       "id": 12,
@@ -27750,8 +28261,8 @@
       "term": "AI Agents",
       "description": "Software systems that write code, select infrastructure, create databases, and execute workflows with less direct human action. Garman described agents as changing cloud design because they need fast APIs, context layers, low tail latency, short-lived permissions, and disposable resources.",
       "first_detected_date": "2026-02-28",
-      "last_mentioned_date": "2026-12-16",
-      "mention_count": 177,
+      "last_mentioned_date": "2026-12-17",
+      "mention_count": 178,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shifts value toward cloud platforms and tools that can support agent-native security, permissions, latency, and resource creation.",
@@ -27760,7 +28271,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 31,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 794,
+      "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": null
     },
     {

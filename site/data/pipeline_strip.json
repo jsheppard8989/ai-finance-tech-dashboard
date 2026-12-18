@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-18T04:02:32-06:00",
+  "generated_at": "2026-12-18T08:36:46-06:00",
   "as_of_date": "2026-12-18",
   "window": {
     "start": "2026-12-12",
@@ -14,8 +14,8 @@
       "source": "podcast_feeds.txt"
     },
     "scored_week": {
-      "value": 22,
-      "as_of": "2026-12-17T13:11:47-06:00",
+      "value": 23,
+      "as_of": "2026-12-17T21:30:20-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
         "2026-12-12",
@@ -23,8 +23,8 @@
       ]
     },
     "summaries_week": {
-      "value": 14,
-      "as_of": "2026-12-16T12:14:31-06:00",
+      "value": 20,
+      "as_of": "2026-12-18T08:36:25-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
         "2026-12-12",
@@ -32,8 +32,8 @@
       ]
     },
     "summaries_library": {
-      "value": 591,
-      "as_of": "2026-12-16T12:14:31-06:00",
+      "value": 597,
+      "as_of": "2026-12-18T08:36:25-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
@@ -59,14 +59,14 @@
       "carried_forward": true
     },
     "ditka": {
-      "now": "summarizing Latent Space: The AI Engineer Podcast: How Harbor Became the Standard for AI Agent Evals \u2014 Alex Sha\u2026",
-      "now_as_of": "2026-12-15T22:25:35-06:00",
-      "now_source": "site/data/podcast_summaries.json: newest published summary (id 792); time = first commit on origin/main containing it",
+      "now": "summarizing Macro Voices: MacroVoices #563 Lyn Alden: The AI Arms Race & its Implicati\u2026",
+      "now_as_of": "2026-12-18T08:21:51-06:00",
+      "now_source": "site/data/podcast_summaries.json: newest published summary (id 803); time = first commit on HEAD containing it",
       "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 15"
+      "when": "25m ago"
     },
     "ric": {
       "now": "recap for week of Dec 17 is out.",
@@ -99,8 +99,8 @@
       "when": "Dec 16"
     },
     "redteam": {
-      "now": "scored 22 episodes. 16 matched Ditka.",
-      "now_as_of": "2026-12-17T12:57:06-06:00",
+      "now": "scored 22 episodes. 17 matched Ditka.",
+      "now_as_of": "2026-12-17T21:32:00-06:00",
       "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
       "template": "primary",
       "show_now": true,
@@ -109,14 +109,14 @@
       "when": "Dec 17"
     },
     "tony": {
-      "now": "shipped #1140.",
-      "now_as_of": "2026-12-17T18:39:52-06:00",
+      "now": "shipped #1141.",
+      "now_as_of": "2026-12-18T04:02:39-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "Dec 17"
+      "when": "4h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -133,8 +133,8 @@
       "source": "site/data/podcast_summaries.json",
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
-      "value": 14,
-      "as_of": "2026-12-16T12:14:31-06:00",
+      "value": 20,
+      "as_of": "2026-12-18T08:36:25-06:00",
       "status": "fresh",
       "window": [
         "2026-12-12",
@@ -145,16 +145,16 @@
       "source": "site/data/podcast_summaries.json",
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
-      "value": 591,
-      "as_of": "2026-12-16T12:14:31-06:00",
+      "value": 597,
+      "as_of": "2026-12-18T08:36:25-06:00",
       "status": "fresh"
     },
     "scored_week": {
       "source": "showrunner_scores.json (episode scoring ledger)",
       "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
       "label": "episodes scored (window)",
-      "value": 22,
-      "as_of": "2026-12-17T13:11:47-06:00",
+      "value": 23,
+      "as_of": "2026-12-17T21:30:20-06:00",
       "status": "fresh",
       "window": [
         "2026-12-12",
