@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-18T08:20:17-06:00",
+  "generated_at": "2026-12-18T08:36:46-06:00",
   "as_of_date": "2026-12-18",
   "window": {
     "start": "2026-12-12",
@@ -24,7 +24,7 @@
     },
     "summaries_week": {
       "value": 20,
-      "as_of": "2026-12-18T08:20:06-06:00",
+      "as_of": "2026-12-18T08:36:25-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
         "2026-12-12",
@@ -33,7 +33,7 @@
     },
     "summaries_library": {
       "value": 597,
-      "as_of": "2026-12-18T08:20:06-06:00",
+      "as_of": "2026-12-18T08:36:25-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
@@ -99,8 +99,8 @@
       "when": "Dec 16"
     },
     "redteam": {
-      "now": "scored 22 episodes. 16 matched Ditka.",
-      "now_as_of": "2026-12-17T12:57:06-06:00",
+      "now": "scored 22 episodes. 17 matched Ditka.",
+      "now_as_of": "2026-12-17T21:32:00-06:00",
       "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
       "template": "primary",
       "show_now": true,
@@ -134,7 +134,7 @@
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
       "value": 20,
-      "as_of": "2026-12-18T08:20:06-06:00",
+      "as_of": "2026-12-18T08:36:25-06:00",
       "status": "fresh",
       "window": [
         "2026-12-12",
@@ -146,7 +146,7 @@
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
       "value": 597,
-      "as_of": "2026-12-18T08:20:06-06:00",
+      "as_of": "2026-12-18T08:36:25-06:00",
       "status": "fresh"
     },
     "scored_week": {

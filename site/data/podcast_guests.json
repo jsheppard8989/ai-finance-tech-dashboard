@@ -1,17 +1,5 @@
 [
   {
-    "id": 138218,
-    "name": "Marc Lipschultz",
-    "slug": "marc-lipschultz",
-    "bio": null,
-    "known_for": null,
-    "last_main_idea": "Marc Lipschultz\u2019s central claim is that AI buildout is a trillion-dollar infrastructure financing problem that will favor private credit and real-assets capital providers with long-duration, predictable structures.",
-    "last_episode_title": "The Capital Behind the AI Buildout | Blue Owl\u2019s Marc Lipschultz",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-12-18",
-    "appearance_count": 1
-  },
-  {
     "id": 138219,
     "name": "Brian Borton",
     "slug": "brian-borton",
@@ -358,5 +346,17 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-05",
     "appearance_count": 2
+  },
+  {
+    "id": 137115,
+    "name": "Josh Gruenstein",
+    "slug": "josh-gruenstein",
+    "bio": null,
+    "known_for": null,
+    "last_main_idea": "Tutor\u2019s edge is a full-stack robotics flywheel that turns real deployments into data, models, and faster customer adoption, while using greenfield demand to justify a cost-per-task ROI model.",
+    "last_episode_title": "The Robots Already Working in American Factories | Tutor Intelligence",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-11-02",
+    "appearance_count": 1
   }
 ]
