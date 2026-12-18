@@ -3413,6 +3413,290 @@
       "drop_quotes": [
         "In an open AI, they're seeking to capitalize in the end by a bankruptcy"
       ]
+    },
+    {
+      "insight_id": 803,
+      "podcast_episode_id": 793,
+      "_note": "Dec 16 2026 (G packet, Red Team flag: 9 'one host' attributions + ASR garble). Moonshots EP #322 (Dec 15 2026, episode 793, insight 803). Speakers checked against the YouTube auto-captions (zPQ_tOXu-bw), the BidClub cleaned transcript and a local re-transcription of the audio. All 'one host' lines are Peter Diamandis except the Jarvis/Apple line (guest Emad Mostaque). 'Table 5.2' = 'Fable 5.2'; 'at coming at 11th the price' = 'coming in at one-eleventh the price' (Peter says one-eleventh twice; the chart's Terminal-Bench 4.1 row is $4.40 vs $49.98). Quote text otherwise verbatim; speaker labels and our-voice text only.",
+      "replacements": [
+        [
+          "with one host and the other hosts emphasizing",
+          "with Peter Diamandis and the rest of the panel emphasizing"
+        ],
+        [
+          "One host is central to the policy and political discussion around",
+          "Peter Diamandis leads the policy and political discussion around"
+        ],
+        [
+          "though one contrarian view says Apple could still win",
+          "though Emad Mostaque, taking the contrarian view, says Apple could still win"
+        ],
+        [
+          "One host says GPT-6.3 Astra can work on a single problem",
+          "Peter Diamandis says GPT-6.3 Astra can work on a single problem"
+        ],
+        [
+          "One host says OpenAI’s Skydive can see the screen",
+          "Peter Diamandis says OpenAI’s Skydive can see the screen"
+        ],
+        [
+          "and one host frames “soft nationalization”",
+          "and Peter Diamandis frames “soft nationalization”"
+        ],
+        [
+          "but one host argues Apple could still build a Jarvis-like experience",
+          "but Emad Mostaque argues Apple could still build a Jarvis-like experience"
+        ],
+        [
+          "price 6.3 is the same or better than Table 5.2 but it's at coming at 11th the price so you know the hot take here is the frontier War has moved to price",
+          "price 6.3 is the same or better than Fable 5.2 but it's coming in at one-eleventh the price so you know the hot take here is the frontier war has moved to price"
+        ],
+        [
+          "one host: Second persistent mode",
+          "Peter Diamandis: Second persistent mode"
+        ],
+        [
+          "one host: price 6.3",
+          "Peter Diamandis: price 6.3"
+        ],
+        [
+          "one host: OpenAI just unveiled skydive",
+          "Peter Diamandis: OpenAI just unveiled skydive"
+        ],
+        [
+          "one host: Jarvis can be done with a frontier level model",
+          "Emad Mostaque: Jarvis can be done with a frontier level model"
+        ],
+        [
+          "OpenAI just unveiled skydive a new way",
+          "OpenAI just unveiled Skydive a new way"
+        ],
+        [
+          "it's built into chat GPT for Mac",
+          "it's built into ChatGPT for Mac"
+        ],
+        [
+          "on the edge on apple silicon in a mesh",
+          "on the edge on Apple silicon in a mesh"
+        ]
+      ],
+      "relabel_quotes": [
+        [
+          "Second persistent mode it can work a single problem",
+          "Peter Diamandis"
+        ],
+        [
+          "frontier war has moved to price",
+          "Peter Diamandis"
+        ]
+      ]
+    },
+    {
+      "insight_id": 781,
+      "podcast_episode_id": 771,
+      "_note": "Dec 16 2026 (G packet, overrides_781_790_2026-12-16.md): Moonshots EP#320 (Dec 9 2026, episode 771, insight 781). 'one host' attributions replaced with the named speaker, checked against the BidClub speaker-labelled transcript and the YouTube auto-captions (HhUt9ioO5QU). Peter Diamandis: 30% premium line, WSJ OpenAI revenue line, evaluation awareness line, EIA 62.3 GW line. Salim Ismail: Jevons paradox quote. Quote text unchanged.",
+      "replacements": [
+        [
+          "One host and the other speakers frame the failure as a valuation and control problem",
+          "Peter Diamandis and the other speakers frame the failure as a valuation and control problem"
+        ],
+        [
+          "One host cites EIA data showing renewables and batteries added 62.3 GW",
+          "Peter Diamandis cites EIA data showing renewables and batteries added 62.3 GW"
+        ],
+        [
+          "One host says Tesla wanted a 30% premium",
+          "Peter Diamandis says Tesla wanted a 30% premium"
+        ],
+        [
+          "One host says renewables plus batteries added 62.3 gigawatts",
+          "Peter Diamandis says renewables plus batteries added 62.3 gigawatts"
+        ],
+        [
+          "one host: Tesla wants a 30% premium",
+          "Peter Diamandis: Tesla wants a 30% premium"
+        ],
+        [
+          "one host: The Wall Street Journal reported OpenAI ended November",
+          "Peter Diamandis: The Wall Street Journal reported OpenAI ended November"
+        ],
+        [
+          "one host: Structural problem number one",
+          "Salim Ismail: Structural problem number one"
+        ],
+        [
+          "one host: So on one test, evaluation awareness",
+          "Peter Diamandis: So on one test, evaluation awareness"
+        ]
+      ],
+      "relabel_quotes": [
+        [
+          "Structural problem number one",
+          "Salim Ismail"
+        ],
+        [
+          "So on one test, evaluation awareness",
+          "Peter Diamandis"
+        ]
+      ]
+    },
+    {
+      "insight_id": 790,
+      "podcast_episode_id": 780,
+      "_note": "Dec 16 2026 (G packet, overrides_781_790_2026-12-16.md): All-In E300 (Dec 12 2026, episode 780, insight 790). 'one host' attributions replaced with the named speaker, checked against the YouTube video (6wnC6cTiHW0) on-screen speaker, the auto-captions and the BidClub transcript. Jason Calacanis: OpenRouter report, 3.5x open source spend, TRACE Act/KYC line. David Sacks: outdated thresholds. David Friedberg: downloadable models. Chamath Palihapitiya: Jensen testimony quote, 'hitched to AI' line. ASR fixes: 'Open router' -> 'OpenRouter'; 'where they're entire useful life' -> 'for their entire useful life'; 'is hitch to' -> 'is hitched to' (captions). Quote text otherwise verbatim.",
+      "replacements": [
+        [
+          "One host says OpenRouter’s report shows Anthropic and OpenAI losing share",
+          "Jason Calacanis says OpenRouter’s report shows Anthropic and OpenAI losing share"
+        ],
+        [
+          "while one host says Trace Act would kill open source",
+          "while Jason Calacanis says Trace Act would kill open source"
+        ],
+        [
+          "One host says the draft thresholds are outdated",
+          "David Sacks says the draft thresholds are outdated"
+        ],
+        [
+          "One host quotes Jensen Huang’s testimony",
+          "Chamath Palihapitiya quotes Jensen Huang’s testimony"
+        ],
+        [
+          "One host says too much of the U.S. economy is hitch to AI and too much of AI is hitch to creaky balance sheets",
+          "Chamath Palihapitiya says too much of the U.S. economy is hitched to AI and too much of AI is hitched to creaky balance sheets"
+        ],
+        [
+          "One host says OpenRouter’s report shows Anthropic and OpenAI losing market share to open-weight models.",
+          "Jason Calacanis says OpenRouter’s report shows Anthropic and OpenAI losing market share to open-weight models."
+        ],
+        [
+          "One host says open source spend went 3.5x over the last year",
+          "Jason Calacanis says open source spend went 3.5x over the last year"
+        ],
+        [
+          "One host argues proposed frontier-AI thresholds are outdated",
+          "David Sacks argues proposed frontier-AI thresholds are outdated"
+        ],
+        [
+          "One host says Trace Act would kill open source with KYC or in their minds",
+          "Jason Calacanis says Trace Act would kill open source with KYC or in their minds"
+        ],
+        [
+          "One host says a U.S. attempt to ban or heavily restrict open-weight models",
+          "David Friedberg says a U.S. attempt to ban or heavily restrict open-weight models"
+        ],
+        [
+          "One host quotes Nvidia’s plan for an end-to-end compliance business model",
+          "Chamath Palihapitiya quotes Nvidia’s plan for an end-to-end compliance business model"
+        ],
+        [
+          "One host says the U.S. economy is too tied to AI",
+          "Chamath Palihapitiya says the U.S. economy is too tied to AI"
+        ],
+        [
+          "one host: Open router released a report",
+          "Jason Calacanis: OpenRouter released a report"
+        ],
+        [
+          "one host: Open source spend went 3.5x",
+          "Jason Calacanis: Open source spend went 3.5x"
+        ],
+        [
+          "one host: Trace Act would kill open source",
+          "Jason Calacanis: Trace Act would kill open source"
+        ],
+        [
+          "one host: For regional cloud providers, we plan to adopt",
+          "Chamath Palihapitiya: For regional cloud providers, we plan to adopt"
+        ],
+        [
+          "one host: Under this model, Nvidia will supply",
+          "Chamath Palihapitiya: Under this model, Nvidia will supply"
+        ],
+        [
+          "retain ownership of them, where they're entire useful life",
+          "retain ownership of them for their entire useful life"
+        ],
+        [
+          "It's worried that too much of the US economy is hitch to AI, and too much of AI is hitch to, to creaky balance sheets",
+          "It's worried that too much of the US economy is hitched to AI, and too much of AI is hitched to, to creaky balance sheets"
+        ],
+        [
+          "Open router released a report that says Anthropic and OpenAI are losing market share to open weight models.",
+          "OpenRouter released a report that says Anthropic and OpenAI are losing market share to open weight models."
+        ]
+      ],
+      "relabel_quotes": [
+        [
+          "released a report that says Anthropic and OpenAI are losing market share",
+          "Jason Calacanis"
+        ],
+        [
+          "Trace Act would kill open source with KYC",
+          "Jason Calacanis"
+        ]
+      ]
+    },
+    {
+      "insight_id": 810,
+      "podcast_episode_id": 800,
+      "_note": "Dec 18 2026 (Tony, Red Team FAIL on PR #1142): Moonshots EP #323 '2027 Predictions' (Dec 17 2026, episode 800, insight 810). 'one host' attributions replaced with the named speaker, checked against the BidClub speaker-labelled transcript (bidclub.ai/e/2027-predictions-ai-cracks-physics-quantum-compu). Panel per Peter's intro: Peter Diamandis, Alexander Wissner-Gross, Emad Mostaque, plus Dave Blundin and Salim Ismail. Amazon skepticism = Alexander Wissner-Gross; Check Point 300% = Salim Ismail; <1% with 1,000 agents = Dave Blundin; Bitcoin 200,000 = Salim Ismail; quantum computing less useful = Alexander Wissner-Gross; disease-curing 'slot drop' = Alexander Wissner-Gross. Quote text unchanged; speaker labels and our-voice text only.",
+      "replacements": [
+        [
+          "with one host joining two hosts, one host, and one host to revisit prior calls",
+          "with Peter Diamandis, Dave Blundin, Salim Ismail, Alexander Wissner-Gross, and Emad Mostaque revisiting prior calls"
+        ],
+        [
+          "One host is more skeptical about Amazon’s staying power",
+          "Alexander Wissner-Gross is more skeptical about Amazon’s staying power"
+        ],
+        [
+          "One host cites Check Point’s weekly attacks per organization metric",
+          "Salim Ismail cites Check Point’s weekly attacks per organization metric"
+        ],
+        [
+          "One host predicts Bitcoin hits 200,000 by the end of 2027",
+          "Salim Ismail predicts Bitcoin hits 200,000 by the end of 2027"
+        ],
+        [
+          "One host says Check Point measures weekly attacks per organization",
+          "Salim Ismail says Check Point measures weekly attacks per organization"
+        ],
+        [
+          "One host says less than one percent of the US population will be in the category of managing 1,000 agents",
+          "Dave Blundin says less than one percent of the US population will be in the category of managing 1,000 agents"
+        ],
+        [
+          "One host says Bitcoin will hit 200,000 by the end of 2027.",
+          "Salim Ismail says Bitcoin will hit 200,000 by the end of 2027."
+        ],
+        [
+          "One host says quantum computing will turn out to be even less useful than it appears now.",
+          "Alexander Wissner-Gross says quantum computing will turn out to be even less useful than it appears now."
+        ],
+        [
+          "One host says there will be a disease-curing slot drop",
+          "Alexander Wissner-Gross says there will be a disease-curing slot drop"
+        ],
+        [
+          "one host: I'm saying that's going to go up 300% year over year.",
+          "Salim Ismail: I'm saying that's going to go up 300% year over year."
+        ],
+        [
+          "one host: I would say again, this will sound like a softball, but less than one percent",
+          "Dave Blundin: I would say again, this will sound like a softball, but less than one percent"
+        ],
+        [
+          "one host: Bitcoin hits 200,000 by the end of 2027.",
+          "Salim Ismail: Bitcoin hits 200,000 by the end of 2027."
+        ]
+      ],
+      "relabel_quotes": [
+        [
+          "I'm saying that's going to go up 300% year over year.",
+          "Salim Ismail"
+        ]
+      ]
     }
   ],
   "terms": [
