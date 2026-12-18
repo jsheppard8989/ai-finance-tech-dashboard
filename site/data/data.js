@@ -1974,15 +1974,15 @@ const dashboardData = {
       "podcast_episode_id": 795,
       "notable_quotes": [
         {
-          "speaker": "one host",
+          "speaker": "Andy Jassy",
           "quote": "if you will get the first three years of this generative AI wave in just AWS AI revenue, just AI revenue, is over $25 billion in annual revenue run rate."
         },
         {
-          "speaker": "one host",
+          "speaker": "Andy Jassy",
           "quote": "We think the AWS business in the next 10 to 20 years is going to end up being over a trillion dollars in annual revenue, which is, you know, we haven't had a trillion-dollar revenue business in the history of business."
         },
         {
-          "speaker": "one host",
+          "speaker": "Andy Jassy",
           "quote": "I think it would be a very significant mistake to get rid of or to legislate out open-weight models."
         }
       ],
@@ -31403,15 +31403,15 @@ const dashboardData = {
       "podcast_episode_id": 795,
       "notable_quotes": [
         {
-          "speaker": "one host",
+          "speaker": "Andy Jassy",
           "quote": "if you will get the first three years of this generative AI wave in just AWS AI revenue, just AI revenue, is over $25 billion in annual revenue run rate."
         },
         {
-          "speaker": "one host",
+          "speaker": "Andy Jassy",
           "quote": "We think the AWS business in the next 10 to 20 years is going to end up being over a trillion dollars in annual revenue, which is, you know, we haven't had a trillion-dollar revenue business in the history of business."
         },
         {
-          "speaker": "one host",
+          "speaker": "Andy Jassy",
           "quote": "I think it would be a very significant mistake to get rid of or to legislate out open-weight models."
         }
       ],
@@ -79861,7 +79861,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-16T13:47:52.287984",
     "updated_at": "2026-12-16 19:47:52",
-    "episode_evidence": "one host: if you will get the first three years of this generative AI wave in just AWS AI revenue, just AI revenue, is over $25 billion in annual revenue run rate.\none host: We think the AWS business in the next 10 to 20 years is going to end up being over a trillion dollars in annual revenue, which is, you know, we haven't had a trillion-dollar revenue business in the history of business.\none host: If you look at our inference service and bedrock at 80% of the fortune thousand use, bedrock in a meaningful way, there are some companies.\none host: our average data center consumes 13,000 gallons of water a day versus 5 million gallons a day.\none host: Really just concerning is the cyber risk. That risk is not a theoretical risk.",
+    "episode_evidence": "Andy Jassy: if you will get the first three years of this generative AI wave in just AWS AI revenue, just AI revenue, is over $25 billion in annual revenue run rate.\nAndy Jassy: We think the AWS business in the next 10 to 20 years is going to end up being over a trillion dollars in annual revenue, which is, you know, we haven't had a trillion-dollar revenue business in the history of business.\nAndy Jassy: If you look at our inference service and bedrock at 80% of the fortune thousand use, bedrock in a meaningful way, there are some companies.\nAndy Jassy: our average data center consumes 13,000 gallons of water a day versus 5 million gallons a day.\nAndy Jassy: Really just concerning is the cyber risk. That risk is not a theoretical risk.",
     "falsification_tracks": [
       "By Q4 2026, AWS segment commentary in Amazon earnings materials does not show a sustained AI revenue run rate above $25 billion annualized; source: Amazon 10-Q and earnings release.",
       "By 2027, Bedrock is not independently corroborated as meaningfully used by 80% of the Fortune 100; source: AWS customer disclosures and third-party enterprise surveys.",

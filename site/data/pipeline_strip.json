@@ -59,14 +59,14 @@
       "carried_forward": true
     },
     "ditka": {
-      "now": "summarizing Moonshots with Peter Diamandis: OpenAI's GPT-6.3 Astra: The Model That Works for a Full Day\u2026",
-      "now_as_of": "2026-12-16T00:00:46-06:00",
-      "now_source": "site/data/podcast_summaries.json: newest published summary (id 793); time = first commit on origin/main containing it",
+      "now": "summarizing Macro Voices: MacroVoices #563 Lyn Alden: The AI Arms Race & its Implicati\u2026",
+      "now_as_of": "2026-12-18T08:21:51-06:00",
+      "now_source": "site/data/podcast_summaries.json: newest published summary (id 803); time = first commit on HEAD containing it",
       "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 16"
+      "when": "25m ago"
     },
     "ric": {
       "now": "recap for week of Dec 17 is out.",

@@ -3697,6 +3697,47 @@
           "Salim Ismail"
         ]
       ]
+    },
+    {
+      "insight_id": 805,
+      "podcast_episode_id": 795,
+      "_note": "Dec 18 2026 (Tony, Red Team FAIL on PR #1142 at 6beb841e): All-In Andy Jassy interview (Dec 16 2026, episode 795, insight 805). Show notes: 'Amazon CEO Andy Jassy joins Friedberg!' The stored transcript (AUDIO_100_Andy_Jassy_INT.txt) has no speaker labels, so each line was checked by turn context. All five evidence lines and all three card quotes are Andy Jassy answering Friedberg's questions, speaking for AWS/Amazon ('we', 'our'): $25B AWS AI run rate and $1T AWS follow the host's question on how AWS is transforming; Bedrock 'our inference service' is in the same answer; 13,000 gallons is Jassy rebutting data-center myths; the cyber-risk line is Jassy's answer on the biggest risks (the intro clip carries the same words); the open-weight line answers 'Tell us what happens to the world if open-source is regulated away.' Quote text unchanged; speaker labels only.",
+      "replacements": [
+        [
+          "one host: if you will get the first three years",
+          "Andy Jassy: if you will get the first three years"
+        ],
+        [
+          "one host: We think the AWS business",
+          "Andy Jassy: We think the AWS business"
+        ],
+        [
+          "one host: If you look at our inference service",
+          "Andy Jassy: If you look at our inference service"
+        ],
+        [
+          "one host: our average data center consumes",
+          "Andy Jassy: our average data center consumes"
+        ],
+        [
+          "one host: Really just concerning is the cyber risk",
+          "Andy Jassy: Really just concerning is the cyber risk"
+        ]
+      ],
+      "relabel_quotes": [
+        [
+          "if you will get the first three years of this generative AI wave",
+          "Andy Jassy"
+        ],
+        [
+          "We think the AWS business in the next 10 to 20 years",
+          "Andy Jassy"
+        ],
+        [
+          "very significant mistake to get rid of or to legislate out open-weight models",
+          "Andy Jassy"
+        ]
+      ]
     }
   ],
   "terms": [
