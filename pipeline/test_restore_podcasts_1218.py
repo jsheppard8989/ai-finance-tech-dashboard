@@ -47,5 +47,9 @@ def test_showrunner_scores_includes_credit_edge_shah():
     ]
     assert len(hits) == 1
     assert hits[0]["publish"] is True
-    assert hits[0]["top_pick"] is True
-    assert hits[0]["score"] == 68.0
+    # Red Team scored Shah 63.0 on Dec 17 9:32 PM CT; the gate uses Red Team's score
+    # when present, so the gate score is 63 and it is not a top pick (needs >= 65).
+    assert hits[0]["redteam_score"] == 63.0
+    assert hits[0]["gate_score_source"] == "redteam"
+    assert hits[0]["score"] == 63.0
+    assert hits[0]["top_pick"] is False
