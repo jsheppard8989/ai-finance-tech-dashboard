@@ -12,10 +12,10 @@
     "_source_url": "https://gpu-index.semianalysis.com/",
     "_api_url": "https://gpu-index.semianalysis.com/api/public-data",
     "_data_type": "api_index",
-    "last_fetched": "2026-12-18T13:37:26.543956",
+    "last_fetched": "2026-12-18T18:33:51.933103",
     "h100": {
-      "daily_date": "Dec 18, 2026",
-      "daily_date_iso": "2026-12-18",
+      "daily_date": "Dec 19, 2026",
+      "daily_date_iso": "2026-12-19",
       "composite_index": {
         "display": "$3.58",
         "type": "single",
@@ -47,23 +47,23 @@
         "Sep 2026"
       ],
       "daily_trend": {
-        "data_points": 1164,
+        "data_points": 1165,
         "latest_value": 3.58,
-        "latest_date": "Dec 18, 2026",
+        "latest_date": "Dec 19, 2026",
         "short_term": {
           "change_pct": 0.6,
-          "comparison_date": "Dec 11, 2026",
+          "comparison_date": "Dec 12, 2026",
           "comparison_value": 3.56,
           "days_back": 7
         },
         "long_term": {
           "change_pct": 3.5,
-          "anchor_date": "Nov 18, 2026",
+          "anchor_date": "Nov 19, 2026",
           "anchor_value": 3.46,
           "days_back": 30
         },
         "change_pct": 0.6,
-        "comparison_date": "Dec 11, 2026"
+        "comparison_date": "Dec 12, 2026"
       },
       "contract_trend": {
         "data_points": 24,
@@ -114,15 +114,15 @@
       "period": "Nov 2026"
     },
     "b200": {
-      "daily_date": "Dec 18, 2026",
+      "daily_date": "Dec 19, 2026",
       "composite_index": {
-        "display": "$6.72",
+        "display": "$6.68",
         "type": "single",
-        "value": 6.72
+        "value": 6.68
       }
     },
     "a100": {
-      "daily_date": "Dec 18, 2026",
+      "daily_date": "Dec 19, 2026",
       "composite_index": {
         "display": "$1.70",
         "type": "single",
@@ -130,8 +130,8 @@
       }
     },
     "spot_history": {
-      "start": "2026-06-19",
-      "end": "2026-12-18",
+      "start": "2026-06-20",
+      "end": "2026-12-19",
       "days": 183,
       "points": 183,
       "available_from": {
@@ -140,7 +140,6 @@
         "b200": "2025-06-08"
       },
       "dates": [
-        "2026-06-19",
         "2026-06-20",
         "2026-06-21",
         "2026-06-22",
@@ -322,10 +321,10 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
       "a100": [
-        1.5,
         1.5,
         1.5,
         1.49,
@@ -507,10 +506,10 @@
         1.7,
         1.69,
         1.69,
+        1.7,
         1.7
       ],
       "h100": [
-        3.1,
         3.09,
         3.09,
         3.08,
@@ -692,10 +691,10 @@
         3.59,
         3.58,
         3.59,
+        3.58,
         3.58
       ],
       "b200": [
-        4.54,
         4.54,
         4.58,
         4.58,
@@ -877,14 +876,15 @@
         6.63,
         6.61,
         6.66,
-        6.72
+        6.72,
+        6.68
       ]
     },
     "history_summary": {
       "oldest_period": "1H 2023",
       "newest_period": "Nov 2026",
-      "newest_daily": "Dec 18, 2026",
-      "total_daily_points": 1285,
+      "newest_daily": "Dec 19, 2026",
+      "total_daily_points": 1286,
       "total_contract_periods": 25,
       "recent_5": [
         {
@@ -924,7 +924,7 @@
     "as_of": "2026-11-30T18:38:04.263Z",
     "unit": "USD per GPU-hour",
     "methodology": "kalshi-ladder-median-50-v2+unsmoothed-v1",
-    "last_fetched": "2026-12-18T13:37:26.829210",
+    "last_fetched": "2026-12-18T18:33:52.371834",
     "b200": {
       "points": [
         {
@@ -1165,32 +1165,32 @@
     "explanation": "demand strong for the newest chips, supply catching up on older ones.",
     "chips": {
       "b200": {
-        "spot": 6.72,
-        "spot_30d_pct": 8.2,
-        "spot_90d_pct": 19.1,
-        "forward_vs_spot_pct": 7.7,
-        "score": 11.7,
+        "spot": 6.68,
+        "spot_30d_pct": 7.4,
+        "spot_90d_pct": 18.7,
+        "forward_vs_spot_pct": 8.3,
+        "score": 11.5,
         "trend": "rising"
       },
       "h100": {
         "spot": 3.58,
         "spot_30d_pct": 3.5,
-        "spot_90d_pct": 9.8,
+        "spot_90d_pct": 8.8,
         "forward_vs_spot_pct": -8.4,
-        "score": 1.6,
+        "score": 1.3,
         "trend": "steady"
       },
       "a100": {
         "spot": 1.7,
-        "spot_30d_pct": 3.0,
-        "spot_90d_pct": -8.1,
+        "spot_30d_pct": 3.7,
+        "spot_90d_pct": -9.1,
         "forward_vs_spot_pct": -30.8,
-        "score": -12.0,
+        "score": -12.1,
         "trend": "dropping"
       }
     },
     "rule": "mean of spot 30d %, spot 90d % and forward avg vs today %; >+3% rising, <-3% dropping, else steady",
-    "as_of": "2026-12-18",
-    "generated_at": "2026-12-18T13:37:26"
+    "as_of": "2026-12-19",
+    "generated_at": "2026-12-18T18:33:52"
   }
 }
