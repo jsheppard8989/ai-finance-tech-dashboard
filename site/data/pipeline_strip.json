@@ -1,10 +1,10 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-18T18:33:52-06:00",
-  "as_of_date": "2026-12-18",
+  "generated_at": "2026-12-19T03:39:12-06:00",
+  "as_of_date": "2026-12-19",
   "window": {
-    "start": "2026-12-12",
-    "end": "2026-12-18",
+    "start": "2026-12-13",
+    "end": "2026-12-19",
     "days": 7
   },
   "counts": {
@@ -14,21 +14,21 @@
       "source": "podcast_feeds.txt"
     },
     "scored_week": {
-      "value": 22,
+      "value": 19,
       "as_of": "2026-12-17T13:11:47-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
-        "2026-12-12",
-        "2026-12-18"
+        "2026-12-13",
+        "2026-12-19"
       ]
     },
     "summaries_week": {
-      "value": 14,
+      "value": 11,
       "as_of": "2026-12-16T12:14:31-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
-        "2026-12-12",
-        "2026-12-18"
+        "2026-12-13",
+        "2026-12-19"
       ]
     },
     "summaries_library": {
@@ -41,8 +41,8 @@
       "as_of": "2026-12-16T12:15:50-06:00",
       "source": "git history of origin/main",
       "window": [
-        "2026-12-12",
-        "2026-12-18"
+        "2026-12-13",
+        "2026-12-19"
       ]
     }
   },
@@ -99,7 +99,7 @@
       "when": "Dec 16"
     },
     "redteam": {
-      "now": "scored 22 episodes. 16 matched Ditka.",
+      "now": "scored 19 episodes. 14 matched Ditka.",
       "now_as_of": "2026-12-17T12:57:06-06:00",
       "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
       "template": "primary",
@@ -109,14 +109,14 @@
       "when": "Dec 17"
     },
     "tony": {
-      "now": "shipped #1143.",
-      "now_as_of": "2026-12-18T13:37:33-06:00",
+      "now": "shipped #1144.",
+      "now_as_of": "2026-12-18T18:33:59-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "4h ago"
+      "when": "Dec 18"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -133,12 +133,12 @@
       "source": "site/data/podcast_summaries.json",
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
-      "value": 14,
+      "value": 11,
       "as_of": "2026-12-16T12:14:31-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-12",
-        "2026-12-18"
+        "2026-12-13",
+        "2026-12-19"
       ]
     },
     "summaries_library": {
@@ -153,12 +153,12 @@
       "source": "showrunner_scores.json (episode scoring ledger)",
       "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
       "label": "episodes scored (window)",
-      "value": 22,
+      "value": 19,
       "as_of": "2026-12-17T13:11:47-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-12",
-        "2026-12-18"
+        "2026-12-13",
+        "2026-12-19"
       ]
     },
     "publishes_week": {
@@ -169,8 +169,8 @@
       "as_of": "2026-12-16T12:15:50-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-12",
-        "2026-12-18"
+        "2026-12-13",
+        "2026-12-19"
       ]
     }
   },
