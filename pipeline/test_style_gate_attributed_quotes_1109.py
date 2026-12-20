@@ -54,7 +54,9 @@ def test_unattributed_quotes_still_fail():
     assert find_style_gate_hits({"episode_evidence": "my bet today is three"})
 
 
-def test_guard_blocks_our_copy_and_unattributed_quote(tmp_path):
+def test_guard_warns_our_copy_and_unattributed_quote_dec20(tmp_path):
+    """Dec 20 2026 (Jared): podcast export 'bet' hits are still detected and reported,
+    but warn-only; the no-'bet' rule stays for original research copy."""
     site = tmp_path / "site"
     (site / "data").mkdir(parents=True)
     (site / "data" / "data.js").write_text(
@@ -62,4 +64,6 @@ def test_guard_blocks_our_copy_and_unattributed_quote(tmp_path):
         '"deepDives": {"1": {"overview": "Our call is a \\"bet\\" on power.",'
         ' "notable_quotes": [{"quote": "so many big bets"}]}}\n};\n', encoding="utf-8")
     reasons = publish_guard.check_data(site)
-    assert reasons and "style gate: 2 'bet' wording hit(s)" in reasons[0]
+    assert reasons == []
+    assert publish_guard.LAST_STYLE_WARNINGS and \
+        "style gate: 2 'bet' wording hit(s)" in publish_guard.LAST_STYLE_WARNINGS[0]

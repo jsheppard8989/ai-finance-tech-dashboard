@@ -166,10 +166,49 @@ class TestPublishGuard(unittest.TestCase):
             {"name": "Cathie Wood", "last_episode_title": "Palmer Luckey | Moonshots Live | EP #295"}]))
         self.assertBlocked("Moonshots fix undone")
 
-    def test_bet_wording_in_data_blocks(self):
+    def test_bet_wording_in_data_warns_not_blocks_dec20(self):
+        """Dec 20 2026 (Jared): podcast export 'bet' style gate is warn-only."""
+        import io, contextlib
         self.s.baseline = {}
         self.s.write(js=data_js(summary="He is betting on chips."))
-        self.assertBlocked("style gate")
+        self.assertEqual(g.check_data(self.s.site), [])
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            ok, reasons = self.s.run()
+        self.assertTrue(ok, reasons)
+        self.assertEqual(reasons, [])
+        self.assertIn("WARN publish guard style", buf.getvalue())
+        self.assertIn("style gate: 1 'bet' wording hit(s) in public data", buf.getvalue())
+        self.assertNotIn("ALERT publish guard", buf.getvalue())
+
+    def test_bet_wording_in_site_data_json_warns_not_blocks_dec20(self):
+        import io, contextlib
+        (self.s.site / "data" / "podcast_summaries.json").write_text(json.dumps(
+            [{"id": 1, "summary": "A big bet on AI infrastructure."}]))
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            ok, reasons = self.s.run()
+        self.assertTrue(ok, reasons)
+        self.assertIn("WARN publish guard style", buf.getvalue())
+        self.assertIn("podcast_summaries.json", buf.getvalue())
+
+    def test_bet_wording_does_not_mask_other_blocks_dec20(self):
+        """Other hard-block checks stay fail-closed when 'bet' wording is also present."""
+        import io, contextlib
+        self.s.write(js=data_js(summary="He is betting on chips.", generated='""'))
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            ok, reasons = self.s.run()
+        self.assertFalse(ok)
+        self.assertTrue(any("generatedAt" in r for r in reasons), reasons)
+        self.assertFalse(any("style gate" in r for r in reasons), reasons)
+        self.assertIn("WARN publish guard style", buf.getvalue())
+
+        self.s.write(js=data_js(summary="He is betting on chips and Dahlia provides context."))
+        self.assertBlocked("summaries[585]")
+
+        self.s.write(js=data_js(summary="He is betting on chips."), html=page(ids=("frmi",)))
+        self.assertBlocked("Trap Map card ids dropped")
 
     def test_bet_wording_in_trap_card_blocks(self):
         self.s.write(html=page(extra="<p>Our bet: it falls.</p>"))
