@@ -187,6 +187,11 @@ def now_wendy(now: datetime, decisions: Optional[Path] = None) -> Optional[dict]
 def now_ditka(now: datetime, summaries: Optional[Path] = None) -> Optional[dict]:
     p = Path(summaries) if summaries else ps.SITE_DIR / "data" / "podcast_summaries.json"
     ref = _ref()
+    # A summary that is published in the checked-out tree but not yet on
+    # origin/main (a publish PR before merge) has no commit on origin/main.
+    # Fall back to HEAD for that summary only, so the line names the newest
+    # published summary in the data being built instead of an older one.
+    head_ref = "HEAD" if ref != "HEAD" and _git(["rev-parse", "--verify", "-q", "HEAD"]) is not None else None
     try:
         items = json.loads(p.read_text(encoding="utf-8"))
         if isinstance(items, dict):
@@ -207,12 +212,16 @@ def now_ditka(now: datetime, summaries: Optional[Path] = None) -> Optional[dict]
         cands.append((iid, show, title))
     for iid, show, title in sorted(cands, reverse=True)[:15]:
         ts = _first_commit_time(f'"id": {iid},', "site/data/podcast_summaries.json", ref)
+        ts_ref = ref
+        if ts is None and head_ref:
+            ts = _first_commit_time(f'"id": {iid},', "site/data/podcast_summaries.json", head_ref)
+            ts_ref = head_ref
         if ts is None:
             continue
         if not _fresh(ts, now):
             break
         e = _entry("ditka", f"summarizing {show}: {cut_title(title)}" + ("" if len(re.sub(r"\s+", " ", title).strip()) > TITLE_MAX else "."), ts,
-                   f"site/data/podcast_summaries.json: newest published summary (id {iid}); time = first commit on {ref} containing it",
+                   f"site/data/podcast_summaries.json: newest published summary (id {iid}); time = first commit on {ts_ref} containing it",
                    "primary", now)
         if e:
             return e
