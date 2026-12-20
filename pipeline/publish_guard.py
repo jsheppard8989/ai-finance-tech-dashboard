@@ -34,8 +34,14 @@ origin/main, i.e. what is live):
      stops an export or PR. When unsure, a pair counts as accuracy. The Moonshots fix (#413) stays applied: no
      global "Moonshots Live" guest fix, and no record tying Cathie Wood to a
      Moonshots Live episode other than EP #296.
-  4. Style gate: zero 'bet' wording hits (site_text_sanitize rules) in
-     data.js, site/data/*.json and the Trap Map card text. Scope (Nov 9
+  4. Style gate: 'bet' wording hits (site_text_sanitize rules) in
+     data.js, site/data/*.json and the Trap Map card text. Dec 20 2026
+     (Jared, decisions.md 10:34 AM CT): hits in the podcast export data
+     (data.js, site/data/*.json) are WARN-ONLY and print
+     "WARN publish guard style: ..."; they never block an export or PR.
+     The no-'bet' rule stays in force for our original research copy.
+     The legacy Trap Map card-text check stays blocking.
+     Scope (Nov 9
      2026, decisions.md ~11:15 PM CT): our own voice only. Attributed guest
      quotes (speaker-named quote records, "Name: ..." speaker lines in quote
      fields, inline quotes with a speaker cue) pass verbatim; unattributed
@@ -546,8 +552,14 @@ def check_overrides(site: Path, pipeline: Path, baselines: dict[str, dict[str, s
     return reasons
 
 
+# Style-gate hits in podcast export data from the last check_data call (warn-only, Dec 20 2026).
+LAST_STYLE_WARNINGS: list[str] = []
+WARN_STYLE = "WARN publish guard style"
+
+
 def check_data(site: Path) -> list[str]:
     reasons = []
+    LAST_STYLE_WARNINGS.clear()
     try:
         data = parse_data_js((site / "data" / "data.js").read_text(encoding="utf-8"))
     except Exception as e:
@@ -564,8 +576,10 @@ def check_data(site: Path) -> list[str]:
         except Exception:
             continue
     if hits:
+        # Dec 20 2026 (Jared): podcast export style gate is warn-only.
         f, hp, s = hits[0]
-        reasons.append(f"style gate: {len(hits)} 'bet' wording hit(s) in public data, e.g. {f}{hp}: {s!r}")
+        LAST_STYLE_WARNINGS.append(
+            f"style gate: {len(hits)} 'bet' wording hit(s) in public data, e.g. {f}{hp}: {s!r}")
     return reasons
 
 
@@ -613,6 +627,9 @@ def run_publish_guard(site: Path, pipeline: Path | None = None, repo: Path | Non
         reasons += check_data(site)
     except Exception as e:
         reasons.append(f"check_data crashed: {e}")
+    for w in LAST_STYLE_WARNINGS:
+        print(f"{WARN_STYLE}: {w} (podcast export, not blocking; "
+              "no-'bet' rule still applies to original research)")
     try:
         stale_block, stale_warn = check_staleness(site, today)
         reasons += stale_block
