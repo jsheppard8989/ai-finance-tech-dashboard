@@ -41,6 +41,11 @@ PAGES = {
         "Why owning the sieve beats guessing the gold nugget",
         "article",
     ),
+    "stranded-chips.html": (
+        "Through the beginning of calendar Q2 2027, the cost of AI chips that sit waiting for power lands hardest "
+        "on GPU-backed neocloud borrowers, because interest on their GPU debt runs from issue or funding while the revenue those chips earn is recognized only after delivery and acceptance.",
+        "article",
+    ),
     "ai-borrowers.html": (
         "Through 2028, tighter money hits the AI-buildout borrowers whose debt depends on the company itself "
         "rather than on a ring-fenced loan repaid from a named customer's contract.",

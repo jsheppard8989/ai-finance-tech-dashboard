@@ -52,7 +52,7 @@ PRIVATE_RE = re.compile(
 )
 QUOTE_RE = re.compile(r"[\"“”]")
 INTERNAL_RE = re.compile(r"\b(contradiction|shallow|broken|bug|error|wrong|fail\w*|plumbing|hotfix|revert|complaint|audit)\b", re.I)  # Red Team (PR #1132): internal-critique headings are not public product calls.
-RESEARCH_PAGES = ("ai-borrowers.html", "power-bottleneck.html", "compute-thesis.html", "healthcare.html", "qqq-filter.html")  # ai-borrowers.html published Dec 17, 2026
+RESEARCH_PAGES = ("stranded-chips.html", "ai-borrowers.html", "power-bottleneck.html", "compute-thesis.html", "healthcare.html", "qqq-filter.html")  # stranded-chips.html published Dec 20, 2026; ai-borrowers.html published Dec 17, 2026
 
 
 # ---------------------------------------------------------------- helpers
