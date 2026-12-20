@@ -78,14 +78,14 @@
       "when": "Dec 17"
     },
     "scout": {
-      "now": "published \"Which AI Borrowers Feel Tighter Money First? The Ones Whose\u2026\".",
-      "now_as_of": "2026-12-17T12:00:00-06:00",
-      "now_source": "site/ai-borrowers.html: newest research piece (Published date on the page)",
+      "now": "published \"Who Pays While $200 Billion of AI Chips Wait for Power? The\u2026\".",
+      "now_as_of": "2026-12-20T12:00:00-06:00",
+      "now_source": "site/stranded-chips.html: newest research piece (Published date on the page)",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 17"
+      "when": "today 12:00 PM CT"
     },
     "gandolf": {
       "now": "edited 3 pages. Names, dates, sources checked.",

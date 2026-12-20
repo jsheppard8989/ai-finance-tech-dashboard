@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who Pays While $200 Billion of AI Chips Wait for Power? The Borrowers Whose Debt Clock Starts First</title>
+  <meta name="description" content="Through the beginning of calendar Q2 2027, the cost of AI chips that sit waiting for power lands hardest on GPU-backed neocloud borrowers, because interest on their GPU debt runs from issue or funding while the revenue those chips earn is recognized only after delivery and acceptance.">
+  <meta property="og:title" content="Who Pays While $200 Billion of AI Chips Wait for Power? The Borrowers Whose Debt Clock Starts First">
+  <meta property="og:description" content="Through the beginning of calendar Q2 2027, the cost of AI chips that sit waiting for power lands hardest on GPU-backed neocloud borrowers, because interest on their GPU debt runs from issue or funding while the revenue those chips earn is recognized only after delivery and acceptance.">
+  <meta property="og:url" content="https://jsheppard8989.github.io/ai-finance-tech-dashboard/stranded-chips.html">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://jsheppard8989.github.io/ai-finance-tech-dashboard/img/og-default.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Who Pays While $200 Billion of AI Chips Wait for Power? The Borrowers Whose Debt Clock Starts First">
+  <meta name="twitter:description" content="Through the beginning of calendar Q2 2027, the cost of AI chips that sit waiting for power lands hardest on GPU-backed neocloud borrowers, because interest on their GPU debt runs from issue or funding while the revenue those chips earn is recognized only after delivery and acceptance.">
+  <meta name="twitter:image" content="https://jsheppard8989.github.io/ai-finance-tech-dashboard/img/og-default.jpg">
+  <link rel="icon" href="data:,">
+  <style>
+    :root{--bg:#05070d;--panel:#0c111b;--ink:#e8edf3;--mut:#9aa7b6;--line:#1d2635;--acc:#5cc8ff}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    a{color:var(--acc);overflow-wrap:anywhere}
+    .site-nav{display:flex;flex-wrap:wrap;gap:1rem 1.25rem;justify-content:center;align-items:center;padding:0.65rem 1rem;background:rgba(0,0,0,0.28);border-bottom:1px solid var(--line)}
+    .site-nav a{color:#00d4ff;text-decoration:none;font-size:0.95rem;font-weight:500}
+    .site-nav a:hover{text-decoration:underline}
+    .hero{padding:56px 5vw 28px;border-bottom:1px solid var(--line);background:radial-gradient(1200px 400px at 20% 0%,#0f2238 0%,var(--bg) 70%)}
+    .kicker{text-transform:uppercase;letter-spacing:.14em;font-size:12px;color:var(--acc);margin:0 0 8px}
+    h1{font-size:clamp(28px,4.4vw,48px);line-height:1.15;margin:0 0 12px;max-width:900px}
+    .sub{color:var(--mut);margin:0;max-width:760px}
+    .wrap{max-width:760px;margin:0 auto;padding:36px 20px 24px}
+    .wrap p{margin:0 0 1.15em}
+    .wrap h2{font-size:1.35rem;line-height:1.3;margin:2.2em 0 .7em;padding-top:1.2em;border-top:1px solid var(--line)}
+    .wrap h2:first-child{margin-top:0;padding-top:0;border-top:0}
+    .wrap ul{padding-left:1.2em;margin:0 0 1.15em}.wrap li{margin:0 0 .5em}
+    .wrap strong{color:#fff}
+    .tbl{overflow-x:auto;margin:0 0 1.3em}
+    table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.5;min-width:520px}
+    th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+    thead th{background:var(--panel);color:var(--acc)}
+    td:first-child{color:#fff;white-space:nowrap}
+    figure.chart{margin:1.6em 0 1.8em;padding:14px 14px 10px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+    figcaption{font-weight:600;line-height:1.35;margin-bottom:8px}
+    .cnum{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-right:6px}
+    .csub{display:block;font-weight:400;font-size:13px;color:var(--mut);margin-top:2px}
+    .chart-host svg{display:block;width:100%;height:auto}
+    .cnote{font-size:12.5px;line-height:1.5;color:var(--mut);margin:8px 0 0 !important}
+    .mut{color:var(--mut);font-size:13px}
+    .sources li{font-size:14px}
+    footer{max-width:760px;margin:0 auto;padding:20px 20px 48px;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+    .wrap h3{font-size:1.08rem;line-height:1.35;margin:1.6em 0 .5em}
+    .wrap code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:1px 4px}
+    .wrap hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+    .asof{color:var(--mut);font-size:13px;margin:10px 0 0}
+    .summary-box{margin:0 0 1.8em;padding:16px 18px 6px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:10px}
+    .summary-box h2{font-size:1.05rem;margin:0 0 .6em !important;padding:0 !important;border:0 !important;color:var(--acc);text-transform:uppercase;letter-spacing:.08em}
+    figure.chart a.chart-full{display:block;cursor:zoom-in}
+    figure.chart img{display:block;width:100%;height:auto;border-radius:6px;background:#0a0e16}
+    .lbl{display:inline-block;font-size:10.5px;line-height:1.5;font-weight:700;letter-spacing:.06em;padding:0 6px;border-radius:4px;vertical-align:1px;border:1px solid currentColor}
+    .lbl-fact{color:#34d399}.lbl-reported{color:#5cc8ff}.lbl-inference{color:#c084fc}
+    .lbl-estimate{color:#facc15}.lbl-opinion{color:#ff9a5c}.lbl-unverified{color:#f87171}
+  
+    .wrap ol{padding-left:1.4em;margin:0 0 1.15em}
+    .wrap ol > li{margin:0 0 1.1em}
+    .wrap ol > li > p{margin:.6em 0 .6em}
+    .wrap .tbl{max-width:100%;-webkit-overflow-scrolling:touch}
+    .wrap td:first-child{white-space:normal}
+    .wrap .tbl table{min-width:560px}
+    .publine{margin:0 0 .4em}
+    .frozen{color:var(--mut);font-size:14px}
+    .piece-end{margin-top:2em;padding-top:1em;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+    .sources, ol.sources{}
+    </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Site sections">
+    <a href="index.html">Home</a>
+    <div class="nav-research" data-research-menu><noscript><a href="stranded-chips.html">Who Pays While $200 Billion of AI Chips Wait for Power? The Borrowers Whose Debt Clock Starts First</a> · <a href="ai-borrowers.html">Which AI Borrowers Feel Tighter Money First? The Ones Whose Debt Rests on the Company Itself</a> · <a href="power-bottleneck.html">Who Owns the Energized Megawatt?</a> · <a href="compute-thesis.html">Who Keeps the Profit from the AI Compute Shortage</a> · <a href="healthcare.html">Healthcare Abundance</a> · <a href="qqq-filter.html">The Nasdaq-100 Is a Filter, Not a Stock Picker</a> · <a href="https://jsheppard8989.github.io/spacex-path/">SpaceX Model</a></noscript></div>
+    <a href="archive.html">Archive</a>
+    <a href="debait.html">Long &amp; Short</a>
+  </nav>
+  <header class="hero">
+    <p class="kicker">Credit · Research</p>
+    <h1>Who Pays While $200 Billion of AI Chips Wait for Power? The Borrowers Whose Debt Clock Starts First</h1>
+    <p class="asof">Published Dec 20, 2026</p>
+  </header>
+  <main class="wrap">
+    <article>
+      <p><strong>Published: Dec 20, 2026.</strong></p>
+      <p><em>Once published, this piece is frozen. We don't edit it. If our view changes, we write a new dated piece that links back here, and this page gets one line at the top pointing to it. The SpaceX model is the only living document on the site.</em></p>
+      <p>This piece goes deeper on our Dec 17 recap, <a href="index.html#market-commentary">AI Debt Is Already Splitting on Timing, Not Hype</a>. That recap quoted Sixth Street's Alan Waxman saying about $200 billion of chips sit in warehouses waiting for data centers. Here we ask whether the filings back that number, what a waiting chip actually costs, and who pays that cost first.</p>
+      <p>How to read this: <span class="lbl lbl-fact">FACT</span> comes from a primary source, linked. <span class="lbl lbl-reported">REPORTED</span> comes from a named secondary source. <span class="lbl lbl-inference">INFERENCE</span> is our own math, shown. <span class="lbl lbl-opinion">OPINION</span> is our judgment.</p>
+      <p>Data are as of Thu Dec 17, 2026. GPU rental prices are the Silicon Data readings for Wed Dec 16, 2026. Company figures come from each company's latest quarterly or annual report filed with the SEC (most quarterly figures are as of Sep 30, 2026).</p>
+      <h2>Thesis (<span class="lbl lbl-opinion">OPINION</span>)</h2>
+      <p><strong>Through the beginning of calendar Q2 2027, the cost of AI chips that sit waiting for power lands hardest on GPU-backed neocloud borrowers, because interest on their GPU debt runs from issue or funding while the revenue those chips earn is recognized only after delivery and acceptance, even though customers prepay part of the contract before delivery: IREN's $2,100 million of 5.96% notes behind its Microsoft capacity at Childress, Texas, accrue interest from issue, including on proceeds still in escrow, while principal repayment on its Tranche 1 loans and notes began only after Microsoft accepted Horizon 1 and Microsoft's grace periods for Horizons 2 to 4 run to the beginning of calendar Q2 2027; IREN's separate 9.0% and 9.51% GPU loans for its British Columbia sites amortize from funding; and CoreWeave, whose Q3 net interest expense of $846 million is about four times its $207 million operating income, repays principal from November 2026 on its DDTL 5.0, a delayed-draw term loan (a loan drawn in stages) with a $3.1 billion facility and $2,749 million drawn at Sep 30, 2026, and from February 2027 on its DDTL 5.5, a $2.6 billion facility with $1,555 million drawn at Sep 30, 2026, on calendar dates rather than delivery dates.</strong></p>
+      <p>Terms: A <strong>neocloud</strong> is a company that rents out AI chips (GPUs) by the hour. <strong>GPU-backed</strong> debt is a loan secured by the chips themselves. <strong>Construction in progress</strong> is the balance-sheet line for equipment and buildings a company has paid for but not yet put into service. To <strong>amortize</strong> a loan is to repay its principal on a schedule. A <strong>DDTL</strong> (delayed-draw term loan) is a loan a borrower draws in stages. <strong>Placed in service</strong> is the accounting moment when an asset is ready for use and depreciation starts. "Hardest" means relative to each borrower's own earnings and debt schedule, not in total dollars: in dollars, the large cloud companies hold far more equipment that is not yet in service.</p>
+      <h2>Why we think so</h2>
+      <ol>
+      <li>
+      <p><strong>The $200 billion is a private estimate the filings can't confirm, and NVIDIA has already booked the sale.</strong>
+          <strong><span class="lbl lbl-reported">REPORTED</span></strong> On The a16z Show (Dec 15, 2026), Sixth Street co-founder and CEO Alan Waxman says: "These chips, you have to procure these chips like three years-ish in advance," and "Right now, there's about $200 billion of chips sitting in warehouses." The episode notes call it "Sixth Street's estimate." Later in the same passage he adds his own view of timing: "Now, this is a 27 to 29 issue, maybe a 2030 issue. Okay. It's going to get solved" (<a href="https://www.youtube.com/watch?v=1VSE7szTivg">a16z on YouTube</a>).
+          <strong><span class="lbl lbl-fact">FACT</span></strong> No filing we reviewed reports chips in warehouses as a separate line. The closest lines are construction in progress or "assets not yet in service," which mix chips with buildings and land. At their latest quarter ends: Alphabet $145,270 million of assets not yet in service, up from $78,592 million at Dec 31, 2025 (<a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm">Alphabet 10-Q</a>); Meta $89,499 million of construction in progress, up from $50,521 million (<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm">Meta 10-Q</a>); Oracle $48,796 million at Nov 30, 2026, up from $39,973 million at May 31, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm">Oracle 10-Q</a>); CoreWeave $9,339 million (<a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave 10-Q</a>); IREN $4,608 million (<a href="https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm">IREN 10-Q</a>). Microsoft and Amazon do not show a separate construction-in-progress line in their quarterly reports (<a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm">Microsoft 10-Q</a>; <a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm">Amazon 10-Q</a>).
+          <strong><span class="lbl lbl-fact">FACT</span>, what those lines hold:</strong> The filings describe the contents but give no dollar split. Alphabet: assets not yet in service "are those that are not ready for their intended use, including assets in the process of construction or assembly, and consist primarily of technical infrastructure," and "approximately 60% of technical infrastructure assets were comprised of servers and network equipment" (this covers technical infrastructure, not only assets not yet in service) (<a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm">Alphabet 10-Q</a>). Meta: construction in progress "includes costs mostly related to construction of data centers, servers and network infrastructure" (<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm">Meta 10-Q</a>). Oracle: construction in progress is "Comprised primarily of servers, networking equipment and leasehold improvements to be deployed at our data centers" (<a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm">Oracle 10-Q</a>).
+          <strong><span class="lbl lbl-inference">INFERENCE</span></strong> Those five balances add to $297,512 million (145,270 + 89,499 + 48,796 + 9,339 + 4,608). A $200 billion pile of uninstalled chips is plausible in scale against that total, and the footnotes show servers make up a large part of these lines, but the filings cannot confirm it, because none of them gives a dollar figure for chips alone. We treat the $200 billion as an estimate, not a count.
+          <strong><span class="lbl lbl-fact">FACT</span></strong> NVIDIA's Data Center revenue was $107,610 million in the quarter ended Oct 25, 2026 and $271,879 million over the nine months to that date (<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">NVIDIA 10-Q</a>). NVIDIA states: "Revenue from product sales is recognized upon transfer of control of products to customers" (<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA 10-K</a>). Its own inventory was $39,724 million at Oct 25, 2026.
+          <strong><span class="lbl lbl-inference">INFERENCE</span></strong> $200 billion equals 74% of NVIDIA's nine-month Data Center revenue (200 ÷ 271.879 = 0.736), about 1.9 quarters of its latest quarter (200 ÷ 107.610 = 1.86), and about five times NVIDIA's own inventory (200 ÷ 39.724 = 5.03). If the estimate is right, nearly all of those chips sit with NVIDIA's customers, after NVIDIA booked the sale, because NVIDIA's own inventory is about one fifth of that size.</p>
+      </li>
+      <li>
+      <p><strong>The accounting clock waits for the chip; the market clock does not.</strong>
+          <strong><span class="lbl lbl-fact">FACT</span></strong> Under U.S. accounting rules, depreciation starts when an asset is ready for use, not when it is bought. Alphabet: "Depreciation of our property and equipment commences when such assets are ready for their intended use," and "The time frame from date of purchase to placement in service of these assets may extend from months to years" (<a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm">Alphabet 10-Q</a>). IREN: "Construction in progress is not depreciated until the work is completed and the assets are placed in service" (<a href="https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm">IREN 10-K</a>), and its construction in progress includes "the cost of GPU hardware not yet commissioned for use" (<a href="https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm">IREN 10-Q</a>).
+          <strong><span class="lbl lbl-fact">FACT</span></strong> Companies capitalize some of the interest on assets under construction, which adds it to the asset's cost instead of the income statement. CoreWeave capitalized $54 million of interest in Q3 2026 against $766 million of interest expense before that deduction (<a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave 10-Q</a>). Applied Digital capitalized $35.7 million in its quarter ended Aug 31, 2026, against $77.4 million of reported interest expense (<a href="https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm">Applied Digital 10-Q</a>).
+          <strong><span class="lbl lbl-inference">INFERENCE</span></strong> So Waxman's point about short depreciation lives (<span class="lbl lbl-reported">REPORTED</span> "when the depreciation life is two years, three years, four ... there's a lot of debate on that. Sitting in a warehouse, that's not good") is not an accounting charge while the chip waits. The income statement shows no depreciation for a chip in a warehouse. The cost is economic: the chip's earning years start later, and each year the rent a given chip can charge falls.
+          <strong><span class="lbl lbl-fact">FACT</span></strong> Useful lives for servers in the latest annual or quarterly reports: Alphabet generally six years (<a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm">Alphabet 10-K</a>); Meta 5.5 years for most servers and network assets from Jan 1, 2025 (<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm">Meta 10-K</a>); Oracle six years (<a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm">Oracle 10-Q</a>); Microsoft two to six years (<a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm">Microsoft 10-K</a>); CoreWeave six years for technology equipment (<a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm">CoreWeave 10-K</a>); IREN five years for its pledged GPUs (<a href="https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm">IREN 10-K</a>). Amazon cut a subset of its servers from six years to five from Jan 1, 2025, saying "The shorter useful lives are due to the increased pace of technology development, particularly in the area of artificial intelligence and machine learning" (<a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm">Amazon 10-K</a>).
+          <strong><span class="lbl lbl-fact">FACT</span></strong> NVIDIA says it seeks "to complete new computing solutions each year" and that it "commenced production shipments to customers of our next-generation Rubin systems" in its quarter ended Oct 25, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">NVIDIA 10-Q</a>). Its fiscal 2026 report describes the move "from offering Hopper HGX systems to Blackwell" (<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">NVIDIA 10-K</a>).
+          <strong><span class="lbl lbl-fact">FACT</span></strong> Silicon Data's neocloud rental indices on Dec 16, 2026, in dollars per GPU-hour: B300 $9.06, B200 $7.55, H200 $3.70, H100 $3.19, A100 $1.76 (<a href="https://www.silicondata.com/products/silicon-index">Silicon Data</a>). At the Compute Exchange auction on Dec 2, 2026, standard 12-month contracts starting April 1, 2027 cleared at $5.00 for B200 and $6.50 for B300 (<a href="https://compute.exchange/auction/gtc-dc-2026">Compute Exchange auction</a>; <a href="https://compute.exchange/blogs/compute-exchange-completes-inaugural-gpu-capacity-auction-at-nvidia-gtc-dc">Compute Exchange release</a>).
+          <strong><span class="lbl lbl-inference">INFERENCE</span></strong> Older chips rent for much less: H100 rents at 42% of the B200 rate (3.19 ÷ 7.55 = 0.423), and A100 at 55% of the H100 rate (1.76 ÷ 3.19 = 0.552). The forward auction prices B200 capacity starting April 1, 2027 at 34% below today's B200 spot index ((7.55 − 5.00) ÷ 7.55 = 0.338) and B300 at 28% below ((9.06 − 6.50) ÷ 9.06 = 0.283). Caveat: the spot index and a 12-month contract are different products, and part of that gap is the usual discount for a committed term. Even so, the math shows what a delay forfeits. A B200 that sits dark for six months gives up $33,069 of rent at today's spot rate and full use (7.55 × 4,380 hours). Over a 12-month contract at full use, renting at the April 2027 forward rate instead of today's spot rate earns $22,338 less per GPU ((7.55 − 5.00) × 8,760 hours).</p>
+      </li>
+      <li>
+      <p><strong>Interest on GPU debt runs from issue or funding, while the revenue the chips earn is recognized only after delivery, even though customers prepay part of the contract.</strong>
+          <strong><span class="lbl lbl-fact">FACT</span>, IREN, Microsoft-linked debt:</strong> IREN's GPU Financing 1.0 provides commitments "totaling $3,645 million for GPUs and related infrastructure supporting the Microsoft Agreement at Horizons 1–4," and its annual report places Horizon 1 "in Childress in August 2026." The financing includes $2,100 million of 5.96% senior notes that "bear interest from their respective issue dates, including while the proceeds remain in escrow"; $1,050 million of those proceeds sat in escrow at Sep 30, 2026, and $525 million was released on Oct 1, 2026. The same filing states the offsetting term: "Scheduled monthly amortization of the Tranche 1 loans and notes commenced in September 2026 following Microsoft's acceptance of Horizon 1," so principal repayment on the Microsoft-linked debt began only after customer acceptance, while its interest ran from issue (<a href="https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm">IREN 10-Q</a>).
+          <strong><span class="lbl lbl-fact">FACT</span>, IREN, British Columbia debt:</strong> Separately, GPU Financing 2.0 provides up to $2,447 million, "funded pro rata in tranches upon the Borrower's acceptance of the relevant GPUs and related equipment located at the Mackenzie data center facilities in British Columbia, Canada"; each tranche "bears interest at 9.0% per annum and amortizes ... over 30 months from the funding date," with $947 million funded at Sep 30, 2026. GPU Financing 3.0 is about $363 million "for GPUs and related equipment located at the Prince George data center facilities in British Columbia, Canada," at 9.51%, "repayable in 36 equal monthly installments from September 2026" (<a href="https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm">IREN 10-Q</a>). The filings we reviewed do not name the customer for the Mackenzie or Prince George GPUs, and they do not say whether those GPUs are earning revenue.
+          <strong><span class="lbl lbl-fact">FACT</span>, IREN, customer prepayments:</strong> On the Microsoft contract, IREN's annual report states: "The total contract value is approximately $9.7 billion through 2031, with 20% of the contract value for each tranche to be paid prior to the applicable delivery date and credited against the service fees due and payable after the 24th calendar month of the applicable GPU service term on a pro rata basis" (<a href="https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm">IREN 10-K</a>). Its quarterly report adds that "Revenue (excluding prepayments) generally commences only after applicable compute has been delivered, commissioned, placed in service and accepted (where applicable) by the relevant customer." Total deferred revenue, "consideration received in advance," was $2,544 million at Sep 30, 2026, of which $2,096 million was deferred lease revenue (<a href="https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm">IREN 10-Q</a>).
+          <strong><span class="lbl lbl-inference">INFERENCE</span>, IREN:</strong> Each month after funding uses up one thirtieth of a GPU Financing 2.0 tranche's 30-month repayment window and one thirty-sixth of GPU Financing 3.0's 36-month window: six months is 20% (6 ÷ 30) and 17% (6 ÷ 36). The $525 million still in escrow after Oct 1 (1,050 − 525), unless released since, costs about $31.3 million a year at 5.96% (525 × 0.0596), or about $2.6 million a month, before any interest the escrow earns, which the filing does not state.
+          <strong><span class="lbl lbl-fact">FACT</span>, CoreWeave, balance sheet and earnings:</strong> Construction in progress was $9,339 million at Sep 30, 2026, against $9,376 million at Dec 31, 2025, while technology equipment rose from $20,903 million to $47,023 million. In Q3 2026, operating income was $207 million and net interest expense was $846 million. Its revenue backlog (remaining performance obligations) was $132.3 billion, measured net of variable consideration that includes "amounts that may not be recognized as revenue due to delivery delays." The filing also states that "$1.9 billion of the deferred revenue balance from the beginning of the period was reclassified from deferred revenue to customer liabilities ... as contracts became cancellable during the quarter"; it does not say why (<a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave 10-Q</a>).
+          <strong><span class="lbl lbl-fact">FACT</span>, CoreWeave, prepayments and repayment dates:</strong> CoreWeave says "our committed contracts typically include a prepayment from our customers prior to them receiving access to our services," and "As of December 31, 2025, 2024, and 2023, the weighted-average prepayment across all our active contracts was 15% to 25% of the TCV" (total contract value). Deferred revenue was $10.0 billion at Sep 30, 2026, up from $8.2 billion at Dec 31, 2025. Its DDTL 5.0 principal ($3.1 billion facility) "is required to be repaid in monthly installments, beginning in November 2026," and its DDTL 5.5 principal ($2.6 billion facility) "beginning in February 2027." DDTL 4.0 ($8.5 billion facility, available through June 30, 2027) is different: its principal starts "beginning on the first payment date following the earliest of (i) the commitment termination date," June 30, 2027, and delivery-related dates for each data center site (<a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm">CoreWeave 10-Q</a>).
+          <strong><span class="lbl lbl-inference">INFERENCE</span>, CoreWeave, construction in progress:</strong> Flat construction in progress ($9,376 million to $9,339 million) alongside a $26,120 million rise in technology equipment (47,023 − 20,903) points to equipment moving into service, not piling up. So CoreWeave's case rests on interest running ahead of earnings and on repayment dates set by the calendar, not on chips sitting uninstalled.
+          <strong><span class="lbl lbl-inference">INFERENCE</span>, CoreWeave:</strong> Net interest expense was about four times operating income in Q3 2026 (846 ÷ 207 = 4.09). Capitalized interest was 7% of interest expense before that deduction (54 ÷ 766 = 0.070), so most of the interest cost already runs through the income statement.
+          <strong><span class="lbl lbl-fact">FACT</span>, others:</strong> Applied Digital, a data-center developer that does not own the chips, has a 7.000% note issue whose principal "will amortize on a semi-annual basis beginning after the final commencement date of the applicable data center leases" (<a href="https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm">Applied Digital 10-Q</a>). Oracle issued $10.0 billion of fixed-rate senior notes in November 2026 at 7.00% to 8.65%, due from November 2029 to November 2046 (<a href="https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm">Oracle 10-Q</a>).
+          <strong><span class="lbl lbl-inference">INFERENCE</span></strong> On Waxman's $200 billion, six months of carry costs $9.0 billion at IREN's 9.0% GPU loan rate (200 × 0.09 ÷ 2) and $4.5 billion at 4.5%, Microsoft's weighted average discount rate on its finance leases at Jun 30, 2026 (200 × 0.045 ÷ 2) (<a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm">Microsoft 10-K</a>). The same wait costs more where debt is priced higher and repaid sooner: IREN's British Columbia GPU loans repay over 30 to 36 months from funding, while Oracle's new notes run three to 20 years and Applied Digital's note waits for its leases to start. Part of the customer cash arrives earlier as a prepayment (IREN: 20% of each Microsoft tranche; CoreWeave: typically 15% to 25% of contract value), which offsets part of the carry. IREN's Microsoft prepayment is credited against later service fees; CoreWeave's filing says its prepayments come before customers get access, not that they are credited against later fees.</p>
+      </li>
+      <li>
+      <p><strong>Power is the gate, and customer contracts give the renter time or an exit.</strong>
+          <strong><span class="lbl lbl-fact">FACT</span></strong> Lawrence Berkeley National Laboratory reports that for regions with data, "the median duration from IR to COD was over 5 years for projects built in 2025" (from interconnection request to commercial operation), and that 549 GW of capacity holds a draft or executed interconnection agreement but has not yet reached commercial operation. That data covers power plants seeking to connect, not data-center load (<a href="https://emp.lbl.gov/publications/queued-2026-edition-characteristics">Berkeley Lab, Queued Up: 2026 Edition</a>).
+          <strong><span class="lbl lbl-inference">INFERENCE</span></strong> A chip ordered about three years ahead (Waxman, <span class="lbl lbl-reported">REPORTED</span>) against a power plant that takes over five years from request to operation can arrive before its power does.
+          <strong><span class="lbl lbl-fact">FACT</span></strong> Applied Digital: "Under certain circumstances, lessees may have the right to terminate applicable leases if there are significant delays in construction" (<a href="https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm">Applied Digital 10-K</a>). CoreWeave: "we have experienced, and we may in the future experience, insufficient power to service a customer's project, which instance was viewed as a performance issue, and have been required to provide service credits to that customer" (<a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm">CoreWeave 10-K</a>). NVIDIA: "Customers may delay adopting new architectures if their data center infrastructure is not ready, which could affect the timing of our revenue" (<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">NVIDIA 10-Q</a>).
+          <strong><span class="lbl lbl-fact">FACT</span>, IREN and Microsoft:</strong> IREN's annual report says Horizons 2 to 4 are "targeted for delivery in phases in calendar Q4 2026, with grace periods under the Microsoft Agreement for delivery extending from mid-Q4 2026 to the beginning of Q2 2027" (<a href="https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm">IREN 10-K</a>). Its latest quarterly report adds that Microsoft asked for a network design change and "delivery dates are extended, without delay credits, for delays resulting from a Microsoft-requested change," and that the change "is being implemented in parallel with discussions regarding delivery dates and the application and payment of fees, credits and cost reimbursements" (<a href="https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm">IREN 10-Q</a>).
+          <strong><span class="lbl lbl-reported">REPORTED</span></strong> Waxman says "if the power is delayed in a lot of the contracts by six months, ... the tenant has to walk. They have the right to walk away. Now, they probably won't, but they have the right to walk away" (<a href="https://www.youtube.com/watch?v=1VSE7szTivg">a16z on YouTube</a>).
+          <strong><span class="lbl lbl-inference">INFERENCE</span></strong> In each case the renter's clock pauses or ends when power is late: delivery dates move, credits are owed, or a lease can end. The lender's interest clock keeps running. The party in the middle, the neocloud that borrowed against the chips, absorbs the gap between interest that runs from issue or funding and revenue recognized only after delivery, net of any customer prepayment.</p>
+      </li>
+      </ol>
+      <h2>Names: who fits the thesis and who doesn't</h2>
+      <div class="tbl"><table>
+      <thead>
+      <tr>
+      <th>Name or group</th>
+      <th>Fits the thesis?</th>
+      <th>Why</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>IREN</td>
+      <td>Yes</td>
+      <td>Microsoft-linked 5.96% notes (Childress, Texas) accrue interest from issue, including on proceeds in escrow, while principal on Tranche 1 began after Microsoft accepted Horizon 1; separate 9.0% and 9.51% British Columbia GPU loans (Mackenzie, Prince George) amortize from funding; Microsoft prepays 20% of each tranche before delivery; Microsoft grace periods for Horizons 2 to 4 run to the beginning of calendar Q2 2027 (<span class="lbl lbl-fact">FACT</span>)</td>
+      </tr>
+      <tr>
+      <td>CoreWeave</td>
+      <td>Yes</td>
+      <td>Q3 net interest expense of $846 million against $207 million of operating income; DDTL 5.0 ($3.1 billion) repays from November 2026 and DDTL 5.5 ($2.6 billion) from February 2027, while DDTL 4.0 principal waits for June 30, 2027 or delivery-related dates; customers typically prepay 15% to 25% of contract value; construction in progress flat ($9,376 million to $9,339 million) while technology equipment rose to $47,023 million, pointing to equipment moving into service (<span class="lbl lbl-fact">FACT</span>, <span class="lbl lbl-inference">INFERENCE</span>)</td>
+      </tr>
+      <tr>
+      <td>Applied Digital</td>
+      <td>Partly</td>
+      <td>Carries lease-termination risk on construction delays, but does not own the chips, and one note issue amortizes only after its leases start (<span class="lbl lbl-fact">FACT</span>)</td>
+      </tr>
+      <tr>
+      <td>Oracle</td>
+      <td>Partly</td>
+      <td>$48,796 million of construction in progress and new notes at 7.00% to 8.65%, but those notes run three to 20 years with no repayment tied to chip delivery (<span class="lbl lbl-fact">FACT</span>, <span class="lbl lbl-inference">INFERENCE</span>)</td>
+      </tr>
+      <tr>
+      <td>Alphabet, Meta, Microsoft, Amazon</td>
+      <td>Partly</td>
+      <td>Carry the lost earning time on large balances not yet in service (Alphabet $145,270 million, Meta $89,499 million), but depreciation waits for service and no GPU loan clock runs (<span class="lbl lbl-fact">FACT</span>, <span class="lbl lbl-inference">INFERENCE</span>)</td>
+      </tr>
+      <tr>
+      <td>NVIDIA</td>
+      <td>No</td>
+      <td>Books revenue on transfer of control, before the chip is powered; its $118.0 billion of credit guarantees have seen no payments to date (<span class="lbl lbl-fact">FACT</span>)</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <h2>Risks: what would make us wrong</h2>
+      <div class="tbl"><table>
+      <thead>
+      <tr>
+      <th>We are wrong if</th>
+      <th>Dated test</th>
+      <th>Weakens the thesis</th>
+      <th>Supports it</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>We are wrong if Microsoft prepays or reimburses enough to cover IREN's carry on the delay</td>
+      <td>The grace periods end at the beginning of calendar Q2 2027; IREN's report for the quarter ending Dec 31, 2026 (filing date not yet announced)</td>
+      <td>Fees, credits or cost reimbursements cover IREN's carry, the 20% prepayment on each Microsoft tranche covers the interest through delivery, or Horizons 2 to 4 are delivered before the grace periods end</td>
+      <td>Dates extend without delay credits while IREN's interest keeps running, and principal on the British Columbia loans keeps amortizing from funding</td>
+      </tr>
+      <tr>
+      <td>We are wrong if CoreWeave's interest and repayment schedule is covered by its earnings and customer prepayments</td>
+      <td>CoreWeave's 2026 annual report (filing date not yet announced; the 2025 report was filed Mar 2, 2026)</td>
+      <td>Operating income covers interest, deferred revenue from prepayments keeps rising, and no further contracts become cancellable</td>
+      <td>Operating income stays well below interest, the DDTL 5.0 and 5.5 repayments run on schedule while delivery-delay adjustments grow, or more deferred revenue is reclassified as cancellable</td>
+      </tr>
+      <tr>
+      <td>We are wrong if NVIDIA ends up carrying the wait</td>
+      <td>NVIDIA's annual report for the fiscal year ending in late January 2027 (filing date not yet announced)</td>
+      <td>Payments under its $118.0 billion of guarantees, write-downs on receivables, or cancelled orders tied to customers' unready data centers</td>
+      <td>It again states "To date, we have not made any payments related to our guarantees," and receivables are collected</td>
+      </tr>
+      <tr>
+      <td>We are wrong if the large cloud companies take the hit as hard</td>
+      <td>Alphabet's and Meta's 2026 annual reports (filing dates not yet announced; the 2025 reports were filed Feb 5 and Jan 29, 2026)</td>
+      <td>Impairments or shorter useful lives for servers that sat out of service</td>
+      <td>Balances not yet in service move into service without write-downs</td>
+      </tr>
+      <tr>
+      <td>We are wrong if waiting no longer costs rent</td>
+      <td>Compute Exchange's next auction, Jan 13, 2027</td>
+      <td>Contracts that start later clear at or above Silicon Data spot rates</td>
+      <td>Later-start contracts again clear well below spot</td>
+      </tr>
+      <tr>
+      <td>We are wrong if the $200 billion estimate is far too high</td>
+      <td>No date yet, watch for a primary count of uninstalled GPUs in a filing or survey</td>
+      <td>A primary count, such as a disclosed dollar value of GPUs held uninstalled or in storage by chip buyers, shows only a small fraction of $200 billion waiting</td>
+      <td>A primary count of uninstalled GPUs held by chip buyers comes in near $200 billion or higher</td>
+      </tr>
+      </tbody>
+      </table></div>
+      <p>The NVIDIA guarantees deserve one more line. <strong><span class="lbl lbl-fact">FACT</span></strong> NVIDIA's maximum gross exposure is $118.0 billion: $3.5 billion of land, power and shell guarantees for neoclouds, $105.0 billion for SB Energy, and $9.5 billion of power and systems guarantees. The SB Energy guarantees become effective only when leases commence, with the first phase "originally scheduled for fiscal year 2029." NVIDIA also states that "for investment-grade customer purchases, we have provided and may in the future provide longer payment terms ranging from 90 days up to one year," and its accounts receivable rose to $81,033 million at Oct 25, 2026 from $38,466 million at Jan 25, 2026 (<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">NVIDIA 10-Q</a>). These are the routes by which the wait could reach NVIDIA, which is why it is a test above and not a "yes" in the table.</p>
+      <h2>Sources</h2>
+      <ul>
+      <li>AI Debt Is Already Splitting on Timing, Not Hype (our Dec 17 recap): <a href="index.html#market-commentary">commentary/2026-12-17</a></li>
+      <li>The a16z Show, "AI Needs a New Capital Playbook," Alan Waxman with David Haber, Dec 15, 2026: https://www.youtube.com/watch?v=1VSE7szTivg</li>
+      <li>Alphabet Form 10-Q, quarter ended Sep 30, 2026: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm</li>
+      <li>Meta Platforms Form 10-Q, quarter ended Sep 30, 2026: https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm</li>
+      <li>Oracle Form 10-Q, quarter ended Nov 30, 2026: https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm</li>
+      <li>CoreWeave Form 10-Q, quarter ended Sep 30, 2026: https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm</li>
+      <li>IREN Form 10-Q, quarter ended Sep 30, 2026: https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm</li>
+      <li>Microsoft Form 10-Q, quarter ended Sep 30, 2026: https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm</li>
+      <li>Amazon Form 10-Q, quarter ended Sep 30, 2026: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm</li>
+      <li>NVIDIA Form 10-Q, quarter ended Oct 25, 2026: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm</li>
+      <li>NVIDIA Form 10-K, fiscal year ended Jan 25, 2026: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm</li>
+      <li>IREN Form 10-K, fiscal year ended Jun 30, 2026: https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm</li>
+      <li>Applied Digital Form 10-Q, quarter ended Aug 31, 2026: https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm</li>
+      <li>Alphabet Form 10-K, year ended Dec 31, 2025: https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm</li>
+      <li>Meta Platforms Form 10-K, year ended Dec 31, 2025: https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm</li>
+      <li>Microsoft Form 10-K, fiscal year ended Jun 30, 2026: https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm</li>
+      <li>CoreWeave Form 10-K, year ended Dec 31, 2025: https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm</li>
+      <li>Amazon Form 10-K, year ended Dec 31, 2025: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm</li>
+      <li>Silicon Data, GPU Rental Price Indices, readings as of Dec 16, 2026: https://www.silicondata.com/products/silicon-index</li>
+      <li>Compute Exchange, GTC DC Compute Auction, Dec 2, 2026: https://compute.exchange/auction/gtc-dc-2026</li>
+      <li>Compute Exchange, auction results release, Dec 4, 2026: https://compute.exchange/blogs/compute-exchange-completes-inaugural-gpu-capacity-auction-at-nvidia-gtc-dc</li>
+      <li>Lawrence Berkeley National Laboratory, Queued Up: 2026 Edition (May 2026): https://emp.lbl.gov/publications/queued-2026-edition-characteristics</li>
+      <li>Applied Digital Form 10-K, fiscal year ended May 31, 2026: https://www.sec.gov/Archives/edgar/data/1144879/000114487926000048/apld-20260531.htm</li>
+      </ul>
+      <p class="piece-end">Not investment advice. The author may hold positions in companies discussed.</p>
+    </article>
+  </main>
+  <footer>
+    <p><strong>Disclaimer:</strong> This note is for informational and educational purposes only. It is not investment advice, a solicitation, or a recommendation to buy, sell, or hold any security. Investing involves risk, including the possible loss of principal. Past performance is not indicative of future results. Do your own research and, if needed, consult a qualified advisor.</p>
+  </footer>
+  <script src="./js/research-nav.js"></script>
+</body>
+</html>
