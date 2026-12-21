@@ -1,10 +1,10 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-19T13:21:44-06:00",
-  "as_of_date": "2026-12-19",
+  "generated_at": "2026-12-21T15:36:38-06:00",
+  "as_of_date": "2026-12-21",
   "window": {
-    "start": "2026-12-13",
-    "end": "2026-12-19",
+    "start": "2026-12-15",
+    "end": "2026-12-21",
     "days": 7
   },
   "counts": {
@@ -14,21 +14,21 @@
       "source": "podcast_feeds.txt"
     },
     "scored_week": {
-      "value": 23,
-      "as_of": "2026-12-18T21:27:41-06:00",
+      "value": 24,
+      "as_of": "2026-12-21T13:01:51-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
-        "2026-12-13",
-        "2026-12-19"
+        "2026-12-15",
+        "2026-12-21"
       ]
     },
     "summaries_week": {
-      "value": 17,
+      "value": 12,
       "as_of": "2026-12-18T08:36:25-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
-        "2026-12-13",
-        "2026-12-19"
+        "2026-12-15",
+        "2026-12-21"
       ]
     },
     "summaries_library": {
@@ -37,35 +37,35 @@
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 16,
+      "value": 8,
       "as_of": "2026-12-16T12:15:50-06:00",
       "source": "git history of origin/main",
       "window": [
-        "2026-12-13",
-        "2026-12-19"
+        "2026-12-15",
+        "2026-12-21"
       ]
     }
   },
   "bots": {
     "wendy": {
-      "now": "logged Jared's call on Moonshots and Lyn Alden never-block rule.",
-      "now_as_of": "2026-12-17T13:10:00-06:00",
+      "now": "logged Jared's call on Keep all 7 Site Flow bot cards updated automatically.",
+      "now_as_of": "2026-12-21T15:29:00-06:00",
       "now_source": "decisions log: latest public-safe decision heading",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 17"
+      "when": "7m ago"
     },
     "ditka": {
-      "now": "summarizing Macro Voices: MacroVoices #563 Lyn Alden: The AI Arms Race & its Implicati\u2026",
-      "now_as_of": "2026-12-18T08:21:51-06:00",
-      "now_source": "site/data/podcast_summaries.json: newest published summary (id 803); time = first commit on HEAD containing it",
-      "template": "primary",
+      "now": "picked 17 episodes this week. The a16z Show leads.",
+      "now_as_of": "2026-12-21T13:01:51-06:00",
+      "now_source": "showrunner_scores.json: episodes published in the 7-day window with publish=true",
+      "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 18"
+      "when": "2h ago"
     },
     "ric": {
       "now": "recap for week of Dec 17 is out.",
@@ -85,37 +85,37 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 12:00 PM CT"
+      "when": "Dec 20"
     },
     "gandolf": {
       "now": "edited 3 pages. Names, dates, sources checked.",
-      "now_as_of": "2026-12-16T22:08:14-06:00",
-      "now_source": "git history of origin/main: latest commit changing pipeline/summary_overrides.json (243c0ea1); site pages it changed",
+      "now_as_of": "2026-12-20T10:33:42-06:00",
+      "now_source": "git history of origin/main: latest commit changing pipeline/summary_overrides.json (304055ca); site pages it changed",
       "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 16"
+      "when": "Dec 20"
     },
     "redteam": {
-      "now": "scored 20 episodes. 15 matched Ditka.",
-      "now_as_of": "2026-12-17T21:32:00-06:00",
+      "now": "scored 24 episodes. 23 matched Ditka.",
+      "now_as_of": "2026-12-21T13:01:17-06:00",
       "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
       "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 17"
+      "when": "2h ago"
     },
     "tony": {
-      "now": "shipped #1145.",
-      "now_as_of": "2026-12-19T03:39:17-06:00",
+      "now": "shipped #1148.",
+      "now_as_of": "2026-12-21T14:51:13-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "today 3:39 AM CT"
+      "when": "45m ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -132,12 +132,12 @@
       "source": "site/data/podcast_summaries.json",
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
-      "value": 17,
+      "value": 12,
       "as_of": "2026-12-18T08:36:25-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-13",
-        "2026-12-19"
+        "2026-12-15",
+        "2026-12-21"
       ]
     },
     "summaries_library": {
@@ -152,24 +152,24 @@
       "source": "showrunner_scores.json (episode scoring ledger)",
       "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
       "label": "episodes scored (window)",
-      "value": 23,
-      "as_of": "2026-12-18T21:27:41-06:00",
+      "value": 24,
+      "as_of": "2026-12-21T13:01:51-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-13",
-        "2026-12-19"
+        "2026-12-15",
+        "2026-12-21"
       ]
     },
     "publishes_week": {
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 16,
+      "value": 8,
       "as_of": "2026-12-16T12:15:50-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-13",
-        "2026-12-19"
+        "2026-12-15",
+        "2026-12-21"
       ]
     }
   },

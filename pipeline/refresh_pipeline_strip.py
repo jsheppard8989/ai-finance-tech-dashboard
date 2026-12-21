@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Refresh site/data/pipeline_strip.json (the "Site Flow" strip counts on index.html).
 
-Plumbing, Dec 16 2026. Wraps pipeline_strip.build() and adds a `sources` block that says,
-for each live count, exactly where it comes from, how it is computed, and its as-of stamp,
-so every number on the homepage can be checked by a visitor or reviewer.
+Plumbing, Dec 16 2026 (hardened Dec 21 2026). Wraps pipeline_strip.build() and adds a
+`sources` block that says, for each live count, exactly where it comes from, how it is
+computed, and its as-of stamp, so every number on the homepage can be checked by a visitor
+or reviewer.
 
 Counts (all computed from repo/box data, none hardcoded):
   feeds             podcast_feeds.txt: active feed URLs
@@ -12,22 +13,22 @@ Counts (all computed from repo/box data, none hardcoded):
   summaries_library site/data/podcast_summaries.json: number of summaries
   scored_week       showrunner_scores.json (episode scoring ledger): episodes whose
                     published_at (UTC date) is in the window. Looked up in
-                    $SHOWRUNNER_SCORES_PATH, pipeline/state/showrunner_scores.json,
-                    pipeline/data/showrunner_scores.json, then the box copy.
+                    $SHOWRUNNER_SCORES_PATH, /workspace/cos/showrunner/runs/showrunner_scores.json,
+                    pipeline/state/showrunner_scores.json, then pipeline/data/showrunner_scores.json.
   publishes_week    git history of origin/main (full, not shallow): merged
                     publish/dashboard-export-* PRs in the window
 
 A count that cannot be computed and has no previously sourced value is written as
 {"value": null, "unavailable": true}; index.html then hides that count instead of showing a
-stale hardcoded number. Output is only rewritten when something other than the
-generated_at / as-of stamps changed, so scheduled refreshes don't create timestamp-only commits.
+stale hardcoded number. Output is only rewritten when the semantic card or count payload
+changes (ignoring generated_at, as_of_date, window, as_of, when, and carried_forward),
+so scheduled refreshes never create empty or timestamp-only commits.
 
 Usage: python3 pipeline/refresh_pipeline_strip.py [--as-of YYYY-MM-DD] [--scores PATH] [--check]
 """
 from __future__ import annotations
 
 import argparse
-import copy
 import json
 import subprocess
 import sys
@@ -67,7 +68,7 @@ SOURCE_DOCS = {
     },
 }
 
-STAMP_KEYS = {"generated_at", "as_of", "when"}  # "when" is the relative stamp text, recomputed live on the page
+STAMP_KEYS = {"generated_at", "as_of", "when", "carried_forward", "as_of_date", "window"}
 
 
 def _is_shallow(repo: Path) -> bool:
@@ -85,6 +86,34 @@ def _without_stamps(obj):
     if isinstance(obj, list):
         return [_without_stamps(x) for x in obj]
     return obj
+
+
+def semantic_payload(data: dict) -> dict:
+    """Return only semantic counts and bot card fields (ignoring run timestamps and relative stamps).
+
+    Used to guarantee automated syncs never produce empty or timestamp-only commits.
+    """
+    if not isinstance(data, dict):
+        return {}
+    counts_out = {}
+    for k, v in (data.get("counts") or {}).items():
+        if isinstance(v, dict):
+            counts_out[k] = {
+                "value": v.get("value"),
+                "unavailable": bool(v.get("unavailable", False)),
+            }
+    bots_out = {}
+    for bot, b in (data.get("bots") or {}).items():
+        if isinstance(b, dict):
+            bots_out[bot] = {
+                "now": b.get("now"),
+                "now_as_of": b.get("now_as_of"),
+                "template": b.get("template"),
+                "show_now": bool(b.get("show_now", False)),
+                "show_stamp": bool(b.get("show_stamp", False)),
+                "inline_when": bool(b.get("inline_when", False)),
+            }
+    return {"counts": counts_out, "bots": bots_out}
 
 
 def refresh(as_of: date | None = None, out_path: Path | None = None,
@@ -127,8 +156,8 @@ def refresh(as_of: date | None = None, out_path: Path | None = None,
                             "source; as_of is when that source was last updated.")
 
     if write:
-        if prev and _without_stamps(prev) == _without_stamps(data):
-            return prev  # only stamps would change: keep the committed file as is
+        if prev and semantic_payload(prev) == semantic_payload(data):
+            return prev  # only timestamps/stamps would change: keep the committed file as is
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
     return data
