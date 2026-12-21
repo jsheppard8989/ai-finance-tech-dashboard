@@ -213,9 +213,29 @@ def count_publishes(as_of: date, repo: Optional[Path] = None) -> Optional[dict]:
             "window": [start.isoformat(), end.isoformat()]}
 
 
+def _parse_as_of(entry: Optional[dict]) -> Optional[datetime]:
+    if not isinstance(entry, dict) or not entry.get("as_of"):
+        return None
+    try:
+        t = datetime.fromisoformat(str(entry["as_of"]).replace("Z", "+00:00"))
+        return t.replace(tzinfo=CT) if t.tzinfo is None else t.astimezone(CT)
+    except ValueError:
+        return None
+
+
 def _keep_previous(new: Optional[dict], prev: Optional[dict]) -> Optional[dict]:
-    """Use the fresh value; otherwise keep the previous one (with its own as-of)."""
+    """Use the fresh value; otherwise keep the previous one (with its own as-of).
+
+    Also preserves a strictly newer previously synced value (e.g., when GitHub Actions
+    runs without /workspace/cos and only sees a stale committed showrunner_scores.json).
+    """
     if new is not None:
+        if isinstance(prev, dict) and prev.get("value") is not None:
+            new_ts, prev_ts = _parse_as_of(new), _parse_as_of(prev)
+            if new_ts is not None and prev_ts is not None and prev_ts > new_ts:
+                kept = dict(prev)
+                kept["carried_forward"] = True
+                return kept
         return new
     if isinstance(prev, dict) and prev.get("value") is not None:
         kept = dict(prev)

@@ -348,8 +348,8 @@ def test_now_fields_for_all_seven_bots():
         assert e["template"] in ("primary", "second", "fallback"), bot
         if e["template"] == "fallback":
             assert e["show_now"] is False, bot
-            if bot == "scout" and e["now"].startswith("Last: "):
-                assert e["show_stamp"] is True and e["now_as_of"], bot  # Scout >7d shows the last piece's date
+            if e["now"].startswith("Last: "):
+                assert e["show_stamp"] is True and e["now_as_of"], bot  # >7d quiet shows 'Last: {item} · {date}'
             else:
                 assert e["show_stamp"] is False, bot
         else:
@@ -399,8 +399,8 @@ def test_older_than_7_days_uses_fallback_without_now(tmp_path):
     (cdir / "2026-12-01.md").write_text("**Published Tue Dec 1, 2026, 6:00 PM CT.**\n", encoding="utf-8")
     now = datetime(2026, 12, 16, 23, 0, tzinfo=tn.ps.CT)
     e = tn.now_ric(now, cdir)
-    assert e["template"] == "fallback" and e["show_now"] is False
-    assert e["now"] == "reading the week's tape."
+    assert e["template"] == "fallback" and e["show_now"] is False and e["show_stamp"] is True
+    assert e["now"] == "Last: recap for week of Dec 1" and e["when"] == "Dec 1"
     (cdir / "2026-12-10.md").write_text("**Published Thu Dec 10, 2026, 8:09 PM CT.**\n", encoding="utf-8")
     e = tn.now_ric(now, cdir)
     assert e["template"] == "second" and e["show_now"] is True
