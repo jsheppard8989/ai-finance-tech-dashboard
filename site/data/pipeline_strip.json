@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-21T15:36:38-06:00",
+  "generated_at": "2026-12-21T16:27:54-06:00",
   "as_of_date": "2026-12-21",
   "window": {
     "start": "2026-12-15",
@@ -20,7 +20,8 @@
       "window": [
         "2026-12-15",
         "2026-12-21"
-      ]
+      ],
+      "carried_forward": true
     },
     "summaries_week": {
       "value": 12,
@@ -55,7 +56,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "7m ago"
+      "when": "58m ago",
+      "carried_forward": true
     },
     "ditka": {
       "now": "picked 17 episodes this week. The a16z Show leads.",
@@ -65,7 +67,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "2h ago"
+      "when": "3h ago",
+      "carried_forward": true
     },
     "ric": {
       "now": "recap for week of Dec 17 is out.",
@@ -105,17 +108,18 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "2h ago"
+      "when": "3h ago",
+      "carried_forward": true
     },
     "tony": {
-      "now": "shipped #1148.",
-      "now_as_of": "2026-12-21T14:51:13-06:00",
+      "now": "shipped #1149.",
+      "now_as_of": "2026-12-21T15:41:04-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "45m ago"
+      "when": "46m ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -154,7 +158,7 @@
       "label": "episodes scored (window)",
       "value": 24,
       "as_of": "2026-12-21T13:01:51-06:00",
-      "status": "fresh",
+      "status": "carried_forward",
       "window": [
         "2026-12-15",
         "2026-12-21"
