@@ -16,13 +16,13 @@ afternoon sync). It NEVER dirties the main checkout (/workspace/ai-finance-tech-
        - pipeline/test_no_trade_content_on_public_site.py
        - pipeline/test_team_now_privacy.py
   6. Only if all checks pass AND --push is passed: commits site/data/pipeline_strip.json
-     and pushes to origin main (with clean rebase/retry on fast-forward conflict).
+     to a data/ branch, opens a PR and squash-merges it (main requires PRs).
   7. Always cleans up its temporary worktree in try/finally.
 
 Usage:
   python3 pipeline/sync_pipeline_strip_box.py              # dry-run (default)
   python3 pipeline/sync_pipeline_strip_box.py --dry-run    # explicit dry-run
-  python3 pipeline/sync_pipeline_strip_box.py --push       # commit & push to origin main if changed
+  python3 pipeline/sync_pipeline_strip_box.py --push       # commit & merge via PR if changed
 """
 from __future__ import annotations
 
@@ -158,7 +158,7 @@ def sync_box(
         print(f"TESTS_PASS: {', '.join(existing_tests)}")
 
         if not push:
-            print("DRY_RUN: all checks passed; pass --push to commit and push to origin main.")
+            print("DRY_RUN: all checks passed; pass --push to commit and merge via PR.")
             return 0
 
         # Commit and push to origin main with rebase/retry on non-fast-forward conflict.
@@ -180,23 +180,21 @@ def sync_box(
             cwd=wt_dir,
         )
 
-        last_err = ""
-        for attempt in range(1, 4):
-            push_res = _run(["git", "push", "origin", "HEAD:main"], cwd=wt_dir, check=False)
-            if push_res.returncode == 0:
-                sha = _run(["git", "rev-parse", "--short", "HEAD"], cwd=wt_dir).stdout.strip()
-                print(f"PUSHED: {sha} -> origin/main (attempt {attempt})")
-                return 0
-            last_err = push_res.stderr.strip() or push_res.stdout.strip()
-            # Re-fetch and rebase cleanly before retrying
-            _run(["git", "fetch", "origin", "main"], cwd=wt_dir)
-            rb = _run(["git", "rebase", "origin/main"], cwd=wt_dir, check=False)
-            if rb.returncode != 0:
-                _run(["git", "rebase", "--abort"], cwd=wt_dir, check=False)
-                print(f"PUSH_CONFLICT: rebase failed on attempt {attempt}: {rb.stderr}", file=sys.stderr)
-                return 6
-        print(f"PUSH_FAILED after 3 attempts: {last_err}", file=sys.stderr)
-        return 7
+        # main requires pull requests (ruleset): push a branch, open a PR, squash-merge it.
+        branch = f"data/strip-box-sync-{datetime.now().strftime('%Y-%m-%d-%H%M%S')}"
+        for cmd in (
+            ["git", "push", "origin", f"HEAD:refs/heads/{branch}"],
+            ["gh", "pr", "create", "--base", "main", "--head", branch,
+             "--title", f"Site Flow strip box sync ({stamp})",
+             "--body", "Automated by pipeline/sync_pipeline_strip_box.py; safety tests passed."],
+            ["gh", "pr", "merge", branch, "--squash", "--delete-branch"],
+        ):
+            res = _run(cmd, cwd=wt_dir, check=False)
+            if res.returncode != 0:
+                print(f"PUSH_FAILED at '{' '.join(cmd[:3])}': {res.stderr.strip() or res.stdout.strip()}", file=sys.stderr)
+                return 7
+        print(f"PUSHED: {branch} -> origin/main via PR")
+        return 0
     finally:
         if keep_worktree:
             print(f"KEEP_WORKTREE: {wt_dir}")
@@ -214,7 +212,7 @@ def sync_box(
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--repo", default=str(DEFAULT_REPO), help="Path to main git checkout")
-    ap.add_argument("--push", action="store_true", help="Commit and push to origin main if changed (default: dry-run)")
+    ap.add_argument("--push", action="store_true", help="Commit and merge via PR if changed (default: dry-run)")
     ap.add_argument("--dry-run", action="store_true", help="Run checks and show diff without pushing (default)")
     ap.add_argument("--as-of", help="Override YYYY-MM-DD as-of date")
     ap.add_argument("--no-fetch", action="store_true", help="Skip git fetch origin main")
