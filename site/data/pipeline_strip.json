@@ -1,10 +1,10 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-21T22:04:26-06:00",
-  "as_of_date": "2026-12-21",
+  "generated_at": "2026-12-22T04:45:57-06:00",
+  "as_of_date": "2026-12-22",
   "window": {
-    "start": "2026-12-15",
-    "end": "2026-12-21",
+    "start": "2026-12-16",
+    "end": "2026-12-22",
     "days": 7
   },
   "counts": {
@@ -20,15 +20,16 @@
       "window": [
         "2026-12-15",
         "2026-12-21"
-      ]
+      ],
+      "carried_forward": true
     },
     "summaries_week": {
-      "value": 12,
+      "value": 7,
       "as_of": "2026-12-18T08:36:25-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
-        "2026-12-15",
-        "2026-12-21"
+        "2026-12-16",
+        "2026-12-22"
       ]
     },
     "summaries_library": {
@@ -37,12 +38,12 @@
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 8,
+      "value": 4,
       "as_of": "2026-12-16T12:15:50-06:00",
       "source": "git history of origin/main",
       "window": [
-        "2026-12-15",
-        "2026-12-21"
+        "2026-12-16",
+        "2026-12-22"
       ]
     }
   },
@@ -55,7 +56,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 3:29 PM CT"
+      "when": "Dec 21",
+      "carried_forward": true
     },
     "ditka": {
       "now": "picked 17 episodes this week. The a16z Show leads.",
@@ -65,7 +67,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "40m ago"
+      "when": "Dec 21",
+      "carried_forward": true
     },
     "ric": {
       "now": "recap for week of Dec 17 is out.",
@@ -105,17 +108,18 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 1:01 PM CT"
+      "when": "Dec 21",
+      "carried_forward": true
     },
     "tony": {
-      "now": "shipped #1152.",
-      "now_as_of": "2026-12-21T22:02:21-06:00",
+      "now": "shipped #1153.",
+      "now_as_of": "2026-12-21T22:04:34-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "2m ago"
+      "when": "Dec 21"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -132,12 +136,12 @@
       "source": "site/data/podcast_summaries.json",
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
-      "value": 12,
+      "value": 7,
       "as_of": "2026-12-18T08:36:25-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-15",
-        "2026-12-21"
+        "2026-12-16",
+        "2026-12-22"
       ]
     },
     "summaries_library": {
@@ -154,7 +158,7 @@
       "label": "episodes scored (window)",
       "value": 24,
       "as_of": "2026-12-21T21:23:32-06:00",
-      "status": "fresh",
+      "status": "carried_forward",
       "window": [
         "2026-12-15",
         "2026-12-21"
@@ -164,12 +168,12 @@
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 8,
+      "value": 4,
       "as_of": "2026-12-16T12:15:50-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-15",
-        "2026-12-21"
+        "2026-12-16",
+        "2026-12-22"
       ]
     }
   },
