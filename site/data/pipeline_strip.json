@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-21T20:42:22-06:00",
+  "generated_at": "2026-12-21T22:04:26-06:00",
   "as_of_date": "2026-12-21",
   "window": {
     "start": "2026-12-15",
@@ -15,13 +15,12 @@
     },
     "scored_week": {
       "value": 24,
-      "as_of": "2026-12-21T13:01:51-06:00",
+      "as_of": "2026-12-21T21:23:32-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
         "2026-12-15",
         "2026-12-21"
-      ],
-      "carried_forward": true
+      ]
     },
     "summaries_week": {
       "value": 12,
@@ -56,19 +55,17 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "5h ago",
-      "carried_forward": true
+      "when": "today 3:29 PM CT"
     },
     "ditka": {
       "now": "picked 17 episodes this week. The a16z Show leads.",
-      "now_as_of": "2026-12-21T13:01:51-06:00",
+      "now_as_of": "2026-12-21T21:23:32-06:00",
       "now_source": "showrunner_scores.json: episodes published in the 7-day window with publish=true",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 1:01 PM CT",
-      "carried_forward": true
+      "when": "40m ago"
     },
     "ric": {
       "now": "recap for week of Dec 17 is out.",
@@ -108,18 +105,17 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 1:01 PM CT",
-      "carried_forward": true
+      "when": "today 1:01 PM CT"
     },
     "tony": {
-      "now": "shipped #1150.",
-      "now_as_of": "2026-12-21T16:27:59-06:00",
+      "now": "shipped #1152.",
+      "now_as_of": "2026-12-21T22:02:21-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "4h ago"
+      "when": "2m ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -157,8 +153,8 @@
       "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
       "label": "episodes scored (window)",
       "value": 24,
-      "as_of": "2026-12-21T13:01:51-06:00",
-      "status": "carried_forward",
+      "as_of": "2026-12-21T21:23:32-06:00",
+      "status": "fresh",
       "window": [
         "2026-12-15",
         "2026-12-21"
