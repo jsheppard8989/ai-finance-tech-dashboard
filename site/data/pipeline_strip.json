@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-21T16:27:54-06:00",
+  "generated_at": "2026-12-21T20:42:22-06:00",
   "as_of_date": "2026-12-21",
   "window": {
     "start": "2026-12-15",
@@ -56,7 +56,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "58m ago",
+      "when": "5h ago",
       "carried_forward": true
     },
     "ditka": {
@@ -67,7 +67,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "3h ago",
+      "when": "today 1:01 PM CT",
       "carried_forward": true
     },
     "ric": {
@@ -108,18 +108,18 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "3h ago",
+      "when": "today 1:01 PM CT",
       "carried_forward": true
     },
     "tony": {
-      "now": "shipped #1149.",
-      "now_as_of": "2026-12-21T15:41:04-06:00",
+      "now": "shipped #1150.",
+      "now_as_of": "2026-12-21T16:27:59-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "46m ago"
+      "when": "4h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
