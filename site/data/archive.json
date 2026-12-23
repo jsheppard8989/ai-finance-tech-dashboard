@@ -915,13 +915,13 @@
           "quote": "And in the fall 2022 crisis ... telling the president of the United States that underserved circumstances this would be a coin flip you know a 50-50 chance of the Russians using nuclear weapons"
         }
       ],
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 54.0,
+      "score": 47.0,
       "ditka_score": 47.0,
-      "redteam_score": 54.0,
-      "gate_score_source": "redteam",
+      "redteam_score": null,
+      "gate_score_source": "ditka",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1295,13 +1295,13 @@
           "quote": "And so if there is big demand from US customers to produce non-Chinese robots, then, you know, they\u2019ll build a factory in Houston to make it happen or they'll build a factory in Vietnam to make it happen."
         }
       ],
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 60.0,
+      "score": 47.0,
       "ditka_score": 47.0,
-      "redteam_score": 60.0,
-      "gate_score_source": "redteam",
+      "redteam_score": null,
+      "gate_score_source": "ditka",
       "is_top_pick": false,
       "ditka_replay": false
     },
@@ -1890,13 +1890,13 @@
           "quote": "My proposal is that we dispense with this, um, this self-imposed prohibition, really for three reasons."
         }
       ],
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
       "top_pick": false,
-      "score": 50.0,
+      "score": 38.0,
       "ditka_score": 38.0,
-      "redteam_score": 50.0,
-      "gate_score_source": "redteam",
+      "redteam_score": null,
+      "gate_score_source": "ditka",
       "is_top_pick": false,
       "ditka_replay": false
     },
