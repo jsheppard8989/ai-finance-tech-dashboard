@@ -1920,7 +1920,7 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "The a16z Show",
       "source_date": "2026-12-16",
-      "summary": "The episode\u2019s central argument is that AI in 2027 will move from screen-based output toward closed-loop interaction with the physical world. Christian Keil says the biggest near-term hardware breakthrough is translating CAD into CNC instructions and that this should be \u201cfully doable with an AI\u201d by the end of 2027. He and other speakers also frame manufacturing as a loop of design, build, test, and iterate, with examples like diode and etched showing why owning the loop can create speed and yield advantages.\n\nSheng Deshu argues that SpaceX is the clearest example of extreme cost-down execution, pointing to Starlink hardware that started at about $3,000 and a goal of $500 for consumers. That section uses hardware cost compression as the template for what AI-assisted engineering could unlock in other industries. Shangda Xu adds that etched\u2019s testing line runs 24 hours a day in California and that this can shrink the post tape-out portion of the process for months.\n\nLisha Li says the next leap in science is not just better models, but \u201cmodeling the scientist,\u201d meaning systems that learn scientific judgment from expert traces and workflows rather than only published papers. The episode suggests this could let AI reuse historical experiments, including archival knowledge such as NASA-style records, and make research more efficient by capturing how experts actually reason and experiment.\n\nSeema Amble, Britsia Serafini, and Guy Wuollet extend the same loop logic into business software, bio-computing, and adaptive applications. Seema Amble says test/iterate/experiment/simulate approaches will move beyond coding into marketing, finance, sales, and customer support. Guy Wuollet says early commercial bio-computing use may appear in drug testing, while Eva Steinman argues robotics could expand clinical access if robots save 15-20 minutes by doing suturing at the end of surgery or automate imaging workflows such as ultrasound and MRI.\n\nIn security, Joel de la Garza, Owen Colby, and Stephanie Zing argue that as companies deploy more autonomous systems, security becomes a core business function and continuous testing matters more than adding tools. Stephanie Zing\u2019s contrarian point is that \u201cmore layers is more coverage\u201d can actually increase risk because more tools and applications expand the attack surface. The episode\u2019s broader thesis is that the winners in 2027 will be the systems that can continuously learn from physical reality, scientific experiments, customer-specific behavior, and adversarial testing.",
+      "summary": "The episode\u2019s central argument is that AI in 2027 will move from screen-based output toward closed-loop interaction with the physical world. Christian Keil says the biggest near-term hardware breakthrough is translating CAD into CNC instructions and that this should be \u201cfully doable with an AI\u201d by the end of 2027. He and other speakers also frame manufacturing as a loop of design, build, test, and iterate, with examples like diode and etched showing why owning the loop can create speed and yield advantages.\n\nJess Le\u00e3o argues that SpaceX is the clearest example of extreme cost-down execution, pointing to Starlink hardware that started at about $3,000 and a goal of $500 for consumers. That section uses hardware cost compression as the template for what AI-assisted engineering could unlock in other industries. Shangda Xu adds that Etched\u2019s testing line runs 24 hours a day in California and that this can shrink the post tape-out portion of the process for months.\n\nLisha Li says the next leap in science is not just better models, but \u201cmodeling the scientist,\u201d meaning systems that learn scientific judgment from expert traces and workflows rather than only published papers. The episode suggests this could let AI reuse historical experiments, including archival knowledge such as NASA-style records, and make research more efficient by capturing how experts actually reason and experiment.\n\nSeema Amble, Fabrizio Serafini, and Guy Wuollet extend the same loop logic into business software, bio-computing, and adaptive applications. Seema Amble says test/iterate/experiment/simulate approaches will move beyond coding into marketing, finance, sales, and customer support. Guy Wuollet says early commercial bio-computing use may appear in drug testing, while Eva Steinman argues robotics could expand clinical access if robots save 15-20 minutes by doing suturing at the end of surgery or automate imaging workflows such as ultrasound and MRI.\n\nIn security, Joel de la Garza, Owen Colby, and Stephenie Zhang argue that as companies deploy more autonomous systems, security becomes a core business function and continuous testing matters more than adding tools. Stephenie Zhang\u2019s contrarian point is that \u201cmore layers is more coverage\u201d can actually increase risk because more tools and applications expand the attack surface. The episode\u2019s broader thesis is that the winners in 2027 will be the systems that can continuously learn from physical reality, scientific experiments, customer-specific behavior, and adversarial testing.",
       "key_takeaway": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
@@ -1932,15 +1932,15 @@ const dashboardData = {
       "podcast_episode_id": 794,
       "notable_quotes": [
         {
-          "speaker": "Christian Keil (pronounced_kyle)",
+          "speaker": "Christian Keil",
           "quote": "That's 100% for sure by the end of 2027 going to be fully doable with an AI."
         },
         {
-          "speaker": "Lisha Li (sotwe)",
+          "speaker": "Lisha Li",
           "quote": "What I'm most excited about is carrying the lessons of why we've progressed in coding capabilities, which is how do we model scientific judgment."
         },
         {
-          "speaker": "Stephanie Zing (steph_zhang)",
+          "speaker": "Stephenie Zhang",
           "quote": "Which actually, ironically, also puts you a little bit more at risk."
         }
       ],
@@ -26648,7 +26648,7 @@ const dashboardData = {
     {
       "id": 364,
       "term": "AI native SDLC",
-      "description": "A software development lifecycle designed around AI-first workflows, where autonomous agents handle much of the coding and planning. The sponsor claim is that this can materially boost engineering throughput.",
+      "description": "A software development lifecycle designed around AI-first workflows, where autonomous agents handle much of the coding and planning.",
       "first_detected_date": "2026-11-26",
       "last_mentioned_date": "2026-12-17",
       "mention_count": 8,
@@ -32184,7 +32184,7 @@ const dashboardData = {
     {
       "id": 364,
       "term": "AI native SDLC",
-      "description": "A software development lifecycle designed around AI-first workflows, where autonomous agents handle much of the coding and planning. The sponsor claim is that this can materially boost engineering throughput.",
+      "description": "A software development lifecycle designed around AI-first workflows, where autonomous agents handle much of the coding and planning.",
       "first_detected_date": "2026-11-26",
       "last_mentioned_date": "2026-12-17",
       "mention_count": 8,
@@ -79806,7 +79806,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-16T06:53:27.567318",
     "updated_at": "2026-12-16 12:53:27",
-    "episode_evidence": "Christian Keil (pronounced_kyle): Structions actually drive the CNC machine.\nChristian Keil (pronounced_kyle): That's 100% for sure by the end of 2027 going to be fully doable with an AI.\nSheng Deshu: But their goal was it for it to be $500 in the hand of almost every consumer.\nLisha Li (sotwe): What I'm most excited about is carrying the lessons of why we've progressed in coding capabilities, which is how do we model scientific judgment.\nStephanie Zing (steph_zhang): Which actually, ironically, also puts you a little bit more at risk.",
+    "episode_evidence": "Christian Keil: Instructions actually drive the CNC machine.\nChristian Keil: That's 100% for sure by the end of 2027 going to be fully doable with an AI.\nJess Le\u00e3o: But their goal was it for it to be $500 in the hand of almost every consumer.\nLisha Li: What I'm most excited about is carrying the lessons of why we've progressed in coding capabilities, which is how do we model scientific judgment.\nStephenie Zhang: Which actually, ironically, also puts you a little bit more at risk.",
     "falsification_tracks": [
       "By 2027-12-31, if AI-assisted CAD-to-CNC workflows still require meaningful manual rewriting in more than 30% of production jobs, the closed-loop hardware thesis weakens; source: fab QA records and manufacturer process logs.",
       "By 2027-12-31, if a pilot using expert-trace scientific modeling does not cut time-to-result by at least 20% versus paper-only baselines, the \"model the scientist\" claim is weakened; source: peer-reviewed benchmark publication or lab validation report.",
@@ -81741,8 +81741,8 @@ const dashboardData = {
   },
   {
     "id": 803,
-    "name": "Britsio Serafini",
-    "slug": "britsio-serafini",
+    "name": "Fabrizio Serafini",
+    "slug": "fabrizio-serafini",
     "bio": "An a16z investor discussing adaptive applications that improve for each customer over time. The show notes associate this segment with new types of application companies.",
     "known_for": null,
     "net_worth_usd": null,
@@ -81768,8 +81768,8 @@ const dashboardData = {
   },
   {
     "id": 805,
-    "name": "Eva Stunman",
-    "slug": "eva-stunman",
+    "name": "Eva Steinman",
+    "slug": "eva-steinman",
     "bio": "An a16z investor discussing robotics in clinical care and medical labor shortages. She argues that robots can automate parts of workflows such as ultrasound and MRI operations.",
     "known_for": null,
     "net_worth_usd": null,
@@ -81930,8 +81930,8 @@ const dashboardData = {
   },
   {
     "id": 808,
-    "name": "Stephanie Zing",
-    "slug": "stephanie-zing",
+    "name": "Stephenie Zhang",
+    "slug": "stephenie-zhang",
     "bio": "An a16z investor discussing AI security and continuous defense. She argues that more layers can mean more risk because they expand the attack surface.",
     "known_for": null,
     "net_worth_usd": null,
@@ -83440,7 +83440,7 @@ const dashboardData = {
     "mention_score_decayed": 0.68,
     "last_main_idea": "Spawn\u2019s core claim is that minutes-scale creation loops plus agent-run operations can make multiplayer game creation dramatically faster and more scalable than traditional tooling.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-01 \u2022 What Happens When Making the Game Becomes the Game? | Spawn",
-    "last_proof_snippet": "is GTA 6, the last great handcrafted game. Handcrafted video games are the future much more than maybe the past. Our entire product is set up to let people handcraft video games. Sponsor Play Street can make games to the friends.",
+    "last_proof_snippet": "is GTA 6, the last great handcrafted game. Handcrafted video games are the future much more than maybe the past. Our entire product is set up to let people handcraft video games.",
     "supporting_takeaway": "Jacob Sansbury says agents will go from doing almost nothing to almost everything over the next few years, starting back in 2024.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
