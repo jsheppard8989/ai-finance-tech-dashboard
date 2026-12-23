@@ -1117,6 +1117,10 @@ def export_website_data():
         ditka_publish_gate.apply_publish_gate_to_files(
             site_dir, previously_published=_ditka_prev_ids,
             current_summary_ids=ditka_publish_gate._EXPORT_CURRENT_IDS)
+    # Dropped-show list (Jared, Dec 23, 2026): after the gate, keep listed
+    # episodes at publish false in podcast_summaries.json and archive.json.
+    import dropped_shows
+    dropped_shows.apply_dropped_shows_to_files(site_dir)
 
     # Main-page section counts (same content that feeds the three dashboard sections)
     main_content = db.get_main_page_content()
@@ -2166,6 +2170,12 @@ def generate_website_js():
                                  site_dir=site_dir, reason=f"gate unavailable: {e}")
         except Exception as e2:
             print(f"  ✖ Ditka publish gate fail-closed fallback failed ({type(e2).__name__}: {e2})")
+    # Dropped-show list (Jared, Dec 23, 2026): re-apply after the gate (including
+    # its fail-closed path) and before data.js / home_data.js are written.
+    import dropped_shows
+    dropped_shows.apply_dropped_shows(archive=archive, main_content=main_content,
+                                      deepdives=deepdives)
+
     _apply_term_overrides(suggested_terms, [r for r in _load_override_rules().get("terms", [])
                                             if r.get("scope", "suggested") == "suggested"])
     # Nov 18 2026: suggested_terms were skipped by the global_replacements pass, so a

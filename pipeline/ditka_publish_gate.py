@@ -887,6 +887,12 @@ def fail_closed(summaries=None, archive=None, main_content=None, deepdives=None,
         else:
             home_kept = f"no previous homepage on disk; export list kept minus held ({len(main_content['insights'])} cards)"
 
+    # Dropped-show list (Jared, Dec 23, 2026): listed episodes stay publish false
+    # even when the gate fails closed and does not stamp verdicts.
+    import dropped_shows
+    dropped_shows.apply_dropped_shows(summaries=summaries, archive=archive,
+                                      main_content=main_content, deepdives=deepdives, log=log)
+
     stats = {
         "fail_closed": True,
         "reason": reason,
@@ -989,6 +995,17 @@ def apply_publish_gate(
         if deepdives is not None:
             _drop_held(deepdives, held, held_insights)
 
+        # Dropped-show list (Jared, Dec 23, 2026, 9:47 AM CT): after the gate has
+        # stamped its verdicts, force the listed episodes (matched by
+        # podcast_episode_id / insight_id, never by show name) to publish false
+        # with reason "show_dropped". Records stay; gate scoring is unchanged.
+        # Verdicts are marked before rebuild_home so a listed episode cannot be
+        # refilled onto the homepage.
+        import dropped_shows
+        dropped_marked = dropped_shows.mark_verdicts(verdicts)
+        dropped_shows.apply_dropped_shows(summaries=summaries, archive=archive,
+                                          main_content=main_content, deepdives=deepdives, log=log)
+
         home = None
         if isinstance(main_content, dict) and isinstance(main_content.get("insights"), list):
             home = rebuild_home(main_content, archive, deepdives, verdicts, skips=skips)
@@ -997,6 +1014,7 @@ def apply_publish_gate(
         stats["source"] = src.source
         stats["held_new_episode_ids"] = sorted(held)
         stats["never_block_episode_ids"] = sorted(eid for eid, v in verdicts.items() if v.never_block)
+        stats["dropped_show_episode_ids"] = sorted(dropped_marked)
         stats["archive_only_episode_ids"] = sorted(
             eid for eid, v in verdicts.items() if v.previously_published and not v.cleared)
         if home:
