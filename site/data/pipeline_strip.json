@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-22T19:26:25-06:00",
+  "generated_at": "2026-12-22T21:57:12-06:00",
   "as_of_date": "2026-12-22",
   "window": {
     "start": "2026-12-16",
@@ -14,14 +14,13 @@
       "source": "podcast_feeds.txt"
     },
     "scored_week": {
-      "value": 24,
-      "as_of": "2026-12-21T21:23:32-06:00",
+      "value": 23,
+      "as_of": "2026-12-22T21:30:40-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
-        "2026-12-15",
-        "2026-12-21"
-      ],
-      "carried_forward": true
+        "2026-12-16",
+        "2026-12-22"
+      ]
     },
     "summaries_week": {
       "value": 7,
@@ -49,26 +48,24 @@
   },
   "bots": {
     "wendy": {
-      "now": "logged Jared's call on Keep all 7 Site Flow bot cards updated automatically.",
-      "now_as_of": "2026-12-21T15:29:00-06:00",
+      "now": "logged Jared's call on Publish spacex-path PR #39 (Flight 16 ship catch).",
+      "now_as_of": "2026-12-22T15:45:00-06:00",
       "now_source": "decisions log: latest public-safe decision heading",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 21",
-      "carried_forward": true
+      "when": "today 3:45 PM CT"
     },
     "ditka": {
-      "now": "picked 17 episodes this week. The a16z Show leads.",
-      "now_as_of": "2026-12-21T21:23:32-06:00",
+      "now": "picked 14 episodes this week. Monetary Matters with Jack Farley leads.",
+      "now_as_of": "2026-12-22T21:30:40-06:00",
       "now_source": "showrunner_scores.json: episodes published in the 7-day window with publish=true",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 21",
-      "carried_forward": true
+      "when": "26m ago"
     },
     "ric": {
       "now": "recap for week of Dec 17 is out.",
@@ -101,25 +98,24 @@
       "when": "Dec 20"
     },
     "redteam": {
-      "now": "scored 24 episodes. 23 matched Ditka.",
-      "now_as_of": "2026-12-21T13:01:17-06:00",
+      "now": "scored 23 episodes. 21 matched Ditka.",
+      "now_as_of": "2026-12-22T12:59:30-06:00",
       "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
       "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 21",
-      "carried_forward": true
+      "when": "today 12:59 PM CT"
     },
     "tony": {
-      "now": "shipped #1155.",
-      "now_as_of": "2026-12-22T14:45:02-06:00",
+      "now": "shipped #1156.",
+      "now_as_of": "2026-12-22T19:26:32-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "4h ago"
+      "when": "2h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -156,12 +152,12 @@
       "source": "showrunner_scores.json (episode scoring ledger)",
       "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
       "label": "episodes scored (window)",
-      "value": 24,
-      "as_of": "2026-12-21T21:23:32-06:00",
-      "status": "carried_forward",
+      "value": 23,
+      "as_of": "2026-12-22T21:30:40-06:00",
+      "status": "fresh",
       "window": [
-        "2026-12-15",
-        "2026-12-21"
+        "2026-12-16",
+        "2026-12-22"
       ]
     },
     "publishes_week": {
