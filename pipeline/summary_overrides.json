@@ -3460,6 +3460,14 @@
           "Peter Diamandis: price 6.3"
         ],
         [
+          "one host: Open AI just unveiled skydive",
+          "Peter Diamandis: OpenAI just unveiled skydive"
+        ],
+        [
+          "Open AI just unveiled skydive a new way",
+          "OpenAI just unveiled Skydive a new way"
+        ],
+        [
           "one host: OpenAI just unveiled skydive",
           "Peter Diamandis: OpenAI just unveiled skydive"
         ],
@@ -3780,6 +3788,25 @@
           "Structions actually drive the CNC machine.",
           "Instructions actually drive the CNC machine."
         ]
+      ]
+    },
+    {
+      "insight_id": 814,
+      "podcast_episode_id": 804,
+      "_note": "Dec 23 2026 (Jared, 12:03 PM CT, via Wendy: overrides so the 4 Scout text fixes on PR #1160 survive a re-export): The a16z Show 'The Capital Behind the AI Buildout | Blue Owl's Marc Lipschultz' (Dec 18 2026, episode 804, insight 814). ASR wrote 'the 40 billion RGPU financing'; Scout's fix 'the $40 billion GPU financing' (summary, key takeaway, archive/main insight 814 summary, deep dive 814 episode_evidence). Scoped by episode id: insight 804 / episode 794 (a16z Big Ideas 2027) is a different record and is not matched.",
+      "replacements": [
+        [
+          "the 40 billion RGPU financing",
+          "the $40 billion GPU financing"
+        ]
+      ]
+    },
+    {
+      "insight_id": 815,
+      "podcast_episode_id": 805,
+      "_note": "Dec 23 2026 (Jared, 12:03 PM CT, via Wendy): Latent Space 'Dark Factories Are Total Bullshit' (Dec 18 2026, episode 805, insight 815). Removes the stray key_takeaways entry 'investment_thesis_budgeting? nope' that the DB export writes. Scoped by episode id: insight 805 / episode 795 (All-In, Andy Jassy) is a different record and is not matched.",
+      "drop_takeaways": [
+        "investment_thesis_budgeting? nope"
       ]
     }
   ],
@@ -12150,8 +12177,22 @@
         [
           " Sponsor Play Street can make games to the friends.",
           " Spawn's a place where you can make games with your friends."
+        ],
+        [
+          "with your friends. The way yo",
+          "with your friends."
         ]
       ]
+    },
+    {
+      "id": 649,
+      "when": {
+        "last_episode_title": "AI Blitz and US Borrowing Binge Are Disrupting Debt Benchmarks"
+      },
+      "_note": "Dec 23 2026 (Jared, 12:03 PM CT, via Wendy): Ross Pamphilon (The Credit Edge, Oct 29 2026). When the Mac transcript folder is present, the export rebuilds last_proof_snippet from the transcript opening, the host introductions (James Crombie, Tolu Alamutu). Keep the snippet as restored on main. Gated to this episode so a later episode's snippet is not overwritten.",
+      "set": {
+        "last_proof_snippet": "Pamphilon argues the credit regime has been “rebased” by inflation and fiscal deficits, so pre-2020 spread and rate regimes are no longer the right benchmark."
+      }
     }
   ],
   "pundit_merges": [

@@ -1,0 +1,21 @@
+{
+  "description": "Dropped-show list: episodes kept on the site but forced to publish=false (publish_block_reason 'show_dropped') after the Ditka publish gate stamps verdicts, on every export. Records are never deleted (unlike episode_excludes.json). Matching is by podcast_episode_id and insight_id only, never by show name, so other episodes of the same show are untouched.",
+  "reason": "show_dropped",
+  "dropped": [
+    {
+      "podcast_episode_id": 766,
+      "insight_id": 777,
+      "_note": "ChinaTalk, Cyber Pearl Harbor + Industrial Espionage with Ex-CIA Deputy Director David Cohen (2026-12-07). 2026-12-23 9:47 AM CT Jared: 'Add a dropped-show list that keeps ChinaTalk 766, 772 and 786 unpublished on re-export, and leave older ChinaTalk episodes as they are'."
+    },
+    {
+      "podcast_episode_id": 772,
+      "insight_id": 782,
+      "_note": "ChinaTalk, Robots: China-West Competition and Taiwan's Role in the Supply Chain (2026-12-10). Same Jared decision, 2026-12-23 9:47 AM CT."
+    },
+    {
+      "podcast_episode_id": 786,
+      "insight_id": 797,
+      "_note": "ChinaTalk, WarTalk: Colin Kahl on AI (2026-12-14). Same Jared decision, 2026-12-23 9:47 AM CT."
+    }
+  ]
+}

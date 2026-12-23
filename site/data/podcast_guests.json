@@ -1,6 +1,54 @@
 [
   {
-    "id": 138219,
+    "id": 141091,
+    "name": "Dr. Jay Rao",
+    "slug": "dr-jay-rao",
+    "bio": null,
+    "known_for": null,
+    "last_main_idea": "AI may modestly speed drug development, but durable biotech winners will be the companies with proprietary data, defensible biology, and real clinical validation.",
+    "last_episode_title": "Healthcare Hedge Fund Manager & Former Cancer Researcher Sees AI Drug Discovery Bubble | Dr. Jay Rao",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-12-22",
+    "appearance_count": 1
+  },
+  {
+    "id": 141092,
+    "name": "Ronnie Chatterji",
+    "slug": "ronnie-chatterji",
+    "bio": null,
+    "known_for": null,
+    "last_main_idea": "AI\u2019s enterprise value depends on leadership, integration, and real-cost measurement, with adoption concentrated among the deepest users rather than the broadest.",
+    "last_episode_title": "The Path to AGI Runs Through the Enterprise | OpenAI\u2019s Ronnie Chatterji",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-12-20",
+    "appearance_count": 1
+  },
+  {
+    "id": 141093,
+    "name": "Martin Casado",
+    "slug": "martin-casado",
+    "bio": null,
+    "known_for": null,
+    "last_main_idea": "AI is shifting venture toward capital-intensive technical bets, but most value may still accrue outside the frontier labs because customer needs and product execution remain fragmented.",
+    "last_episode_title": "Martin Casado: Go Find the Frontier | Dialectic",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-12-19",
+    "appearance_count": 1
+  },
+  {
+    "id": 141094,
+    "name": "Marc Lipschultz",
+    "slug": "marc-lipschultz",
+    "bio": null,
+    "known_for": null,
+    "last_main_idea": "Marc Lipschultz\u2019s central claim is that AI buildout is a trillion-dollar infrastructure financing problem that will favor private credit and real-assets capital providers with long-duration, predictable structures.",
+    "last_episode_title": "The Capital Behind the AI Buildout | Blue Owl\u2019s Marc Lipschultz",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-12-18",
+    "appearance_count": 1
+  },
+  {
+    "id": 141095,
     "name": "Brian Borton",
     "slug": "brian-borton",
     "bio": null,
@@ -12,7 +60,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138220,
+    "id": 141096,
     "name": "Michael Howell",
     "slug": "michael-howell",
     "bio": null,
@@ -24,7 +72,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138221,
+    "id": 141097,
     "name": "Alan Waxman",
     "slug": "alan-waxman",
     "bio": null,
@@ -36,7 +84,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138222,
+    "id": 141098,
     "name": "Prime Intellect",
     "slug": "prime-intellect",
     "bio": null,
@@ -48,7 +96,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138223,
+    "id": 141099,
     "name": "George Robertson",
     "slug": "george-robertson",
     "bio": null,
@@ -60,7 +108,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138224,
+    "id": 141100,
     "name": "Nicole Fitzgerald",
     "slug": "nicole-fitzgerald",
     "bio": null,
@@ -72,7 +120,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138225,
+    "id": 141101,
     "name": "Jeffrey Katzenberg",
     "slug": "jeffrey-katzenberg",
     "bio": null,
@@ -84,7 +132,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138226,
+    "id": 141102,
     "name": "Sam Altman",
     "slug": "sam-altman",
     "bio": null,
@@ -96,7 +144,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138227,
+    "id": 141103,
     "name": "Michael Dell",
     "slug": "michael-dell",
     "bio": null,
@@ -108,7 +156,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138228,
+    "id": 141104,
     "name": "Claire Brown",
     "slug": "claire-brown",
     "bio": null,
@@ -120,7 +168,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138229,
+    "id": 141105,
     "name": "Andrey Fradkin",
     "slug": "andrey-fradkin",
     "bio": null,
@@ -132,7 +180,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138230,
+    "id": 141106,
     "name": "Ray Dalio (2019)",
     "slug": "ray-dalio-2019",
     "bio": null,
@@ -144,7 +192,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138231,
+    "id": 141107,
     "name": "Jennifer Bailey (2024)",
     "slug": "jennifer-bailey-2024",
     "bio": null,
@@ -156,7 +204,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138232,
+    "id": 141108,
     "name": "OpenAI Life Sciences",
     "slug": "openai-life-sciences",
     "bio": null,
@@ -168,7 +216,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138233,
+    "id": 141109,
     "name": "Gavin Baker",
     "slug": "gavin-baker",
     "bio": null,
@@ -180,7 +228,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138234,
+    "id": 141110,
     "name": "Carson Block",
     "slug": "carson-block",
     "bio": "Carson Block is the founder of Muddy Waters Research, a short seller known for exposing accounting frauds in global equities.",
@@ -192,7 +240,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138236,
+    "id": 141112,
     "name": "Nick Bostrom",
     "slug": "nick-bostrom",
     "bio": null,
@@ -204,7 +252,7 @@
     "appearance_count": 2
   },
   {
-    "id": 138235,
+    "id": 141111,
     "name": "Rick Rule",
     "slug": "rick-rule",
     "bio": null,
@@ -216,7 +264,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138237,
+    "id": 141113,
     "name": "David Shapiro",
     "slug": "david-shapiro",
     "bio": null,
@@ -228,7 +276,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138238,
+    "id": 141114,
     "name": "Recursive Self-Improvement",
     "slug": "recursive-self-improvement",
     "bio": null,
@@ -240,7 +288,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138239,
+    "id": 141115,
     "name": "Keller Cliffton",
     "slug": "keller-cliffton",
     "bio": null,
@@ -252,7 +300,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138240,
+    "id": 141116,
     "name": "James Gleick",
     "slug": "james-gleick",
     "bio": null,
@@ -264,7 +312,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138241,
+    "id": 141117,
     "name": "Zach Reitano",
     "slug": "zach-reitano",
     "bio": null,
@@ -276,7 +324,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138242,
+    "id": 141118,
     "name": "Mike Volpi",
     "slug": "mike-volpi",
     "bio": null,
@@ -288,7 +336,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138243,
+    "id": 141119,
     "name": "David Orr",
     "slug": "david-orr",
     "bio": null,
@@ -300,7 +348,7 @@
     "appearance_count": 1
   },
   {
-    "id": 138244,
+    "id": 141120,
     "name": "Justin Mares",
     "slug": "justin-mares",
     "bio": null,
@@ -309,54 +357,6 @@
     "last_episode_title": "The Health Interventions Actually Worth Your Time | Justin Mares",
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-08",
-    "appearance_count": 1
-  },
-  {
-    "id": 138245,
-    "name": "Jamin Ball",
-    "slug": "deep-dive",
-    "bio": null,
-    "known_for": null,
-    "last_main_idea": "Anthropic\u2019s S-1 suggests frontier AI can be unusually profitable, with a ~7x serving-efficiency gain and margins strong enough to support massive reinvestment.",
-    "last_episode_title": "Why Would Anthropic Go Public Now? \u2014 Jamin Ball, Altimeter",
-    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
-    "last_episode_date": "2026-11-07",
-    "appearance_count": 1
-  },
-  {
-    "id": 138246,
-    "name": "John Somorjai",
-    "slug": "john-somorjai",
-    "bio": null,
-    "known_for": null,
-    "last_main_idea": "Salesforce's distribution and acquisition platform can rapidly turn AI-native products into high-adoption, outcome-priced workflows, as shown by Finn and Slack.",
-    "last_episode_title": "Inside Salesforce\u2019s $100 Billion M&A Playbook | John Somorjai",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-11-06",
-    "appearance_count": 1
-  },
-  {
-    "id": 138247,
-    "name": "Russell Clark",
-    "slug": "russell-clark",
-    "bio": null,
-    "known_for": null,
-    "last_main_idea": "The key claim is that AI capex is still being funded and should not yet be shorted because demand and capital-market support remain stronger than the bear case assumes.",
-    "last_episode_title": "Why This Short Seller Doesn\u2019t Want to Short the AI Bubble | Russell Clark",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-11-05",
-    "appearance_count": 2
-  },
-  {
-    "id": 137115,
-    "name": "Josh Gruenstein",
-    "slug": "josh-gruenstein",
-    "bio": null,
-    "known_for": null,
-    "last_main_idea": "Tutor\u2019s edge is a full-stack robotics flywheel that turns real deployments into data, models, and faster customer adoption, while using greenfield demand to justify a cost-per-task ROI model.",
-    "last_episode_title": "The Robots Already Working in American Factories | Tutor Intelligence",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-11-02",
     "appearance_count": 1
   }
 ]
