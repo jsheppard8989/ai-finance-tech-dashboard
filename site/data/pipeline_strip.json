@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-23T07:44:32-06:00",
+  "generated_at": "2026-12-23T14:00:07-06:00",
   "as_of_date": "2026-12-23",
   "window": {
     "start": "2026-12-17",
@@ -24,7 +24,7 @@
     },
     "summaries_week": {
       "value": 12,
-      "as_of": "2026-12-23T07:44:24-06:00",
+      "as_of": "2026-12-23T13:59:50-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
         "2026-12-17",
@@ -33,12 +33,12 @@
     },
     "summaries_library": {
       "value": 604,
-      "as_of": "2026-12-23T07:44:24-06:00",
+      "as_of": "2026-12-23T13:59:50-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
       "value": 0,
-      "as_of": "2026-12-23T04:53:16-06:00",
+      "as_of": "2026-12-23T12:25:42-06:00",
       "source": "git history of origin/main",
       "window": [
         "2026-12-17",
@@ -55,17 +55,18 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 22"
+      "when": "Dec 22",
+      "carried_forward": true
     },
     "ditka": {
-      "now": "picked 13 episodes this week. Monetary Matters with Jack Farley leads.",
-      "now_as_of": "2026-12-22T21:30:40-06:00",
-      "now_source": "showrunner_scores.json: episodes published in the 7-day window with publish=true",
-      "template": "second",
+      "now": "summarizing Monetary Matters with Jack Farley: Healthcare Hedge Fund Manager & Former Cancer Researcher See\u2026",
+      "now_as_of": "2026-12-23T12:25:42-06:00",
+      "now_source": "site/data/podcast_summaries.json: newest published summary (id 816); time = first commit on origin/main containing it",
+      "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 22"
+      "when": "1h ago"
     },
     "ric": {
       "now": "recap for week of Dec 17 is out.",
@@ -89,13 +90,13 @@
     },
     "gandolf": {
       "now": "edited 3 pages. Names, dates, sources checked.",
-      "now_as_of": "2026-12-22T22:33:56-06:00",
-      "now_source": "git history of origin/main: latest commit changing pipeline/summary_overrides.json (b979ef67); site pages it changed",
+      "now_as_of": "2026-12-23T12:25:42-06:00",
+      "now_source": "git history of origin/main: latest commit changing pipeline/summary_overrides.json (fb70d9cf); site pages it changed",
       "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 22"
+      "when": "1h ago"
     },
     "redteam": {
       "now": "scored 21 episodes. 19 matched Ditka.",
@@ -108,14 +109,14 @@
       "when": "Dec 22"
     },
     "tony": {
-      "now": "shipped #1159.",
-      "now_as_of": "2026-12-23T04:53:16-06:00",
+      "now": "shipped #1160.",
+      "now_as_of": "2026-12-23T12:25:42-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "2h ago"
+      "when": "1h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -133,7 +134,7 @@
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
       "value": 12,
-      "as_of": "2026-12-23T07:44:24-06:00",
+      "as_of": "2026-12-23T13:59:50-06:00",
       "status": "fresh",
       "window": [
         "2026-12-17",
@@ -145,7 +146,7 @@
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
       "value": 604,
-      "as_of": "2026-12-23T07:44:24-06:00",
+      "as_of": "2026-12-23T13:59:50-06:00",
       "status": "fresh"
     },
     "scored_week": {
@@ -165,7 +166,7 @@
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
       "value": 0,
-      "as_of": "2026-12-23T04:53:16-06:00",
+      "as_of": "2026-12-23T12:25:42-06:00",
       "status": "fresh",
       "window": [
         "2026-12-17",
