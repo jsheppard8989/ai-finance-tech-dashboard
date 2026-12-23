@@ -14,9 +14,9 @@
     "applies_to": "every show except Moonshots and any episode featuring Lyn Alden, which are never blocked (Jared, 2026-12-17 1:10 PM CT)",
     "score_source": "score, insight_marks, publish, publish_block_reason and top_pick use Red Team 2.0's score and marks when present, else Ditka's (gate_score_source). total_score and ditka_score are Ditka's score."
   },
-  "exported_at": "2026-12-17T21:30:20-06:00",
+  "exported_at": "2026-12-22T21:30:40-06:00",
   "source": "/workspace/cos/showrunner/ledger.db",
-  "episode_count": 215,
+  "episode_count": 228,
   "episodes": [
     {
       "guid": "017e25c6-d8aa-11f1-8784-4f489f5233d2",
@@ -835,6 +835,81 @@
       ]
     },
     {
+      "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
+      "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2890c-6139-769b-b5ce-acb296a5332c/01a2890c-62bc-7f14-b39c-ff573d3e2c6a.mp3",
+      "feed_name": "Latent Space: The AI Engineer Podcast",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "published_at": "2026-12-18T15:00:00+00:00",
+      "total_score": 63.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-18_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "insight_mark_count": 3,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "week_ct": "2026-12-14",
+      "replay_status": "clear",
+      "ditka_score": 63.0,
+      "redteam_score": 65.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2026-12-20T12:58:00-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 2.0,
+      "score": 65.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ]
+    },
+    {
+      "guid": "01a298e4-0569-7497-a487-d4a00115cc84",
+      "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3",
+      "feed_name": "Latent Space: The AI Engineer Podcast",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "total_score": 59.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-21_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 2,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 59.0,
+      "redteam_score": 65.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-21T13:01:17-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 6.0,
+      "score": 65.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ]
+    },
+    {
       "guid": "0211081a-5243-4c18-ac57-e7ece5cac75d",
       "url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/88_AUDIO_Geoge_Kurtz_INT.mp3?dest-id=1928300",
       "feed_name": "All-In with Chamath, Jason, Sacks & Friedberg",
@@ -1294,6 +1369,42 @@
       "score_delta": null,
       "score": 35.0,
       "ditka_insight_marks": []
+    },
+    {
+      "guid": "1b47e920-fb49-438c-828f-bab405234114",
+      "url": "https://media.transistor.fm/c27b4599/31443bae.mp3",
+      "feed_name": "The Circuit",
+      "title": "Micron Earnings, and GPU Gluts?",
+      "published_at": "2026-12-21T06:50:02-08:00",
+      "total_score": 69.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-21_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "dated_testable_claim"
+      ],
+      "insight_mark_count": 2,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 69.0,
+      "redteam_score": 67.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "dated_testable_claim"
+      ],
+      "redteam_scored_at": "2026-12-21T13:01:17-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -2.0,
+      "score": 67.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "dated_testable_claim"
+      ]
     },
     {
       "guid": "1d415c9a-1247-4cd0-9bbd-b50d00fc0d52",
@@ -1982,22 +2093,22 @@
         "dated_testable_claim"
       ],
       "insight_mark_count": 3,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 47.0,
-      "redteam_score": null,
+      "redteam_score": 60.0,
       "redteam_insight_marks": [
         "original_data",
         "practitioner_firsthand",
         "dated_testable_claim"
       ],
       "redteam_scored_at": "2026-12-17T12:57:06-06:00",
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 47.0,
+      "gate_score_source": "redteam",
+      "score_delta": 13.0,
+      "score": 60.0,
       "ditka_insight_marks": [
         "dated_testable_claim"
       ]
@@ -2123,6 +2234,39 @@
       "score": 63.0,
       "ditka_insight_marks": [
         "original_data",
+        "practitioner_firsthand"
+      ]
+    },
+    {
+      "guid": "41731305-e274-4ed0-a5ba-7ac4780cc809",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/f5daa2f0-6ec8-4b42-8ec8-f0f5acd2b198/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=f5daa2f0-6ec8-4b42-8ec8-f0f5acd2b198&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "The Capital Behind the AI Buildout | Blue Owl’s Marc Lipschultz",
+      "published_at": "2026-12-18T11:00:00+00:00",
+      "total_score": 63.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-18_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-14",
+      "replay_status": "clear",
+      "ditka_score": 63.0,
+      "redteam_score": 62.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-20T12:58:00-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -1.0,
+      "score": 62.0,
+      "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
     },
@@ -2605,6 +2749,39 @@
       "score": 75.0,
       "ditka_insight_marks": [
         "original_data",
+        "practitioner_firsthand"
+      ]
+    },
+    {
+      "guid": "595c6e58-3270-4b52-b124-05c912de98be",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7c28b01a-7997-40a4-ac31-f96d3c27507e/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7c28b01a-7997-40a4-ac31-f96d3c27507e&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji",
+      "published_at": "2026-12-20T19:23:43+00:00",
+      "total_score": 57.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-20_evening",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-14",
+      "replay_status": "clear",
+      "ditka_score": 57.0,
+      "redteam_score": 61.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-21T13:01:17-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 4.0,
+      "score": 61.0,
+      "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
     },
@@ -3185,21 +3362,21 @@
         "dated_testable_claim"
       ],
       "insight_mark_count": 2,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-14",
       "replay_status": "clear",
       "ditka_score": 47.0,
-      "redteam_score": null,
+      "redteam_score": 54.0,
       "redteam_insight_marks": [
         "practitioner_firsthand",
         "dated_testable_claim"
       ],
       "redteam_scored_at": "2026-12-17T12:57:06-06:00",
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 47.0,
+      "gate_score_source": "redteam",
+      "score_delta": 7.0,
+      "score": 54.0,
       "ditka_insight_marks": [
         "practitioner_firsthand",
         "dated_testable_claim"
@@ -4614,6 +4791,39 @@
       ]
     },
     {
+      "guid": "ad0d4032-772a-4877-822b-80d9e3acac41",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/48800ed2-bad1-4665-972e-06071485e35a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=48800ed2-bad1-4665-972e-06071485e35a&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "From Xbox to Roblox: The New Rules of Consumer AI",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "total_score": 39.0,
+      "decision": "DEFER",
+      "published_summary_id": null,
+      "run_date": "2026-12-21_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
+      "top_pick": false,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 39.0,
+      "redteam_score": 41.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-21T13:01:17-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 2.0,
+      "score": 41.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand"
+      ]
+    },
+    {
       "guid": "af825374-ec12-11f1-b8cb-c340b75d2432",
       "url": "https://traffic.megaphone.fm/EWWMN2152551059.mp3",
       "feed_name": "Monetary Matters with Jack Farley",
@@ -4719,20 +4929,20 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 1,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-07",
       "replay_status": "clear",
       "ditka_score": 38.0,
-      "redteam_score": null,
+      "redteam_score": 50.0,
       "redteam_insight_marks": [
         "practitioner_firsthand"
       ],
       "redteam_scored_at": "2026-12-17T12:57:06-06:00",
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 38.0,
+      "gate_score_source": "redteam",
+      "score_delta": 12.0,
+      "score": 50.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
@@ -4766,6 +4976,43 @@
       "score": 63.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
+      ]
+    },
+    {
+      "guid": "b3b7105a-fc8f-11f1-b32a-c3ef17660468",
+      "url": "https://traffic.megaphone.fm/EWWMN9907537899.mp3",
+      "feed_name": "Monetary Matters with Jack Farley",
+      "title": "Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
+      "published_at": "2026-12-20T16:09:00+00:00",
+      "total_score": 67.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-20_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "insight_mark_count": 2,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "week_ct": "2026-12-14",
+      "replay_status": "clear",
+      "ditka_score": 67.0,
+      "redteam_score": 78.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2026-12-20T12:58:00-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 11.0,
+      "score": 78.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
       ]
     },
     {
@@ -5135,6 +5382,70 @@
       ]
     },
     {
+      "guid": "c6f1d3e8-fdb2-11f1-98ac-63178cf8f474",
+      "url": "https://traffic.megaphone.fm/CLS8582811518.mp3",
+      "feed_name": "Invest Like the Best with Patrick O'Shaughnessy",
+      "title": "Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]",
+      "published_at": "2026-12-22T13:00:00+00:00",
+      "total_score": 27.0,
+      "decision": "SKIP",
+      "published_summary_id": null,
+      "run_date": "2026-12-22_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
+      "top_pick": false,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 27.0,
+      "redteam_score": 39.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-22T12:59:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 12.0,
+      "score": 39.0,
+      "ditka_insight_marks": []
+    },
+    {
+      "guid": "c75d9121-d8e3-44f4-8342-9a49cacf578d",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/be7ddfa2-00ee-40e4-8579-404e52a60dcf/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=be7ddfa2-00ee-40e4-8579-404e52a60dcf&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "Martin Casado: Go Find the Frontier | Dialectic",
+      "published_at": "2026-12-19T11:00:00+00:00",
+      "total_score": 48.0,
+      "decision": "DEFER",
+      "published_summary_id": null,
+      "run_date": "2026-12-19_evening",
+      "is_replay": true,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": false,
+      "publish_block_reason": "replay",
+      "top_pick": false,
+      "week_ct": "2026-12-14",
+      "replay_status": "replay",
+      "ditka_score": 48.0,
+      "redteam_score": 37.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-20T12:58:00-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -11.0,
+      "score": 37.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand"
+      ]
+    },
+    {
       "guid": "c76a8d15-0adf-417b-8633-782a5b061a01",
       "url": "https://media.transistor.fm/b47ac3fb/f60e02c5.mp3",
       "feed_name": "The Circuit",
@@ -5227,6 +5538,33 @@
         "original_data",
         "practitioner_firsthand"
       ]
+    },
+    {
+      "guid": "d9f3c696-ac10-49e2-a5a7-b86cae0625cb",
+      "url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E301_Ch.mp3?dest-id=1928300",
+      "feed_name": "All-In with Chamath, Jason, Sacks & Friedberg",
+      "title": "Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will",
+      "published_at": "2026-12-19T00:45:00+00:00",
+      "total_score": 46.0,
+      "decision": "DEFER",
+      "published_summary_id": null,
+      "run_date": "2026-12-18_evening",
+      "is_replay": false,
+      "insight_marks": [],
+      "insight_mark_count": 0,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
+      "top_pick": false,
+      "week_ct": "2026-12-14",
+      "replay_status": "clear",
+      "ditka_score": 46.0,
+      "redteam_score": 40.0,
+      "redteam_insight_marks": [],
+      "redteam_scored_at": "2026-12-20T12:58:00-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -6.0,
+      "score": 40.0,
+      "ditka_insight_marks": []
     },
     {
       "guid": "dac45005-6238-49b9-88ff-38c69d17b61d",
@@ -5551,6 +5889,42 @@
       ]
     },
     {
+      "guid": "ed59c278-fdb4-11f1-be66-ff0c4080fe4a",
+      "url": "https://traffic.megaphone.fm/EWWMN6148592722.mp3",
+      "feed_name": "Monetary Matters with Jack Farley",
+      "title": "Healthcare Hedge Fund Manager & Former Cancer Researcher Sees AI Drug Discovery Bubble | Dr. Jay Rao",
+      "published_at": "2026-12-22T14:00:00+00:00",
+      "total_score": 63.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-22_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "insight_mark_count": 2,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 63.0,
+      "redteam_score": 59.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2026-12-22T12:59:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -4.0,
+      "score": 59.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ]
+    },
+    {
       "guid": "ef3e56c3-32f4-412c-8d66-566c6ae2ae1f",
       "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/df8bf331-93b9-4c1d-be7a-1d25363ee11f/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=df8bf331-93b9-4c1d-be7a-1d25363ee11f&feed=JGE3yC0V",
       "feed_name": "The a16z Show",
@@ -5651,6 +6025,39 @@
       "score": 59.0,
       "ditka_insight_marks": [
         "original_data",
+        "practitioner_firsthand"
+      ]
+    },
+    {
+      "guid": "f5672811-08f1-4aa9-99cd-fe7dd359658e",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/956e88a6-9a63-4864-adf9-5dfb8e34a794/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=956e88a6-9a63-4864-adf9-5dfb8e34a794&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "Gemini Is at the Frontier. Now Comes the Product Race.",
+      "published_at": "2026-12-22T11:00:00+00:00",
+      "total_score": 55.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-22_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
+      "top_pick": false,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 55.0,
+      "redteam_score": 47.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-22T12:59:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -8.0,
+      "score": 47.0,
+      "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
     },
@@ -6445,6 +6852,45 @@
       "score_delta": null,
       "score": 46.0,
       "ditka_insight_marks": []
+    },
+    {
+      "guid": "substack:post:230458923",
+      "url": "https://api.substack.com/feed/podcast/230458923/0ecfe437405b853df27db74ebbda5dbe.mp3",
+      "feed_name": "Dwarkesh Podcast",
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "published_at": "2026-12-22T17:17:06+00:00",
+      "total_score": 76.0,
+      "decision": "PROCESS",
+      "published_summary_id": null,
+      "run_date": "2026-12-22_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
+      ],
+      "insight_mark_count": 3,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 76.0,
+      "redteam_score": 57.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2026-12-22T12:59:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -19.0,
+      "score": 57.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
+      ]
     },
     {
       "guid": "youtube:LL0YmIyBKSU",
