@@ -12145,11 +12145,11 @@
     },
     {
       "id": 743,
-      "_note": "Dec 22 2026 (Tony nightly batch, G ask-kmrdny): Jacob Sansbury (Spawn) last_proof_snippet — remove garbled sponsor tail.",
+      "_note": "Dec 22 2026 (Tony, PR #1158 fix after Scout source check via Wendy): Jacob Sansbury (Spawn) last_proof_snippet — the garbled tail \"Sponsor Play Street can make games to the friends.\" is a mis-transcription, not sponsor noise (transcript: \"It spawns a place where you can make games with your friends\" / \"Spawn's a place where you can make games with your friends\"). Replace it with the spoken sentence instead of deleting it. Supersedes the nightly-batch deletion.",
       "replacements": [
         [
           " Sponsor Play Street can make games to the friends.",
-          ""
+          " Spawn's a place where you can make games with your friends."
         ]
       ]
     }
