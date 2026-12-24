@@ -996,6 +996,8 @@ class DashboardDB:
                     'created_at': r.get('last_seen'),
                     'evidence': evidence,
                     'speaker_labels': sorted(labels) if labels else [],
+                    # Capped notes text so the homepage filter can reject discuss/clip-only rows.
+                    'show_notes': (notes or '')[:2000],
                 })
             rows = []
             appearance_map: Dict = {}

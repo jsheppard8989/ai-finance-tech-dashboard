@@ -51,6 +51,8 @@ _SPEAKING_EVIDENCE = frozenset({
     "confirmed",
     "participant",
     "guest",
+    # Real export: name found in show notes / meta (speaker_labels usually empty).
+    "show_notes",
 })
 _NON_SPEAKING_EVIDENCE = frozenset({
     "title",
@@ -58,8 +60,37 @@ _NON_SPEAKING_EVIDENCE = frozenset({
     "discussed",
     "clip",
     "mention",
-    "show_notes",
 })
+
+# Show-notes / intro language that presents the person as on the show.
+_GUEST_PRESENTATION_RE = re.compile(
+    r"(?:"
+    r"my guests?(?:\s+today)?\s+(?:is|are)\b|"
+    r"our guests?(?:\s+today)?\s+(?:is|are)\b|"
+    r"today'?s guests?\b|"
+    r"i sit down with\b|"
+    r"sitting down with\b|"
+    r"joined by\b|"
+    r"joining (?:us|me)\b|"
+    r"with guests?\b|"
+    r"interview(?:s|ed|ing)?\s+with\b|"
+    r"welcomes?\b|"
+    r"talk(?:s|ing)?\s+(?:with|to)\b"
+    r")",
+    re.I,
+)
+# Show-notes language for discuss-only / clip-only (not a speaking appearance).
+_DISCUSSED_OR_CLIP_RE = re.compile(
+    r"(?:"
+    r"plays?\s+(?:a\s+)?clip\b|"
+    r"clip\s+of\b|"
+    r"discuss(?:es|ed|ing)?\b|"
+    r"talks?\s+about\b|"
+    r"mentions?\b|"
+    r"reacts?\s+to\b"
+    r")",
+    re.I,
+)
 
 
 def name_listed_in_episode_title(name: str, title: str) -> bool:
@@ -81,11 +112,30 @@ def name_listed_in_episode_title(name: str, title: str) -> bool:
     return name_in_text(name, title, ratio=0.92)
 
 
+def _notes_present_as_guest(name: str, notes: str) -> bool:
+    """True when show notes / intros frame the person as the guest or interviewee."""
+    if not (notes or "").strip() or not name_in_text(name, notes):
+        return False
+    return bool(_GUEST_PRESENTATION_RE.search(notes))
+
+
+def _notes_discussed_or_clip_only(name: str, notes: str) -> bool:
+    """True when notes mention the person only as a topic / clip, not as a guest."""
+    if not (notes or "").strip() or not name_in_text(name, notes):
+        return False
+    if _notes_present_as_guest(name, notes):
+        return False
+    return bool(_DISCUSSED_OR_CLIP_RE.search(notes))
+
+
 def is_speaking_guest_appearance(name: str, episode: dict) -> bool:
     """True only if the person was actually on the show (speaking guest/participant).
 
-    A title mention, being discussed by the panel, or a played clip does not count —
-    including when a misspelled duplicate entity was linked to that episode in the DB.
+    Matches what a real export produces: evidence=show_notes (name in notes/meta,
+    speaker_labels usually empty) counts; evidence=title (title billing only) does
+    not. When show_notes text is attached, reject discuss/clip-only language and
+    accept guest-presentation language ("my guest today is", "joined by", …).
+    Confirmed guests and speaker-label matches also count.
     """
     if not isinstance(episode, dict):
         return False
@@ -102,17 +152,6 @@ def is_speaking_guest_appearance(name: str, episode: dict) -> bool:
     if kind in _SPEAKING_KINDS:
         return True
 
-    evidence = str(episode.get("evidence") or "").strip().lower()
-    if evidence in _NON_SPEAKING_EVIDENCE:
-        return False
-    if evidence in _SPEAKING_EVIDENCE:
-        return True
-
-    if is_confirmed_guest_appearance(nm, title):
-        return True
-    if episode.get("is_speaking_guest") is True or episode.get("spoke_on_episode") is True:
-        return True
-
     labels = episode.get("speaker_labels")
     notes = episode.get("show_notes") or ""
     tp = episode.get("transcript_path")
@@ -126,8 +165,26 @@ def is_speaking_guest_appearance(name: str, episode: dict) -> bool:
     if any(len(_tokens(l)) == n and name_in_text(nm, l) for l in labels):
         return True
 
-    # Show notes / title name hits are discussion or billing, not proof they spoke.
-    _ = notes  # intentionally unused — discussed-only must not count
+    if is_confirmed_guest_appearance(nm, title):
+        return True
+    if episode.get("is_speaking_guest") is True or episode.get("spoke_on_episode") is True:
+        return True
+
+    # Explicit discuss/clip notes always lose, even if evidence was show_notes.
+    if _notes_discussed_or_clip_only(nm, notes):
+        return False
+    if _notes_present_as_guest(nm, notes):
+        return True
+
+    evidence = str(episode.get("evidence") or "").strip().lower()
+    if evidence in _NON_SPEAKING_EVIDENCE:
+        return False
+    if evidence in _SPEAKING_EVIDENCE:
+        # Real export shape: evidence=show_notes, empty speaker_labels, often no
+        # notes text on the sidecar row. Trust the export classification unless
+        # notes text (above) proved discuss/clip-only.
+        return True
+
     return False
 
 # Episode-grounded fields shown as the card's cite / "latest episode" thesis.
