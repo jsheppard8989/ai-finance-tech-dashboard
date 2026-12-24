@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-23T14:31:22-06:00",
+  "generated_at": "2026-12-23T19:30:54-06:00",
   "as_of_date": "2026-12-23",
   "window": {
     "start": "2026-12-17",
@@ -66,7 +66,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "2h ago"
+      "when": "today 12:25 PM CT"
     },
     "ric": {
       "now": "recap for week of Dec 17 is out.",
@@ -96,7 +96,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "2h ago"
+      "when": "today 12:25 PM CT"
     },
     "redteam": {
       "now": "scored 21 episodes. 19 matched Ditka.",
@@ -109,14 +109,14 @@
       "when": "Dec 22"
     },
     "tony": {
-      "now": "shipped #1161.",
-      "now_as_of": "2026-12-23T14:01:36-06:00",
+      "now": "shipped #1162.",
+      "now_as_of": "2026-12-23T14:31:28-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "29m ago"
+      "when": "4h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
