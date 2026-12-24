@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-24T14:01:39-06:00",
+  "generated_at": "2026-12-24T14:31:32-06:00",
   "as_of_date": "2026-12-24",
   "window": {
     "start": "2026-12-18",
@@ -38,8 +38,8 @@
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 6,
-      "as_of": "2026-12-24T12:26:45-06:00",
+      "value": 7,
+      "as_of": "2026-12-24T14:03:03-06:00",
       "source": "git history of origin/main",
       "window": [
         "2026-12-18",
@@ -113,14 +113,14 @@
       "carried_forward": true
     },
     "tony": {
-      "now": "shipped #1174.",
-      "now_as_of": "2026-12-24T12:26:45-06:00",
+      "now": "shipped #1175.",
+      "now_as_of": "2026-12-24T14:03:03-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "1h ago"
+      "when": "28m ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -169,8 +169,8 @@
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 6,
-      "as_of": "2026-12-24T12:26:45-06:00",
+      "value": 7,
+      "as_of": "2026-12-24T14:03:03-06:00",
       "status": "fresh",
       "window": [
         "2026-12-18",
