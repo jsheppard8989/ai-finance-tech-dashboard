@@ -51,8 +51,32 @@ def home_insight_ids(main_content: dict) -> list[str]:
     return [str(i.get("id")) for i in shown[:HOME_CARDS]]
 
 
-def build_home_bundle(data: dict) -> dict:
-    """Return the homepage subset of a full dashboardData dict."""
+def _attach_appearance_episodes(pundits: list, appearance_by_id: dict | None) -> list:
+    if not appearance_by_id:
+        return list(pundits)
+    out = []
+    for p in pundits:
+        if not isinstance(p, dict):
+            out.append(p)
+            continue
+        row = dict(p)
+        apps = appearance_by_id.get(str(row.get("id")))
+        if apps is None:
+            apps = appearance_by_id.get(row.get("id"))
+        if apps:
+            row["_appearance_episodes"] = apps
+        out.append(row)
+    return out
+
+
+def build_home_bundle(data: dict, *, site_data_dir: Path | None = None,
+                      summaries: list | None = None,
+                      appearance_by_id: dict | None = None) -> dict:
+    """Return the homepage subset of a full dashboardData dict.
+
+    Homepage pundit cards cite only publish=true episodes (see
+    guest_cite_publish_filter). Archive / full data.js pundits are unchanged.
+    """
     main = data.get("mainContent") or {}
     deep = data.get("deepDives") or {}
     # Every main-page card keeps its deep dive (not just the top 12) so a card is never left
@@ -61,6 +85,18 @@ def build_home_bundle(data: dict) -> dict:
                 if isinstance(i, dict) and i.get("display_on_main") == 1}
     main_ids.update(home_insight_ids(main))
     pundits = data.get("pundits") or []
+    home_pundits = list(pundits[:HOME_PUNDITS]) if isinstance(pundits, list) else []
+    if home_pundits:
+        from guest_cite_publish_filter import apply_home_guest_cite_filter
+        home_pundits = _attach_appearance_episodes(home_pundits, appearance_by_id)
+        home_pundits = apply_home_guest_cite_filter(
+            home_pundits,
+            archive=data.get("archive"),
+            main_content=main,
+            summaries=summaries,
+            dashboard_data=data,
+            site_data_dir=site_data_dir,
+        )
     return {
         "schemaVersion": data.get("schemaVersion", 2),
         "generatedAt": data.get("generatedAt") or "",
@@ -72,7 +108,7 @@ def build_home_bundle(data: dict) -> dict:
         "deepDives": {k: v for k, v in deep.items() if str(k) in main_ids},
         "suggestedTerms": data.get("suggestedTerms") or [],
         "podcastGuests": data.get("podcastGuests") or [],
-        "pundits": list(pundits[:HOME_PUNDITS]) if isinstance(pundits, list) else [],
+        "pundits": home_pundits,
         "portfolio": data.get("portfolio") or {},
     }
 
@@ -94,8 +130,29 @@ def render_home_js(bundle: dict) -> str:
     )
 
 
-def write_home_bundle(data: dict, out_path: Path) -> int:
-    js = render_home_js(build_home_bundle(data))
+def _load_json_if_present(path: Path):
+    if not path.is_file():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+
+
+def write_home_bundle(data: dict, out_path: Path, *, site_data_dir: Path | None = None,
+                      summaries: list | None = None,
+                      appearance_by_id: dict | None = None) -> int:
+    data_dir = site_data_dir or out_path.parent
+    if summaries is None:
+        summaries = _load_json_if_present(data_dir / "podcast_summaries.json")
+    if appearance_by_id is None:
+        appearance_by_id = _load_json_if_present(data_dir / "pundit_appearances.json")
+    js = render_home_js(build_home_bundle(
+        data,
+        site_data_dir=data_dir,
+        summaries=summaries if isinstance(summaries, list) else None,
+        appearance_by_id=appearance_by_id if isinstance(appearance_by_id, dict) else None,
+    ))
     size = len(js.encode("utf-8"))
     if size > MAX_HOME_BUNDLE_BYTES:
         raise RuntimeError(
@@ -120,7 +177,7 @@ def main(argv: list[str]) -> int:
     src = Path(argv[1]) if len(argv) > 1 else here / "site" / "data" / "data.js"
     dst = Path(argv[2]) if len(argv) > 2 else src.with_name("home_data.js")
     data = parse_dashboard_js(src.read_text(encoding="utf-8"))
-    size = write_home_bundle(data, dst)
+    size = write_home_bundle(data, dst, site_data_dir=src.parent)
     print(f"✓ Wrote {dst} ({size:,} bytes; full {src.name} is {src.stat().st_size:,} bytes)")
     return 0
 
