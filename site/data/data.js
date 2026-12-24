@@ -2316,7 +2316,7 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "The a16z Show",
       "source_date": "2026-12-16",
-      "summary": "The episode\u2019s central argument is that AI in 2027 will move from screen-based output toward closed-loop interaction with the physical world. Christian Keil says the biggest near-term hardware breakthrough is translating CAD into CNC instructions and that this should be \u201cfully doable with an AI\u201d by the end of 2027. He and other speakers also frame manufacturing as a loop of design, build, test, and iterate, with examples like diode and etched showing why owning the loop can create speed and yield advantages.\n\nJess Le\u00e3o argues that SpaceX is the clearest example of extreme cost-down execution, pointing to Starlink hardware that started at about $3,000 and a goal of $500 for consumers. That section uses hardware cost compression as the template for what AI-assisted engineering could unlock in other industries. Shangda Xu adds that Etched\u2019s testing line runs 24 hours a day in California and that this can shrink the post tape-out portion of the process for months.\n\nLisha Li says the next leap in science is not just better models, but \u201cmodeling the scientist,\u201d meaning systems that learn scientific judgment from expert traces and workflows rather than only published papers. The episode suggests this could let AI reuse historical experiments, including archival knowledge such as NASA-style records, and make research more efficient by capturing how experts actually reason and experiment.\n\nSeema Amble, Fabrizio Serafini, and Guy Wuollet extend the same loop logic into business software, bio-computing, and adaptive applications. Seema Amble says test/iterate/experiment/simulate approaches will move beyond coding into marketing, finance, sales, and customer support. Guy Wuollet says early commercial bio-computing use may appear in drug testing, while Eva Steinman argues robotics could expand clinical access if robots save 15-20 minutes by doing suturing at the end of surgery or automate imaging workflows such as ultrasound and MRI.\n\nIn security, Joel de la Garza, Owen Colby, and Stephenie Zhang argue that as companies deploy more autonomous systems, security becomes a core business function and continuous testing matters more than adding tools. Stephenie Zhang\u2019s contrarian point is that \u201cmore layers is more coverage\u201d can actually increase risk because more tools and applications expand the attack surface. The episode\u2019s broader thesis is that the winners in 2027 will be the systems that can continuously learn from physical reality, scientific experiments, customer-specific behavior, and adversarial testing.",
+      "summary": "The episode\u2019s central argument is that AI in 2027 will move from screen-based output toward closed-loop interaction with the physical world. Christian Keil says the biggest near-term hardware breakthrough is translating CAD into CNC instructions and that this should be \u201cfully doable with an AI\u201d by the end of 2027. He and other speakers also frame manufacturing as a loop of design, build, test, and iterate, with examples like Diode and Etched showing why owning the loop can create speed and yield advantages.\n\nJess Le\u00e3o argues that SpaceX is the clearest example of extreme cost-down execution, pointing to Starlink hardware that started at about $3,000 and a goal of $500 for consumers. That section uses hardware cost compression as the template for what AI-assisted engineering could unlock in other industries. Shangda Xu adds that Etched\u2019s testing line runs 24 hours a day in California and that this can shrink the post tape-out portion of the process for months.\n\nLisha Li says the next leap in science is not just better models, but \u201cmodeling the scientist,\u201d meaning systems that learn scientific judgment from expert traces and workflows rather than only published papers. The episode suggests this could let AI reuse historical experiments, including archival knowledge such as NASA-style records, and make research more efficient by capturing how experts actually reason and experiment.\n\nSeema Amble, Fabrizio Serafini, and Guy Wuollet extend the same loop logic into business software, bio-computing, and adaptive applications. Seema Amble says test/iterate/experiment/simulate approaches will move beyond coding into marketing, finance, sales, and customer support. Guy Wuollet says early commercial bio-computing use may appear in drug testing, while Eva Steinman argues robotics could expand clinical access if robots save 15-20 minutes by doing suturing at the end of surgery or automate imaging workflows such as ultrasound and MRI.\n\nIn security, Joel de la Garza, Owen Colby, and Stephenie Zhang argue that as companies deploy more autonomous systems, security becomes a core business function and continuous testing matters more than adding tools. Stephenie Zhang\u2019s contrarian point is that \u201cmore layers is more coverage\u201d can actually increase risk because more tools and applications expand the attack surface. The episode\u2019s broader thesis is that the winners in 2027 will be the systems that can continuously learn from physical reality, scientific experiments, customer-specific behavior, and adversarial testing.",
       "key_takeaway": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
@@ -82002,7 +82002,7 @@ const dashboardData = {
     "last_main_idea": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-16 \u2022 The Big Ideas Shaping 2027",
     "last_proof_snippet": "Anything fully digitally definable, the model is going to be incredible at, but there's still a little bit of a gap in terms of, like, looks good on a screen to can exist in the physical real world.",
-    "supporting_takeaway": "Christian Keil says diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
+    "supporting_takeaway": "Christian Keil says Diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -82029,7 +82029,7 @@ const dashboardData = {
     "last_main_idea": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-16 \u2022 The Big Ideas Shaping 2027",
     "last_proof_snippet": "Anything fully digitally definable, the model is going to be incredible at, but there's still a little bit of a gap in terms of, like, looks good on a screen to can exist in the physical real world.",
-    "supporting_takeaway": "Christian Keil says diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
+    "supporting_takeaway": "Christian Keil says Diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -83477,7 +83477,7 @@ const dashboardData = {
     "last_main_idea": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-16 \u2022 The Big Ideas Shaping 2027",
     "last_proof_snippet": "Anything fully digitally definable, the model is going to be incredible at, but there's still a little bit of a gap in terms of, like, looks good on a screen to can exist in the physical real world.",
-    "supporting_takeaway": "Christian Keil says diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
+    "supporting_takeaway": "Christian Keil says Diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -83504,7 +83504,7 @@ const dashboardData = {
     "last_main_idea": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-16 \u2022 The Big Ideas Shaping 2027",
     "last_proof_snippet": "Anything fully digitally definable, the model is going to be incredible at, but there's still a little bit of a gap in terms of, like, looks good on a screen to can exist in the physical real world.",
-    "supporting_takeaway": "Christian Keil says diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
+    "supporting_takeaway": "Christian Keil says Diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -83531,7 +83531,7 @@ const dashboardData = {
     "last_main_idea": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-16 \u2022 The Big Ideas Shaping 2027",
     "last_proof_snippet": "Anything fully digitally definable, the model is going to be incredible at, but there's still a little bit of a gap in terms of, like, looks good on a screen to can exist in the physical real world.",
-    "supporting_takeaway": "Christian Keil says diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
+    "supporting_takeaway": "Christian Keil says Diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -83558,7 +83558,7 @@ const dashboardData = {
     "last_main_idea": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-16 \u2022 The Big Ideas Shaping 2027",
     "last_proof_snippet": "Anything fully digitally definable, the model is going to be incredible at, but there's still a little bit of a gap in terms of, like, looks good on a screen to can exist in the physical real world.",
-    "supporting_takeaway": "Christian Keil says diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
+    "supporting_takeaway": "Christian Keil says Diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -83585,7 +83585,7 @@ const dashboardData = {
     "last_main_idea": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-16 \u2022 The Big Ideas Shaping 2027",
     "last_proof_snippet": "Anything fully digitally definable, the model is going to be incredible at, but there's still a little bit of a gap in terms of, like, looks good on a screen to can exist in the physical real world.",
-    "supporting_takeaway": "Christian Keil says diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
+    "supporting_takeaway": "Christian Keil says Diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -83612,7 +83612,7 @@ const dashboardData = {
     "last_main_idea": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-16 \u2022 The Big Ideas Shaping 2027",
     "last_proof_snippet": "Anything fully digitally definable, the model is going to be incredible at, but there's still a little bit of a gap in terms of, like, looks good on a screen to can exist in the physical real world.",
-    "supporting_takeaway": "Christian Keil says diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
+    "supporting_takeaway": "Christian Keil says Diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -83621,7 +83621,7 @@ const dashboardData = {
     "id": 802,
     "name": "Shangda Xu",
     "slug": "shangda-xu",
-    "bio": "An a16z investor discussing semiconductor manufacturing and rapid testing loops. He highlights etched as an example of owning the testing and yield-improvement process.",
+    "bio": "An a16z investor discussing semiconductor manufacturing and rapid testing loops. He highlights Etched as an example of owning the testing and yield-improvement process.",
     "known_for": null,
     "net_worth_usd": null,
     "net_worth_source": null,
@@ -83639,7 +83639,7 @@ const dashboardData = {
     "last_main_idea": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-16 \u2022 The Big Ideas Shaping 2027",
     "last_proof_snippet": "Anything fully digitally definable, the model is going to be incredible at, but there's still a little bit of a gap in terms of, like, looks good on a screen to can exist in the physical real world.",
-    "supporting_takeaway": "Christian Keil says diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
+    "supporting_takeaway": "Christian Keil says Diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -83666,7 +83666,7 @@ const dashboardData = {
     "last_main_idea": "AI\u2019s biggest 2027 opportunity is closed-loop systems that learn from physical manufacturing, scientific work, clinical workflows, and continuous security testing.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-16 \u2022 The Big Ideas Shaping 2027",
     "last_proof_snippet": "Anything fully digitally definable, the model is going to be incredible at, but there's still a little bit of a gap in terms of, like, looks good on a screen to can exist in the physical real world.",
-    "supporting_takeaway": "Christian Keil says diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
+    "supporting_takeaway": "Christian Keil says Diode has done well by bridging digital to physical through a loop from design to build to test to iterate that it owns internally.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null

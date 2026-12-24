@@ -3787,6 +3787,18 @@
         [
           "Structions actually drive the CNC machine.",
           "Instructions actually drive the CNC machine."
+        ],
+        [
+          "with examples like diode and etched showing why owning the loop can create speed and yield advantages.",
+          "with examples like Diode and Etched showing why owning the loop can create speed and yield advantages."
+        ],
+        [
+          "Christian Keil says diode has done well by bridging digital to physical",
+          "Christian Keil says Diode has done well by bridging digital to physical"
+        ],
+        [
+          "Shangda Xu says etched runs a full testing line 24 hours a day in California",
+          "Shangda Xu says Etched runs a full testing line 24 hours a day in California"
         ]
       ]
     },
@@ -4753,7 +4765,8 @@
     ],
     ["Amazon’s big-bet process", "Amazon’s major-initiative process"],
     ["Amazon's big-bet process", "Amazon's major-initiative process"],
-    ["classic venture bets.", "classic venture investments."]
+    ["classic venture bets.", "classic venture investments."],
+    ["Christian Keil says diode has done well by bridging digital to physical", "Christian Keil says Diode has done well by bridging digital to physical"]
   ],
   "global_name_replacements": [
     [
@@ -12193,6 +12206,16 @@
       "set": {
         "last_proof_snippet": "Pamphilon argues the credit regime has been “rebased” by inflation and fiscal deficits, so pre-2020 spread and rate regimes are no longer the right benchmark."
       }
+    },
+    {
+      "id": 802,
+      "_note": "Dec 23 2026 (G ask-fv3j7s): capitalize Etched (etched.com) in Shangda Xu bio (episode 794 / insight 804). Do not rename Shangda Xu.",
+      "replacements": [
+        [
+          "He highlights etched as an example of owning the testing and yield-improvement process.",
+          "He highlights Etched as an example of owning the testing and yield-improvement process."
+        ]
+      ]
     }
   ],
   "pundit_merges": [
