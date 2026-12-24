@@ -178,11 +178,32 @@ def test_dec17_recap_exports_both_tables_without_raw_pipes():
     if not src.exists():
         import pytest
         pytest.skip("commentary/2026-12-17.md not present")
-    h = ec.build(src.parent)["html"]
+    # Parse this file directly so a newer weekly recap does not shadow it.
+    post = ec.parse_post(src.read_text(encoding="utf-8"))
+    h = ec.render_markdown(ec.strip_signup_section(post["body"]))
     assert h.count('<div class="table-wrap"><table>') == 2
     assert "|---" not in h and "<p>|" not in h
     assert "<th>Group</th><th>Fits the thesis?</th><th>Why</th>" in h
     assert "<th>We are wrong if</th><th>Dated test</th><th>Weakens the thesis</th><th>Supports it</th>" in h
+
+
+def test_dec24_recap_is_latest_and_exports_tables_with_episode_links():
+    src = Path(__file__).resolve().parents[1] / "commentary" / "2026-12-24.md"
+    if not src.exists():
+        import pytest
+        pytest.skip("commentary/2026-12-24.md not present")
+    d = ec.build(src.parent)
+    assert d["date"] == "2026-12-24"
+    assert "Crowding Out" in d["title"]
+    h = d["html"]
+    assert h.count('<div class="table-wrap"><table>') == 2
+    assert "|---" not in h and "##" not in h
+    assert "1000808056452" in h  # Howell Apple episode id
+    assert "oaktree-gets-ready-for-the-biggest-debt-wall" in h  # Parker Omny
+    assert "1669-macrovoices-563-lyn-alden" in h
+    assert "Not investment advice. The author may hold positions in companies discussed." in h
+    assert "Consistency check" not in h
+    assert "Deeper look" not in h
 
 
 def test_heading_directly_above_list_still_renders_as_heading():
