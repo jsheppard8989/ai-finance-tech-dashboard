@@ -219,6 +219,7 @@ def test_ci_without_box_files_preserves_newer_box_backed_cards(tmp_path, monkeyp
     monkeypatch.setattr(tn, "BOX_G_LOG", tmp_path / "missing_g_log.md")
     monkeypatch.delenv("DECISIONS_PATH", raising=False)
     monkeypatch.setattr(ps, "resolve_scores_path", lambda explicit=None: stale_scores)
+    monkeypatch.setattr(ps, "SITE_DIR", tmp_path / "missing_site")
 
     now = datetime(2026, 12, 21, 16, 0, tzinfo=ps.CT)
     prev_bots = {
