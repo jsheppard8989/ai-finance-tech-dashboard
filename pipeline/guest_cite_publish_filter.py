@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
-"""Homepage guest-card cite filter (publish=true only).
+"""Homepage guest-card cite filter (publish=true speaking appearances only).
 
 Who's worth hearing cards (home_data.js pundits) must cite that guest's latest
-episode with publish=true. Unpublished cites (publish false, not cleared, or held
-out of the export) are replaced with the guest's next-most-recent published
-appearance when one exists; otherwise the card stays and the cite is dropped.
+episode with publish=true where the person actually appeared on the show
+(speaking as a guest or participant). Title mentions, discussed-only panels, and
+played clips do not count — including when a misspelled duplicate entity was
+linked to the episode. Unpublished or non-speaking cites are replaced with the
+guest's next-most-recent published speaking appearance when one exists;
+otherwise the card stays and the cite is dropped.
 
 Archive / data.js / pundits.json listing is intentionally untouched — only the
 homepage bundle slice is rewritten. Does not change Ditka gate scores or publish
@@ -19,16 +22,53 @@ import re
 from pathlib import Path
 from typing import Any, Iterable, Optional
 
-from guest_check import _tokens, name_in_text
+from guest_check import _tokens, episode_evidence, name_in_text
+from pundit_exclusions import is_confirmed_guest_appearance, is_excluded_guest_appearance
 from site_text_sanitize import strip_reader_advice
+
+# Homepage cites require a real on-show speaking appearance. These kinds are NOT that.
+_NON_SPEAKING_KINDS = frozenset({
+    "title_mention",
+    "title",
+    "discussed",
+    "discussed_only",
+    "clip",
+    "clip_only",
+    "mention",
+})
+_SPEAKING_KINDS = frozenset({
+    "guest",
+    "guest_primary",
+    "participant",
+    "speaking",
+    "co_host",
+    "cohost",
+    "host",
+})
+_SPEAKING_EVIDENCE = frozenset({
+    "speakers",
+    "speaker",
+    "confirmed",
+    "participant",
+    "guest",
+})
+_NON_SPEAKING_EVIDENCE = frozenset({
+    "title",
+    "title_mention",
+    "discussed",
+    "clip",
+    "mention",
+    "show_notes",
+})
 
 
 def name_listed_in_episode_title(name: str, title: str) -> bool:
-    """Stricter than guest_check.name_in_text for publish-catalog fallbacks.
+    """Stricter than guest_check.name_in_text for optional diagnostics.
 
     ASR-fuzzy matching alone can pair "Christian Keil" with "Paul Christiano …".
     Require the last name token to appear exactly in the title tokens, then a
     high-ratio contiguous name match. Single-token names must appear exactly.
+    Title listing alone is NOT a homepage appearance (see is_speaking_guest_appearance).
     """
     nt = _tokens(name)
     tt = _tokens(title)
@@ -39,6 +79,56 @@ def name_listed_in_episode_title(name: str, title: str) -> bool:
     if len(nt) == 1:
         return nt[0] in tt
     return name_in_text(name, title, ratio=0.92)
+
+
+def is_speaking_guest_appearance(name: str, episode: dict) -> bool:
+    """True only if the person was actually on the show (speaking guest/participant).
+
+    A title mention, being discussed by the panel, or a played clip does not count —
+    including when a misspelled duplicate entity was linked to that episode in the DB.
+    """
+    if not isinstance(episode, dict):
+        return False
+    nm = (name or "").strip()
+    title = (episode.get("episode_title") or episode.get("title") or "").strip()
+    if not nm or not title:
+        return False
+    if is_excluded_guest_appearance(nm, title):
+        return False
+
+    kind = str(episode.get("appearance_kind") or episode.get("kind") or "").strip().lower()
+    if kind in _NON_SPEAKING_KINDS:
+        return False
+    if kind in _SPEAKING_KINDS:
+        return True
+
+    evidence = str(episode.get("evidence") or "").strip().lower()
+    if evidence in _NON_SPEAKING_EVIDENCE:
+        return False
+    if evidence in _SPEAKING_EVIDENCE:
+        return True
+
+    if is_confirmed_guest_appearance(nm, title):
+        return True
+    if episode.get("is_speaking_guest") is True or episode.get("spoke_on_episode") is True:
+        return True
+
+    labels = episode.get("speaker_labels")
+    notes = episode.get("show_notes") or ""
+    tp = episode.get("transcript_path")
+    if labels is None and tp:
+        notes2, labels = episode_evidence(tp)
+        notes = notes or notes2
+    labels = set(labels or ())
+
+    # Speaking participant: name matches a transcript speaker label.
+    n = len(_tokens(nm))
+    if any(len(_tokens(l)) == n and name_in_text(nm, l) for l in labels):
+        return True
+
+    # Show notes / title name hits are discussion or billing, not proof they spoke.
+    _ = notes  # intentionally unused — discussed-only must not count
+    return False
 
 # Episode-grounded fields shown as the card's cite / "latest episode" thesis.
 _CITE_FIELDS = (
@@ -255,8 +345,11 @@ def _apply_episode(pundit: dict, ep: dict) -> dict:
     return pundit
 
 
-def _appearance_candidates(pundit: dict) -> list[dict]:
-    """Prefer explicit appearance lists attached at export time (newest first)."""
+def _appearance_candidates(pundit: dict, name: str = "") -> list[dict]:
+    """Speaking guest/participant appearances attached at export time (newest first).
+
+    Title-mention / discussed / clip rows are dropped here so they never become cites.
+    """
     raw = pundit.get("_appearance_episodes") or pundit.get("_guest_appearance_episodes") or []
     out = []
     for item in raw if isinstance(raw, list) else []:
@@ -265,7 +358,7 @@ def _appearance_candidates(pundit: dict) -> list[dict]:
         title = (item.get("episode_title") or item.get("title") or "").strip()
         if not title:
             continue
-        out.append({
+        ep = {
             "title": title,
             "episode_title": title,
             "podcast_name": item.get("podcast_name") or item.get("last_podcast_name") or "",
@@ -274,28 +367,37 @@ def _appearance_candidates(pundit: dict) -> list[dict]:
             "investment_thesis": item.get("investment_thesis"),
             "key_takeaways": item.get("key_takeaways"),
             "publish": item.get("publish"),
-        })
+            "appearance_kind": item.get("appearance_kind") or item.get("kind"),
+            "evidence": item.get("evidence"),
+            "speaker_labels": item.get("speaker_labels"),
+            "show_notes": item.get("show_notes"),
+            "transcript_path": item.get("transcript_path"),
+            "is_speaking_guest": item.get("is_speaking_guest"),
+            "spoke_on_episode": item.get("spoke_on_episode"),
+        }
+        if not is_speaking_guest_appearance(name or (pundit.get("name") or ""), ep):
+            continue
+        out.append(ep)
     out.sort(key=lambda e: e.get("episode_date") or "", reverse=True)
     return out
 
 
-def _catalog_guest_candidates(name: str, catalog: dict) -> list[dict]:
-    """Published episodes whose title clearly names this guest."""
-    hits = []
-    seen = set()
-    for entry in (catalog.get("by_title") or {}).values():
-        if entry.get("publish") is not True:
-            continue
-        title = entry.get("title") or ""
-        if not name_listed_in_episode_title(name, title):
-            continue
-        key = (_norm_title(title), entry.get("episode_id"))
-        if key in seen:
-            continue
-        seen.add(key)
-        hits.append(entry)
-    hits.sort(key=lambda e: e.get("episode_date") or "", reverse=True)
-    return hits
+def _cite_matches_appearance(title: str, appearances: list[dict], catalog: dict) -> bool:
+    """True if the card's current cite title matches a speaking appearance episode."""
+    if not title or not appearances:
+        return False
+    needle = _norm_title(title)
+    needles = set(_title_key_variants(title))
+    for ep in appearances:
+        ep_title = ep.get("title") or ep.get("episode_title") or ""
+        if _norm_title(ep_title) == needle or needles.intersection(_title_key_variants(ep_title)):
+            return True
+        eid = ep.get("episode_id")
+        if isinstance(eid, int):
+            rich = (catalog.get("by_id") or {}).get(eid)
+            if rich and _norm_title(rich.get("title") or "") == needle:
+                return True
+    return False
 
 
 def _published_from_appearances(appearances: list[dict], catalog: dict) -> Optional[dict]:
@@ -332,7 +434,13 @@ def filter_home_pundit_cites(
     *,
     strip_private: bool = True,
 ) -> list:
-    """Return a deep-copied pundit list with homepage cites constrained to publish=true."""
+    """Return a deep-copied pundit list with homepage cites constrained to publish=true.
+
+    Cites must also be real speaking appearances (guest/participant). Title mentions,
+    discussed-only panels, and clip-only rows never become homepage cites — even when
+    publish=true or a misspelled duplicate entity was linked in the DB. There is no
+    title-scan fallback against the publish catalog.
+    """
     if not isinstance(pundits, list):
         return []
     out = []
@@ -342,17 +450,20 @@ def filter_home_pundit_cites(
         p = copy.deepcopy(raw)
         name = (p.get("name") or "").strip()
         title = (p.get("last_episode_title") or "").strip()
-        if title and cite_is_published(title, catalog):
+        speaking = _appearance_candidates(p, name)
+
+        if (
+            title
+            and cite_is_published(title, catalog)
+            and _cite_matches_appearance(title, speaking, catalog)
+        ):
             if strip_private:
                 p.pop("_appearance_episodes", None)
                 p.pop("_guest_appearance_episodes", None)
             out.append(p)
             continue
 
-        replacement = _published_from_appearances(_appearance_candidates(p), catalog)
-        if replacement is None and name:
-            cands = _catalog_guest_candidates(name, catalog)
-            replacement = cands[0] if cands else None
+        replacement = _published_from_appearances(speaking, catalog)
 
         if replacement is not None:
             _apply_episode(p, replacement)

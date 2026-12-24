@@ -936,18 +936,36 @@ class DashboardDB:
             # Guest check: an appearance only counts if the person is named in the episode
             # title, show notes or transcript speaker labels (else they were only mentioned).
             # Known mention-only rows are also listed in pundit_exclusions.
-            from guest_check import episode_evidence, is_listed_guest
+            from guest_check import _tokens, episode_evidence, is_listed_guest, name_in_text
             from pundit_exclusions import is_excluded_guest_appearance, is_confirmed_guest_appearance
+
+            def _appearance_evidence(nm: str, title: str, notes: str, labels, confirmed: bool) -> str:
+                """Classify why a guest_primary row counted (homepage filter needs speaking only)."""
+                if confirmed:
+                    return "confirmed"
+                labels = set(labels or ())
+                n = len(_tokens(nm))
+                if any(len(_tokens(l)) == n and name_in_text(nm, l) for l in labels):
+                    return "speakers"
+                if (notes or "").strip() and name_in_text(nm, notes or ""):
+                    return "show_notes"
+                if name_in_text(nm, title or ""):
+                    return "title"
+                return "unverifiable"
+
             _evidence_cache: Dict = {}
             by_entity: Dict = {}
             self.demoted_guest_appearances = []
             for r in all_rows:
                 nm = (r.get('name') or '').strip()
                 title = r.get('last_episode_title') or ''
+                notes, labels = "", set()
+                confirmed = False
                 if is_excluded_guest_appearance(nm, title):
                     verdict = False
                 elif is_confirmed_guest_appearance(nm, title):
                     verdict = True
+                    confirmed = True
                 else:
                     tp = r.get('transcript_path')
                     if tp not in _evidence_cache:
@@ -961,9 +979,10 @@ class DashboardDB:
                         'episode_title': title,
                     })
                     continue
+                evidence = _appearance_evidence(nm, title, notes, labels, confirmed)
                 # Newest appearance stays as the card's default cite (ORDER BY a.id DESC).
                 # Keep every guest-checked appearance so the homepage publish filter can
-                # fall back to the latest publish=true episode without a second DB pass.
+                # fall back to the latest publish=true *speaking* episode without a second DB pass.
                 slot = by_entity.setdefault(r['id'], {'row': r, 'count': 0, 'appearances': []})
                 slot['count'] += 1
                 slot['appearances'].append({
@@ -975,6 +994,8 @@ class DashboardDB:
                     'key_takeaways': r.get('key_takeaways'),
                     'transcript_path': r.get('transcript_path'),
                     'created_at': r.get('last_seen'),
+                    'evidence': evidence,
+                    'speaker_labels': sorted(labels) if labels else [],
                 })
             rows = []
             appearance_map: Dict = {}

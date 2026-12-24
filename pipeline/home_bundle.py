@@ -74,9 +74,20 @@ def build_home_bundle(data: dict, *, site_data_dir: Path | None = None,
                       appearance_by_id: dict | None = None) -> dict:
     """Return the homepage subset of a full dashboardData dict.
 
-    Homepage pundit cards cite only publish=true episodes (see
+    Homepage pundit cards cite only publish=true speaking appearances (see
     guest_cite_publish_filter). Archive / full data.js pundits are unchanged.
+
+    When site_data_dir is set and appearance_by_id is omitted, loads
+    pundit_appearances.json the same way write_home_bundle / real export does.
     """
+    data_dir = Path(site_data_dir) if site_data_dir is not None else None
+    if summaries is None and data_dir is not None:
+        loaded = _load_json_if_present(data_dir / "podcast_summaries.json")
+        summaries = loaded if isinstance(loaded, list) else None
+    if appearance_by_id is None and data_dir is not None:
+        loaded = _load_json_if_present(data_dir / "pundit_appearances.json")
+        appearance_by_id = loaded if isinstance(loaded, dict) else None
+
     main = data.get("mainContent") or {}
     deep = data.get("deepDives") or {}
     # Every main-page card keeps its deep dive (not just the top 12) so a card is never left
