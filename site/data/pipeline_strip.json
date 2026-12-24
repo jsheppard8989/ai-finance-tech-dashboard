@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-24T12:25:21-06:00",
+  "generated_at": "2026-12-24T14:01:39-06:00",
   "as_of_date": "2026-12-24",
   "window": {
     "start": "2026-12-18",
@@ -25,7 +25,7 @@
     },
     "summaries_week": {
       "value": 7,
-      "as_of": "2026-12-24T12:25:03-06:00",
+      "as_of": "2026-12-24T14:01:22-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
         "2026-12-18",
@@ -34,12 +34,12 @@
     },
     "summaries_library": {
       "value": 604,
-      "as_of": "2026-12-24T12:25:03-06:00",
+      "as_of": "2026-12-24T14:01:22-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 5,
-      "as_of": "2026-12-24T07:07:05-06:00",
+      "value": 6,
+      "as_of": "2026-12-24T12:26:45-06:00",
       "source": "git history of origin/main",
       "window": [
         "2026-12-18",
@@ -78,7 +78,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "1h ago"
+      "when": "3h ago"
     },
     "scout": {
       "now": "published \"Who Pays While $200 Billion of AI Chips Wait for Power? The\u2026\".",
@@ -113,8 +113,8 @@
       "carried_forward": true
     },
     "tony": {
-      "now": "shipped #1173.",
-      "now_as_of": "2026-12-24T11:03:49-06:00",
+      "now": "shipped #1174.",
+      "now_as_of": "2026-12-24T12:26:45-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
@@ -138,7 +138,7 @@
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
       "value": 7,
-      "as_of": "2026-12-24T12:25:03-06:00",
+      "as_of": "2026-12-24T14:01:22-06:00",
       "status": "fresh",
       "window": [
         "2026-12-18",
@@ -150,7 +150,7 @@
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
       "value": 604,
-      "as_of": "2026-12-24T12:25:03-06:00",
+      "as_of": "2026-12-24T14:01:22-06:00",
       "status": "fresh"
     },
     "scored_week": {
@@ -169,8 +169,8 @@
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 5,
-      "as_of": "2026-12-24T07:07:05-06:00",
+      "value": 6,
+      "as_of": "2026-12-24T12:26:45-06:00",
       "status": "fresh",
       "window": [
         "2026-12-18",
