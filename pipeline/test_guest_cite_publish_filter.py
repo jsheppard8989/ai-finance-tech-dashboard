@@ -162,6 +162,65 @@ def test_export_show_notes_evidence_counts_as_speaking_guest():
     assert is_speaking_guest_appearance("Martin Casado", ep) is True
 
 
+def test_real_export_guest_notes_with_discuss_still_count():
+    """Generic 'discuss' in guest intros must not clear real speaking appearances.
+
+    Wording taken from the real sidecar dry-run on head 0ceacf5c.
+    """
+    kept = [
+        (
+            "Carson Block",
+            716,
+            "Why Nvidia’s China Problems May Go Beyond Jensen Huang | Carson Block",
+            "Max Wiethe sits down with Muddy Waters Capital founder Carson Block to discuss "
+            "alleged China-linked chip smuggling and national-security risk.",
+        ),
+        (
+            "David Sinclair",
+            737,
+            "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
+            "The mates sit down with David Sinclair to discuss whether longevity can outpace AI.",
+        ),
+        (
+            "Dylan Patel",
+            702,
+            "EMERGENCY POD: Jensen Out, MATCH Act In? With Dylan Patel",
+            "Jordan Schneider, Dylan Patel, and Jordan Nanos of SemiAnalysis record an emergency pod "
+            "on Jensen and the MATCH Act.",
+        ),
+        (
+            "Benedict Evans",
+            779,
+            "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
+            "Erik Torenberg is in conversation with Benedict Evans & Steven Sinofsky to discuss "
+            "the missing layer between AI models and real work.",
+        ),
+        (
+            "Martin Casado",
+            645,
+            "Martin Casado on Frontier Model Economics, AI's Slowdown, and the Cursor Deal - [Invest Like the Best, EP.498]",
+            "Patrick sits down with Martin Casado to discuss frontier model economics and the Cursor deal.",
+        ),
+        (
+            "Michael Every",
+            649,
+            "MacroVoices #557 Michael Every: The Blue Tsunami Lands on Markets... and Geopolitics",
+            "Erik Townsend welcomes Michael Every to discuss the blue tsunami, markets, and geopolitics.",
+        ),
+        (
+            "Michael Howell",
+            801,
+            "Michael Howell: AI CapEx is Sucking Global Liquidity Out of The Monetary System, Q2 2027 is When I Think Liquidity Will Bottom",
+            "Jack Farley interviews Michael Howell about AI CapEx and global liquidity.",
+        ),
+    ]
+    for name, eid, title, notes in kept:
+        ep = _export_appearance(
+            eid, title, evidence="show_notes", show_notes=notes, date="2026-11-01",
+        )
+        assert is_speaking_guest_appearance(name, ep) is True, (name, eid)
+
+
 def test_export_title_evidence_is_not_speaking_guest():
     """Real export tags Moonshots panel billing as evidence=title."""
     for eid, title, date in (
@@ -171,6 +230,33 @@ def test_export_title_evidence_is_not_speaking_guest():
     ):
         ep = _export_appearance(
             eid, title, date=date, podcast="Moonshots with Peter Diamandis", evidence="title",
+        )
+        assert is_speaking_guest_appearance("Sam Altman", ep) is False, title
+
+
+def test_altman_moonshots_topic_and_clip_notes_rejected():
+    """Topic framing / clip framing of Altman is not an on-show appearance."""
+    rejected = [
+        (
+            249,
+            "Pope Leo vs. AI, GPT 5.5 Beats Claude, and Sam Altman Walks Back Job Apocalypse | EP #259",
+            "The panel discusses Sam Altman's views and reacts to his comments this week.",
+        ),
+        (
+            431,
+            "Sam Altman: Singularity Slow-Down, Emad Runs 18 Grokbots, Waymo Slashes Hardware 83% | EP #283",
+            "Peter and the mates react to Sam Altman's warning and play a clip of Sam Altman.",
+        ),
+        (
+            561,
+            "Why Altman Says \"Accept Some Bad Things Happening\" and What It Means for AI Safety | MOONSHOTS #301",
+            "A video of Sam Altman is played while the panel talks about AI safety.",
+        ),
+    ]
+    for eid, title, notes in rejected:
+        ep = _export_appearance(
+            eid, title, podcast="Moonshots with Peter Diamandis",
+            evidence="show_notes", show_notes=notes,
         )
         assert is_speaking_guest_appearance("Sam Altman", ep) is False, title
 

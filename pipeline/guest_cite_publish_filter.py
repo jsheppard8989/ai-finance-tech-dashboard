@@ -62,37 +62,6 @@ _NON_SPEAKING_EVIDENCE = frozenset({
     "mention",
 })
 
-# Show-notes / intro language that presents the person as on the show.
-_GUEST_PRESENTATION_RE = re.compile(
-    r"(?:"
-    r"my guests?(?:\s+today)?\s+(?:is|are)\b|"
-    r"our guests?(?:\s+today)?\s+(?:is|are)\b|"
-    r"today'?s guests?\b|"
-    r"i sit down with\b|"
-    r"sitting down with\b|"
-    r"joined by\b|"
-    r"joining (?:us|me)\b|"
-    r"with guests?\b|"
-    r"interview(?:s|ed|ing)?\s+with\b|"
-    r"welcomes?\b|"
-    r"talk(?:s|ing)?\s+(?:with|to)\b"
-    r")",
-    re.I,
-)
-# Show-notes language for discuss-only / clip-only (not a speaking appearance).
-_DISCUSSED_OR_CLIP_RE = re.compile(
-    r"(?:"
-    r"plays?\s+(?:a\s+)?clip\b|"
-    r"clip\s+of\b|"
-    r"discuss(?:es|ed|ing)?\b|"
-    r"talks?\s+about\b|"
-    r"mentions?\b|"
-    r"reacts?\s+to\b"
-    r")",
-    re.I,
-)
-
-
 def name_listed_in_episode_title(name: str, title: str) -> bool:
     """Stricter than guest_check.name_in_text for optional diagnostics.
 
@@ -112,20 +81,71 @@ def name_listed_in_episode_title(name: str, title: str) -> bool:
     return name_in_text(name, title, ratio=0.92)
 
 
+def _name_regex(name: str) -> str:
+    """Regex fragment for a person name with flexible whitespace between tokens."""
+    parts = _tokens(name)
+    if not parts:
+        return ""
+    return r"\s+".join(re.escape(p) for p in parts)
+
+
 def _notes_present_as_guest(name: str, notes: str) -> bool:
-    """True when show notes / intros frame the person as the guest or interviewee."""
+    """True when show notes frame this person as on the show (guest/participant).
+
+    Looks for guest/participant framing near the name: sits/sit/sitting down with,
+    joined by / joins, guest, welcome, in conversation with, interview, with <name>,
+    or a co-recorded panel list ("A, B, and C … record"). A bare "discuss" later in
+    the sentence does not cancel guest framing.
+    """
     if not (notes or "").strip() or not name_in_text(name, notes):
         return False
-    return bool(_GUEST_PRESENTATION_RE.search(notes))
+    np = _name_regex(name)
+    if not np:
+        return False
+    patterns = (
+        rf"sits?\s+down\s+with\b(?:(?!\.).){{0,80}}{np}",
+        rf"sitting\s+down\s+with\b(?:(?!\.).){{0,80}}{np}",
+        rf"joined\s+by\b(?:(?!\.).){{0,60}}{np}",
+        rf"\bjoins?\b(?:(?!\.).){{0,40}}{np}",
+        rf"{np}\s+joins\b",
+        rf"in\s+conversation\s+with\b(?:(?!\.).){{0,60}}{np}",
+        rf"interview(?:s|ed|ing)?\s+(?:with\s+)?{np}",
+        rf"welcomes?\b(?:(?!\.).){{0,40}}{np}",
+        rf"(?:my|our|today'?s)\s+guests?\b(?:(?!\.).){{0,80}}{np}",
+        rf"\bguests?\b(?:(?!\.).){{0,40}}{np}",
+        rf"\bwith\s+{np}\b",
+        # Co-hosts / emergency panels: "Jordan Schneider, Dylan Patel, and … record"
+        rf"{np}\s*,\s*.{{0,120}}\brecords?\b",
+        rf"{np}\s+and\s+.{{0,100}}\brecords?\b",
+        rf".{{0,80}}{np}.{{0,80}}\brecords?\b",
+    )
+    return any(re.search(p, notes, re.I | re.S) for p in patterns)
 
 
-def _notes_discussed_or_clip_only(name: str, notes: str) -> bool:
-    """True when notes mention the person only as a topic / clip, not as a guest."""
+def _notes_topic_or_clip_only(name: str, notes: str) -> bool:
+    """True when notes frame this person as a topic / clip, not as a participant.
+
+    Generic 'discuss' anywhere is NOT enough — guest intros often say
+    'sits down with X to discuss Y'. Require topic/clip framing of the name.
+    """
     if not (notes or "").strip() or not name_in_text(name, notes):
         return False
     if _notes_present_as_guest(name, notes):
         return False
-    return bool(_DISCUSSED_OR_CLIP_RE.search(notes))
+    np = _name_regex(name)
+    if not np:
+        return False
+    patterns = (
+        rf"discuss(?:es|ed|ing)?\s+{np}(?:'s|\u2019s)?\b",
+        rf"talks?\s+about\s+{np}(?:'s|\u2019s)?\b",
+        rf"mentions?\s+{np}\b",
+        rf"reacts?\s+to\s+{np}(?:'s|\u2019s)?\b",
+        rf"{np}(?:'s|\u2019s)\s+(?:views?|warning|comments?|remarks?)\b",
+        rf"plays?\s+(?:a\s+)?clip\s+of\s+{np}\b",
+        rf"clip\s+of\s+{np}\b",
+        rf"(?:a\s+)?video\s+of\s+{np}\b",
+    )
+    return any(re.search(p, notes, re.I) for p in patterns)
 
 
 def is_speaking_guest_appearance(name: str, episode: dict) -> bool:
@@ -133,9 +153,10 @@ def is_speaking_guest_appearance(name: str, episode: dict) -> bool:
 
     Matches what a real export produces: evidence=show_notes (name in notes/meta,
     speaker_labels usually empty) counts; evidence=title (title billing only) does
-    not. When show_notes text is attached, reject discuss/clip-only language and
-    accept guest-presentation language ("my guest today is", "joined by", …).
-    Confirmed guests and speaker-label matches also count.
+    not. When show_notes text is attached, accept guest/participant framing near
+    the name and reject topic/clip framing of the name. A bare "discuss" in a
+    guest intro does not clear the appearance. Confirmed guests and speaker-label
+    matches also count.
     """
     if not isinstance(episode, dict):
         return False
@@ -170,11 +191,12 @@ def is_speaking_guest_appearance(name: str, episode: dict) -> bool:
     if episode.get("is_speaking_guest") is True or episode.get("spoke_on_episode") is True:
         return True
 
-    # Explicit discuss/clip notes always lose, even if evidence was show_notes.
-    if _notes_discussed_or_clip_only(nm, notes):
-        return False
+    # Guest/participant framing wins even when the sentence later says "to discuss …".
     if _notes_present_as_guest(nm, notes):
         return True
+    # Topic / clip framing of this person (not a bare "discuss" elsewhere).
+    if _notes_topic_or_clip_only(nm, notes):
+        return False
 
     evidence = str(episode.get("evidence") or "").strip().lower()
     if evidence in _NON_SPEAKING_EVIDENCE:
@@ -182,7 +204,7 @@ def is_speaking_guest_appearance(name: str, episode: dict) -> bool:
     if evidence in _SPEAKING_EVIDENCE:
         # Real export shape: evidence=show_notes, empty speaker_labels, often no
         # notes text on the sidecar row. Trust the export classification unless
-        # notes text (above) proved discuss/clip-only.
+        # notes text (above) proved topic/clip-only.
         return True
 
     return False
