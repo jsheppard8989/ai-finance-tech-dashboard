@@ -1,10 +1,10 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-24T23:55:05-06:00",
-  "as_of_date": "2026-12-24",
+  "generated_at": "2026-12-25T05:04:39-06:00",
+  "as_of_date": "2026-12-25",
   "window": {
-    "start": "2026-12-18",
-    "end": "2026-12-24",
+    "start": "2026-12-19",
+    "end": "2026-12-25",
     "days": 7
   },
   "counts": {
@@ -24,12 +24,12 @@
       "carried_forward": true
     },
     "summaries_week": {
-      "value": 7,
+      "value": 5,
       "as_of": "2026-12-24T23:54:47-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
-        "2026-12-18",
-        "2026-12-24"
+        "2026-12-19",
+        "2026-12-25"
       ]
     },
     "summaries_library": {
@@ -38,12 +38,12 @@
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 8,
-      "as_of": "2026-12-24T22:22:20-06:00",
+      "value": 9,
+      "as_of": "2026-12-24T23:56:29-06:00",
       "source": "git history of origin/main",
       "window": [
-        "2026-12-18",
-        "2026-12-24"
+        "2026-12-19",
+        "2026-12-25"
       ]
     }
   },
@@ -56,7 +56,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 10:59 AM CT",
+      "when": "Dec 24",
       "carried_forward": true
     },
     "ditka": {
@@ -67,7 +67,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "2h ago",
+      "when": "Dec 24",
       "carried_forward": true
     },
     "ric": {
@@ -78,7 +78,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 11:01 AM CT"
+      "when": "Dec 24"
     },
     "scout": {
       "now": "published \"Who Pays While $200 Billion of AI Chips Wait for Power? The\u2026\".",
@@ -98,7 +98,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 10:57 AM CT",
+      "when": "Dec 24",
       "carried_forward": true
     },
     "redteam": {
@@ -109,18 +109,18 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 12:54 PM CT",
+      "when": "Dec 24",
       "carried_forward": true
     },
     "tony": {
-      "now": "shipped #1179.",
-      "now_as_of": "2026-12-24T22:40:03-06:00",
+      "now": "shipped #1181.",
+      "now_as_of": "2026-12-24T23:56:29-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "1h ago"
+      "when": "5h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -137,12 +137,12 @@
       "source": "site/data/podcast_summaries.json",
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
-      "value": 7,
+      "value": 5,
       "as_of": "2026-12-24T23:54:47-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-18",
-        "2026-12-24"
+        "2026-12-19",
+        "2026-12-25"
       ]
     },
     "summaries_library": {
@@ -169,12 +169,12 @@
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 8,
-      "as_of": "2026-12-24T22:22:20-06:00",
+      "value": 9,
+      "as_of": "2026-12-24T23:56:29-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-18",
-        "2026-12-24"
+        "2026-12-19",
+        "2026-12-25"
       ]
     }
   },
