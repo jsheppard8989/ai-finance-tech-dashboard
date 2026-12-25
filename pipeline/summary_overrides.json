@@ -4766,7 +4766,15 @@
     ["Amazon’s big-bet process", "Amazon’s major-initiative process"],
     ["Amazon's big-bet process", "Amazon's major-initiative process"],
     ["classic venture bets.", "classic venture investments."],
-    ["Christian Keil says diode has done well by bridging digital to physical", "Christian Keil says Diode has done well by bridging digital to physical"]
+    ["Christian Keil says diode has done well by bridging digital to physical", "Christian Keil says Diode has done well by bridging digital to physical"],
+    ["GPU club doesn't make sense", "GPU glut doesn't make sense"],
+    ["vague in my peak by tweet", "vague in my tweet"],
+    ["what blue owl does", "what Blue Owl does"],
+    ["insanely good- Yeah... at software engineering.", "insanely good at software engineering."],
+    ["launched test GPUs- Yeah... into orbit", "launched test GPUs into orbit"],
+    ["immune and immune response", "immune response"],
+    ["a lot of that that causes", "a lot of that causes"],
+    ["Johnson and Johnson", "Johnson & Johnson"]
   ],
   "global_name_replacements": [
     [
@@ -12216,7 +12224,18 @@
           "He highlights Etched as an example of owning the testing and yield-improvement process."
         ]
       ]
-    }
+    },
+    {"id": 823, "when": {"last_episode_title": "Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Scott Freeman (Monetary Matters) — replace Sarmaya sponsor read with spoken quote.", "set": {"last_proof_snippet": "So we entered, what we would call a risk off macro regime in November."}},
+    {"id": 824, "when": {"last_episode_title": "Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Will Clemente (Monetary Matters) — replace Sarmaya sponsor read with spoken quote.", "set": {"last_proof_snippet": "A lot of the positioning metrics that we look at for Bitcoin specifically are all completely washed out"}},
+    {"id": 833, "when": {"last_episode_title": "Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Jeremy Stern (ILTB EP.506) — replace Ramp sponsor read with spoken quote.", "set": {"last_proof_snippet": "Nabokov, who obviously I find persuasive on this topic, has this thing that you don't experience great art with your heart or even primarily with your brain. You experience it with your back."}},
+    {"id": 836, "when": {"last_episode_title": "Oaktree Gets Ready for the Biggest Debt Wall It’s Ever Seen"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Jared Parker (The Credit Edge) — replace host intro with spoken quote.", "set": {"last_proof_snippet": "It's the biggest number that we at Oaktree have seen in our firm's lifetime."}},
+    {"id": 835, "when": {"last_episode_title": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Neal Stephenson (a16z replay) — fix ASR errors (ARNGR/Neil Stevenson/Snowcrash).", "set": {"last_proof_snippet": "We absolutely do not need AR and VR in order to build the Metaverse. Today we're revisiting the conversation from 2022 with Neal Stephenson, the author who coined the term Metaverse in Snow Crash, three decades earlier."}},
+    {"id": 834, "when": {"last_episode_title": "Healthcare Hedge Fund Manager & Former Cancer Researcher Sees AI Drug Discovery Bubble | Dr. Jay Rao"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Dr. Jay Rao (Monetary Matters) — replace cold-open snippet with spoken quote. Do not alter 'carrying' elsewhere.", "set": {"last_proof_snippet": "And so that part of the sector, the defensive part of the sector has acted extremely well as a counterweight to AI volatility."}},
+    {"id": 828, "when": {"last_episode_title": "From Xbox to Roblox: The New Rules of Consumer AI"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Manuel Bronstein (a16z) — fix ASR errors in quote ('product, slap, and our products' -> 'product slop on our products').", "set": {"last_proof_snippet": "The fact that we all can create doesn't mean that we all can create amazing stuff. With You Can Code Everything, we're getting kind of product slop on our products. I think that taste is really important."}},
+    {"id": 832, "when": {"last_episode_title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Sergey Levine (Dwarkesh) — fix surname typo 'Sergey Levin,' -> 'Sergey Levine,'.", "set": {"last_proof_snippet": "Today I'm chatting with Sergey Levine, who is a professor of computer science at UC Berkeley and one of the co-founders of Physical Intelligence, which is a robotics model company."}},
+    {"id": 825, "when": {"last_episode_title": "The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Ronnie Chatterji (a16z) — capitalize 'inside open AI' -> 'inside OpenAI'.", "set": {"last_proof_snippet": "The path to AGI runs through enterprise, we saw basically a transformation inside OpenAI where the technical parts of the org and the non-technical parts of the org, marketing, finance, they got to equal levels."}},
+    {"id": 814, "when": {"last_episode_title": "Grand Theft Auto"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Julian Lucas (ChinaTalk) — fix 'China Talk' -> 'ChinaTalk' and 'resident, perfumer' -> 'resident perfumer'.", "set": {"last_proof_snippet": "GTA on ChinaTalk, this one's for me. We have Julian Lucas, staff writer at the New Yorker, as well as Hannah Murray, ChinaTalk's resident perfumer."}},
+    {"id": 815, "when": {"last_episode_title": "Grand Theft Auto"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Hannah Murray (ChinaTalk) — fix 'China Talk' -> 'ChinaTalk' and 'resident, perfumer' -> 'resident perfumer'.", "set": {"last_proof_snippet": "GTA on ChinaTalk, this one's for me. We have Julian Lucas, staff writer at the New Yorker, as well as Hannah Murray, ChinaTalk's resident perfumer."}}
   ],
   "pundit_merges": [
     {
