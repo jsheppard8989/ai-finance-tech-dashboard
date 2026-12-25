@@ -1,7 +1,7 @@
 {
-  "last_pipeline_run": "2026-12-24T23:54:47.248877",
+  "last_pipeline_run": "2026-12-25T05:14:58.068372",
   "last_steps": {
-    "podcasts_analyzed": 3,
+    "podcasts_analyzed": 0,
     "overton_terms": 292,
     "pundits": 569
   },
