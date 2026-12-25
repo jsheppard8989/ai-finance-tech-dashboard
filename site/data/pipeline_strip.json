@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-24T14:31:32-06:00",
+  "generated_at": "2026-12-24T19:23:00-06:00",
   "as_of_date": "2026-12-24",
   "window": {
     "start": "2026-12-18",
@@ -78,7 +78,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "3h ago"
+      "when": "today 11:01 AM CT"
     },
     "scout": {
       "now": "published \"Who Pays While $200 Billion of AI Chips Wait for Power? The\u2026\".",
@@ -113,14 +113,14 @@
       "carried_forward": true
     },
     "tony": {
-      "now": "shipped #1175.",
-      "now_as_of": "2026-12-24T14:03:03-06:00",
+      "now": "shipped #1176.",
+      "now_as_of": "2026-12-24T14:31:37-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "28m ago"
+      "when": "4h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
