@@ -82,7 +82,7 @@
       "source_type": "podcast",
       "source_name": "Monetary Matters with Jack Farley",
       "source_date": "2026-12-22",
-      "summary": "Dr. Jay Rao says healthcare has been comparatively defensive while biotech has been driven higher by AI-enabled drug discovery narratives and a handful of strong clinical readouts, especially Moderna\u2019s cancer vaccine data in August. He separates large-cap pharma and some services from event-driven biotech, and he says the market has recently rewarded names such as Eli Lilly and Johnson and Johnson.\n\nDr. Jay Rao argues the Moderna example is concrete, not just a story: he says the company sequences tumor and normal tissue, uses an algorithm to identify 34 mismatch cases, and then tries to pick targets most likely to trigger an immune response. He says initial data showed over half of patients benefited from prevention of recurrence versus an active treatment, and he expects the model to resemble a CAR-T-like commercial structure with individualized manufacturing and a near-term regulatory filing.\n\nAt the same time, Dr. Jay Rao warns that AI excitement can create valuation disconnects and bubble-like conditions if companies simply \u201cslap AI\u201d into biotech narratives without durable defensibility. He says the real bottleneck is biology, not software, and that the timeline from drug discovery to market may improve only modestly from 10 to 12 years to about 8 to 9 years over the next decade.\n\nDr. Jay Rao also highlights broader themes in prevention and population health. He points to Grail\u2019s FDA-approved multi-cancer detection test, argues the U.S. system still pays more for treatment than prevention, and says GLP-1 drugs can improve health in ways that may create a virtuous cycle rather than simply reduce healthcare spend. He adds that China is a serious competitive threat in biotech and that proprietary datasets may be the main source of durable margins in individualized therapies.",
+      "summary": "Dr. Jay Rao says healthcare has been comparatively defensive while biotech has been driven higher by AI-enabled drug discovery narratives and a handful of strong clinical readouts, especially Moderna\u2019s cancer vaccine data in August. He separates large-cap pharma and some services from event-driven biotech, and he says the market has recently rewarded names such as Eli Lilly and Johnson & Johnson.\n\nDr. Jay Rao argues the Moderna example is concrete, not just a story: he says the company sequences tumor and normal tissue, uses an algorithm to identify 34 mismatch cases, and then tries to pick targets most likely to trigger an immune response. He says initial data showed over half of patients benefited from prevention of recurrence versus an active treatment, and he expects the model to resemble a CAR-T-like commercial structure with individualized manufacturing and a near-term regulatory filing.\n\nAt the same time, Dr. Jay Rao warns that AI excitement can create valuation disconnects and bubble-like conditions if companies simply \u201cslap AI\u201d into biotech narratives without durable defensibility. He says the real bottleneck is biology, not software, and that the timeline from drug discovery to market may improve only modestly from 10 to 12 years to about 8 to 9 years over the next decade.\n\nDr. Jay Rao also highlights broader themes in prevention and population health. He points to Grail\u2019s FDA-approved multi-cancer detection test, argues the U.S. system still pays more for treatment than prevention, and says GLP-1 drugs can improve health in ways that may create a virtuous cycle rather than simply reduce healthcare spend. He adds that China is a serious competitive threat in biotech and that proprietary datasets may be the main source of durable margins in individualized therapies.",
       "key_takeaway": "AI may modestly speed drug development, but durable biotech winners will be the companies with proprietary data, defensible biology, and real clinical validation.",
       "tickers_mentioned": [
         "LLY"
@@ -97,7 +97,7 @@
       "notable_quotes": [
         {
           "speaker": "Dr. Jay Rao",
-          "quote": "What the Moderna algorithm is identified to do, or is designed to do, is identify those 34 cases where that mismatch has the greatest chance of seeing something positive being presented by the person's own immune system to then elicit immune and immune response that can help kind of fight cancer."
+          "quote": "What the Moderna algorithm is identified to do, or is designed to do, is identify those 34 cases where that mismatch has the greatest chance of seeing something positive being presented by the person's own immune system to then elicit immune response that can help kind of fight cancer."
         },
         {
           "speaker": "Dr. Jay Rao",
@@ -105,7 +105,7 @@
         },
         {
           "speaker": "Dr. Jay Rao",
-          "quote": "But ultimately, it's the biology that has a lot of that that causes the rate limitation here in this process."
+          "quote": "But ultimately, it's the biology that has a lot of that causes the rate limitation here in this process."
         }
       ],
       "publish": true,
@@ -141,11 +141,11 @@
         },
         {
           "speaker": "Jared Friedman",
-          "quote": "It was Christmas break of 2025 was, was the moment when Claude Code got, like, insanely good- Yeah... at software engineering."
+          "quote": "It was Christmas break of 2025 was, was the moment when Claude Code got, like, insanely good at software engineering."
         },
         {
           "speaker": "Jared Friedman",
-          "quote": "They don't have a production size data center, but they've launched test GPUs- Yeah... into orbit to show that it works and is possible, and they've solved the sort of two core technical problems, which is radiation and power in space."
+          "quote": "They don't have a production size data center, but they've launched test GPUs into orbit to show that it works and is possible, and they've solved the sort of two core technical problems, which is radiation and power in space."
         }
       ],
       "publish": true,
@@ -187,11 +187,11 @@
         },
         {
           "speaker": "Jay Goldberg",
-          "quote": "GPU club doesn't make sense unless unless you look at the the changes in the models themselves and the extent to which the models are becoming more efficient at generating tokens with a with a you know a given unit of compute they can pump out more and more tokens."
+          "quote": "GPU glut doesn't make sense unless unless you look at the the changes in the models themselves and the extent to which the models are becoming more efficient at generating tokens with a with a you know a given unit of compute they can pump out more and more tokens."
         },
         {
           "speaker": "Jay Goldberg",
-          "quote": "I tweeted today and I apologize to everybody who got annoyed at me for being very vague in my peak by tweet where I basically said you know consensus is that capex peak is 2027 and and peak doesn't mean that that spending goes down necessarily in 2028 some some people actually have that"
+          "quote": "I tweeted today and I apologize to everybody who got annoyed at me for being very vague in my tweet where I basically said you know consensus is that capex peak is 2027 and and peak doesn't mean that that spending goes down necessarily in 2028 some some people actually have that"
         }
       ],
       "publish": true,
@@ -299,7 +299,7 @@
       "notable_quotes": [
         {
           "speaker": "Marc Lipschultz",
-          "quote": "If I can give you what we kind of call the three P's of what blue owl does, which is predictability, privacy, and partnership."
+          "quote": "If I can give you what we kind of call the three P's of what Blue Owl does, which is predictability, privacy, and partnership."
         },
         {
           "speaker": "Marc Lipschultz",

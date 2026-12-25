@@ -1840,7 +1840,7 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "Monetary Matters with Jack Farley",
       "source_date": "2026-12-22",
-      "summary": "Dr. Jay Rao says healthcare has been comparatively defensive while biotech has been driven higher by AI-enabled drug discovery narratives and a handful of strong clinical readouts, especially Moderna\u2019s cancer vaccine data in August. He separates large-cap pharma and some services from event-driven biotech, and he says the market has recently rewarded names such as Eli Lilly and Johnson and Johnson.\n\nDr. Jay Rao argues the Moderna example is concrete, not just a story: he says the company sequences tumor and normal tissue, uses an algorithm to identify 34 mismatch cases, and then tries to pick targets most likely to trigger an immune response. He says initial data showed over half of patients benefited from prevention of recurrence versus an active treatment, and he expects the model to resemble a CAR-T-like commercial structure with individualized manufacturing and a near-term regulatory filing.\n\nAt the same time, Dr. Jay Rao warns that AI excitement can create valuation disconnects and bubble-like conditions if companies simply \u201cslap AI\u201d into biotech narratives without durable defensibility. He says the real bottleneck is biology, not software, and that the timeline from drug discovery to market may improve only modestly from 10 to 12 years to about 8 to 9 years over the next decade.\n\nDr. Jay Rao also highlights broader themes in prevention and population health. He points to Grail\u2019s FDA-approved multi-cancer detection test, argues the U.S. system still pays more for treatment than prevention, and says GLP-1 drugs can improve health in ways that may create a virtuous cycle rather than simply reduce healthcare spend. He adds that China is a serious competitive threat in biotech and that proprietary datasets may be the main source of durable margins in individualized therapies.",
+      "summary": "Dr. Jay Rao says healthcare has been comparatively defensive while biotech has been driven higher by AI-enabled drug discovery narratives and a handful of strong clinical readouts, especially Moderna\u2019s cancer vaccine data in August. He separates large-cap pharma and some services from event-driven biotech, and he says the market has recently rewarded names such as Eli Lilly and Johnson & Johnson.\n\nDr. Jay Rao argues the Moderna example is concrete, not just a story: he says the company sequences tumor and normal tissue, uses an algorithm to identify 34 mismatch cases, and then tries to pick targets most likely to trigger an immune response. He says initial data showed over half of patients benefited from prevention of recurrence versus an active treatment, and he expects the model to resemble a CAR-T-like commercial structure with individualized manufacturing and a near-term regulatory filing.\n\nAt the same time, Dr. Jay Rao warns that AI excitement can create valuation disconnects and bubble-like conditions if companies simply \u201cslap AI\u201d into biotech narratives without durable defensibility. He says the real bottleneck is biology, not software, and that the timeline from drug discovery to market may improve only modestly from 10 to 12 years to about 8 to 9 years over the next decade.\n\nDr. Jay Rao also highlights broader themes in prevention and population health. He points to Grail\u2019s FDA-approved multi-cancer detection test, argues the U.S. system still pays more for treatment than prevention, and says GLP-1 drugs can improve health in ways that may create a virtuous cycle rather than simply reduce healthcare spend. He adds that China is a serious competitive threat in biotech and that proprietary datasets may be the main source of durable margins in individualized therapies.",
       "key_takeaway": "AI may modestly speed drug development, but durable biotech winners will be the companies with proprietary data, defensible biology, and real clinical validation.",
       "tickers_mentioned": [
         "LLY"
@@ -1855,7 +1855,7 @@ const dashboardData = {
       "notable_quotes": [
         {
           "speaker": "Dr. Jay Rao",
-          "quote": "What the Moderna algorithm is identified to do, or is designed to do, is identify those 34 cases where that mismatch has the greatest chance of seeing something positive being presented by the person's own immune system to then elicit immune and immune response that can help kind of fight cancer."
+          "quote": "What the Moderna algorithm is identified to do, or is designed to do, is identify those 34 cases where that mismatch has the greatest chance of seeing something positive being presented by the person's own immune system to then elicit immune response that can help kind of fight cancer."
         },
         {
           "speaker": "Dr. Jay Rao",
@@ -1863,7 +1863,7 @@ const dashboardData = {
         },
         {
           "speaker": "Dr. Jay Rao",
-          "quote": "But ultimately, it's the biology that has a lot of that that causes the rate limitation here in this process."
+          "quote": "But ultimately, it's the biology that has a lot of that causes the rate limitation here in this process."
         }
       ],
       "publish": true,
@@ -1899,11 +1899,11 @@ const dashboardData = {
         },
         {
           "speaker": "Jared Friedman",
-          "quote": "It was Christmas break of 2025 was, was the moment when Claude Code got, like, insanely good- Yeah... at software engineering."
+          "quote": "It was Christmas break of 2025 was, was the moment when Claude Code got, like, insanely good at software engineering."
         },
         {
           "speaker": "Jared Friedman",
-          "quote": "They don't have a production size data center, but they've launched test GPUs- Yeah... into orbit to show that it works and is possible, and they've solved the sort of two core technical problems, which is radiation and power in space."
+          "quote": "They don't have a production size data center, but they've launched test GPUs into orbit to show that it works and is possible, and they've solved the sort of two core technical problems, which is radiation and power in space."
         }
       ],
       "publish": true,
@@ -1945,11 +1945,11 @@ const dashboardData = {
         },
         {
           "speaker": "Jay Goldberg",
-          "quote": "GPU club doesn't make sense unless unless you look at the the changes in the models themselves and the extent to which the models are becoming more efficient at generating tokens with a with a you know a given unit of compute they can pump out more and more tokens."
+          "quote": "GPU glut doesn't make sense unless unless you look at the the changes in the models themselves and the extent to which the models are becoming more efficient at generating tokens with a with a you know a given unit of compute they can pump out more and more tokens."
         },
         {
           "speaker": "Jay Goldberg",
-          "quote": "I tweeted today and I apologize to everybody who got annoyed at me for being very vague in my peak by tweet where I basically said you know consensus is that capex peak is 2027 and and peak doesn't mean that that spending goes down necessarily in 2028 some some people actually have that"
+          "quote": "I tweeted today and I apologize to everybody who got annoyed at me for being very vague in my tweet where I basically said you know consensus is that capex peak is 2027 and and peak doesn't mean that that spending goes down necessarily in 2028 some some people actually have that"
         }
       ],
       "publish": true,
@@ -2066,7 +2066,7 @@ const dashboardData = {
       "notable_quotes": [
         {
           "speaker": "Marc Lipschultz",
-          "quote": "If I can give you what we kind of call the three P's of what blue owl does, which is predictability, privacy, and partnership."
+          "quote": "If I can give you what we kind of call the three P's of what Blue Owl does, which is predictability, privacy, and partnership."
         },
         {
           "speaker": "Marc Lipschultz",
@@ -31818,11 +31818,11 @@ const dashboardData = {
         },
         {
           "speaker": "Jay Goldberg",
-          "quote": "GPU club doesn't make sense unless unless you look at the the changes in the models themselves and the extent to which the models are becoming more efficient at generating tokens with a with a you know a given unit of compute they can pump out more and more tokens."
+          "quote": "GPU glut doesn't make sense unless unless you look at the the changes in the models themselves and the extent to which the models are becoming more efficient at generating tokens with a with a you know a given unit of compute they can pump out more and more tokens."
         },
         {
           "speaker": "Jay Goldberg",
-          "quote": "I tweeted today and I apologize to everybody who got annoyed at me for being very vague in my peak by tweet where I basically said you know consensus is that capex peak is 2027 and and peak doesn't mean that that spending goes down necessarily in 2028 some some people actually have that"
+          "quote": "I tweeted today and I apologize to everybody who got annoyed at me for being very vague in my tweet where I basically said you know consensus is that capex peak is 2027 and and peak doesn't mean that that spending goes down necessarily in 2028 some some people actually have that"
         }
       ],
       "episode_release_date": "2026-12-21",
@@ -31861,11 +31861,11 @@ const dashboardData = {
         },
         {
           "speaker": "Jared Friedman",
-          "quote": "It was Christmas break of 2025 was, was the moment when Claude Code got, like, insanely good- Yeah... at software engineering."
+          "quote": "It was Christmas break of 2025 was, was the moment when Claude Code got, like, insanely good at software engineering."
         },
         {
           "speaker": "Jared Friedman",
-          "quote": "They don't have a production size data center, but they've launched test GPUs- Yeah... into orbit to show that it works and is possible, and they've solved the sort of two core technical problems, which is radiation and power in space."
+          "quote": "They don't have a production size data center, but they've launched test GPUs into orbit to show that it works and is possible, and they've solved the sort of two core technical problems, which is radiation and power in space."
         }
       ],
       "episode_release_date": "2026-12-21",
@@ -31992,7 +31992,7 @@ const dashboardData = {
       "notable_quotes": [
         {
           "speaker": "Marc Lipschultz",
-          "quote": "If I can give you what we kind of call the three P's of what blue owl does, which is predictability, privacy, and partnership."
+          "quote": "If I can give you what we kind of call the three P's of what Blue Owl does, which is predictability, privacy, and partnership."
         },
         {
           "speaker": "Marc Lipschultz",
@@ -32021,7 +32021,7 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "Monetary Matters with Jack Farley",
       "source_date": "2026-12-22",
-      "summary": "Dr. Jay Rao says healthcare has been comparatively defensive while biotech has been driven higher by AI-enabled drug discovery narratives and a handful of strong clinical readouts, especially Moderna\u2019s cancer vaccine data in August. He separates large-cap pharma and some services from event-driven biotech, and he says the market has recently rewarded names such as Eli Lilly and Johnson and Johnson.\n\nDr. Jay Rao argues the Moderna example is concrete, not just a story: he says the company sequences tumor and normal tissue, uses an algorithm to identify 34 mismatch cases, and then tries to pick targets most likely to trigger an immune response. He says initial data showed over half of patients benefited from prevention of recurrence versus an active treatment, and he expects the model to resemble a CAR-T-like commercial structure with individualized manufacturing and a near-term regulatory filing.\n\nAt the same time, Dr. Jay Rao warns that AI excitement can create valuation disconnects and bubble-like conditions if companies simply \u201cslap AI\u201d into biotech narratives without durable defensibility. He says the real bottleneck is biology, not software, and that the timeline from drug discovery to market may improve only modestly from 10 to 12 years to about 8 to 9 years over the next decade.\n\nDr. Jay Rao also highlights broader themes in prevention and population health. He points to Grail\u2019s FDA-approved multi-cancer detection test, argues the U.S. system still pays more for treatment than prevention, and says GLP-1 drugs can improve health in ways that may create a virtuous cycle rather than simply reduce healthcare spend. He adds that China is a serious competitive threat in biotech and that proprietary datasets may be the main source of durable margins in individualized therapies.",
+      "summary": "Dr. Jay Rao says healthcare has been comparatively defensive while biotech has been driven higher by AI-enabled drug discovery narratives and a handful of strong clinical readouts, especially Moderna\u2019s cancer vaccine data in August. He separates large-cap pharma and some services from event-driven biotech, and he says the market has recently rewarded names such as Eli Lilly and Johnson & Johnson.\n\nDr. Jay Rao argues the Moderna example is concrete, not just a story: he says the company sequences tumor and normal tissue, uses an algorithm to identify 34 mismatch cases, and then tries to pick targets most likely to trigger an immune response. He says initial data showed over half of patients benefited from prevention of recurrence versus an active treatment, and he expects the model to resemble a CAR-T-like commercial structure with individualized manufacturing and a near-term regulatory filing.\n\nAt the same time, Dr. Jay Rao warns that AI excitement can create valuation disconnects and bubble-like conditions if companies simply \u201cslap AI\u201d into biotech narratives without durable defensibility. He says the real bottleneck is biology, not software, and that the timeline from drug discovery to market may improve only modestly from 10 to 12 years to about 8 to 9 years over the next decade.\n\nDr. Jay Rao also highlights broader themes in prevention and population health. He points to Grail\u2019s FDA-approved multi-cancer detection test, argues the U.S. system still pays more for treatment than prevention, and says GLP-1 drugs can improve health in ways that may create a virtuous cycle rather than simply reduce healthcare spend. He adds that China is a serious competitive threat in biotech and that proprietary datasets may be the main source of durable margins in individualized therapies.",
       "key_takeaway": "AI may modestly speed drug development, but durable biotech winners will be the companies with proprietary data, defensible biology, and real clinical validation.",
       "tickers_mentioned": [
         "LLY"
@@ -32036,7 +32036,7 @@ const dashboardData = {
       "notable_quotes": [
         {
           "speaker": "Dr. Jay Rao",
-          "quote": "What the Moderna algorithm is identified to do, or is designed to do, is identify those 34 cases where that mismatch has the greatest chance of seeing something positive being presented by the person's own immune system to then elicit immune and immune response that can help kind of fight cancer."
+          "quote": "What the Moderna algorithm is identified to do, or is designed to do, is identify those 34 cases where that mismatch has the greatest chance of seeing something positive being presented by the person's own immune system to then elicit immune response that can help kind of fight cancer."
         },
         {
           "speaker": "Dr. Jay Rao",
@@ -32044,7 +32044,7 @@ const dashboardData = {
         },
         {
           "speaker": "Dr. Jay Rao",
-          "quote": "But ultimately, it's the biology that has a lot of that that causes the rate limitation here in this process."
+          "quote": "But ultimately, it's the biology that has a lot of that causes the rate limitation here in this process."
         }
       ],
       "episode_release_date": "2026-12-22",
@@ -81097,7 +81097,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-18T07:19:01.122555",
     "updated_at": "2026-12-18 13:19:01",
-    "episode_evidence": "Marc Lipschultz: If I can give you what we kind of call the three P's of what blue owl does, which is predictability, privacy, and partnership.\nMarc Lipschultz: And if I can give you those three things, then high quality users of capital should be willing to pay a premium for them.\nMarc Lipschultz: Here's where we are. Interest rates are higher, not lower. Spreads are higher, not lower. Defaults are the only thing that for us and our firm. And again, generally speaking, across the well-managed large cap lenders, are the only thing that are not higher.\nMarc Lipschultz: the $40 billion GPU financing for SpaceX, you know, which is just syndicated today. And I think the equity trunch or the lowest rated bonds were at like 8.5% which, again, they're an amazing company.\nMarc Lipschultz: If you took all the data centers in the country today, aggregated, they use less water than the car washes.",
+    "episode_evidence": "Marc Lipschultz: If I can give you what we kind of call the three P's of what Blue Owl does, which is predictability, privacy, and partnership.\nMarc Lipschultz: And if I can give you those three things, then high quality users of capital should be willing to pay a premium for them.\nMarc Lipschultz: Here's where we are. Interest rates are higher, not lower. Spreads are higher, not lower. Defaults are the only thing that for us and our firm. And again, generally speaking, across the well-managed large cap lenders, are the only thing that are not higher.\nMarc Lipschultz: the $40 billion GPU financing for SpaceX, you know, which is just syndicated today. And I think the equity trunch or the lowest rated bonds were at like 8.5% which, again, they're an amazing company.\nMarc Lipschultz: If you took all the data centers in the country today, aggregated, they use less water than the car washes.",
     "falsification_tracks": [
       "By 2027-12-31, Blue Owl\u2019s 10-K must still show real assets near 30% of assets and not a materially lower mix; if the share falls below 25%, the thesis that the segment is a major durable engine is weakened. Source: Blue Owl 10-K.",
       "By 2027-06-30, default rates for well-managed large-cap private lenders must remain at or below 2.0% annualized while trouble-loan ratios do not spike above 5.0%; if both move materially higher, the credit setup described in the episode is broken. Source: S&P LCD / Moody\u2019s private credit study.",
@@ -81268,7 +81268,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-21T12:29:18.009684",
     "updated_at": "2026-12-21 18:29:18",
-    "episode_evidence": "Jared Friedman: We've blown past four million lines of code. Yeah. So we wrote way more code in the last nine months than we wrote in the first twenty years.\nJared Friedman: Probably the beginning of this year. Okay. It's around the same-- It's basically around the time that this graph like takes off and goes- Yeah... exponential, right?\nJared Friedman: It was Christmas break of 2025 was, was the moment when Claude Code got, like, insanely good- Yeah... at software engineering.\nJared Friedman: The way that we track it is we look at the percentage of the latest batch that is using the tool as their primary way for getting that work done.\nJared Friedman: One of the areas that is relatively new for us but that we've been pushing hard on in the last few months we haven't really talked about this much is, um, open source models, post-training, fine-tuning, and running our own inference.",
+    "episode_evidence": "Jared Friedman: We've blown past four million lines of code. Yeah. So we wrote way more code in the last nine months than we wrote in the first twenty years.\nJared Friedman: Probably the beginning of this year. Okay. It's around the same-- It's basically around the time that this graph like takes off and goes- Yeah... exponential, right?\nJared Friedman: It was Christmas break of 2025 was, was the moment when Claude Code got, like, insanely good at software engineering.\nJared Friedman: The way that we track it is we look at the percentage of the latest batch that is using the tool as their primary way for getting that work done.\nJared Friedman: One of the areas that is relatively new for us but that we've been pushing hard on in the last few months we haven't really talked about this much is, um, open source models, post-training, fine-tuning, and running our own inference.",
     "falsification_tracks": [
       "By Dec. 31, 2026, YC internal repo statistics and engineering reporting must still show a cumulative increase above 4,000,000 lines of code since the start of 2026; if growth stalls below that level, the AI-driven productivity thesis is weakened. Source: YC internal engineering reporting.",
       "By the end of Summer 2026 batch reporting, at least 10% of YC companies must show $2 million or more in ARR within the three-month batch window; if the share is below 10%, the accelerated batch-growth claim is not holding. Source: YC batch company metrics.",
@@ -81343,7 +81343,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-21T14:06:34.688598",
     "updated_at": "2026-12-21 20:06:34",
-    "episode_evidence": "Ben Bajarin: So that is in in normal times, that's what we call a beat and raise in normal times in AI times that's not good enough apparently stock is off after hours and it was off more after the call.\nBen Bajarin: one gross margin came down a little bit and I don't know how much that matters it's down a point hundred basis points roughly and they kind of they kind of implied that it would continue that way for the next few quarters.\nBen Bajarin: They also dropped a couple of nuggets in terms of LTAs and different demand mix. They said they've got a customer for HPM5 so I want us to speculate who that is.\nJay Goldberg: GPU club doesn't make sense unless unless you look at the the changes in the models themselves and the extent to which the models are becoming more efficient at generating tokens with a with a you know a given unit of compute they can pump out more and more tokens.\nJay Goldberg: the launch that new model and it will be much cheaper than the last one and that that will be the big tell because if you look at the data if you sort of compare anthropic pricing to their usage",
+    "episode_evidence": "Ben Bajarin: So that is in in normal times, that's what we call a beat and raise in normal times in AI times that's not good enough apparently stock is off after hours and it was off more after the call.\nBen Bajarin: one gross margin came down a little bit and I don't know how much that matters it's down a point hundred basis points roughly and they kind of they kind of implied that it would continue that way for the next few quarters.\nBen Bajarin: They also dropped a couple of nuggets in terms of LTAs and different demand mix. They said they've got a customer for HPM5 so I want us to speculate who that is.\nJay Goldberg: GPU glut doesn't make sense unless unless you look at the the changes in the models themselves and the extent to which the models are becoming more efficient at generating tokens with a with a you know a given unit of compute they can pump out more and more tokens.\nJay Goldberg: the launch that new model and it will be much cheaper than the last one and that that will be the big tell because if you look at the data if you sort of compare anthropic pricing to their usage",
     "falsification_tracks": [
       "By 2027-06-30, Micron gross margin is flat-to-up versus the prior quarter in its 10-Q, which would contradict the idea that margin weakness remains the dominant near-term overhang.",
       "By 2027-12-31, Micron or the HBM5 customer names the buyer in a filing, release, or investor presentation and it is neither Google nor AMD, which would falsify the episode\u2019s HBM5 speculation; source: Micron 8-K or customer press release.",
@@ -81455,7 +81455,7 @@ const dashboardData = {
         "risk": "A rerating risk exists if growth slows, obesity/diabetes expectations normalize, or the market rotates away from defensives into more speculative biotech risk."
       },
       "JNJ": {
-        "rationale": "Johnson and Johnson is mentioned alongside Eli Lilly as a pharma leader in the defensive pocket of healthcare, which suggests the market is rewarding scale, resilience, and more visible earnings power.",
+        "rationale": "Johnson & Johnson is mentioned alongside Eli Lilly as a pharma leader in the defensive pocket of healthcare, which suggests the market is rewarding scale, resilience, and more visible earnings power.",
         "positioning": "Watch",
         "risk": "The thesis weakens if the defensive premium fades or if diversified healthcare exposure stops outperforming more cyclical biotech names during risk-off periods."
       }
@@ -81478,7 +81478,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-22T14:12:28.135880",
     "updated_at": "2026-12-22 20:12:28",
-    "episode_evidence": "Dr. Jay Rao: There was a sort of frame shift change in biotech that happened with Moderna's cancer vaccine data that happened in August.\nDr. Jay Rao: What the Moderna algorithm is identified to do, or is designed to do, is identify those 34 cases where that mismatch has the greatest chance of seeing something positive being presented by the person's own immune system to then elicit immune and immune response that can help kind of fight cancer.\nDr. Jay Rao: Most drugs fail, like the vast majority of drugs that are entered into human testing do not succeed.\nDr. Jay Rao: But ultimately, it's the biology that has a lot of that that causes the rate limitation here in this process.\nDr. Jay Rao: it was the approval of the first multi-cancer detection test by the FDA and that was a test by a company called Grail.",
+    "episode_evidence": "Dr. Jay Rao: There was a sort of frame shift change in biotech that happened with Moderna's cancer vaccine data that happened in August.\nDr. Jay Rao: What the Moderna algorithm is identified to do, or is designed to do, is identify those 34 cases where that mismatch has the greatest chance of seeing something positive being presented by the person's own immune system to then elicit immune response that can help kind of fight cancer.\nDr. Jay Rao: Most drugs fail, like the vast majority of drugs that are entered into human testing do not succeed.\nDr. Jay Rao: But ultimately, it's the biology that has a lot of that causes the rate limitation here in this process.\nDr. Jay Rao: it was the approval of the first multi-cancer detection test by the FDA and that was a test by a company called Grail.",
     "falsification_tracks": [
       "By Dec. 31, 2027, at least 2 independent phase 3 or registrational oncology programs cited as AI-enabled should have positive primary endpoints; if fewer than 2 do, the claim that AI is materially accelerating drug discovery is weakened. Source: ClinicalTrials.gov and FDA briefing materials.",
       "By Mar. 31, 2027, Grail should show at least 1 published prospective real-world validation dataset with sensitivity and specificity above 90% for a defined multi-cancer panel; if either metric is below 90%, the prevention/early-detection scaling thesis weakens. Source: FDA review documents or peer-reviewed publication.",
@@ -82775,7 +82775,7 @@ const dashboardData = {
     "mention_score_decayed": 0.98,
     "last_main_idea": "Jared Parker says $1.7 trillion of debt matures over the next three years, and he calls that the biggest number Oaktree has seen in its firm\u2019s lifetime.",
     "last_proof_cite": "The Credit Edge by Bloomberg Intelligence \u2022 2026-12-23 \u2022 Oaktree Gets Ready for the Biggest Debt Wall It\u2019s Ever Seen",
-    "last_proof_snippet": "Speaker 1: My name is James Crombie. I'm a senior editor at Bloomberg. Speaker 2: And I'm Nige Sabaluku, a senior analyst at Bloomberg Intelligence.",
+    "last_proof_snippet": "It's the biggest number that we at Oaktree have seen in our firm's lifetime.",
     "supporting_takeaway": "Jared Parker says roughly half of the maturity wall is in direct lending and roughly half is in high yield and leveraged loans, which leaves about 70% effectively B- or lower.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -82802,7 +82802,7 @@ const dashboardData = {
     "mention_score_decayed": 0.98,
     "last_main_idea": "Neal Stephenson\u2019s key claim is that the metaverse will succeed only if creators get integrated payments, provenance, and interoperability across major game ecosystems.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-23 \u2022 REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
-    "last_proof_snippet": "We absolutely do not need ARNGR, the more they'll murder us. Today we're revisiting the conversation from 2022 with Neil Stevenson, the author who coined the term Metaverse in Snowcrash, three decades earlier.",
+    "last_proof_snippet": "We absolutely do not need AR and VR in order to build the Metaverse. Today we're revisiting the conversation from 2022 with Neal Stephenson, the author who coined the term Metaverse in Snow Crash, three decades earlier.",
     "supporting_takeaway": "Neal Stephenson says the closest existing examples are games like Fortnite, Roblox, and Minecraft, because they already put many people into shared spaces with meaningful revenue generation.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -82829,7 +82829,7 @@ const dashboardData = {
     "mention_score_decayed": 0.98,
     "last_main_idea": "AI may modestly speed drug development, but durable biotech winners will be the companies with proprietary data, defensible biology, and real clinical validation.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-22 \u2022 Healthcare Hedge Fund Manager & Former Cancer Researcher Sees AI Drug Discovery Bubble | Dr. Jay Rao",
-    "last_proof_snippet": "There have been comments about carrying all disease in 10 years and whatnot.",
+    "last_proof_snippet": "And so that part of the sector, the defensive part of the sector has acted extremely well as a counterweight to AI volatility.",
     "supporting_takeaway": "Dr. Jay Rao says biotech outperformed because AI-enabled drug discovery narratives and durable innovation themes became much more prominent this year.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -82856,7 +82856,7 @@ const dashboardData = {
     "mention_score_decayed": 0.98,
     "last_main_idea": "AI will commoditize much of informational writing, but premium media that preserves human voice, provenance, and profile-based authenticity may become more valuable.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-22 \u2022 Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]",
-    "last_proof_snippet": "Ramp is the only platform built to make your finance the leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
+    "last_proof_snippet": "Nabokov, who obviously I find persuasive on this topic, has this thing that you don't experience great art with your heart or even primarily with your brain. You experience it with your back.",
     "supporting_takeaway": "Jeremy Stern says Tolstoy\u2019s artistic greatness came from his detailed depiction of life, while his grand theorizing made him less successful as a thinker.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -82883,7 +82883,7 @@ const dashboardData = {
     "mention_score_decayed": 0.95,
     "last_main_idea": "Robotics will likely compound fastest through deployed-robot data loops that improve real-world outcomes, with early wins in constrained, high-value tasks before broad consumer automation.",
     "last_proof_cite": "Dwarkesh Podcast \u2022 2026-12-22 \u2022 Sergey Levine \u2013 Will we unlock general-purpose robotics in 2027?",
-    "last_proof_snippet": "Today I'm chatting with Sergey Levin, who is a professor of computer science at UC Berkeley and one of the co-founders of Physical Intelligence, which is a robotics model company.",
+    "last_proof_snippet": "Today I'm chatting with Sergey Levine, who is a professor of computer science at UC Berkeley and one of the co-founders of Physical Intelligence, which is a robotics model company.",
     "supporting_takeaway": "Sergey Levine says there is no internet of robot data to scrape, so deployed robots will be the most plentiful source of learning data.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -82964,7 +82964,7 @@ const dashboardData = {
     "mention_score_decayed": 0.93,
     "last_main_idea": "Consumer AI winners will combine creation and intelligence inside the product while using trust, permissions, and recommendation systems to turn creation into entertainment and utility.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-21 \u2022 From Xbox to Roblox: The New Rules of Consumer AI",
-    "last_proof_snippet": "The fact that we all can create doesn't mean that we all can create amazing stuff. With you can code everything, we're getting kind of product, slap, and our products. I think that taste is really important.",
+    "last_proof_snippet": "The fact that we all can create doesn't mean that we all can create amazing stuff. With You Can Code Everything, we're getting kind of product slop on our products. I think that taste is really important.",
     "supporting_takeaway": "Manuel Bronstein says product taste and judgment matter more, not less, because AI makes it easier to build almost anything, including features users may not need.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -82991,7 +82991,7 @@ const dashboardData = {
     "mention_score_decayed": 0.93,
     "last_main_idea": "AI\u2019s enterprise value depends on leadership, integration, and real-cost measurement, with adoption concentrated among the deepest users rather than the broadest.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-20 \u2022 The Path to AGI Runs Through the Enterprise | OpenAI\u2019s Ronnie Chatterji",
-    "last_proof_snippet": "The path to AGI runs through enterprise, we saw basically a transformation inside open AI where the technical parts of the org and the non-technical parts of the org, marketing, finance, they got to equal levels.",
+    "last_proof_snippet": "The path to AGI runs through enterprise, we saw basically a transformation inside OpenAI where the technical parts of the org and the non-technical parts of the org, marketing, finance, they got to equal levels.",
     "supporting_takeaway": "Ronnie Chatterji says OpenAI\u2019s enterprise signals data shows heavy concentration: the top 10% of firms by output tokens are far ahead of the median, and the gap has been growing.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -83018,7 +83018,7 @@ const dashboardData = {
     "mention_score_decayed": 0.93,
     "last_main_idea": "The episode\u2019s core claim is that credit stress should force Fed easing while Bitcoin faces a potentially urgent AI-enabled cryptographic migration threat affecting about 13% of supply.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-20 \u2022 Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
-    "last_proof_snippet": "This episode is brought you by Sarmaya Partners, who manages the Return to Tangible's ETF, Lens, ticker, L-E-N-S, the Sarmaya Thematix ETF, built for a return to Tangibles. Learn more at Sarmayaetf.",
+    "last_proof_snippet": "So we entered, what we would call a risk off macro regime in November.",
     "supporting_takeaway": "Scott Freeman says the Fed may get another hike in January, but credit markets are likely to force the Fed to cut afterward.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -83045,7 +83045,7 @@ const dashboardData = {
     "mention_score_decayed": 0.93,
     "last_main_idea": "The episode\u2019s core claim is that credit stress should force Fed easing while Bitcoin faces a potentially urgent AI-enabled cryptographic migration threat affecting about 13% of supply.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-20 \u2022 Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
-    "last_proof_snippet": "This episode is brought you by Sarmaya Partners, who manages the Return to Tangible's ETF, Lens, ticker, L-E-N-S, the Sarmaya Thematix ETF, built for a return to Tangibles. Learn more at Sarmayaetf.",
+    "last_proof_snippet": "A lot of the positioning metrics that we look at for Bitcoin specifically are all completely washed out",
     "supporting_takeaway": "Scott Freeman says the Fed may get another hike in January, but credit markets are likely to force the Fed to cut afterward.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -83384,7 +83384,7 @@ const dashboardData = {
     "mention_score_decayed": 0.85,
     "last_main_idea": "GTA 6 suggests AI can imitate local content, but continuity and unified human-authored vision remain the real moat in immersive world-building.",
     "last_proof_cite": "ChinaTalk \u2022 2026-12-17 \u2022 Grand Theft Auto",
-    "last_proof_snippet": "GTA on China Talk, this one's for me. We have Julian Lucas, staff writer at the New Yorker, as well as Hannah Murray, China Talk's resident, perfumer.",
+    "last_proof_snippet": "GTA on ChinaTalk, this one's for me. We have Julian Lucas, staff writer at the New Yorker, as well as Hannah Murray, ChinaTalk's resident perfumer.",
     "supporting_takeaway": "Julian Lucas says the key effect is continuity: the game transports players because nothing breaks even after long play.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -83411,7 +83411,7 @@ const dashboardData = {
     "mention_score_decayed": 0.85,
     "last_main_idea": "GTA 6 suggests AI can imitate local content, but continuity and unified human-authored vision remain the real moat in immersive world-building.",
     "last_proof_cite": "ChinaTalk \u2022 2026-12-17 \u2022 Grand Theft Auto",
-    "last_proof_snippet": "GTA on China Talk, this one's for me. We have Julian Lucas, staff writer at the New Yorker, as well as Hannah Murray, China Talk's resident, perfumer.",
+    "last_proof_snippet": "GTA on ChinaTalk, this one's for me. We have Julian Lucas, staff writer at the New Yorker, as well as Hannah Murray, ChinaTalk's resident perfumer.",
     "supporting_takeaway": "Julian Lucas says the key effect is continuity: the game transports players because nothing breaks even after long play.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
