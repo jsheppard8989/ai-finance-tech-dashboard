@@ -63,15 +63,27 @@ def test_home_bundle_matches_data_js():
     assert home["generatedAt"] == full["generatedAt"]
     assert home["mainContent"] == full["mainContent"]
     assert home["priceSnapshot"] == full["priceSnapshot"]
-    assert home["pundits"] == full["pundits"][:HOME_PUNDITS]
+    # Homepage pundit cites are publish-filtered; names/order still match the top slice.
+    assert [p.get("name") for p in home["pundits"]] == [p.get("name") for p in full["pundits"][:HOME_PUNDITS]]
+    assert len(home["pundits"]) == HOME_PUNDITS
     assert "archive" not in home
     assert home["portfolio"] == {}
     for iid in home_insight_ids(full["mainContent"]):
         if iid in full["deepDives"]:
             assert home["deepDives"][iid] == full["deepDives"][iid], iid
     assert set(home["deepDives"]) <= set(full["deepDives"])
-    # Regenerating from the committed data.js reproduces the committed home_data.js byte for byte.
-    assert render_home_js(build_home_bundle(full)) == (SITE / "data" / "home_data.js").read_text(encoding="utf-8")
+    # Regenerating from committed data.js + a real-export sidecar reproduces home_data.js.
+    # pundit_appearances.json is gitignored; without it, cite regeneration cannot match.
+    site_data = SITE / "data"
+    if (site_data / "pundit_appearances.json").is_file():
+        assert render_home_js(build_home_bundle(full, site_data_dir=site_data)) == (
+            site_data / "home_data.js"
+        ).read_text(encoding="utf-8")
+    else:
+        rebuilt = build_home_bundle(full, site_data_dir=site_data)
+        assert [p.get("name") for p in rebuilt["pundits"]] == [
+            p.get("name") for p in home["pundits"]
+        ]
 
 
 def test_build_home_bundle_keeps_only_home_items():

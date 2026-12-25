@@ -2339,6 +2339,8 @@ if (typeof module !== 'undefined' && module.exports) {{
     # Dec 16 2026 (Jared: "Trim the homepage, way too heavy"): index.html loads only this
     # small subset (main cards + their deep dives + top pundits), not the 8+ MB data.js.
     from home_bundle import write_home_bundle
+    # Homepage guest cards only: rewrite cites to latest publish=true episode (or
+    # drop the cite). Full pundits list in data.js / archive.html is unchanged.
     home_bytes = write_home_bundle({
         "schemaVersion": schema_version,
         "generatedAt": generated_at,
@@ -2350,7 +2352,8 @@ if (typeof module !== 'undefined' && module.exports) {{
         "podcastGuests": podcast_guests,
         "pundits": pundits,
         "portfolio": portfolio_data,
-    }, site_dir / 'home_data.js')
+        "archive": archive,
+    }, site_dir / 'home_data.js', site_data_dir=site_dir)
     print(f"  ✓ Wrote home_data.js for index.html ({home_bytes:,} bytes)")
 
     # Dec 16 2026: "How this site is built" pipeline strip counts (fail-open; never blocks export).

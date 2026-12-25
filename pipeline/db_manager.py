@@ -917,6 +917,7 @@ class DashboardDB:
                     e.grokipedia_fetched_at,
                     e.pundit_profile_json,
                     a.created_at AS last_seen,
+                    a.source_id AS episode_id,
                     pe.episode_title AS last_episode_title,
                     pe.podcast_name AS last_podcast_name,
                     pe.episode_date AS last_episode_date,
@@ -935,18 +936,36 @@ class DashboardDB:
             # Guest check: an appearance only counts if the person is named in the episode
             # title, show notes or transcript speaker labels (else they were only mentioned).
             # Known mention-only rows are also listed in pundit_exclusions.
-            from guest_check import episode_evidence, is_listed_guest
+            from guest_check import _tokens, episode_evidence, is_listed_guest, name_in_text
             from pundit_exclusions import is_excluded_guest_appearance, is_confirmed_guest_appearance
+
+            def _appearance_evidence(nm: str, title: str, notes: str, labels, confirmed: bool) -> str:
+                """Classify why a guest_primary row counted (homepage filter needs speaking only)."""
+                if confirmed:
+                    return "confirmed"
+                labels = set(labels or ())
+                n = len(_tokens(nm))
+                if any(len(_tokens(l)) == n and name_in_text(nm, l) for l in labels):
+                    return "speakers"
+                if (notes or "").strip() and name_in_text(nm, notes or ""):
+                    return "show_notes"
+                if name_in_text(nm, title or ""):
+                    return "title"
+                return "unverifiable"
+
             _evidence_cache: Dict = {}
             by_entity: Dict = {}
             self.demoted_guest_appearances = []
             for r in all_rows:
                 nm = (r.get('name') or '').strip()
                 title = r.get('last_episode_title') or ''
+                notes, labels = "", set()
+                confirmed = False
                 if is_excluded_guest_appearance(nm, title):
                     verdict = False
                 elif is_confirmed_guest_appearance(nm, title):
                     verdict = True
+                    confirmed = True
                 else:
                     tp = r.get('transcript_path')
                     if tp not in _evidence_cache:
@@ -960,12 +979,32 @@ class DashboardDB:
                         'episode_title': title,
                     })
                     continue
-                slot = by_entity.setdefault(r['id'], {'row': r, 'count': 0})
+                evidence = _appearance_evidence(nm, title, notes, labels, confirmed)
+                # Newest appearance stays as the card's default cite (ORDER BY a.id DESC).
+                # Keep every guest-checked appearance so the homepage publish filter can
+                # fall back to the latest publish=true *speaking* episode without a second DB pass.
+                slot = by_entity.setdefault(r['id'], {'row': r, 'count': 0, 'appearances': []})
                 slot['count'] += 1
+                slot['appearances'].append({
+                    'episode_id': r.get('episode_id'),
+                    'episode_title': title,
+                    'podcast_name': r.get('last_podcast_name'),
+                    'episode_date': r.get('last_episode_date'),
+                    'investment_thesis': r.get('investment_thesis'),
+                    'key_takeaways': r.get('key_takeaways'),
+                    'transcript_path': r.get('transcript_path'),
+                    'created_at': r.get('last_seen'),
+                    'evidence': evidence,
+                    'speaker_labels': sorted(labels) if labels else [],
+                    # Capped notes text so the homepage filter can reject discuss/clip-only rows.
+                    'show_notes': (notes or '')[:2000],
+                })
             rows = []
-            for slot in by_entity.values():
+            appearance_map: Dict = {}
+            for eid, slot in by_entity.items():
                 r = slot['row']
                 r['appearance_count'] = slot['count']
+                appearance_map[eid] = slot['appearances']
                 rows.append(r)
             rows.sort(key=lambda r: (str(r.get('last_seen') or ''), r['appearance_count']), reverse=True)
 
@@ -1105,11 +1144,28 @@ class DashboardDB:
                         p['net_worth'] = f"${nw / 1_000_000:.1f}M"
                     else:
                         p['net_worth'] = f"${nw:,.0f}"
+                # Private export aid for homepage publish-cite filter (stripped before write).
+                apps = appearance_map.get(row['id']) or []
+                if apps:
+                    p['_appearance_episodes'] = apps
                 pundits.append(p)
 
         pundits = _sort_pundits_for_site(pundits)
         pundits = sanitize_public_text(pundits)
         self._attach_merge_episode_ids(pundits)
+        # Keep appearance history available to generate_website_js via a sidecar the
+        # public site never loads; pundits.json stays free of private keys.
+        appearance_sidecar = {
+            str(p["id"]): p.get("_appearance_episodes")
+            for p in pundits
+            if isinstance(p, dict) and p.get("_appearance_episodes")
+        }
+        if appearance_sidecar:
+            with open(output_dir / "pundit_appearances.json", "w") as f:
+                json.dump(appearance_sidecar, f, indent=2, default=str)
+        for p in pundits:
+            if isinstance(p, dict):
+                p.pop("_appearance_episodes", None)
         with open(output_dir / 'pundits.json', 'w') as f:
             json.dump(pundits, f, indent=2, default=str)
 
