@@ -1,10 +1,10 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-24T07:05:39-06:00",
-  "as_of_date": "2026-12-24",
+  "generated_at": "2026-12-25T14:28:41-06:00",
+  "as_of_date": "2026-12-25",
   "window": {
-    "start": "2026-12-18",
-    "end": "2026-12-24",
+    "start": "2026-12-19",
+    "end": "2026-12-25",
     "days": 7
   },
   "counts": {
@@ -14,71 +14,71 @@
       "source": "podcast_feeds.txt"
     },
     "scored_week": {
-      "value": 24,
-      "as_of": "2026-12-23T21:29:56-06:00",
+      "value": 20,
+      "as_of": "2026-12-24T21:29:25-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
-        "2026-12-17",
-        "2026-12-23"
+        "2026-12-18",
+        "2026-12-24"
       ],
       "carried_forward": true
     },
     "summaries_week": {
-      "value": 7,
-      "as_of": "2026-12-24T07:05:21-06:00",
+      "value": 5,
+      "as_of": "2026-12-25T13:47:09-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
-        "2026-12-18",
-        "2026-12-24"
+        "2026-12-19",
+        "2026-12-25"
       ]
     },
     "summaries_library": {
       "value": 604,
-      "as_of": "2026-12-24T07:05:21-06:00",
+      "as_of": "2026-12-25T13:47:09-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 4,
-      "as_of": "2026-12-24T05:26:11-06:00",
+      "value": 13,
+      "as_of": "2026-12-25T13:48:50-06:00",
       "source": "git history of origin/main",
       "window": [
-        "2026-12-18",
-        "2026-12-24"
+        "2026-12-19",
+        "2026-12-25"
       ]
     }
   },
   "bots": {
     "wendy": {
-      "now": "logged Jared's call on Merge PR #1160 once fixes are in and Scout passes final head.",
-      "now_as_of": "2026-12-23T12:05:00-06:00",
+      "now": "logged Jared's call on Publish reviewed Dec 24 recap 19a292d3.",
+      "now_as_of": "2026-12-24T10:59:00-06:00",
       "now_source": "decisions log: latest public-safe decision heading",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 23",
+      "when": "Dec 24",
       "carried_forward": true
     },
     "ditka": {
-      "now": "picked 14 episodes this week. Monetary Matters with Jack Farley leads.",
-      "now_as_of": "2026-12-23T21:29:56-06:00",
+      "now": "picked 13 episodes this week. Latent Space: The AI Engineer Podcast leads.",
+      "now_as_of": "2026-12-24T21:29:25-06:00",
       "now_source": "showrunner_scores.json: episodes published in the 7-day window with publish=true",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 23",
+      "when": "Dec 24",
       "carried_forward": true
     },
     "ric": {
-      "now": "recap for week of Dec 17 is out.",
-      "now_as_of": "2026-12-17T11:31:00-06:00",
-      "now_source": "commentary/2026-12-17.md: latest weekly recap (Published line)",
+      "now": "recap for week of Dec 24 is out.",
+      "now_as_of": "2026-12-24T11:01:00-06:00",
+      "now_source": "commentary/2026-12-24.md: latest weekly recap (Published line)",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 17"
+      "when": "Dec 24"
     },
     "scout": {
       "now": "published \"Who Pays While $200 Billion of AI Chips Wait for Power? The\u2026\".",
@@ -91,36 +91,36 @@
       "when": "Dec 20"
     },
     "gandolf": {
-      "now": "edited 3 pages. Names, dates, sources checked.",
-      "now_as_of": "2026-12-23T12:25:42-06:00",
-      "now_source": "git history of origin/main: latest commit changing pipeline/summary_overrides.json (fb70d9cf); site pages it changed",
-      "template": "primary",
+      "now": "completed daily site sweep.",
+      "now_as_of": "2026-12-24T10:57:00-06:00",
+      "now_source": "editor sweep log: latest daily sweep",
+      "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 23",
+      "when": "Dec 24",
       "carried_forward": true
     },
     "redteam": {
-      "now": "scored 24 episodes. 22 matched Ditka.",
-      "now_as_of": "2026-12-23T13:01:29-06:00",
+      "now": "scored 19 episodes. 18 matched Ditka.",
+      "now_as_of": "2026-12-24T12:54:04-06:00",
       "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
       "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 23",
+      "when": "Dec 24",
       "carried_forward": true
     },
     "tony": {
-      "now": "shipped #1170.",
-      "now_as_of": "2026-12-24T05:26:11-06:00",
+      "now": "shipped #1186.",
+      "now_as_of": "2026-12-25T13:48:50-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "1h ago"
+      "when": "39m ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -137,12 +137,12 @@
       "source": "site/data/podcast_summaries.json",
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
-      "value": 7,
-      "as_of": "2026-12-24T07:05:21-06:00",
+      "value": 5,
+      "as_of": "2026-12-25T13:47:09-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-18",
-        "2026-12-24"
+        "2026-12-19",
+        "2026-12-25"
       ]
     },
     "summaries_library": {
@@ -150,31 +150,31 @@
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
       "value": 604,
-      "as_of": "2026-12-24T07:05:21-06:00",
+      "as_of": "2026-12-25T13:47:09-06:00",
       "status": "fresh"
     },
     "scored_week": {
       "source": "showrunner_scores.json (episode scoring ledger)",
       "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
       "label": "episodes scored (window)",
-      "value": 24,
-      "as_of": "2026-12-23T21:29:56-06:00",
+      "value": 20,
+      "as_of": "2026-12-24T21:29:25-06:00",
       "status": "carried_forward",
       "window": [
-        "2026-12-17",
-        "2026-12-23"
+        "2026-12-18",
+        "2026-12-24"
       ]
     },
     "publishes_week": {
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 4,
-      "as_of": "2026-12-24T05:26:11-06:00",
+      "value": 13,
+      "as_of": "2026-12-25T13:48:50-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-18",
-        "2026-12-24"
+        "2026-12-19",
+        "2026-12-25"
       ]
     }
   },
