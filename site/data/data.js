@@ -53626,7 +53626,7 @@ const dashboardData = {
         "risk": "Key risks include a slowdown in global construction activity and potential disruptions in the supply chain that could affect its ability to fulfill orders."
       },
       "GEV": {
-        "rationale": "GE GE Vernova, with its nearly $90 billion order backlog, is well-positioned to capitalize on the resurgence in U.S. manufacturing and electrification.",
+        "rationale": "GE Vernova, with its nearly $90 billion order backlog, is well-positioned to capitalize on the resurgence in U.S. manufacturing and electrification.",
         "positioning": "Considered a long-term strategic investment, benefiting from strong future demand and the need for grid modernization.",
         "risk": "The risk lies in the company's ability to manage its large order backlog efficiently and the potential for increased competition in the electrification space."
       },
