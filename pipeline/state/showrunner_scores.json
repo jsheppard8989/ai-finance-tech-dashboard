@@ -14,9 +14,9 @@
     "applies_to": "every show except Moonshots and any episode featuring Lyn Alden, which are never blocked (Jared, 2026-12-17 1:10 PM CT)",
     "score_source": "score, insight_marks, publish, publish_block_reason and top_pick use Red Team 2.0's score and marks when present, else Ditka's (gate_score_source). total_score and ditka_score are Ditka's score."
   },
-  "exported_at": "2026-12-22T21:30:40-06:00",
+  "exported_at": "2026-12-25T21:22:26-06:00",
   "source": "/workspace/cos/showrunner/ledger.db",
-  "episode_count": 228,
+  "episode_count": 236,
   "episodes": [
     {
       "guid": "017e25c6-d8aa-11f1-8784-4f489f5233d2",
@@ -910,6 +910,39 @@
       ]
     },
     {
+      "guid": "01a2a96e-0c78-73ba-b8ea-09837f002c14",
+      "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89/01a2a96e-0e36-70dd-b626-8d8d70923380.mp3",
+      "feed_name": "Latent Space: The AI Engineer Podcast",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "published_at": "2026-12-24T19:22:22+00:00",
+      "total_score": 57.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-24_evening",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 2,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 57.0,
+      "redteam_score": null,
+      "redteam_insight_marks": null,
+      "redteam_scored_at": null,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 57.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ]
+    },
+    {
       "guid": "0211081a-5243-4c18-ac57-e7ece5cac75d",
       "url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/88_AUDIO_Geoge_Kurtz_INT.mp3?dest-id=1928300",
       "feed_name": "All-In with Chamath, Jason, Sacks & Friedberg",
@@ -1315,6 +1348,33 @@
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
+    },
+    {
+      "guid": "1727c28c-06e6-460b-94b2-6a87b21a1f26",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/7fa99e20-6cad-43b4-8c24-41484536a362/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=7fa99e20-6cad-43b4-8c24-41484536a362&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "REPLAY: Inside Apple Software Design [2019]",
+      "published_at": "2026-12-25T11:00:00+00:00",
+      "total_score": 9.0,
+      "decision": "SKIP",
+      "published_summary_id": null,
+      "run_date": "2026-12-25_midday",
+      "is_replay": true,
+      "insight_marks": [],
+      "insight_mark_count": 0,
+      "publish": false,
+      "publish_block_reason": "replay",
+      "top_pick": false,
+      "week_ct": "2026-12-21",
+      "replay_status": "replay",
+      "ditka_score": 9.0,
+      "redteam_score": null,
+      "redteam_insight_marks": null,
+      "redteam_scored_at": null,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 9.0,
+      "ditka_insight_marks": []
     },
     {
       "guid": "18cfd754-d940-4d83-8b54-7e7ed094467d",
@@ -2372,6 +2432,37 @@
       ]
     },
     {
+      "guid": "44c3139a-d4f0-401e-8a42-b65e7e1830e9",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/37b3fbe5-2aae-4e09-b27a-de43cb179cbd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=37b3fbe5-2aae-4e09-b27a-de43cb179cbd&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+      "published_at": "2026-12-24T11:00:00+00:00",
+      "total_score": 9.0,
+      "decision": "SKIP",
+      "published_summary_id": null,
+      "run_date": "2026-12-24_midday",
+      "is_replay": true,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": false,
+      "publish_block_reason": "replay",
+      "top_pick": false,
+      "week_ct": "2026-12-21",
+      "replay_status": "replay",
+      "ditka_score": 9.0,
+      "redteam_score": 37.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-24T12:54:04-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 28.0,
+      "score": 37.0,
+      "ditka_insight_marks": []
+    },
+    {
       "guid": "45532d30-e257-11f1-8502-838134ccd67e",
       "url": "https://traffic.megaphone.fm/CLS6783435309.mp3",
       "feed_name": "Invest Like the Best with Patrick O'Shaughnessy",
@@ -2585,6 +2676,43 @@
       "score_delta": 4.0,
       "score": 48.0,
       "ditka_insight_marks": []
+    },
+    {
+      "guid": "51387285-5a73-4972-886b-9e527dc71192",
+      "url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/FAUDIO_Clement_INT.mp3?dest-id=1928300",
+      "feed_name": "All-In with Chamath, Jason, Sacks & Friedberg",
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "published_at": "2026-12-24T04:08:00+00:00",
+      "total_score": 70.0,
+      "decision": "PROCESS",
+      "published_summary_id": null,
+      "run_date": "2026-12-24_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "insight_mark_count": 3,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 70.0,
+      "redteam_score": 65.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2026-12-24T12:54:04-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -5.0,
+      "score": 65.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand"
+      ]
     },
     {
       "guid": "524f3f04-f0ff-11f1-bb8e-835a1f913c67",
@@ -3684,6 +3812,45 @@
       "score": 47.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
+      ]
+    },
+    {
+      "guid": "79812ce4-fef7-11f1-b148-1303caa76d47",
+      "url": "https://traffic.megaphone.fm/EWWMN5612270699.mp3",
+      "feed_name": "Monetary Matters with Jack Farley",
+      "title": "\"We're On The Way To Cooked\" | Aahan Menon on Why Stocks and Bonds Are Probably A Trap While The Fed Continues To Hike Rates",
+      "published_at": "2026-12-23T17:37:00+00:00",
+      "total_score": 68.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-23_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "insight_mark_count": 3,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 68.0,
+      "redteam_score": 68.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2026-12-23T13:01:29-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 0.0,
+      "score": 68.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
       ]
     },
     {
@@ -5142,6 +5309,45 @@
       ]
     },
     {
+      "guid": "b96ce9b7-ffe5-4682-aa2f-b52801505ab6",
+      "url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/e74a35e9-c028-4e5f-a3f7-afb10164a717/b96ce9b7-ffe5-4682-aa2f-b52801505ab6/audio.mp3?utm_source=Podcast&in_playlist=8792a2e9-d66c-4038-a1fe-afb101654894",
+      "feed_name": "The Credit Edge by Bloomberg Intelligence",
+      "title": "Oaktree Gets Ready for the Biggest Debt Wall It’s Ever Seen",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "total_score": 76.0,
+      "decision": "PROCESS",
+      "published_summary_id": null,
+      "run_date": "2026-12-23_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "insight_mark_count": 3,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 76.0,
+      "redteam_score": 67.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "redteam_scored_at": "2026-12-23T13:01:29-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -9.0,
+      "score": 67.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ]
+    },
+    {
       "guid": "ba8601a9-647d-4c05-a111-cd6973f230fa",
       "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/de88968f-40b2-409c-befe-1d337a8ca6a9/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=de88968f-40b2-409c-befe-1d337a8ca6a9&feed=JGE3yC0V",
       "feed_name": "The a16z Show",
@@ -5633,6 +5839,37 @@
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
+    },
+    {
+      "guid": "dafab045-89f8-4f02-ba02-5fece80ddbe1",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/daf4bd2a-b3cd-48ce-a1be-7aaa543dc4bd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=daf4bd2a-b3cd-48ce-a1be-7aaa543dc4bd&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
+      "published_at": "2026-12-23T11:00:00+00:00",
+      "total_score": 9.0,
+      "decision": "SKIP",
+      "published_summary_id": null,
+      "run_date": "2026-12-23_midday",
+      "is_replay": true,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": false,
+      "publish_block_reason": "replay",
+      "top_pick": false,
+      "week_ct": "2026-12-21",
+      "replay_status": "replay",
+      "ditka_score": 9.0,
+      "redteam_score": 37.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2026-12-23T13:01:29-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 28.0,
+      "score": 37.0,
+      "ditka_insight_marks": []
     },
     {
       "guid": "e01de2ae-f45b-11f1-9cb4-ebfea97a7852",
@@ -6458,6 +6695,45 @@
       "score": 68.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
+      ]
+    },
+    {
+      "guid": "macrovoices.podbean.com/c228740b-4771-3c09-834e-96304983d692",
+      "url": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/hgr6u4a53s3mmy45/MV-564-paid-master.mp3",
+      "feed_name": "Macro Voices",
+      "title": "MacroVoices #564 Nat Bullard: Energy Markets 2027 Outlook",
+      "published_at": "2026-12-24T06:00:00-05:00",
+      "total_score": 80.0,
+      "decision": "PROCESS",
+      "published_summary_id": null,
+      "run_date": "2026-12-24_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "insight_mark_count": 3,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 80.0,
+      "redteam_score": 78.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "redteam_scored_at": "2026-12-24T12:54:04-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -2.0,
+      "score": 78.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
       ]
     },
     {
