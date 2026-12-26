@@ -1,10 +1,10 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-25T23:41:17-06:00",
-  "as_of_date": "2026-12-25",
+  "generated_at": "2026-12-26T04:36:14-06:00",
+  "as_of_date": "2026-12-26",
   "window": {
-    "start": "2026-12-19",
-    "end": "2026-12-25",
+    "start": "2026-12-20",
+    "end": "2026-12-26",
     "days": 7
   },
   "counts": {
@@ -14,12 +14,12 @@
       "source": "podcast_feeds.txt"
     },
     "scored_week": {
-      "value": 19,
+      "value": 17,
       "as_of": "2026-12-25T21:22:26-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
-        "2026-12-19",
-        "2026-12-25"
+        "2026-12-20",
+        "2026-12-26"
       ]
     },
     "summaries_week": {
@@ -27,8 +27,8 @@
       "as_of": "2026-12-25T23:40:59-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
-        "2026-12-19",
-        "2026-12-25"
+        "2026-12-20",
+        "2026-12-26"
       ]
     },
     "summaries_library": {
@@ -37,12 +37,12 @@
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 14,
-      "as_of": "2026-12-25T22:08:17-06:00",
+      "value": 15,
+      "as_of": "2026-12-25T23:42:54-06:00",
       "source": "git history of origin/main",
       "window": [
-        "2026-12-19",
-        "2026-12-25"
+        "2026-12-20",
+        "2026-12-26"
       ]
     }
   },
@@ -55,18 +55,18 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 2:40 PM CT",
+      "when": "Dec 25",
       "carried_forward": true
     },
     "ditka": {
-      "now": "picked 11 episodes this week. Monetary Matters with Jack Farley leads.",
-      "now_as_of": "2026-12-25T21:22:26-06:00",
-      "now_source": "showrunner_scores.json: episodes published in the 7-day window with publish=true",
-      "template": "second",
+      "now": "summarizing Latent Space: The AI Engineer Podcast: The Death of Human Code Review? \u2014 Greptile CEO Daksh Gupta.",
+      "now_as_of": "2026-12-25T23:42:39-06:00",
+      "now_source": "site/data/podcast_summaries.json: newest published summary (id 823); time = first commit on origin/main containing it",
+      "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "2h ago"
+      "when": "4h ago"
     },
     "ric": {
       "now": "recap for week of Dec 24 is out.",
@@ -96,11 +96,11 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 7:00 AM CT",
+      "when": "Dec 25",
       "carried_forward": true
     },
     "redteam": {
-      "now": "scored 17 episodes. 16 matched Ditka.",
+      "now": "scored 15 episodes. 14 matched Ditka.",
       "now_as_of": "2026-12-24T12:54:04-06:00",
       "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
       "template": "primary",
@@ -110,14 +110,14 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1190.",
-      "now_as_of": "2026-12-25T22:26:50-06:00",
+      "now": "shipped #1193.",
+      "now_as_of": "2026-12-25T23:42:54-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "1h ago"
+      "when": "4h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -138,8 +138,8 @@
       "as_of": "2026-12-25T23:40:59-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-19",
-        "2026-12-25"
+        "2026-12-20",
+        "2026-12-26"
       ]
     },
     "summaries_library": {
@@ -154,24 +154,24 @@
       "source": "showrunner_scores.json (episode scoring ledger)",
       "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
       "label": "episodes scored (window)",
-      "value": 19,
+      "value": 17,
       "as_of": "2026-12-25T21:22:26-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-19",
-        "2026-12-25"
+        "2026-12-20",
+        "2026-12-26"
       ]
     },
     "publishes_week": {
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 14,
-      "as_of": "2026-12-25T22:08:17-06:00",
+      "value": 15,
+      "as_of": "2026-12-25T23:42:54-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-19",
-        "2026-12-25"
+        "2026-12-20",
+        "2026-12-26"
       ]
     }
   },
