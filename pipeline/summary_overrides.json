@@ -3820,7 +3820,8 @@
       "drop_takeaways": [
         "investment_thesis_budgeting? nope"
       ]
-    }
+    },
+    {"insight_id": 831, "podcast_episode_id": 822, "_note": "Dec 25 2026 (G ask-xs27k4): Mosaic to Netscape replay (ep 822, insight 831) quote #2 - Floodgate transcript reads 'meant that the browser was classified'; keep 'a munition' (ITAR).", "replacements": [["the browser method, the browser was classified", "the browser meant that the browser was classified"]]}
   ],
   "terms": [
     {
@@ -4228,7 +4229,8 @@
       "set": {
         "description": "A software development lifecycle designed around AI-first workflows, where autonomous agents handle much of the coding and planning."
       }
-    }
+    },
+    {"id": 442, "scope": "overton", "when": {"last_mentioned_episode_id": 822}, "_note": "Dec 25 2026 (G ask-xs27k4): Overton term 442 'voice' has last_mentioned_episode_id 822 (Mosaic to Netscape replay) carrying stale last_mentioned_speaker 'Jeremy Stern' from first_detected_episode_id 815; clear stale speaker.", "set": {"last_mentioned_speaker": null}}
   ],
   "global_replacements": [
     [
@@ -4774,7 +4776,8 @@
     ["launched test GPUs- Yeah... into orbit", "launched test GPUs into orbit"],
     ["immune and immune response", "immune response"],
     ["a lot of that that causes", "a lot of that causes"],
-    ["Johnson and Johnson", "Johnson & Johnson"]
+    ["Johnson and Johnson", "Johnson & Johnson"],
+    ["blue strap phase", "bootstrap phase"]
   ],
   "global_name_replacements": [
     [
@@ -12235,7 +12238,9 @@
     {"id": 832, "when": {"last_episode_title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Sergey Levine (Dwarkesh) — fix surname typo 'Sergey Levin,' -> 'Sergey Levine,'.", "set": {"last_proof_snippet": "Today I'm chatting with Sergey Levine, who is a professor of computer science at UC Berkeley and one of the co-founders of Physical Intelligence, which is a robotics model company."}},
     {"id": 825, "when": {"last_episode_title": "The Path to AGI Runs Through the Enterprise | OpenAI’s Ronnie Chatterji"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Ronnie Chatterji (a16z) — capitalize 'inside open AI' -> 'inside OpenAI'.", "set": {"last_proof_snippet": "The path to AGI runs through enterprise, we saw basically a transformation inside OpenAI where the technical parts of the org and the non-technical parts of the org, marketing, finance, they got to equal levels."}},
     {"id": 814, "when": {"last_episode_title": "Grand Theft Auto"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Julian Lucas (ChinaTalk) — fix 'China Talk' -> 'ChinaTalk' and 'resident, perfumer' -> 'resident perfumer'.", "set": {"last_proof_snippet": "GTA on ChinaTalk, this one's for me. We have Julian Lucas, staff writer at the New Yorker, as well as Hannah Murray, ChinaTalk's resident perfumer."}},
-    {"id": 815, "when": {"last_episode_title": "Grand Theft Auto"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Hannah Murray (ChinaTalk) — fix 'China Talk' -> 'ChinaTalk' and 'resident, perfumer' -> 'resident perfumer'.", "set": {"last_proof_snippet": "GTA on ChinaTalk, this one's for me. We have Julian Lucas, staff writer at the New Yorker, as well as Hannah Murray, ChinaTalk's resident perfumer."}}
+    {"id": 815, "when": {"last_episode_title": "Grand Theft Auto"}, "_note": "Dec 24 2026 (G ask-fkbmpk): Hannah Murray (ChinaTalk) — fix 'China Talk' -> 'ChinaTalk' and 'resident, perfumer' -> 'resident perfumer'.", "set": {"last_proof_snippet": "GTA on ChinaTalk, this one's for me. We have Julian Lucas, staff writer at the New Yorker, as well as Hannah Murray, ChinaTalk's resident perfumer."}},
+    {"id": 842, "_note": "Dec 25 2026 (G ask-xs27k4): Populate Mike Maples Jr. bio from floodgate.com/team/mike-maples-jr.", "set": {"bio": "Co-founding partner at Floodgate, author of Pattern Breakers, and host of the Pattern Breakers podcast."}},
+    {"id": 842, "when": {"last_episode_title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]"}, "_note": "Dec 25 2026 (G ask-xs27k4): Replace a16z replay narrator cold-open with Mike Maples Jr.'s opening line (Floodgate transcript).", "set": {"last_proof_snippet": "So Marc, you've been involved with some pretty big wins. So why don't we just start out by asking you, what's your advice to people who want to build something great?"}}
   ],
   "pundit_merges": [
     {

@@ -1759,7 +1759,7 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "The a16z Show",
       "source_date": "2026-12-24",
-      "summary": "Marc Andreessen says Netscape emerged from Mosaic work at the University of Illinois, but the team did a clean rewrite rather than carrying code over, partly because they needed security and partly because the university\u2019s legal threats made doing business difficult. He says Illinois sent lawyers to potential customers, Netscape later sued and settled, and the name changed as part of that settlement.\n\nHe frames the browser as part of a broader network-effect problem: to get through the \"blue strap phase,\" a company needs a hack, and in Netscape\u2019s case the hack was having both the browser and the web server evolve together. He says the web\u2019s early adoption was helped by NSFNet and Usenet/newsgroups, where enough people were already online to create latent demand for consuming and publishing content.\n\nAndreessen also emphasizes encryption as a major reason Netscape mattered. He says Netscape was the first commercial implementation of encryption widely used by millions, and he treats the export-control fight as central to the product\u2019s story.\n\nOn business traction, he says early internet commerce and monetization were deeply uncertain, and that Netscape\u2019s revenue doubled every quarter in one year, with quarterly revenue of $5 million, $10 million, $20 million, and $40 million. He also says customer-support email volume rose from about 100 to 200 to 300 per day, which he interprets as a sign of product-market fit, and he connects that with NSF denying a second grant because the project had outgrown its university-research framing.\n\nHe closes by saying they missed an opportunity in payments and trust because they did not have the right underlying technology at the time, and that later systems like PayPal bootstrapped what Netscape could not. He also argues that real identities are necessary to solve spam, fraud, and abuse, and says that without strong identity the problem is impossible.",
+      "summary": "Marc Andreessen says Netscape emerged from Mosaic work at the University of Illinois, but the team did a clean rewrite rather than carrying code over, partly because they needed security and partly because the university\u2019s legal threats made doing business difficult. He says Illinois sent lawyers to potential customers, Netscape later sued and settled, and the name changed as part of that settlement.\n\nHe frames the browser as part of a broader network-effect problem: to get through the \"bootstrap phase,\" a company needs a hack, and in Netscape\u2019s case the hack was having both the browser and the web server evolve together. He says the web\u2019s early adoption was helped by NSFNet and Usenet/newsgroups, where enough people were already online to create latent demand for consuming and publishing content.\n\nAndreessen also emphasizes encryption as a major reason Netscape mattered. He says Netscape was the first commercial implementation of encryption widely used by millions, and he treats the export-control fight as central to the product\u2019s story.\n\nOn business traction, he says early internet commerce and monetization were deeply uncertain, and that Netscape\u2019s revenue doubled every quarter in one year, with quarterly revenue of $5 million, $10 million, $20 million, and $40 million. He also says customer-support email volume rose from about 100 to 200 to 300 per day, which he interprets as a sign of product-market fit, and he connects that with NSF denying a second grant because the project had outgrown its university-research framing.\n\nHe closes by saying they missed an opportunity in payments and trust because they did not have the right underlying technology at the time, and that later systems like PayPal bootstrapped what Netscape could not. He also argues that real identities are necessary to solve spam, fraud, and abuse, and says that without strong identity the problem is impossible.",
       "key_takeaway": "Netscape\u2019s core lesson is that secure network effects and trusted identity rails were the real missing infrastructure for early internet commerce.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
@@ -1772,11 +1772,11 @@ const dashboardData = {
       "notable_quotes": [
         {
           "speaker": "Marc Andreessen",
-          "quote": "We needed for that, the advantage we had is we basically had a hack, one of the things we say at our firm is if you're going to start a network effect or like the best businesses in the world, but to get a network effect going, to get through the blue strap phase, you need some hack,"
+          "quote": "We needed for that, the advantage we had is we basically had a hack, one of the things we say at our firm is if you're going to start a network effect or like the best businesses in the world, but to get a network effect going, to get through the bootstrap phase, you need some hack,"
         },
         {
           "speaker": "Marc Andreessen",
-          "quote": "And so the browser method, the browser was classified under US federal law with criminal penalties as a munition."
+          "quote": "And so the browser meant that the browser was classified under US federal law with criminal penalties as a munition."
         },
         {
           "speaker": "Marc Andreessen",
@@ -26499,7 +26499,7 @@ const dashboardData = {
       "first_detected_episode_id": 815,
       "first_detected_speaker": "Jeremy Stern",
       "last_mentioned_episode_id": 822,
-      "last_mentioned_speaker": "Jeremy Stern"
+      "last_mentioned_speaker": null
     },
     {
       "id": 436,
@@ -81538,7 +81538,7 @@ const dashboardData = {
   },
   {
     "id": 1566,
-    "term": "blue strap phase",
+    "term": "bootstrap phase",
     "definition": "Marc Andreessen uses this to describe the hardest early period of getting a network effect started before adoption is self-sustaining. The term captures the bootstrap problem for new platforms.",
     "investment_implications": "Products that can find a real early adoption hack may cross the hardest phase of building a network effect.",
     "source_type": "auto_extracted",
@@ -82637,7 +82637,7 @@ const dashboardData = {
     "id": 842,
     "name": "Mike Maples Jr.",
     "slug": "mike-maples-jr",
-    "bio": null,
+    "bio": "Co-founding partner at Floodgate, author of Pattern Breakers, and host of the Pattern Breakers podcast.",
     "known_for": null,
     "net_worth_usd": null,
     "net_worth_source": null,
@@ -82654,8 +82654,8 @@ const dashboardData = {
     "mention_score_decayed": 0.98,
     "last_main_idea": "Netscape\u2019s core lesson is that secure network effects and trusted identity rails were the real missing infrastructure for early internet commerce.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-24 \u2022 REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
-    "last_proof_snippet": "Before Netscape, there was Mosaic, a browser built at the University of Illinois when the consumer web barely existed.",
-    "supporting_takeaway": "Marc Andreessen says the browser and the web server had to evolve together to create a flywheel, and he describes that as the key to getting through the \"blue strap phase.\"",
+    "last_proof_snippet": "So Marc, you've been involved with some pretty big wins. So why don't we just start out by asking you, what's your advice to people who want to build something great?",
+    "supporting_takeaway": "Marc Andreessen says the browser and the web server had to evolve together to create a flywheel, and he describes that as the key to getting through the \"bootstrap phase.\"",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null

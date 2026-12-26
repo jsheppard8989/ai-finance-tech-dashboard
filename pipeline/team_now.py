@@ -235,6 +235,8 @@ def _first_commit_time(needle: str, path: str, ref: str) -> Optional[datetime]:
 
 
 def _clean_decision_topic(topic: str) -> str:
+    # Strip short hex sha256 prefixes (7-12 lowercase hex chars with both a digit and a-f letter, e.g. 19a292d3)
+    topic = re.sub(r"\b(?=[0-9a-f]*\d)(?=[0-9a-f]*[a-f])[0-9a-f]{7,12}\b", "", topic)
     topic = re.sub(r"\s+", " ", topic).strip().rstrip(".")
     if len(topic) > TITLE_MAX:
         # Strip trailing parenthetical if that cleanly fits within TITLE_MAX
