@@ -286,3 +286,9 @@ def test_live_pipeline_strip_json_is_strictly_public_safe():
     assert "/workspace" not in raw
     assert "10236979" not in raw
     assert not re.search(r"\bbets?\b", raw, re.I)
+
+def test_clean_decision_topic_strips_short_hex_hashes():
+    """Short sha256 prefixes (e.g. 19a292d3) are stripped from Wendy's decision topic."""
+    assert tn._clean_decision_topic("Publish reviewed Dec 24 recap 19a292d3") == "Publish reviewed Dec 24 recap"
+    assert tn._clean_decision_topic("Ship PR #1172 (homepage guest-card filter)") == "Ship PR #1172 (homepage guest-card filter)"
+    assert tn._clean_decision_topic("20261224 recap and deadbeef note") == "20261224 recap and deadbeef note"
