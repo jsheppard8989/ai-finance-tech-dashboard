@@ -1,6 +1,49 @@
 {
   "insights": [
     {
+      "id": 830,
+      "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
+      "source_type": "podcast",
+      "source_name": "All-In with Chamath, Jason, Sacks & Friedberg",
+      "source_date": "2026-12-24",
+      "summary": "Cl\u00e9ment Delangue argues that Hugging Face sits at the center of AI building, saying the platform has 20 million AI builders, 3 million models, and 1 million data sets available for free. He says Hugging Face uses a freemium model in which about 97% of users do not pay and about 3% pay for enterprise storage and features, which funds the free tier.\n\nDelangue makes a strong case that open source is not just cheaper, but often competitive with frontier models on many practical tasks. He says that in Hugging Face\u2019s latest State of Open Source AI, open source was estimated to be two to five months behind frontier models on generalized language model use cases, while also coming out around six times cheaper. He says the long tail of vertical tasks matters more than the frontier race, and that open source is already strong in areas like translation and search.\n\nHe also describes a July cyberattack that Hugging Face believed was agent-driven, noting that there were 17,000 actions in a few days. Delangue says Hugging Face defended itself using an open source model because it was blocked by the guardrails of the frontier API, and he uses that example to argue that regulation should focus on use cases and actual risk rather than broadly restricting model capability.\n\nDelangue is sharply critical of Anthropic\u2019s restriction on training with Claude, calling it one of the most anti-competitive things he has heard. He says the restriction can hurt defenders as much as attackers, because attackers can jailbreak guardrails while defenders cannot use the same tools. He also points to OpenRouter data that he says shows open source tokens rising from 20% at the start of the year to about 80% by year-end, with open source representing about 31% of spend, which he frames as a major pricing headwind for frontier labs.\n\nLooking ahead, Delangue says local AI on devices could become a major platform shift, especially for Apple, and he expects robotics and AI-for-science to accelerate next year. He says robotics data sets are now the second most popular category on Hugging Face, and he frames the broader message as one of open-source sovereignty, lower cost, and reduced dependence on closed frontier providers.",
+      "key_takeaway": "Open source is becoming a cheaper, widely adopted alternative to frontier AI, with usage, pricing pressure, and local-device deployment all strengthening its competitive position.",
+      "tickers_mentioned": [
+        "NVDA",
+        "AAPL"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-23",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 820,
+      "notable_quotes": [
+        {
+          "speaker": "one host",
+          "quote": "We have like 20 million AI builders that are using the platform, the hugging face platform to find models, data sets, and build kind of like AI applications themselves."
+        },
+        {
+          "speaker": "one host",
+          "quote": "In our latest states of open source AI, that really is a few weeks ago, we estimated that on that use case, open source was two to five months later than the frontier."
+        },
+        {
+          "speaker": "one host",
+          "quote": "We managed to kind of like defend ourselves interestingly using an open source model because we were blocked by the guardrails of the Frontier API."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "score": 65.0,
+      "ditka_score": 70.0,
+      "redteam_score": 65.0,
+      "gate_score_source": "redteam",
+      "is_top_pick": true,
+      "ditka_replay": false
+    },
+    {
       "id": 831,
       "title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
       "source_type": "podcast",
@@ -30,6 +73,171 @@
           "quote": "We doubled revenue every quarter of that year, so the revenue that year was by quarter was 5 million, 10 million, 20 million, 40 million."
         }
       ]
+    },
+    {
+      "id": 832,
+      "title": "MacroVoices #564 Nat Bullard: Energy Markets 2027 Outlook",
+      "source_type": "podcast",
+      "source_name": "Macro Voices",
+      "source_date": "2026-12-24",
+      "summary": "Nat Bullard argues that the Iran/Hormuz disruption did not push oil to $200 because the market was cushioned by offsetting supply and demand forces, including stronger U.S. output and demand destruction/substitution in China.\n\nBullard says the bigger story for energy investors is electricity demand, especially from data centers and AI. He describes bipartisan moratoria and permitting pauses, says behind-the-meter power for data centers is driving up costs, and cites a Kentucky combined-cycle gas project printing at $3,600 per kilowatt versus about $1,000 per kilowatt four or five years earlier. He projects global data-center capacity at around 360 gigawatts by 2028 and says the only countries with bigger total load than data centers at maxed-out demand are the United States and China.\n\nBullard also argues that solar remains the fastest-growing source of energy supply and that batteries are increasingly the standard pairing. He says solar, wind, and nuclear together account for north of 40% of growth in energy supply from no-emissions sources, but solar is the biggest percentage grower. He adds that the share of new solar that can be absorbed by batteries rose from about 1% in 2016 to about 40% this year, and he highlights Texas as an example where solar and battery deployment surged from 300 megawatts in 2016 to 40 gigawatts of solar and 20 gigawatts of batteries by mid-summer this year.\n\nHe closes by emphasizing transformer scarcity, elevated grid-equipment costs, and the importance of LNG. Bullard says transformer prices have stayed far above the 1999 baseline, and he frames lower energy costs, firm power, and national security as secular themes rather than cyclical ones. He also says Europe pays 12 times what the U.S. pays for domestic gas to get an LNG cargo, while U.S. liquefaction capacity is expanding and global liquefaction capacity could rise about 40% by the end of the decade.",
+      "key_takeaway": "Bullard\u2019s central claim is that rising electricity demand, transformer scarcity, and solar-plus-storage growth will drive the next major energy investment cycle more than oil price shocks.",
+      "tickers_mentioned": [
+        "TSLA"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-24",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 821,
+      "notable_quotes": [
+        {
+          "speaker": "Nat Bullard",
+          "quote": "We just saw a print for a project that's meant to be built in Kentucky, ultimately the power will serve a new data center, and it's printing at $3,600 kilowatt, so more than three times higher."
+        },
+        {
+          "speaker": "Nat Bullard",
+          "quote": "You end up with a little bit in the range of like 360 total gigawatts of data center capacity by 2028."
+        },
+        {
+          "speaker": "Nat Bullard",
+          "quote": "Europe, you pay to get an LNG car go. You pay 12 times what the U.S. pays for domestic gas."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "score": 78.0,
+      "ditka_score": 80.0,
+      "redteam_score": 78.0,
+      "gate_score_source": "redteam",
+      "is_top_pick": true,
+      "ditka_replay": false
+    },
+    {
+      "id": 833,
+      "title": "The Death of Human Code Review? \u2014 Greptile CEO Daksh Gupta",
+      "source_type": "podcast",
+      "source_name": "Latent Space: The AI Engineer Podcast",
+      "source_date": "2026-12-24",
+      "summary": "Daksh Gupta frames Greptile as a code validation company, not just a code review tool: it reviews and tests AI-generated code and, by his account, handles about 2% of all GitHub pull requests every day while serving 10,000 companies. He argues that validation is the right first step for building autonomous software factories because the validator becomes the gate for what gets merged, and he says precision matters more than in ordinary review because false positives can cause agents to rewrite working code.\n\nHe says Greptile\u2019s edge comes from scale and from the data created by that scale. Because so many pull requests flow through the system, he says the company sees the full variety of bugs and can build high-quality evals from that corpus. He also says the product has evolved from early recursive codebase documentation into a semantic cache or knowledge base that acts like a living model of the codebase for agents.\n\nGupta also describes a product and market shift toward agent-driven workflows. He says customers increasingly run multiple validation products, making the market a competitive bake-off, and he points to Grep Loop, where Greptile flags an issue, an agent pushes a fix, and Greptile checks again, usually through 2-3 cycles. He says the company built first-party integrations with Cursor and Devin so those systems can take over the loop.\n\nHe says Greptile has also optimized runtime from about 3.5 minutes to just over 2 minutes, uses roughly 80% open-source inference and 20% frontier models, and can auto-merge about 15% overall, with some customers up to about 50%.\n\nHe closes by arguing the next frontier is security validation. Gupta says validation is not complete until heavily regulated banks can auto-merge high-risk changes, and he suspects people will view Greptile as a security company within about six months as it expands into security checks.",
+      "key_takeaway": "Daksh Gupta says Greptile does about 2% of all pull requests on GitHub every day and serves 10,000 companies.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-24",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 823,
+      "notable_quotes": [
+        {
+          "speaker": "Daksh Gupta",
+          "quote": "We do about 2% of all pull requests on GitHub every day today and, uh, serve 10,000 companies: Nvidia, Coinbase, Scale."
+        },
+        {
+          "speaker": "Daksh Gupta",
+          "quote": "So we have two percent of all these pull requests going through us... That means that anything that can go wrong in code goes wrong in our corpus at some or the other point. So we just have essentially these very high-quality evals."
+        },
+        {
+          "speaker": "Daksh Gupta",
+          "quote": "The way we used to do context really early on is we'd essentially, like, recursively go through the, the functions and then the files and then the directories and essentially build, like, docs for your entire code base."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": 57.0,
+      "ditka_score": 57.0,
+      "redteam_score": null,
+      "gate_score_source": "ditka",
+      "is_top_pick": false,
+      "ditka_replay": false
+    },
+    {
+      "id": 828,
+      "title": "Oaktree Gets Ready for the Biggest Debt Wall It\u2019s Ever Seen",
+      "source_type": "podcast",
+      "source_name": "The Credit Edge by Bloomberg Intelligence",
+      "source_date": "2026-12-23",
+      "summary": "Jared Parker of Oaktree Capital Management argues that 2027 could be a defining year for credit because $1.7 trillion of debt matures over the next three years and rates remain high after the late-2022 \u201csea change.\u201d He says that is the biggest number Oaktree has seen in its firm\u2019s lifetime and believes the wall is concentrated in lower-quality credits that are not easy to refinance.\n\nParker says roughly half of the maturity wall sits in direct lending, where he views the shadow rating as B minus or lower, and roughly half sits in high yield and leveraged loans, where about half is B- or triple-C. On his rough math, about 70% of the maturity wall is effectively B- or lower.\n\nHe expects an uptick in defaults and more bankruptcies, and he says the can kicking on LMEs is coming to an end. In his view, that should lead to more equitizations, rescue financings, and structured private solutions, while public and private discount bonds and loans create a broad opportunity set.\n\nParker also argues that AI is now part of the credit setup. He says some estimates put AI\u2019s contribution to GDP growth at 25% to 40%, and he cites estimates that 2027 could bring another $550 billion of new issue tied to AI build-out. He says the biggest risk to his distress thesis is that everything stays fine, including circular AI financing and a benign outcome where \u201cJensen is exonerated,\u201d which would prevent the maturity wall from becoming a true distress moment.",
+      "key_takeaway": "Jared Parker says $1.7 trillion of debt matures over the next three years, and he calls that the biggest number Oaktree has seen in its firm\u2019s lifetime.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-23",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 818,
+      "notable_quotes": [
+        {
+          "speaker": "Jared Parker",
+          "quote": "I think we are going to see an uptick in defaults. I think we are going to see more bankruptcies, I think the can kicking on the LME is coming to an end."
+        },
+        {
+          "speaker": "Jared Parker",
+          "quote": "Estimates for how much AI is is contributing to GDP growth or somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy."
+        },
+        {
+          "speaker": "Jared Parker",
+          "quote": "The biggest risk is that everything's fine. The biggest risk is. Jensen is exonerated and everyone is happy with the circular financing around AI and people come to work in 2027 with a clean scorecard and start to get excited about the new issue that's coming."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "score": 67.0,
+      "ditka_score": 76.0,
+      "redteam_score": 67.0,
+      "gate_score_source": "redteam",
+      "is_top_pick": true,
+      "ditka_replay": false
+    },
+    {
+      "id": 829,
+      "title": "\"We're On The Way To Cooked\" | Aahan Menon on Why Stocks and Bonds Are Probably A Trap While The Fed Continues To Hike Rates",
+      "source_type": "podcast",
+      "source_name": "Monetary Matters with Jack Farley",
+      "source_date": "2026-12-23",
+      "summary": "Aahan Menon argues that the current Fed hiking cycle still has room to run, and that markets are too quick to price cuts before the cycle is actually over. He points to historical hiking cycles since the early 1960s, saying the median one totaled about 270 basis points, and he says the current cycle has not yet delivered that kind of cumulative tightening.\n\nMenon is bearish on broad bonds while the Fed is still hiking. He says the main driver of a bond\u2019s return is the short rate, so expecting an easing cycle is not a good reason to own the whole bond market. He also says there is no \u201call clear\u201d yet for owning bonds over the next 6 or 12 months.\n\nOn inflation, Menon says disinflation in past cycles typically came with slower hiring, and he cites 12 out of 12 disinflation cycles in which hiring slowed. He also argues that the private sector\u2019s sensitivity to hikes has changed because the net interest burden looks different after COVID, with more cash and Treasury assets sitting on private balance sheets.\n\nFor equities, Menon distinguishes normal corrections from bear markets and says the key trigger is whether household source of funds goes negative. He says his rough line in the sand is around 7,000 on the S&P 500. He frames the current sell-off as a growth scare rather than an imminent recession, and says the resolution depends heavily on whether AI companies can meet market expectations for earnings and capex.",
+      "key_takeaway": "Menon\u2019s core call is that the Fed hiking cycle is not done, making broad bonds unattractive and keeping equities vulnerable until household funds and AI expectations improve.",
+      "tickers_mentioned": [
+        "SPX",
+        "UST"
+      ],
+      "sentiment": "bearish",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-23",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 819,
+      "notable_quotes": [
+        {
+          "speaker": "Aahan Menon",
+          "quote": "Across 15 or 16, 15 hiking cycles from the early 1960s, the median hiking cycle is gone about two, I'm going to say 270 basis points, right, and so well more than 200 basis points is what you have during a typical hiking cycle."
+        },
+        {
+          "speaker": "Aahan Menon",
+          "quote": "But it's actually not a good way to trade the whole bond, because what is the primary move of the whole bond is the short rate."
+        },
+        {
+          "speaker": "Aahan Menon",
+          "quote": "And our rough line in sand was somewhere around 7,000 on the S&P is when that number starts to go negative."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "score": 68.0,
+      "ditka_score": 68.0,
+      "redteam_score": 68.0,
+      "gate_score_source": "redteam",
+      "is_top_pick": true,
+      "ditka_replay": false
     },
     {
       "id": 824,
