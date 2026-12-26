@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-25T21:55:24-06:00",
+  "generated_at": "2026-12-25T22:06:50-06:00",
   "as_of_date": "2026-12-25",
   "window": {
     "start": "2026-12-19",
@@ -20,11 +20,12 @@
       "window": [
         "2026-12-19",
         "2026-12-25"
-      ]
+      ],
+      "carried_forward": true
     },
     "summaries_week": {
       "value": 5,
-      "as_of": "2026-12-25T13:47:09-06:00",
+      "as_of": "2026-12-25T22:06:32-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
         "2026-12-19",
@@ -33,7 +34,7 @@
     },
     "summaries_library": {
       "value": 604,
-      "as_of": "2026-12-25T13:47:09-06:00",
+      "as_of": "2026-12-25T22:06:32-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
@@ -55,7 +56,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 2:40 PM CT"
+      "when": "today 2:40 PM CT",
+      "carried_forward": true
     },
     "ditka": {
       "now": "picked 11 episodes this week. Monetary Matters with Jack Farley leads.",
@@ -65,7 +67,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "32m ago"
+      "when": "44m ago",
+      "carried_forward": true
     },
     "ric": {
       "now": "recap for week of Dec 24 is out.",
@@ -95,7 +98,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 7:00 AM CT"
+      "when": "today 7:00 AM CT",
+      "carried_forward": true
     },
     "redteam": {
       "now": "scored 17 episodes. 16 matched Ditka.",
@@ -105,17 +109,18 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 24"
+      "when": "Dec 24",
+      "carried_forward": true
     },
     "tony": {
-      "now": "shipped #1188.",
-      "now_as_of": "2026-12-25T19:14:54-06:00",
+      "now": "shipped #1189.",
+      "now_as_of": "2026-12-25T21:55:32-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "2h ago"
+      "when": "11m ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -133,7 +138,7 @@
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
       "value": 5,
-      "as_of": "2026-12-25T13:47:09-06:00",
+      "as_of": "2026-12-25T22:06:32-06:00",
       "status": "fresh",
       "window": [
         "2026-12-19",
@@ -145,7 +150,7 @@
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
       "value": 604,
-      "as_of": "2026-12-25T13:47:09-06:00",
+      "as_of": "2026-12-25T22:06:32-06:00",
       "status": "fresh"
     },
     "scored_week": {
@@ -154,7 +159,7 @@
       "label": "episodes scored (window)",
       "value": 19,
       "as_of": "2026-12-25T21:22:26-06:00",
-      "status": "fresh",
+      "status": "carried_forward",
       "window": [
         "2026-12-19",
         "2026-12-25"
