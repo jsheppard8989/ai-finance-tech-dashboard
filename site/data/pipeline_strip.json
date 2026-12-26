@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-26T04:36:14-06:00",
+  "generated_at": "2026-12-26T05:45:36-06:00",
   "as_of_date": "2026-12-26",
   "window": {
     "start": "2026-12-20",
@@ -24,7 +24,7 @@
     },
     "summaries_week": {
       "value": 10,
-      "as_of": "2026-12-25T23:40:59-06:00",
+      "as_of": "2026-12-26T05:45:18-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
         "2026-12-20",
@@ -33,7 +33,7 @@
     },
     "summaries_library": {
       "value": 609,
-      "as_of": "2026-12-25T23:40:59-06:00",
+      "as_of": "2026-12-26T05:45:18-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
@@ -66,7 +66,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "4h ago"
+      "when": "Dec 25"
     },
     "ric": {
       "now": "recap for week of Dec 24 is out.",
@@ -110,14 +110,14 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1193.",
-      "now_as_of": "2026-12-25T23:42:54-06:00",
+      "now": "shipped #1194.",
+      "now_as_of": "2026-12-26T04:36:22-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "4h ago"
+      "when": "1h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -135,7 +135,7 @@
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
       "value": 10,
-      "as_of": "2026-12-25T23:40:59-06:00",
+      "as_of": "2026-12-26T05:45:18-06:00",
       "status": "fresh",
       "window": [
         "2026-12-20",
@@ -147,7 +147,7 @@
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
       "value": 609,
-      "as_of": "2026-12-25T23:40:59-06:00",
+      "as_of": "2026-12-26T05:45:18-06:00",
       "status": "fresh"
     },
     "scored_week": {
