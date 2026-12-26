@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-25T19:14:48-06:00",
+  "generated_at": "2026-12-25T21:55:24-06:00",
   "as_of_date": "2026-12-25",
   "window": {
     "start": "2026-12-19",
@@ -14,14 +14,13 @@
       "source": "podcast_feeds.txt"
     },
     "scored_week": {
-      "value": 20,
-      "as_of": "2026-12-24T21:29:25-06:00",
+      "value": 19,
+      "as_of": "2026-12-25T21:22:26-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
-        "2026-12-18",
-        "2026-12-24"
-      ],
-      "carried_forward": true
+        "2026-12-19",
+        "2026-12-25"
+      ]
     },
     "summaries_week": {
       "value": 5,
@@ -49,26 +48,24 @@
   },
   "bots": {
     "wendy": {
-      "now": "logged Jared's call on Publish reviewed Dec 24 recap 19a292d3.",
-      "now_as_of": "2026-12-24T10:59:00-06:00",
+      "now": "logged Jared's call on Ship PR #1172 (homepage guest-card filter).",
+      "now_as_of": "2026-12-25T14:40:00-06:00",
       "now_source": "decisions log: latest public-safe decision heading",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 24",
-      "carried_forward": true
+      "when": "today 2:40 PM CT"
     },
     "ditka": {
-      "now": "picked 13 episodes this week. Latent Space: The AI Engineer Podcast leads.",
-      "now_as_of": "2026-12-24T21:29:25-06:00",
+      "now": "picked 11 episodes this week. Monetary Matters with Jack Farley leads.",
+      "now_as_of": "2026-12-25T21:22:26-06:00",
       "now_source": "showrunner_scores.json: episodes published in the 7-day window with publish=true",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 24",
-      "carried_forward": true
+      "when": "32m ago"
     },
     "ric": {
       "now": "recap for week of Dec 24 is out.",
@@ -92,35 +89,33 @@
     },
     "gandolf": {
       "now": "completed daily site sweep.",
-      "now_as_of": "2026-12-24T10:57:00-06:00",
+      "now_as_of": "2026-12-25T07:00:00-06:00",
       "now_source": "editor sweep log: latest daily sweep",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 24",
-      "carried_forward": true
+      "when": "today 7:00 AM CT"
     },
     "redteam": {
-      "now": "scored 19 episodes. 18 matched Ditka.",
+      "now": "scored 17 episodes. 16 matched Ditka.",
       "now_as_of": "2026-12-24T12:54:04-06:00",
       "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
       "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 24",
-      "carried_forward": true
+      "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1172.",
-      "now_as_of": "2026-12-25T14:44:25-06:00",
+      "now": "shipped #1188.",
+      "now_as_of": "2026-12-25T19:14:54-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "4h ago"
+      "when": "2h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -157,12 +152,12 @@
       "source": "showrunner_scores.json (episode scoring ledger)",
       "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
       "label": "episodes scored (window)",
-      "value": 20,
-      "as_of": "2026-12-24T21:29:25-06:00",
-      "status": "carried_forward",
+      "value": 19,
+      "as_of": "2026-12-25T21:22:26-06:00",
+      "status": "fresh",
       "window": [
-        "2026-12-18",
-        "2026-12-24"
+        "2026-12-19",
+        "2026-12-25"
       ]
     },
     "publishes_week": {
