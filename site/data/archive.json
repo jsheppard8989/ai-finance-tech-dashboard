@@ -21,15 +21,15 @@
       "podcast_episode_id": 820,
       "notable_quotes": [
         {
-          "speaker": "one host",
+          "speaker": "Cl\u00e9ment Delangue",
           "quote": "We have like 20 million AI builders that are using the platform, the hugging face platform to find models, data sets, and build kind of like AI applications themselves."
         },
         {
-          "speaker": "one host",
-          "quote": "In our latest states of open source AI, that really is a few weeks ago, we estimated that on that use case, open source was two to five months later than the frontier."
+          "speaker": "Cl\u00e9ment Delangue",
+          "quote": "In our latest State of Open Source AI that we released a few weeks ago, we estimated that on that use case, open source was two to five months later than the frontier."
         },
         {
-          "speaker": "one host",
+          "speaker": "Cl\u00e9ment Delangue",
           "quote": "We managed to kind of like defend ourselves interestingly using an open source model because we were blocked by the guardrails of the Frontier API."
         }
       ],
@@ -103,7 +103,7 @@
         },
         {
           "speaker": "Nat Bullard",
-          "quote": "Europe, you pay to get an LNG car go. You pay 12 times what the U.S. pays for domestic gas."
+          "quote": "Europe, you pay to get an LNG cargo. You pay 12 times what the U.S. pays for domestic gas."
         }
       ],
       "publish": true,
@@ -179,11 +179,11 @@
         },
         {
           "speaker": "Jared Parker",
-          "quote": "Estimates for how much AI is is contributing to GDP growth or somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy."
+          "quote": "Estimates for how much AI is contributing to GDP growth or somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy."
         },
         {
           "speaker": "Jared Parker",
-          "quote": "The biggest risk is that everything's fine. The biggest risk is. Jensen is exonerated and everyone is happy with the circular financing around AI and people come to work in 2027 with a clean scorecard and start to get excited about the new issue that's coming."
+          "quote": "The biggest risk is that everything's fine. The biggest risk is Jensen is exonerated and everyone is happy with the circular financing around AI and people come to work in 2027 with a clean scorecard and start to get excited about the new issue that's coming."
         }
       ],
       "publish": true,
@@ -24324,7 +24324,7 @@
       "first_detected_episode_id": 768,
       "first_detected_speaker": "Jeffrey Katzenberg",
       "last_mentioned_episode_id": 819,
-      "last_mentioned_speaker": "Aahan Menon"
+      "last_mentioned_speaker": null
     },
     {
       "id": 403,
@@ -24342,7 +24342,7 @@
       "first_detected_episode_id": 769,
       "first_detected_speaker": "Jan \u010curn",
       "last_mentioned_episode_id": 817,
-      "last_mentioned_speaker": "Neal Stephenson"
+      "last_mentioned_speaker": null
     },
     {
       "id": 394,
@@ -24378,7 +24378,7 @@
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
       "last_mentioned_episode_id": 816,
-      "last_mentioned_speaker": "Dr. Jay Rao"
+      "last_mentioned_speaker": null
     },
     {
       "id": 409,
@@ -24576,7 +24576,7 @@
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
       "last_mentioned_episode_id": 817,
-      "last_mentioned_speaker": "Neal Stephenson"
+      "last_mentioned_speaker": null
     },
     {
       "id": 377,

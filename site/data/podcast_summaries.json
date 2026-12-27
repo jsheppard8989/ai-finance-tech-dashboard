@@ -11,15 +11,7 @@
       "Daksh Gupta says validation matters because false positives can cause agents to rewrite working code, so precision is unusually important.",
       "Daksh Gupta says Greptile\u2019s scale gives it very high-quality evals because anything that can go wrong in code eventually appears in its corpus.",
       "Daksh Gupta says Greptile shifted from recursive codebase documentation to a semantic cache or knowledge base that acts as a living model of the codebase.",
-      "Daksh Gupta says Grep Loop usually takes 2-3 cycles, and the company built first-party integrations with Cursor and Devin so agents can take over that loop.",
-      "investment_thesis",
-      "sentiment",
-      "notable_quotes",
-      "key_tickers",
-      "ticker_mentions",
-      "emerging_terms",
-      "guests",
-      "hosts"
+      "Daksh Gupta says Grep Loop usually takes 2-3 cycles, and the company built first-party integrations with Cursor and Devin so agents can take over that loop."
     ],
     "investment_thesis": "",
     "key_tickers": null,
@@ -729,76 +721,7 @@
       "Reid Hoffman says most white-collar work will not disappear overnight; instead, human roles will shift toward orchestrating and evaluating agents.",
       "Reid Hoffman says many companies need \u201cAI-native\u201d workflow reinvention, because people often ignore tools if they are simply bolted onto old processes.",
       "Reid Hoffman says AI makes experimentation cheaper, and founders can now build functional demos and iterate much faster than before.",
-      "Reid Hoffman says college-aged anti-AI sentiment is a \u201cmassive mistake,\u201d and universities should measure AI usage differently instead of banning it outright.",
-      "investment_thesis",
-      "AI adoption will be uneven, but the biggest near-term investable edge is in AI-native workflow reinvention and cybersecurity defenses against open-weight model proliferation.",
-      "sentiment",
-      "neutral",
-      "notable_quotes",
-      [
-        {
-          "speaker": "Reid Hoffman",
-          "quote": "Because of the obliterated open weight models, we have a cybersecurity storm that is going to be a cyber hurricane over the next year, and I knew that was going to come my hope, and maybe this is a kind of a changed point of view."
-        },
-        {
-          "speaker": "Reid Hoffman",
-          "quote": "And the problem is you guys both know, when you go, here's a tool, people will, well, I do it this way, and I ignore your tool. And that nothing happens."
-        },
-        {
-          "speaker": "Reid Hoffman",
-          "quote": "It's not next year. It may be five years. It may be ten years, but you've got to start getting ready now."
-        }
-      ],
-      "key_tickers",
-      [],
-      "ticker_mentions",
-      [],
-      "emerging_terms",
-      [
-        {
-          "term": "AI-native",
-          "definition": "A workflow or company design built around AI from the start, rather than adding AI as a bolt-on feature to an existing process. Hoffman uses this to describe businesses that rework the whole process instead of merely inserting a tool.",
-          "investment_angle": "Companies that redesign workflows end-to-end may capture more durable productivity gains than those that only add superficial AI features.",
-          "speaker_quote": "when one of the things I had said is, if you're not AI native, you're not going to make it",
-          "speaker": "Reid Hoffman"
-        },
-        {
-          "term": "cyber hurricane",
-          "definition": "Hoffman\u2019s phrase for a sharp near-term escalation in cybersecurity risk driven by open-weight model availability and agentic misuse. He frames it as a coming surge rather than a distant possibility.",
-          "investment_angle": "Security vendors that can defend against agentic and open-model threats may see accelerating demand.",
-          "speaker_quote": "we have a cybersecurity storm that is going to be a cyber hurricane over the next year",
-          "speaker": "Reid Hoffman"
-        },
-        {
-          "term": "agency",
-          "definition": "The ability to act, experiment, and use tools proactively rather than feeling trapped by technological change. Hoffman treats agency as the right response to AI disruption.",
-          "investment_angle": "Products and platforms that increase user productivity and decision-making speed may benefit from this mindset shift.",
-          "speaker_quote": "we want to increase agency, not decrease agency",
-          "speaker": "Reid Hoffman"
-        }
-      ],
-      "guests",
-      [
-        {
-          "name": "Reid Hoffman",
-          "role": "guest",
-          "bio": "LinkedIn co-founder and Greylock partner. He discusses how AI is changing coding, workflows, security, education, and company building.",
-          "intro_cue": "Josh Elman and I sit down with LinkedIn, co-founder, and Greylock partner, Reid Hoffman"
-        }
-      ],
-      "hosts",
-      [
-        {
-          "name": "Erik Torenberg",
-          "role": "host"
-        },
-        {
-          "name": "Josh Elman",
-          "role": "host"
-        }
-      ],
-      "sentiment_reasoning_error_note_if_any?ignored",
-      "summary2"
+      "Reid Hoffman says college-aged anti-AI sentiment is a \u201cmassive mistake,\u201d and universities should measure AI usage differently instead of banning it outright."
     ],
     "investment_thesis": "",
     "key_tickers": null,
@@ -1522,12 +1445,7 @@
       "Carmen Li says Compute Exchange's one-year B200 contract cleared at $5 per GPU-hour and the B300 at $6.5 per GPU-hour, with delivery starting April 1st, 2027.",
       "Carmen Li says the auction result supports stable pricing and does not look like a market in free fall.",
       "Carmen Li says backwardation in compute is not proof of collapsing demand, because compute should be treated as a commodity with a term structure.",
-      "Carmen Li says small DDR5 declines can trigger outsized panic in memory markets even when the actual move looks minor.",
-      "investment_thesis",
-      "investment_thesis_sentence_shortfall_placeholder_not_used",
-      "sentiment",
-      "sentiment_value_placeholder_not_used",
-      "notable_quotes\": [{\"speaker\": \"Carmen Li\", \"quote\": \"So our number as a global normalized number didn't really change.\"}, {\"speaker\": \"Carmen Li\", \"quote\": \"For the B200, we trade at $5 per GPU power, but the B300, so we trade at $6.5 per GPU power, one year on contract, 20% down payment, starting April 1st, 2027.\"}, {\"speaker\": \"Carmen Li\", \"quote\": \"when you see a DDR5 price decline looks like a little nothing burger, it looks tiny, that is why we had the panic, at least in memory.\"}], \"key_tickers\": [], \"ticker_mentions\": [], \"emerging_terms\": [], \"guests\": [{\"name\": \"Carmen Li\", \"role\": \"guest\", \"bio\": \"Carmen Li is associated with Silicon Data and Compute Exchange and discusses GPU pricing, token costs, and memory markets.\", \"intro_cue\": \"I am joined today by Carmen Lee of Silicon data and Compute Exchange.\"}], \"hosts\": [{\"name\": \"Jack Farley\", \"role\": \"host\"}]} }"
+      "Carmen Li says small DDR5 declines can trigger outsized panic in memory markets even when the actual move looks minor."
     ],
     "investment_thesis": "",
     "key_tickers": null,

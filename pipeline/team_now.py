@@ -301,10 +301,14 @@ def now_wendy(now: datetime, decisions: Optional[Path] = None) -> Optional[dict]
     if not best:
         return _fallback("wendy", now)
     ts, topic = best
+    if re.match(r"^ship\b", topic, re.I):
+        call_phrase = f"logged Jared's call to {topic[0].lower() + topic[1:]}"
+    else:
+        call_phrase = f"logged Jared's call on {topic}"
     if not _fresh(ts, now):
-        return _last_entry("wendy", f"logged Jared's call on {topic}", ts,
+        return _last_entry("wendy", call_phrase, ts,
                            "decisions log: latest public-safe decision heading", now)
-    return _entry("wendy", f"logged Jared's call on {topic}.", ts,
+    return _entry("wendy", f"{call_phrase}.", ts,
                   "decisions log: latest public-safe decision heading", "second", now)
 
 
