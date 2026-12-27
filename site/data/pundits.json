@@ -807,7 +807,7 @@
     "mention_score_decayed": 0.98,
     "last_main_idea": "Apple\u2019s edge came from pairing software-assisted input with disciplined performance tooling to make constrained touch hardware shippable.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-25 \u2022 REPLAY: Inside Apple Software Design [2019]",
-    "last_proof_snippet": "Before typing on glass-filled ordinary, Apple had to figure out how to make a touchscreen keyboard to actually work.",
+    "last_proof_snippet": "And of course, with the touchscreen, it was just this sheet of glass. And so that's the challenge with the keyboard, is that you needed enough keys to have a typing experience, right? But in order to give the number of keys necessary, the keys needed to be smaller than your fingertips.",
     "supporting_takeaway": "Ken Kocienda says the PLT page load test ran on every code check-in to catch speed regressions before they shipped.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,

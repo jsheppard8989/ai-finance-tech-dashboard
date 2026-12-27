@@ -467,6 +467,18 @@ def _apply_summary_overrides(obj):
         # (list or JSON string), e.g. a takeaway that re-quotes a garbled transcript line.
         if r.get("drop_takeaways") and "key_takeaways" in o:
             o["key_takeaways"] = _drop_quotes(o["key_takeaways"], r["drop_takeaways"])
+        if r.get("drop_takeaways_exact") and "key_takeaways" in o:
+            _ex = set(r["drop_takeaways_exact"])
+            _kt = o["key_takeaways"]
+            if isinstance(_kt, list):
+                o["key_takeaways"] = [q for q in _kt if (q.get("quote", "") if isinstance(q, dict) else str(q)) not in _ex]
+            elif isinstance(_kt, str):
+                try:
+                    _parsed = json.loads(_kt)
+                except Exception:
+                    _parsed = None
+                if isinstance(_parsed, list):
+                    o["key_takeaways"] = json.dumps([q for q in _parsed if (q.get("quote", "") if isinstance(q, dict) else str(q)) not in _ex])
         # Oct 23 2026 (c21): a "quote" that is really a paraphrase becomes a summary line
         # (rendered without quote marks or a "Speaker:" label).
         if r.get("paraphrase_quotes") and "notable_quotes" in o:

@@ -48,7 +48,7 @@
   },
   "bots": {
     "wendy": {
-      "now": "logged Jared's call on Ship PR #1172 (homepage guest-card filter).",
+      "now": "logged Jared's call to ship PR #1172 (homepage guest-card filter).",
       "now_as_of": "2026-12-25T14:40:00-06:00",
       "now_source": "decisions log: latest public-safe decision heading",
       "template": "second",

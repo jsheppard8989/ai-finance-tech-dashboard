@@ -1774,15 +1774,15 @@ const dashboardData = {
       "podcast_episode_id": 820,
       "notable_quotes": [
         {
-          "speaker": "one host",
+          "speaker": "Cl\u00e9ment Delangue",
           "quote": "We have like 20 million AI builders that are using the platform, the hugging face platform to find models, data sets, and build kind of like AI applications themselves."
         },
         {
-          "speaker": "one host",
-          "quote": "In our latest states of open source AI, that really is a few weeks ago, we estimated that on that use case, open source was two to five months later than the frontier."
+          "speaker": "Cl\u00e9ment Delangue",
+          "quote": "In our latest State of Open Source AI that we released a few weeks ago, we estimated that on that use case, open source was two to five months later than the frontier."
         },
         {
-          "speaker": "one host",
+          "speaker": "Cl\u00e9ment Delangue",
           "quote": "We managed to kind of like defend ourselves interestingly using an open source model because we were blocked by the guardrails of the Frontier API."
         }
       ],
@@ -1865,7 +1865,7 @@ const dashboardData = {
         },
         {
           "speaker": "Nat Bullard",
-          "quote": "Europe, you pay to get an LNG car go. You pay 12 times what the U.S. pays for domestic gas."
+          "quote": "Europe, you pay to get an LNG cargo. You pay 12 times what the U.S. pays for domestic gas."
         }
       ],
       "publish": true,
@@ -1941,11 +1941,11 @@ const dashboardData = {
         },
         {
           "speaker": "Jared Parker",
-          "quote": "Estimates for how much AI is is contributing to GDP growth or somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy."
+          "quote": "Estimates for how much AI is contributing to GDP growth or somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy."
         },
         {
           "speaker": "Jared Parker",
-          "quote": "The biggest risk is that everything's fine. The biggest risk is. Jensen is exonerated and everyone is happy with the circular financing around AI and people come to work in 2027 with a clean scorecard and start to get excited about the new issue that's coming."
+          "quote": "The biggest risk is that everything's fine. The biggest risk is Jensen is exonerated and everyone is happy with the circular financing around AI and people come to work in 2027 with a clean scorecard and start to get excited about the new issue that's coming."
         }
       ],
       "publish": true,
@@ -26963,7 +26963,7 @@ const dashboardData = {
       "first_detected_episode_id": 768,
       "first_detected_speaker": "Jeffrey Katzenberg",
       "last_mentioned_episode_id": 819,
-      "last_mentioned_speaker": "Aahan Menon"
+      "last_mentioned_speaker": null
     },
     {
       "id": 403,
@@ -26981,7 +26981,7 @@ const dashboardData = {
       "first_detected_episode_id": 769,
       "first_detected_speaker": "Jan \u010curn",
       "last_mentioned_episode_id": 817,
-      "last_mentioned_speaker": "Neal Stephenson"
+      "last_mentioned_speaker": null
     },
     {
       "id": 394,
@@ -27017,7 +27017,7 @@ const dashboardData = {
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
       "last_mentioned_episode_id": 816,
-      "last_mentioned_speaker": "Dr. Jay Rao"
+      "last_mentioned_speaker": null
     },
     {
       "id": 409,
@@ -27215,7 +27215,7 @@ const dashboardData = {
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
       "last_mentioned_episode_id": 817,
-      "last_mentioned_speaker": "Neal Stephenson"
+      "last_mentioned_speaker": null
     },
     {
       "id": 377,
@@ -31936,7 +31936,7 @@ const dashboardData = {
         },
         {
           "speaker": "Nat Bullard",
-          "quote": "Europe, you pay to get an LNG car go. You pay 12 times what the U.S. pays for domestic gas."
+          "quote": "Europe, you pay to get an LNG cargo. You pay 12 times what the U.S. pays for domestic gas."
         }
       ],
       "episode_release_date": "2026-12-24",
@@ -32071,11 +32071,11 @@ const dashboardData = {
         },
         {
           "speaker": "Jared Parker",
-          "quote": "Estimates for how much AI is is contributing to GDP growth or somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy."
+          "quote": "Estimates for how much AI is contributing to GDP growth or somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy."
         },
         {
           "speaker": "Jared Parker",
-          "quote": "The biggest risk is that everything's fine. The biggest risk is. Jensen is exonerated and everyone is happy with the circular financing around AI and people come to work in 2027 with a clean scorecard and start to get excited about the new issue that's coming."
+          "quote": "The biggest risk is that everything's fine. The biggest risk is Jensen is exonerated and everyone is happy with the circular financing around AI and people come to work in 2027 with a clean scorecard and start to get excited about the new issue that's coming."
         }
       ],
       "episode_release_date": "2026-12-23",
@@ -32161,15 +32161,15 @@ const dashboardData = {
       "podcast_episode_id": 820,
       "notable_quotes": [
         {
-          "speaker": "one host",
+          "speaker": "Cl\u00e9ment Delangue",
           "quote": "We have like 20 million AI builders that are using the platform, the hugging face platform to find models, data sets, and build kind of like AI applications themselves."
         },
         {
-          "speaker": "one host",
-          "quote": "In our latest states of open source AI, that really is a few weeks ago, we estimated that on that use case, open source was two to five months later than the frontier."
+          "speaker": "Cl\u00e9ment Delangue",
+          "quote": "In our latest State of Open Source AI that we released a few weeks ago, we estimated that on that use case, open source was two to five months later than the frontier."
         },
         {
-          "speaker": "one host",
+          "speaker": "Cl\u00e9ment Delangue",
           "quote": "We managed to kind of like defend ourselves interestingly using an open source model because we were blocked by the guardrails of the Frontier API."
         }
       ],
@@ -33108,7 +33108,7 @@ const dashboardData = {
       "first_detected_episode_id": 769,
       "first_detected_speaker": "Jan \u010curn",
       "last_mentioned_episode_id": 817,
-      "last_mentioned_speaker": "Neal Stephenson",
+      "last_mentioned_speaker": null,
       "novelty_score": 3.0294,
       "overton_score": 3.0294,
       "resonance_pct": 86,
@@ -33137,7 +33137,7 @@ const dashboardData = {
       "first_detected_episode_id": 768,
       "first_detected_speaker": "Jeffrey Katzenberg",
       "last_mentioned_episode_id": 819,
-      "last_mentioned_speaker": "Aahan Menon",
+      "last_mentioned_speaker": null,
       "novelty_score": 2.9636,
       "overton_score": 2.9636,
       "resonance_pct": 86,
@@ -33166,7 +33166,7 @@ const dashboardData = {
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
       "last_mentioned_episode_id": 817,
-      "last_mentioned_speaker": "Neal Stephenson",
+      "last_mentioned_speaker": null,
       "novelty_score": 2.8228,
       "overton_score": 2.8228,
       "resonance_pct": 84,
@@ -33224,7 +33224,7 @@ const dashboardData = {
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
       "last_mentioned_episode_id": 816,
-      "last_mentioned_speaker": "Dr. Jay Rao",
+      "last_mentioned_speaker": null,
       "novelty_score": 2.5975,
       "overton_score": 2.5975,
       "resonance_pct": 82,
@@ -81736,7 +81736,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-23T12:20:24.719145",
     "updated_at": "2026-12-23 18:20:24",
-    "episode_evidence": "Jared Parker: \"I think we are going to see an uptick in defaults. I think we are going to see more bankruptcies, I think the can kicking on the LME is coming to an end.\"\nJared Parker: \"When we've gone back and looked at prior dislocations, almost in every one of them, you could point to a sector that was driving the opportunity set for investors. So if you think about the dot-com burst, that was led by over-exuberance in technology and telecom.\"\nJared Parker: \"Estimates for how much AI is is contributing to GDP growth or somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy.\"\nJared Parker: \"The biggest risk is that everything's fine. The biggest risk is. Jensen is exonerated and everyone is happy with the circular financing around AI and people come to work in 2027 with a clean scorecard and start to get excited about the new issue that's coming.\"\nJared Parker: \"I saw a statistic that through August, on average, there was something like 20 issues a month that might have a move of more than 10 points in a day. And since then, it's over 80.\"",
+    "episode_evidence": "Jared Parker: \"I think we are going to see an uptick in defaults. I think we are going to see more bankruptcies, I think the can kicking on the LME is coming to an end.\"\nJared Parker: \"When we've gone back and looked at prior dislocations, almost in every one of them, you could point to a sector that was driving the opportunity set for investors. So if you think about the dot-com burst, that was led by over-exuberance in technology and telecom.\"\nJared Parker: \"Estimates for how much AI is contributing to GDP growth or somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy.\"\nJared Parker: \"The biggest risk is that everything's fine. The biggest risk is Jensen is exonerated and everyone is happy with the circular financing around AI and people come to work in 2027 with a clean scorecard and start to get excited about the new issue that's coming.\"\nJared Parker: \"I saw a statistic that through August, on average, there was something like 20 issues a month that might have a move of more than 10 points in a day. And since then, it's over 80.\"",
     "falsification_tracks": [
       "By 2027-12-31, the US high-yield default rate does not rise by at least 200 bps from the 2024 level; source: Moody's Default Monitor.",
       "By 2027-12-31, less than 40% of the 2027-2029 maturity wall has been refinanced, extended, or amended on non-distressed terms; source: Dealogic maturity database.",
@@ -81853,7 +81853,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-23T23:54:54.344624",
     "updated_at": "2026-12-24 05:54:54",
-    "episode_evidence": "one host: We have like 20 million AI builders that are using the platform, the hugging face platform to find models, data sets, and build kind of like AI applications themselves.\none host: In our latest states of open source AI, that really is a few weeks ago, we estimated that on that use case, open source was two to five months later than the frontier.\none host: And it was coming out around six times cheaper than the frontier when it does.\none host: The number of actions that was taken, I think it was 17,000 different kind of actions in just a few days.\none host: We managed to kind of like defend ourselves interestingly using an open source model because we were blocked by the guardrails of the Frontier API.",
+    "episode_evidence": "Cl\u00e9ment Delangue: We have like 20 million AI builders that are using the platform, the hugging face platform to find models, data sets, and build kind of like AI applications themselves.\nCl\u00e9ment Delangue: In our latest State of Open Source AI that we released a few weeks ago, we estimated that on that use case, open source was two to five months later than the frontier.\nCl\u00e9ment Delangue: And it was coming out around six times cheaper than the frontier when it does.\nCl\u00e9ment Delangue: The number of actions that was taken, I think it was 17,000 different kind of actions in just a few days.\nCl\u00e9ment Delangue: We managed to kind of like defend ourselves interestingly using an open source model because we were blocked by the guardrails of the Frontier API.",
     "falsification_tracks": [
       "By 2027-03-01, Hugging Face usage claims fail if a company filing, credible third-party analytics, or platform disclosures show materially fewer than 20 million AI builders or less than 3 million models and 1 million data sets, as checked against Hugging Face reporting and Similarweb-style traffic estimates.",
       "By 2027-06-01, the open source performance gap thesis fails if an independent benchmark from LMSYS or HELM does not show open source within a 2-5 month lag on generalized LLM use cases and roughly 6x lower cost on comparable workloads.",
@@ -81911,7 +81911,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-24T07:03:13.181578",
     "updated_at": "2026-12-24 13:03:13",
-    "episode_evidence": "Nat Bullard: In about this time last year, the international energy agency, IEA had this projection that we were going to have about five million barrels a day of excess supply in the market in the beginning of 2026.\nNat Bullard: We just saw a print for a project that's meant to be built in Kentucky, ultimately the power will serve a new data center, and it's printing at $3,600 kilowatt, so more than three times higher.\nNat Bullard: You end up with a little bit in the range of like 360 total gigawatts of data center capacity by 2028.\nNat Bullard: there was about a $1,000 per kilowatt cost for building a new combined cycle gas plant.\nNat Bullard: Europe, you pay to get an LNG car go. You pay 12 times what the U.S. pays for domestic gas.",
+    "episode_evidence": "Nat Bullard: In about this time last year, the international energy agency, IEA had this projection that we were going to have about five million barrels a day of excess supply in the market in the beginning of 2026.\nNat Bullard: We just saw a print for a project that's meant to be built in Kentucky, ultimately the power will serve a new data center, and it's printing at $3,600 kilowatt, so more than three times higher.\nNat Bullard: You end up with a little bit in the range of like 360 total gigawatts of data center capacity by 2028.\nNat Bullard: there was about a $1,000 per kilowatt cost for building a new combined cycle gas plant.\nNat Bullard: Europe, you pay to get an LNG cargo. You pay 12 times what the U.S. pays for domestic gas.",
     "falsification_tracks": [
       "By 2028-12-31, if global operational-plus-under-construction data-center capacity is below 360 GW in the IGU/RICE datasets, the data-center demand thesis is wrong.",
       "By 2027-06-30, if the BLS transformer price index is below 250 on the 1999=100 scale, transformer scarcity and pricing power are not persisting as argued.",
@@ -81988,7 +81988,7 @@ const dashboardData = {
   {
     "id": 1570,
     "term": "purple",
-    "definition": "purple is the internal codename Kocienda uses for the iPhone software effort. It refers to the highly secret internal project that later became the first iPhone.",
+    "definition": "Purple is the internal codename Kocienda uses for the iPhone software effort. It refers to the highly secret internal project that later became the first iPhone.",
     "investment_implications": "Internal focus and secrecy can concentrate resources on a product shift that would otherwise be too risky.",
     "source_type": "auto_extracted",
     "mention_count": 1,
@@ -83085,7 +83085,7 @@ const dashboardData = {
     "mention_score_decayed": 0.98,
     "last_main_idea": "Apple\u2019s edge came from pairing software-assisted input with disciplined performance tooling to make constrained touch hardware shippable.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-25 \u2022 REPLAY: Inside Apple Software Design [2019]",
-    "last_proof_snippet": "Before typing on glass-filled ordinary, Apple had to figure out how to make a touchscreen keyboard to actually work.",
+    "last_proof_snippet": "And of course, with the touchscreen, it was just this sheet of glass. And so that's the challenge with the keyboard, is that you needed enough keys to have a typing experience, right? But in order to give the number of keys necessary, the keys needed to be smaller than your fingertips.",
     "supporting_takeaway": "Ken Kocienda says the PLT page load test ran on every code check-in to catch speed regressions before they shipped.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,

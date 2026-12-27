@@ -292,3 +292,16 @@ def test_clean_decision_topic_strips_short_hex_hashes():
     assert tn._clean_decision_topic("Publish reviewed Dec 24 recap 19a292d3") == "Publish reviewed Dec 24 recap"
     assert tn._clean_decision_topic("Ship PR #1172 (homepage guest-card filter)") == "Ship PR #1172 (homepage guest-card filter)"
     assert tn._clean_decision_topic("20261224 recap and deadbeef note") == "20261224 recap and deadbeef note"
+
+
+def test_wendy_ship_call_uses_to_ship_grammar(tmp_path):
+    decisions = tmp_path / "decisions.md"
+    decisions.write_text(
+        "## 2026-12-25 2:40 PM CT — Ship PR #1172 (homepage guest-card filter)\n"
+        "- Scope: refresh PR #1172 and merge it live.\n",
+        encoding="utf-8",
+    )
+    now = datetime(2026, 12, 25, 15, 0, tzinfo=tn.ps.CT)
+    entry = tn.now_wendy(now, decisions=decisions)
+    assert entry is not None
+    assert entry["now"] == "logged Jared's call to ship PR #1172 (homepage guest-card filter)."
