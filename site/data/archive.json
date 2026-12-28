@@ -1,6 +1,42 @@
 {
   "insights": [
     {
+      "id": 838,
+      "title": "Holiday Special: Answering the Hardest Questions We've Ever Asked | EP #324",
+      "source_type": "podcast",
+      "source_name": "Moonshots with Peter Diamandis",
+      "source_date": "2026-12-28",
+      "summary": "The episode centers on a wide-ranging holiday conversation with one host about humanity\u2019s future, including AI alignment, the limits of compute, cryonics, UAPs, and the legal status of non-human intelligences. The hosts repeatedly return to the idea that progress may be constrained less by raw compute than by memory bandwidth, architecture, and energy, with clock rates having plateaued around three or four gigahertz.\n\nOne host argues that alignment can be approached from first principles through what he calls consistent inference, and he ties that framework to existing generative AI methods such as DPO and RLHF. He says his work on this is being released immediately after recording, and he frames the core question as whether humans and AI can agree on anything at all when attempting alignment.\n\nA major thread is cryonics, where the speakers discuss reversible cryopreservation as a near-term possibility rather than a distant fantasy. One speaker says it is only a few years out and urges people who think they have one year left to live to get an Alcor cryopreservation membership. The discussion also notes the gap between roughly 170,000 daily deaths and the relatively low adoption of cryonics memberships.\n\nThe conversation then widens into speculation about extraterrestrial intelligence and UAPs, including a proposed UAPX-style prize to incentivize evidence. The hosts also discuss venture capital under faster obsolescence, with the view that shorter technology cycles may actually create more opportunities, and they mention government policy ideas around energy, baseline civic AI access, and national model infrastructure.\n\nSeveral moonshot prize concepts are floated, including habitable-world scanning, ocean mapping, earthquake and societal prediction, and uplift or uploads. Across the episode, the dominant argument is that AI progress, hardware constraints, and institutional redesign are converging into a single strategic question: how to build scalable intelligence systems, legal frameworks, and compute substrates before the next wave of change arrives.",
+      "key_takeaway": "AI progress is increasingly constrained by architecture, memory bandwidth, and governance design rather than raw compute alone.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-28",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 828,
+      "notable_quotes": [
+        {
+          "speaker": "one host",
+          "quote": "I know a number of the folks at 21st century medicine at Alcor, by the way, free shout-out since Peter is asking me softball questions to Alcor, non-profit, and this certainly non-investment advice encourage everyone who's concerned about Peter's hopefully silly premise that if you do think that you have one year left to live, get yourself an Alcor cryopreservation membership, do the smart thing."
+        },
+        {
+          "speaker": "one host",
+          "quote": "The most conspicuous bottleneck is actually in our rearview mirror it was the end of dinner scaling in the early 2000s so we'll notice clock rates stopped increasing they plateaued out around three or four gigahertz that's a pretty conspicuous."
+        },
+        {
+          "speaker": "one host",
+          "quote": "So basically, one of the questions is, do is there anything that humans and AI is going to agree upon? Because if you're having a debate about how to align, you suffer from something called munchausen's trilama."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": null,
+      "is_top_pick": false
+    },
+    {
       "id": 830,
       "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
       "source_type": "podcast",
@@ -296,7 +332,7 @@
         "LLY"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-22",
       "archived_date": null,
@@ -24129,6 +24165,42 @@
       "last_mentioned_speaker": "Mellody Hobson"
     },
     {
+      "id": 444,
+      "term": "digital twin",
+      "description": "A push-button AI replacement or digital double of a worker, intended to absorb knowledge, faces, and workflows. The speakers treat it as a mechanism for workforce replacement and rapid job displacement.",
+      "first_detected_date": "2026-12-17",
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "This points to enterprise tools for automation, identity, governance, and labor substitution.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 800,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
+    },
+    {
+      "id": 445,
+      "term": "slot drop",
+      "description": "A phrase used for a convincing in-silico breakthrough that would supposedly cure many diseases without necessarily waiting for full clinical trial standards. It is presented as a dramatic scientific leap rather than a settled result.",
+      "first_detected_date": "2026-12-17",
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If credible, it would signal a major upside shift for AI-driven drug discovery and biotech validation platforms.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 800,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
+    },
+    {
       "id": 421,
       "term": "Bedrock",
       "description": "AWS\u2019s inference and model-orchestration service that gives enterprises access to multiple frontier models with governance and security controls. Jassy presents it as a core layer for enterprise AI adoption.",
@@ -24349,8 +24421,8 @@
       "term": "Actors",
       "description": "Apify's term for the tools on its marketplace that agents and developers can use for web data and automation tasks. The term is central to the company's long-tail supply model.",
       "first_detected_date": "2026-12-08",
-      "last_mentioned_date": "2026-12-26",
-      "mention_count": 12,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 13,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If the actor marketplace keeps expanding, it supports Apify's distribution moat and usage-based revenue growth.",
@@ -24359,7 +24431,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 769,
       "first_detected_speaker": "Jan \u010curn",
-      "last_mentioned_episode_id": 825,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -24367,8 +24439,8 @@
       "term": "context",
       "description": "The enterprise-specific information an AI system needs in order to be useful, including meetings, data, permissions, and institutional knowledge. Ghodsi treats this as the real bottleneck in enterprise AI.",
       "first_detected_date": "2026-12-07",
-      "last_mentioned_date": "2026-12-26",
-      "mention_count": 39,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 40,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on products that connect models to enterprise context, because better models alone may not translate into enterprise value without it.",
@@ -24377,8 +24449,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
-      "last_mentioned_episode_id": 825,
-      "last_mentioned_speaker": "Daniel Balsam"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 396,
@@ -24439,8 +24511,8 @@
       "term": "swarms",
       "description": "Large groups of agents, potentially thousands at once, coordinated to work on a problem. Altman describes this as a new scaling-law vector.",
       "first_detected_date": "2026-12-06",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This points to opportunities in orchestration, agent coordination, and compute infrastructure.",
@@ -24449,8 +24521,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 763,
       "first_detected_speaker": "Sam Altman",
-      "last_mentioned_episode_id": 823,
-      "last_mentioned_speaker": "Daksh Gupta"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 389,
@@ -24583,8 +24655,8 @@
       "term": "Feedback loop",
       "description": "The time between making a change and seeing it inside the playable game. In this episode, it refers to collapsing the old build-test cycle into minutes.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-23",
-      "mention_count": 10,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 11,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Shorter feedback loops can improve creator retention, content quality, and product velocity.",
@@ -24593,7 +24665,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 817,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -24601,8 +24673,8 @@
       "term": "AI native",
       "description": "A workflow where core company functions are carried out by agents rather than humans, including support, operations, and scheduling.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 18,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 19,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If true at scale, it could lower operating costs and increase the leverage of a small team.",
@@ -24611,8 +24683,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 823,
-      "last_mentioned_speaker": "Daksh Gupta"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 382,
@@ -24745,8 +24817,8 @@
       "term": "AI native SDLC",
       "description": "A software development lifecycle designed around AI-first workflows, where autonomous agents handle much of the coding and planning.",
       "first_detected_date": "2026-11-26",
-      "last_mentioned_date": "2026-12-17",
-      "mention_count": 8,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 9,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If reproducible, this could reshape enterprise software economics and create winners in developer tooling and automation.",
@@ -24755,7 +24827,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 732,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 800,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -25124,7 +25196,7 @@
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
       "last_mentioned_date": "2026-12-28",
-      "mention_count": 114,
+      "mention_count": 115,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -25133,8 +25205,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 827,
-      "last_mentioned_speaker": "Mellody Hobson"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 342,
@@ -25159,8 +25231,8 @@
       "term": "RSI",
       "description": "Casado uses RSI to mean recursive self-improvement systems, where an AI system creates a copy of itself and improves itself. He is skeptical that the term is the right lens for thinking about AI progress and risk.",
       "first_detected_date": "2026-11-17",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 26,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 27,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If his critique is right, investors may need to focus more on cost, scaling laws, and governance than on runaway self-improvement narratives.",
@@ -25169,7 +25241,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 820,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -25411,8 +25483,8 @@
       "term": "Dispersion",
       "description": "The degree to which individual stocks move differently from one another; high dispersion means low correlation and more idiosyncratic behavior.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-12-17",
-      "mention_count": 11,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 12,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High dispersion changes the payoff profile for structured products and can make index-level hedging less effective.",
@@ -25421,8 +25493,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 802,
-      "last_mentioned_speaker": "Anish Shah"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 351,
@@ -26096,7 +26168,7 @@
       "description": "for digital production by making it easier for anyone to create, but it does not automatically raise the \"ceiling\" of quality; humans still raise the ceiling through boldness, craft, and novel point o",
       "first_detected_date": "2026-10-20",
       "last_mentioned_date": "2026-12-28",
-      "mention_count": 61,
+      "mention_count": 62,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": null,
@@ -26105,8 +26177,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 592,
       "first_detected_speaker": "Karan Singhal",
-      "last_mentioned_episode_id": 827,
-      "last_mentioned_speaker": "Mellody Hobson"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 314,
@@ -26419,8 +26491,8 @@
       "term": "HBM",
       "description": "High bandwidth memory, a stacked DRAM architecture used in AI systems. It is more complex to manufacture than standard DRAM and consumes far more wafer area per gigabyte.",
       "first_detected_date": "2026-10-08",
-      "last_mentioned_date": "2026-12-21",
-      "mention_count": 11,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 12,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "HBM constraints can keep memory tight and support pricing, margins, and capital equipment demand.",
@@ -26429,7 +26501,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 564,
       "first_detected_speaker": "Stacy Rasgon",
-      "last_mentioned_episode_id": 812,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -26563,8 +26635,8 @@
       "term": "Artifacts",
       "description": "Persistent data storage features in Claude Code that enhance collaboration among multiple agents.",
       "first_detected_date": "2026-09-29",
-      "last_mentioned_date": "2026-12-25",
-      "mention_count": 15,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 16,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Utilizing artifacts can streamline project workflows and improve team collaboration.",
@@ -26573,8 +26645,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 531,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 824,
-      "last_mentioned_speaker": "Ken Kocienda"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 299,
@@ -26617,8 +26689,8 @@
       "term": "Superintelligence",
       "description": "The panel used the term to describe the next stage of AI capability, including federal policy, national security, science, and labor automation. It was treated as the organizing frame for the episode rather than a narrow technical label.",
       "first_detected_date": "2026-09-27",
-      "last_mentioned_date": "2026-12-16",
-      "mention_count": 39,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 40,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because policy, compute procurement, and infrastructure funding are being reframed around superintelligence-scale capability.",
@@ -26627,7 +26699,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 526,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 795,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -27265,8 +27337,8 @@
       "term": "ASI",
       "description": "Artificial super intelligence, as Richard Socher defined it, means systems that exceed not just individual humans but humanity combined across multiple spaces of intelligence, including perception, communication, social interaction, creativity, speed, reasoning, math, and metacognition.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 48,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 49,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Timeline disagreements around ASI affect long-duration capital allocation to frontier labs, compute, robotics, biotech, and defense autonomy.",
@@ -27275,7 +27347,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 319,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 820,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -27283,8 +27355,8 @@
       "term": "Healthspan",
       "description": "The period of life spent in good health, free from chronic disease and disability, as distinguished from simple lifespan extension.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-11-28",
-      "mention_count": 17,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 18,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Consumer willingness to pay directly for healthspan optimization creates premium pricing power and recurring revenue opportunities outside insurance reimbursement.",
@@ -27293,7 +27365,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 319,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 737,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -27823,8 +27895,8 @@
       "term": "Singularity",
       "description": "The episode frames biology as approaching a point where AI, compute, DNA synthesis, multiplex editing, and artificial gestation could allow CAD-like design of organisms. Lamm said this kind of design world is less than 10 years away.",
       "first_detected_date": "2026-05-15",
-      "last_mentioned_date": "2026-12-19",
-      "mention_count": 115,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 116,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This matters for synthetic biology, lab automation, genomics data infrastructure, and companies building tools that turn biological design into an engineering workflow.",
@@ -27833,8 +27905,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 221,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 807,
-      "last_mentioned_speaker": "Martin Casado"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 97,
@@ -29011,8 +29083,8 @@
       "term": "AI Agents",
       "description": "Software systems that write code, select infrastructure, create databases, and execute workflows with less direct human action. Garman described agents as changing cloud design because they need fast APIs, context layers, low tail latency, short-lived permissions, and disposable resources.",
       "first_detected_date": "2026-02-28",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 184,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 185,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shifts value toward cloud platforms and tools that can support agent-native security, permissions, latency, and resource creation.",
@@ -29021,8 +29093,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 31,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 823,
-      "last_mentioned_speaker": "Daksh Gupta"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 38,

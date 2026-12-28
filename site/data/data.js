@@ -3,1561 +3,1561 @@
 
 const dashboardData = {
   schemaVersion: 2,
-  generatedAt: "2026-12-28T12:48:42.388041",
-  chartsVersion: "2026-12-28T12:46:46.448921",
+  generatedAt: "2026-12-28T14:24:56.249614",
+  chartsVersion: "2026-12-28T14:24:11.010878",
   priceSnapshot: {
   "AAPL": {
-    "price": 344.62,
-    "change_pct": -2.66,
+    "price": 344.49,
+    "change_pct": -2.7,
     "name": "Apple Inc.",
-    "updated_at": "2026-12-28T12:45:21.257203",
+    "updated_at": "2026-12-28T14:22:46.643251",
     "price_14d_ago": 354.05
   },
   "AEP": {
-    "price": 127.13,
-    "change_pct": 0.74,
+    "price": 127.1,
+    "change_pct": 0.72,
     "name": "American Electric Power Company",
-    "updated_at": "2026-12-28T12:45:22.280771",
+    "updated_at": "2026-12-28T14:22:47.756687",
     "price_14d_ago": 126.19
   },
   "AMD": {
-    "price": 474.97,
-    "change_pct": 13.37,
+    "price": 479.64,
+    "change_pct": 14.48,
     "name": "Advanced Micro Devices, Inc.",
-    "updated_at": "2026-12-28T12:45:23.084538",
+    "updated_at": "2026-12-28T14:22:48.581457",
     "price_14d_ago": 418.96
   },
   "AMGN": {
-    "price": 476.02,
-    "change_pct": -1.06,
+    "price": 475.96,
+    "change_pct": -1.07,
     "name": "Amgen Inc.",
-    "updated_at": "2026-12-28T12:45:23.343498",
+    "updated_at": "2026-12-28T14:22:48.777310",
     "price_14d_ago": 481.12
   },
   "AMZN": {
-    "price": 274.45,
-    "change_pct": 5.79,
+    "price": 273.8,
+    "change_pct": 5.54,
     "name": "Amazon.com, Inc.",
-    "updated_at": "2026-12-28T12:45:23.762122",
+    "updated_at": "2026-12-28T14:22:49.164913",
     "price_14d_ago": 259.43
   },
   "APO": {
-    "price": 117.16,
-    "change_pct": -0.96,
+    "price": 117.72,
+    "change_pct": -0.48,
     "name": "Apollo Global Management, Inc. ",
-    "updated_at": "2026-12-28T12:45:25.042749",
+    "updated_at": "2026-12-28T14:22:50.358075",
     "price_14d_ago": 118.29
   },
   "APTV": {
-    "price": 37.49,
-    "change_pct": 3.11,
+    "price": 37.59,
+    "change_pct": 3.37,
     "name": "Aptiv PLC",
-    "updated_at": "2026-12-28T12:45:25.228135",
+    "updated_at": "2026-12-28T14:22:50.548743",
     "price_14d_ago": 36.36
   },
   "AVGO": {
-    "price": 401.0,
-    "change_pct": 28.51,
+    "price": 402.19,
+    "change_pct": 28.89,
     "name": "Broadcom Inc.",
-    "updated_at": "2026-12-28T12:45:26.259251",
+    "updated_at": "2026-12-28T14:22:51.616896",
     "price_14d_ago": 312.04
   },
   "BA": {
-    "price": 160.87,
-    "change_pct": -1.86,
+    "price": 161.63,
+    "change_pct": -1.4,
     "name": "Boeing Company (The)",
-    "updated_at": "2026-12-28T12:45:26.874420",
+    "updated_at": "2026-12-28T14:22:52.231126",
     "price_14d_ago": 163.92
   },
   "BABA": {
-    "price": 83.41,
-    "change_pct": -4.07,
+    "price": 83.38,
+    "change_pct": -4.11,
     "name": "Alibaba Group Holding Limited",
-    "updated_at": "2026-12-28T12:45:27.072928",
+    "updated_at": "2026-12-28T14:22:52.432620",
     "price_14d_ago": 86.95
   },
   "BAC": {
-    "price": 47.19,
-    "change_pct": 1.39,
+    "price": 47.23,
+    "change_pct": 1.49,
     "name": "Bank of America Corporation",
-    "updated_at": "2026-12-28T12:45:27.280765",
+    "updated_at": "2026-12-28T14:22:52.649490",
     "price_14d_ago": 46.54
   },
   "BAM": {
-    "price": 52.31,
-    "change_pct": -2.88,
+    "price": 52.37,
+    "change_pct": -2.78,
     "name": "Brookfield Asset Management Inc",
-    "updated_at": "2026-12-28T12:45:27.479390",
+    "updated_at": "2026-12-28T14:22:52.858703",
     "price_14d_ago": 53.86
   },
   "BIDU": {
-    "price": 60.91,
-    "change_pct": -2.82,
+    "price": 60.99,
+    "change_pct": -2.68,
     "name": "Baidu, Inc.",
-    "updated_at": "2026-12-28T12:45:28.318088",
+    "updated_at": "2026-12-28T14:22:53.734129",
     "price_14d_ago": 62.67
   },
   "BP": {
-    "price": 43.59,
-    "change_pct": -2.32,
+    "price": 43.66,
+    "change_pct": -2.15,
     "name": "BP p.l.c.",
-    "updated_at": "2026-12-28T12:45:28.961214",
+    "updated_at": "2026-12-28T14:22:54.357056",
     "price_14d_ago": 44.62
   },
   "BTC": {
-    "price": 48477.15,
-    "change_pct": 9.59,
+    "price": 48669.1,
+    "change_pct": 10.03,
     "name": "Bitcoin USD",
-    "updated_at": "2026-12-28T12:45:29.349279",
+    "updated_at": "2026-12-28T14:22:54.745620",
     "price_14d_ago": 44234.39
   },
   "BTC-USD": {
-    "price": 48477.15,
-    "change_pct": 9.59,
+    "price": 48669.1,
+    "change_pct": 10.03,
     "name": "Bitcoin USD",
-    "updated_at": "2026-12-28T12:45:29.540578",
+    "updated_at": "2026-12-28T14:22:54.935102",
     "price_14d_ago": 44234.39
   },
   "BX": {
-    "price": 115.36,
-    "change_pct": -4.05,
+    "price": 115.53,
+    "change_pct": -3.91,
     "name": "Blackstone Inc.",
-    "updated_at": "2026-12-28T12:45:29.938711",
+    "updated_at": "2026-12-28T14:22:55.343452",
     "price_14d_ago": 120.23
   },
   "BYD": {
-    "price": 77.89,
-    "change_pct": 1.72,
+    "price": 77.95,
+    "change_pct": 1.81,
     "name": "Boyd Gaming Corporation",
-    "updated_at": "2026-12-28T12:45:30.208198",
+    "updated_at": "2026-12-28T14:22:55.554844",
     "price_14d_ago": 76.57
   },
   "CAT": {
-    "price": 587.5,
-    "change_pct": 4.28,
+    "price": 586.3,
+    "change_pct": 4.07,
     "name": "Caterpillar, Inc.",
-    "updated_at": "2026-12-28T12:45:31.076007",
+    "updated_at": "2026-12-28T14:22:56.514015",
     "price_14d_ago": 563.4
   },
   "CCJ": {
-    "price": 66.82,
-    "change_pct": 2.2,
+    "price": 67.06,
+    "change_pct": 2.56,
     "name": "Cameco Corporation",
-    "updated_at": "2026-12-28T12:45:31.391970",
+    "updated_at": "2026-12-28T14:22:56.717122",
     "price_14d_ago": 65.38
   },
   "CEG": {
-    "price": 275.37,
-    "change_pct": 14.68,
+    "price": 275.08,
+    "change_pct": 14.56,
     "name": "Constellation Energy Corporatio",
-    "updated_at": "2026-12-28T12:45:31.603463",
+    "updated_at": "2026-12-28T14:22:57.042396",
     "price_14d_ago": 240.12
   },
   "COIN": {
-    "price": 97.81,
-    "change_pct": -0.87,
+    "price": 98.45,
+    "change_pct": -0.22,
     "name": "Coinbase Global, Inc.",
-    "updated_at": "2026-12-28T12:45:33.579906",
+    "updated_at": "2026-12-28T14:22:59.324220",
     "price_14d_ago": 98.67
   },
   "COPPER": {
-    "price": 5.46,
-    "change_pct": -0.75,
+    "price": 5.48,
+    "change_pct": -0.34,
     "name": "Copper",
-    "updated_at": "2026-12-28T12:45:34.001168",
+    "updated_at": "2026-12-28T14:22:59.862352",
     "price_14d_ago": 5.5
   },
   "CORN": {
-    "price": 16.73,
-    "change_pct": -2.48,
+    "price": 16.74,
+    "change_pct": -2.45,
     "name": "Teucrium Corn Fund ETV",
-    "updated_at": "2026-12-28T12:45:34.197637",
+    "updated_at": "2026-12-28T14:23:00.206114",
     "price_14d_ago": 17.16
   },
   "CRM": {
-    "price": 154.85,
-    "change_pct": -15.56,
+    "price": 155.51,
+    "change_pct": -15.2,
     "name": "Salesforce, Inc.",
-    "updated_at": "2026-12-28T12:45:34.789138",
+    "updated_at": "2026-12-28T14:23:01.046005",
     "price_14d_ago": 183.38
   },
   "CROWD": {
-    "price": 258.86,
-    "change_pct": 0.63,
+    "price": 258.35,
+    "change_pct": 0.44,
     "name": "CrowdStrike Holdings, Inc.",
-    "updated_at": "2026-12-28T12:45:34.981340",
+    "updated_at": "2026-12-28T14:23:01.246495",
     "price_14d_ago": 257.23
   },
   "DBC": {
-    "price": 28.05,
-    "change_pct": -5.04,
+    "price": 28.11,
+    "change_pct": -4.82,
     "name": "Invesco DB Commodity Index Trac",
-    "updated_at": "2026-12-28T12:45:36.620282",
+    "updated_at": "2026-12-28T14:23:03.385284",
     "price_14d_ago": 29.54
   },
   "DELL": {
-    "price": 355.2,
-    "change_pct": 3.86,
+    "price": 355.52,
+    "change_pct": 3.96,
     "name": "Dell Technologies Inc.",
-    "updated_at": "2026-12-28T12:45:37.260789",
+    "updated_at": "2026-12-28T14:23:04.200880",
     "price_14d_ago": 341.99
   },
   "DIS": {
-    "price": 135.6,
-    "change_pct": 1.9,
+    "price": 135.2,
+    "change_pct": 1.6,
     "name": "Walt Disney Company (The)",
-    "updated_at": "2026-12-28T12:45:37.738928",
+    "updated_at": "2026-12-28T14:23:04.712320",
     "price_14d_ago": 133.07
   },
   "DOCS": {
-    "price": 30.02,
-    "change_pct": -0.48,
+    "price": 29.86,
+    "change_pct": -0.99,
     "name": "Doximity, Inc.",
-    "updated_at": "2026-12-28T12:45:38.130937",
+    "updated_at": "2026-12-28T14:23:05.240503",
     "price_14d_ago": 30.16
   },
   "DVN": {
-    "price": 43.34,
-    "change_pct": -0.08,
+    "price": 43.35,
+    "change_pct": -0.07,
     "name": "Devon Energy Corporation",
-    "updated_at": "2026-12-28T12:45:38.619735",
+    "updated_at": "2026-12-28T14:23:05.768875",
     "price_14d_ago": 43.38
   },
   "EBAY": {
-    "price": 97.5,
-    "change_pct": -9.84,
+    "price": 97.0,
+    "change_pct": -10.31,
     "name": "eBay Inc.",
-    "updated_at": "2026-12-28T12:45:39.014150",
+    "updated_at": "2026-12-28T14:23:06.154441",
     "price_14d_ago": 108.15
   },
   "ETH-USD": {
-    "price": 1541.02,
-    "change_pct": 11.7,
+    "price": 1554.48,
+    "change_pct": 12.68,
     "name": "Ethereum USD",
-    "updated_at": "2026-12-28T12:45:39.814943",
+    "updated_at": "2026-12-28T14:23:07.333312",
     "price_14d_ago": 1379.59
   },
   "F": {
-    "price": 12.52,
-    "change_pct": 6.15,
+    "price": 12.57,
+    "change_pct": 6.66,
     "name": "Ford Motor Company",
-    "updated_at": "2026-12-28T12:45:40.047740",
+    "updated_at": "2026-12-28T14:23:07.562911",
     "price_14d_ago": 11.79
   },
   "FB": {
     "price": 44.34,
     "change_pct": 1.01,
     "name": "ProShares S&P 500 Dynamic Buffe",
-    "updated_at": "2026-12-28T12:45:40.250070",
+    "updated_at": "2026-12-28T14:23:07.747965",
     "price_14d_ago": 43.9
   },
   "FCX": {
-    "price": 51.19,
-    "change_pct": -3.08,
+    "price": 51.34,
+    "change_pct": -2.78,
     "name": "Freeport-McMoRan, Inc.",
-    "updated_at": "2026-12-28T12:45:40.464491",
+    "updated_at": "2026-12-28T14:23:08.053562",
     "price_14d_ago": 52.81
   },
   "FSK": {
     "price": 10.99,
     "change_pct": -0.41,
     "name": "FS KKR Capital Corp.",
-    "updated_at": "2026-12-28T12:45:42.095632",
+    "updated_at": "2026-12-28T14:23:10.147588",
     "price_14d_ago": 11.04
   },
   "GC": {
     "price": 0,
     "change_pct": 0,
     "name": "Gold",
-    "updated_at": "2026-12-28T12:45:42.768628",
+    "updated_at": "2026-12-28T14:23:10.872295",
     "price_14d_ago": null
   },
   "GD": {
-    "price": 382.24,
-    "change_pct": 1.41,
+    "price": 381.31,
+    "change_pct": 1.16,
     "name": "General Dynamics Corporation",
-    "updated_at": "2026-12-28T12:45:43.017536",
+    "updated_at": "2026-12-28T14:23:11.198704",
     "price_14d_ago": 376.93
   },
   "GE": {
-    "price": 360.63,
-    "change_pct": 7.74,
+    "price": 359.63,
+    "change_pct": 7.45,
     "name": "GE Aerospace",
-    "updated_at": "2026-12-28T12:45:43.251399",
+    "updated_at": "2026-12-28T14:23:11.428338",
     "price_14d_ago": 334.71
   },
   "GLD": {
-    "price": 328.5,
-    "change_pct": -4.67,
+    "price": 329.0,
+    "change_pct": -4.53,
     "name": "SPDR Gold Shares",
-    "updated_at": "2026-12-28T12:45:43.465127",
+    "updated_at": "2026-12-28T14:23:11.724687",
     "price_14d_ago": 344.61
   },
   "GME": {
-    "price": 21.68,
-    "change_pct": -14.66,
+    "price": 21.46,
+    "change_pct": -15.53,
     "name": "GameStop Corporation",
-    "updated_at": "2026-12-28T12:45:43.665120",
+    "updated_at": "2026-12-28T14:23:11.934751",
     "price_14d_ago": 25.41
   },
   "GOLD": {
-    "price": 3599.1,
-    "change_pct": -5.21,
+    "price": 3605.0,
+    "change_pct": -5.06,
     "name": "Gold",
-    "updated_at": "2026-12-28T12:45:43.859495",
+    "updated_at": "2026-12-28T14:23:12.243160",
     "price_14d_ago": 3797.1
   },
   "GOOG": {
-    "price": 286.71,
-    "change_pct": 2.37,
+    "price": 286.81,
+    "change_pct": 2.41,
     "name": "Alphabet Inc.",
-    "updated_at": "2026-12-28T12:45:44.056355",
+    "updated_at": "2026-12-28T14:23:12.445997",
     "price_14d_ago": 280.06
   },
   "GOOGL": {
-    "price": 290.86,
-    "change_pct": 2.22,
+    "price": 291.1,
+    "change_pct": 2.3,
     "name": "Alphabet Inc.",
-    "updated_at": "2026-12-28T12:45:44.250053",
+    "updated_at": "2026-12-28T14:23:12.771664",
     "price_14d_ago": 284.55
   },
   "GS": {
-    "price": 817.28,
-    "change_pct": 1.37,
+    "price": 817.66,
+    "change_pct": 1.42,
     "name": "Goldman Sachs Group, Inc. (The)",
-    "updated_at": "2026-12-28T12:45:44.660695",
+    "updated_at": "2026-12-28T14:23:13.291930",
     "price_14d_ago": 806.23
   },
   "Gold": {
-    "price": 38.19,
-    "change_pct": -6.1,
+    "price": 38.09,
+    "change_pct": -6.34,
     "name": "Gold.com, Inc.",
-    "updated_at": "2026-12-28T12:45:44.871482",
+    "updated_at": "2026-12-28T14:23:13.504253",
     "price_14d_ago": 40.67
   },
   "HFGM": {
-    "price": 24.38,
-    "change_pct": -9.3,
+    "price": 24.43,
+    "change_pct": -9.12,
     "name": "Unlimited HFGM Global Macro ETF",
-    "updated_at": "2026-12-28T12:45:45.093338",
+    "updated_at": "2026-12-28T14:23:13.817532",
     "price_14d_ago": 26.88
   },
   "HG": {
-    "price": 36.38,
-    "change_pct": -2.67,
+    "price": 36.35,
+    "change_pct": -2.74,
     "name": "Hamilton Insurance Group, Ltd.",
-    "updated_at": "2026-12-28T12:45:45.294935",
+    "updated_at": "2026-12-28T14:23:14.006077",
     "price_14d_ago": 37.38
   },
   "IBM": {
-    "price": 282.19,
-    "change_pct": -1.4,
+    "price": 282.46,
+    "change_pct": -1.3,
     "name": "International Business Machines",
-    "updated_at": "2026-12-28T12:45:46.825232",
+    "updated_at": "2026-12-28T14:23:15.953094",
     "price_14d_ago": 286.19
   },
   "IEF": {
-    "price": 90.65,
-    "change_pct": -0.24,
+    "price": 90.69,
+    "change_pct": -0.2,
     "name": "iShares 7-10 Year Treasury Bond",
-    "updated_at": "2026-12-28T12:45:47.047407",
+    "updated_at": "2026-12-28T14:23:16.153637",
     "price_14d_ago": 90.87
   },
   "INDA": {
-    "price": 51.8,
-    "change_pct": -2.7,
+    "price": 51.78,
+    "change_pct": -2.72,
     "name": "Ishares MSCI India ETF",
-    "updated_at": "2026-12-28T12:45:47.475391",
+    "updated_at": "2026-12-28T14:23:16.657312",
     "price_14d_ago": 53.23
   },
   "INFY": {
-    "price": 11.81,
-    "change_pct": -12.74,
+    "price": 11.84,
+    "change_pct": -12.55,
     "name": "Infosys Limited",
-    "updated_at": "2026-12-28T12:45:47.892547",
+    "updated_at": "2026-12-28T14:23:17.168966",
     "price_14d_ago": 13.54
   },
   "INTC": {
-    "price": 57.47,
-    "change_pct": 3.82,
+    "price": 58.14,
+    "change_pct": 5.03,
     "name": "Intel Corporation",
-    "updated_at": "2026-12-28T12:45:48.103680",
+    "updated_at": "2026-12-28T14:23:17.522444",
     "price_14d_ago": 55.35
   },
   "IWD": {
     "price": 256.09,
     "change_pct": -0.45,
     "name": "iShares Russell 1000 Value Inde",
-    "updated_at": "2026-12-28T12:45:48.528600",
+    "updated_at": "2026-12-28T14:23:18.049720",
     "price_14d_ago": 257.24
   },
   "IWF": {
-    "price": 113.62,
-    "change_pct": 4.58,
+    "price": 113.8,
+    "change_pct": 4.74,
     "name": "iShares Russell 1000 Growth Fun",
-    "updated_at": "2026-12-28T12:45:48.743496",
+    "updated_at": "2026-12-28T14:23:18.355508",
     "price_14d_ago": 108.65
   },
   "IWM": {
-    "price": 267.02,
-    "change_pct": -1.28,
+    "price": 267.31,
+    "change_pct": -1.18,
     "name": "iShares Russell 2000 Index Fund",
-    "updated_at": "2026-12-28T12:45:48.959285",
+    "updated_at": "2026-12-28T14:23:18.576156",
     "price_14d_ago": 270.49
   },
   "JNJ": {
-    "price": 260.03,
-    "change_pct": -2.92,
+    "price": 260.23,
+    "change_pct": -2.84,
     "name": "Johnson & Johnson",
-    "updated_at": "2026-12-28T12:45:49.249789",
+    "updated_at": "2026-12-28T14:23:18.953674",
     "price_14d_ago": 267.84
   },
   "JPM": {
-    "price": 311.59,
-    "change_pct": 0.02,
+    "price": 311.63,
+    "change_pct": 0.03,
     "name": "JP Morgan Chase & Co.",
-    "updated_at": "2026-12-28T12:45:49.476139",
+    "updated_at": "2026-12-28T14:23:19.225290",
     "price_14d_ago": 311.53
   },
   "KKR": {
-    "price": 93.84,
-    "change_pct": 0.75,
+    "price": 93.97,
+    "change_pct": 0.9,
     "name": "KKR & Co. Inc.",
-    "updated_at": "2026-12-28T12:45:49.882307",
+    "updated_at": "2026-12-28T14:23:19.784749",
     "price_14d_ago": 93.14
   },
   "LLY": {
-    "price": 1349.82,
-    "change_pct": -5.22,
+    "price": 1349.0,
+    "change_pct": -5.27,
     "name": "Eli Lilly and Company",
-    "updated_at": "2026-12-28T12:45:50.981609",
+    "updated_at": "2026-12-28T14:23:21.158009",
     "price_14d_ago": 1424.1
   },
   "LMT": {
-    "price": 626.9,
-    "change_pct": 0.62,
+    "price": 625.37,
+    "change_pct": 0.38,
     "name": "Lockheed Martin Corporation",
-    "updated_at": "2026-12-28T12:45:51.242169",
+    "updated_at": "2026-12-28T14:23:21.393843",
     "price_14d_ago": 623.01
   },
   "LYFT": {
-    "price": 15.91,
-    "change_pct": 3.28,
+    "price": 16.03,
+    "change_pct": 4.02,
     "name": "Lyft, Inc.",
-    "updated_at": "2026-12-28T12:45:52.240354",
+    "updated_at": "2026-12-28T14:23:22.643451",
     "price_14d_ago": 15.41
   },
   "META": {
-    "price": 732.02,
-    "change_pct": 10.81,
+    "price": 729.53,
+    "change_pct": 10.43,
     "name": "Meta Platforms, Inc.",
-    "updated_at": "2026-12-28T12:45:53.338698",
+    "updated_at": "2026-12-28T14:23:23.983567",
     "price_14d_ago": 660.62
   },
   "MGM": {
-    "price": 33.04,
-    "change_pct": -1.99,
+    "price": 33.15,
+    "change_pct": -1.66,
     "name": "MGM Resorts International",
-    "updated_at": "2026-12-28T12:45:53.748719",
+    "updated_at": "2026-12-28T14:23:24.520488",
     "price_14d_ago": 33.71
   },
   "MINE": {
-    "price": 1.81,
-    "change_pct": -9.05,
+    "price": 1.77,
+    "change_pct": -11.06,
     "name": "Mayfair Gold Corp.",
-    "updated_at": "2026-12-28T12:45:53.932047",
+    "updated_at": "2026-12-28T14:23:24.826775",
     "price_14d_ago": 1.99
   },
   "MRK": {
-    "price": 138.41,
-    "change_pct": -3.79,
+    "price": 138.54,
+    "change_pct": -3.69,
     "name": "Merck & Company, Inc.",
-    "updated_at": "2026-12-28T12:45:54.567041",
+    "updated_at": "2026-12-28T14:23:25.579549",
     "price_14d_ago": 143.85
   },
   "MRNA": {
-    "price": 229.55,
-    "change_pct": -10.57,
+    "price": 233.25,
+    "change_pct": -9.13,
     "name": "Moderna, Inc.",
-    "updated_at": "2026-12-28T12:45:54.769415",
+    "updated_at": "2026-12-28T14:23:25.859306",
     "price_14d_ago": 256.68
   },
   "MS": {
-    "price": 167.83,
-    "change_pct": -0.4,
+    "price": 168.0,
+    "change_pct": -0.3,
     "name": "Morgan Stanley",
-    "updated_at": "2026-12-28T12:45:55.200778",
+    "updated_at": "2026-12-28T14:23:26.433441",
     "price_14d_ago": 168.5
   },
   "MSFT": {
-    "price": 465.61,
-    "change_pct": -2.36,
+    "price": 464.67,
+    "change_pct": -2.56,
     "name": "Microsoft Corporation",
-    "updated_at": "2026-12-28T12:45:55.403984",
+    "updated_at": "2026-12-28T14:23:26.634964",
     "price_14d_ago": 476.88
   },
   "MSTR": {
-    "price": 63.16,
-    "change_pct": -1.93,
+    "price": 64.02,
+    "change_pct": -0.59,
     "name": "Strategy Inc",
-    "updated_at": "2026-12-28T12:45:55.836236",
+    "updated_at": "2026-12-28T14:23:27.126276",
     "price_14d_ago": 64.4
   },
   "MU": {
-    "price": 743.45,
-    "change_pct": 11.77,
+    "price": 743.26,
+    "change_pct": 11.74,
     "name": "Micron Technology, Inc.",
-    "updated_at": "2026-12-28T12:45:56.070998",
+    "updated_at": "2026-12-28T14:23:27.421740",
     "price_14d_ago": 665.15
   },
   "NEE": {
-    "price": 84.21,
-    "change_pct": -1.38,
+    "price": 84.22,
+    "change_pct": -1.37,
     "name": "NextEra Energy, Inc.",
-    "updated_at": "2026-12-28T12:45:57.024750",
+    "updated_at": "2026-12-28T14:23:28.262199",
     "price_14d_ago": 85.39
   },
   "NFLX": {
-    "price": 65.03,
-    "change_pct": 9.36,
+    "price": 64.84,
+    "change_pct": 9.04,
     "name": "Netflix, Inc.",
-    "updated_at": "2026-12-28T12:45:57.470525",
+    "updated_at": "2026-12-28T14:23:28.644263",
     "price_14d_ago": 59.46
   },
   "NKE": {
-    "price": 33.58,
-    "change_pct": -2.34,
+    "price": 33.76,
+    "change_pct": -1.82,
     "name": "Nike, Inc.",
-    "updated_at": "2026-12-28T12:45:58.075154",
+    "updated_at": "2026-12-28T14:23:29.221186",
     "price_14d_ago": 34.38
   },
   "NOC": {
-    "price": 583.74,
-    "change_pct": 1.72,
+    "price": 581.95,
+    "change_pct": 1.41,
     "name": "Northrop Grumman Corporation",
-    "updated_at": "2026-12-28T12:45:58.298349",
+    "updated_at": "2026-12-28T14:23:29.435220",
     "price_14d_ago": 573.85
   },
   "NVDA": {
-    "price": 140.66,
-    "change_pct": 8.31,
+    "price": 142.16,
+    "change_pct": 9.48,
     "name": "NVIDIA Corporation",
-    "updated_at": "2026-12-28T12:45:58.768451",
+    "updated_at": "2026-12-28T14:23:29.813646",
     "price_14d_ago": 129.86
   },
   "NVS": {
-    "price": 152.25,
-    "change_pct": -2.56,
+    "price": 152.24,
+    "change_pct": -2.57,
     "name": "Novartis AG",
-    "updated_at": "2026-12-28T12:45:59.170174",
+    "updated_at": "2026-12-28T14:23:30.195299",
     "price_14d_ago": 156.25
   },
   "Nasdaq": {
-    "price": 677.79,
-    "change_pct": 4.32,
+    "price": 678.49,
+    "change_pct": 4.43,
     "name": "Invesco QQQ Trust, Series 1",
-    "updated_at": "2026-12-28T12:45:59.379039",
+    "updated_at": "2026-12-28T14:23:30.466128",
     "price_14d_ago": 649.73
   },
   "OKLO": {
-    "price": 19.93,
-    "change_pct": 4.44,
+    "price": 20.35,
+    "change_pct": 6.64,
     "name": "Oklo Inc.",
-    "updated_at": "2026-12-28T12:45:59.959067",
+    "updated_at": "2026-12-28T14:23:31.084535",
     "price_14d_ago": 19.08
   },
   "ORCL": {
-    "price": 117.19,
-    "change_pct": 20.59,
+    "price": 117.56,
+    "change_pct": 20.97,
     "name": "Oracle Corporation",
-    "updated_at": "2026-12-28T12:46:00.581207",
+    "updated_at": "2026-12-28T14:23:31.668388",
     "price_14d_ago": 97.18
   },
   "PALL": {
-    "price": 16.75,
-    "change_pct": -1.76,
+    "price": 16.77,
+    "change_pct": -1.61,
     "name": "abrdn Physical Palladium Shares",
-    "updated_at": "2026-12-28T12:46:01.525883",
+    "updated_at": "2026-12-28T14:23:32.443482",
     "price_14d_ago": 17.05
   },
   "PANW": {
-    "price": 499.86,
-    "change_pct": 6.1,
+    "price": 499.53,
+    "change_pct": 6.03,
     "name": "Palo Alto Networks, Inc.",
-    "updated_at": "2026-12-28T12:46:01.727892",
+    "updated_at": "2026-12-28T14:23:32.640173",
     "price_14d_ago": 471.11
   },
   "PBR": {
-    "price": 16.48,
-    "change_pct": 0.8,
+    "price": 16.5,
+    "change_pct": 0.92,
     "name": "Petroleo Brasileiro S.A. Petrob",
-    "updated_at": "2026-12-28T12:46:01.936201",
+    "updated_at": "2026-12-28T14:23:32.860086",
     "price_14d_ago": 16.35
   },
   "PFE": {
-    "price": 26.79,
-    "change_pct": -6.77,
+    "price": 26.75,
+    "change_pct": -6.91,
     "name": "Pfizer, Inc.",
-    "updated_at": "2026-12-28T12:46:02.366298",
+    "updated_at": "2026-12-28T14:23:33.262957",
     "price_14d_ago": 28.73
   },
   "PLTM": {
-    "price": 13.14,
-    "change_pct": 1.74,
+    "price": 13.19,
+    "change_pct": 2.09,
     "name": "GraniteShares Platinum Shares E",
-    "updated_at": "2026-12-28T12:46:02.755571",
+    "updated_at": "2026-12-28T14:23:33.640496",
     "price_14d_ago": 12.92
   },
   "PLTR": {
-    "price": 207.31,
-    "change_pct": 12.41,
+    "price": 207.48,
+    "change_pct": 12.5,
     "name": "Palantir Technologies Inc.",
-    "updated_at": "2026-12-28T12:46:02.956786",
+    "updated_at": "2026-12-28T14:23:33.834072",
     "price_14d_ago": 184.42
   },
   "PQT": {
     "price": 0,
     "change_pct": 0,
     "name": "PQT",
-    "updated_at": "2026-12-28T12:46:03.430794",
+    "updated_at": "2026-12-28T14:23:34.266999",
     "price_14d_ago": null
   },
   "PQUS": {
-    "price": 27.58,
-    "change_pct": 1.85,
+    "price": 27.63,
+    "change_pct": 2.03,
     "name": "Pictet AI Enhanced US Equity ET",
-    "updated_at": "2026-12-28T12:46:03.631752",
+    "updated_at": "2026-12-28T14:23:34.449857",
     "price_14d_ago": 27.08
   },
   "PSBD": {
     "price": 9.3,
     "change_pct": 3.22,
     "name": "Palmer Square Capital BDC Inc.",
-    "updated_at": "2026-12-28T12:46:03.884446",
+    "updated_at": "2026-12-28T14:23:34.636810",
     "price_14d_ago": 9.01
   },
   "PYPL": {
-    "price": 56.82,
-    "change_pct": -0.51,
+    "price": 56.85,
+    "change_pct": -0.45,
     "name": "PayPal Holdings, Inc.",
-    "updated_at": "2026-12-28T12:46:04.078016",
+    "updated_at": "2026-12-28T14:23:34.826652",
     "price_14d_ago": 57.11
   },
   "QQQ": {
-    "price": 677.77,
-    "change_pct": 4.32,
+    "price": 678.47,
+    "change_pct": 4.42,
     "name": "Invesco QQQ Trust, Series 1",
-    "updated_at": "2026-12-28T12:46:04.728358",
+    "updated_at": "2026-12-28T14:23:35.465674",
     "price_14d_ago": 649.73
   },
   "QTA": {
     "price": 0,
     "change_pct": 0,
     "name": "QTA",
-    "updated_at": "2026-12-28T12:46:04.965910",
+    "updated_at": "2026-12-28T14:23:35.665458",
     "price_14d_ago": null
   },
   "RBLX": {
-    "price": 78.98,
-    "change_pct": 15.42,
+    "price": 78.5,
+    "change_pct": 14.72,
     "name": "Roblox Corporation",
-    "updated_at": "2026-12-28T12:46:05.386482",
+    "updated_at": "2026-12-28T14:23:36.045663",
     "price_14d_ago": 68.43
   },
   "RKLB": {
-    "price": 54.28,
-    "change_pct": -5.01,
+    "price": 54.23,
+    "change_pct": -5.08,
     "name": "Rocket Lab Corporation",
-    "updated_at": "2026-12-28T12:46:06.678836",
+    "updated_at": "2026-12-28T14:23:37.316334",
     "price_14d_ago": 57.14
   },
   "Russell": {
-    "price": 267.03,
-    "change_pct": -1.28,
+    "price": 267.37,
+    "change_pct": -1.15,
     "name": "iShares Russell 2000 Index Fund",
-    "updated_at": "2026-12-28T12:46:08.279864",
+    "updated_at": "2026-12-28T14:23:39.039327",
     "price_14d_ago": 270.49
   },
   "S&P": {
-    "price": 7416.46,
-    "change_pct": 2.2,
+    "price": 7422.32,
+    "change_pct": 2.28,
     "name": "S&P 500",
-    "updated_at": "2026-12-28T12:46:08.513097",
+    "updated_at": "2026-12-28T14:23:39.219451",
     "price_14d_ago": 7257.08
   },
   "S&P 500": {
-    "price": 7416.46,
-    "change_pct": 2.2,
+    "price": 7422.32,
+    "change_pct": 2.28,
     "name": "S&P 500",
-    "updated_at": "2026-12-28T12:46:08.704561",
+    "updated_at": "2026-12-28T14:23:39.404377",
     "price_14d_ago": 7257.08
   },
   "SAMSUNG ELECTRONICS": {
     "price": 178700.0,
     "change_pct": -4.44,
     "name": "SamsungElec",
-    "updated_at": "2026-12-28T12:46:08.914001",
+    "updated_at": "2026-12-28T14:23:39.605745",
     "price_14d_ago": 187000.0
   },
   "SAP": {
-    "price": 204.7,
-    "change_pct": -2.09,
+    "price": 204.83,
+    "change_pct": -2.03,
     "name": "SAP  SE",
-    "updated_at": "2026-12-28T12:46:09.126710",
+    "updated_at": "2026-12-28T14:23:39.812260",
     "price_14d_ago": 209.07
   },
   "SF": {
-    "price": 64.88,
-    "change_pct": -2.36,
+    "price": 64.94,
+    "change_pct": -2.25,
     "name": "Stifel Financial Corporation",
-    "updated_at": "2026-12-28T12:46:09.342703",
+    "updated_at": "2026-12-28T14:23:40.018957",
     "price_14d_ago": 66.44
   },
   "SK HYNIX": {
     "price": 1134000.0,
     "change_pct": -10.71,
     "name": "SK hynix",
-    "updated_at": "2026-12-28T12:46:10.566301",
+    "updated_at": "2026-12-28T14:23:41.031546",
     "price_14d_ago": 1270000.0
   },
   "SLB": {
-    "price": 47.25,
-    "change_pct": -1.81,
+    "price": 47.23,
+    "change_pct": -1.84,
     "name": "SLB Limited",
-    "updated_at": "2026-12-28T12:46:10.799918",
+    "updated_at": "2026-12-28T14:23:41.252134",
     "price_14d_ago": 48.12
   },
   "SMH": {
-    "price": 447.24,
-    "change_pct": 5.75,
+    "price": 450.56,
+    "change_pct": 6.54,
     "name": "VanEck Semiconductor ETF",
-    "updated_at": "2026-12-28T12:46:11.316476",
+    "updated_at": "2026-12-28T14:23:41.644186",
     "price_14d_ago": 422.91
   },
   "SMR": {
-    "price": 3.02,
-    "change_pct": -6.37,
+    "price": 3.04,
+    "change_pct": -5.56,
     "name": "NuScale Power Corporation",
-    "updated_at": "2026-12-28T12:46:11.515801",
+    "updated_at": "2026-12-28T14:23:41.825490",
     "price_14d_ago": 3.22
   },
   "SNAP": {
-    "price": 5.51,
-    "change_pct": 3.77,
+    "price": 5.58,
+    "change_pct": 5.07,
     "name": "Snap Inc.",
-    "updated_at": "2026-12-28T12:46:11.722549",
+    "updated_at": "2026-12-28T14:23:42.015944",
     "price_14d_ago": 5.31
   },
   "SNWGF": {
-    "price": 8.0,
-    "change_pct": -8.58,
+    "price": 8.03,
+    "change_pct": -8.24,
     "name": "SNOWLINE GOLD CORP",
-    "updated_at": "2026-12-28T12:46:12.178501",
+    "updated_at": "2026-12-28T14:23:42.398921",
     "price_14d_ago": 8.75
   },
   "SOYB": {
-    "price": 26.31,
-    "change_pct": 0.04,
+    "price": 26.38,
+    "change_pct": 0.3,
     "name": "Teucrium Soybean Fund ETV",
-    "updated_at": "2026-12-28T12:46:12.562746",
+    "updated_at": "2026-12-28T14:23:42.929407",
     "price_14d_ago": 26.3
   },
   "SPCE": {
     "price": 1.13,
-    "change_pct": -8.87,
+    "change_pct": -9.11,
     "name": "Virgin Galactic Holdings, Inc.",
-    "updated_at": "2026-12-28T12:46:12.960818",
+    "updated_at": "2026-12-28T14:23:43.648245",
     "price_14d_ago": 1.24
   },
   "SPX": {
-    "price": 7416.7,
-    "change_pct": 2.2,
+    "price": 7422.47,
+    "change_pct": 2.28,
     "name": "S&P 500",
-    "updated_at": "2026-12-28T12:46:13.572750",
+    "updated_at": "2026-12-28T14:23:44.902072",
     "price_14d_ago": 7257.08
   },
   "SPY": {
-    "price": 738.53,
-    "change_pct": 1.96,
+    "price": 739.11,
+    "change_pct": 2.04,
     "name": "State Street SPDR S&P 500 ETF T",
-    "updated_at": "2026-12-28T12:46:13.796483",
+    "updated_at": "2026-12-28T14:23:45.274020",
     "price_14d_ago": 724.36
   },
   "SQQQ": {
-    "price": 38.6,
-    "change_pct": -15.53,
+    "price": 38.49,
+    "change_pct": -15.78,
     "name": "ProShares UltraPro Short QQQ",
-    "updated_at": "2026-12-28T12:46:13.999391",
+    "updated_at": "2026-12-28T14:23:45.570553",
     "price_14d_ago": 45.7
   },
   "SQUARE": {
-    "price": 74.02,
-    "change_pct": -4.91,
+    "price": 74.39,
+    "change_pct": -4.43,
     "name": "Block, Inc.",
-    "updated_at": "2026-12-28T12:46:14.208982",
+    "updated_at": "2026-12-28T14:23:45.756836",
     "price_14d_ago": 77.84
   },
   "Semiconductors": {
-    "price": 447.24,
-    "change_pct": 5.75,
+    "price": 450.6,
+    "change_pct": 6.55,
     "name": "VanEck Semiconductor ETF",
-    "updated_at": "2026-12-28T12:46:15.085532",
+    "updated_at": "2026-12-28T14:23:46.536064",
     "price_14d_ago": 422.91
   },
   "T": {
-    "price": 24.61,
-    "change_pct": 7.51,
+    "price": 24.52,
+    "change_pct": 7.14,
     "name": "AT&T Inc.",
-    "updated_at": "2026-12-28T12:46:15.302927",
+    "updated_at": "2026-12-28T14:23:46.749547",
     "price_14d_ago": 22.89
   },
   "TDOC": {
-    "price": 8.2,
-    "change_pct": 1.67,
+    "price": 8.12,
+    "change_pct": 0.81,
     "name": "Teladoc Health, Inc.",
-    "updated_at": "2026-12-28T12:46:15.726035",
+    "updated_at": "2026-12-28T14:23:47.185253",
     "price_14d_ago": 8.06
   },
   "TIPS": {
     "price": 0.0,
-    "change_pct": 0.0,
+    "change_pct": -14.29,
     "name": "Tianrong Internet Products and ",
-    "updated_at": "2026-12-28T12:46:16.704141",
+    "updated_at": "2026-12-28T14:23:48.589949",
     "price_14d_ago": 0.0
   },
   "TLT": {
-    "price": 79.59,
-    "change_pct": -0.98,
+    "price": 79.66,
+    "change_pct": -0.9,
     "name": "iShares 20+ Year Treasury Bond ",
-    "updated_at": "2026-12-28T12:46:16.914483",
+    "updated_at": "2026-12-28T14:23:48.802772",
     "price_14d_ago": 80.38
   },
   "TSLA": {
-    "price": 384.78,
-    "change_pct": 5.51,
+    "price": 384.51,
+    "change_pct": 5.43,
     "name": "Tesla, Inc.",
-    "updated_at": "2026-12-28T12:46:17.110105",
+    "updated_at": "2026-12-28T14:23:48.990951",
     "price_14d_ago": 364.7
   },
   "TSM": {
-    "price": 345.42,
-    "change_pct": 2.3,
+    "price": 347.14,
+    "change_pct": 2.81,
     "name": "Taiwan Semiconductor Manufactur",
-    "updated_at": "2026-12-28T12:46:17.325731",
+    "updated_at": "2026-12-28T14:23:49.187999",
     "price_14d_ago": 337.64
   },
   "UBER": {
-    "price": 60.76,
-    "change_pct": -2.61,
+    "price": 61.02,
+    "change_pct": -2.17,
     "name": "Uber Technologies, Inc.",
-    "updated_at": "2026-12-28T12:46:18.177363",
+    "updated_at": "2026-12-28T14:23:50.045560",
     "price_14d_ago": 62.38
   },
   "UNG": {
-    "price": 8.94,
-    "change_pct": -11.49,
+    "price": 8.95,
+    "change_pct": -11.39,
     "name": "United States Natural Gas Fund ",
-    "updated_at": "2026-12-28T12:46:18.592571",
+    "updated_at": "2026-12-28T14:23:50.456748",
     "price_14d_ago": 10.1
   },
   "URANIUM": {
-    "price": 30.18,
-    "change_pct": 1.6,
+    "price": 30.41,
+    "change_pct": 2.34,
     "name": "Uranium ETF",
-    "updated_at": "2026-12-28T12:46:19.396736",
+    "updated_at": "2026-12-28T14:23:51.202671",
     "price_14d_ago": 29.71
   },
   "USD": {
-    "price": 44.02,
-    "change_pct": 21.27,
+    "price": 44.69,
+    "change_pct": 23.11,
     "name": "ProShares Ultra Semiconductors",
-    "updated_at": "2026-12-28T12:46:19.647546",
+    "updated_at": "2026-12-28T14:23:51.506341",
     "price_14d_ago": 36.3
   },
   "USDX": {
-    "price": 25.44,
-    "change_pct": -0.78,
+    "price": 25.46,
+    "change_pct": -0.7,
     "name": "SGI Enhanced Core ETF",
-    "updated_at": "2026-12-28T12:46:19.857302",
+    "updated_at": "2026-12-28T14:23:51.699573",
     "price_14d_ago": 25.64
   },
   "USO": {
-    "price": 135.24,
-    "change_pct": -1.41,
+    "price": 135.77,
+    "change_pct": -1.02,
     "name": "United States Oil Fund",
-    "updated_at": "2026-12-28T12:46:20.074056",
+    "updated_at": "2026-12-28T14:23:51.886090",
     "price_14d_ago": 137.17
   },
   "UTHR": {
-    "price": 561.38,
-    "change_pct": 1.47,
+    "price": 563.56,
+    "change_pct": 1.86,
     "name": "United Therapeutics Corporation",
-    "updated_at": "2026-12-28T12:46:20.543492",
+    "updated_at": "2026-12-28T14:23:52.262962",
     "price_14d_ago": 553.26
   },
   "UUU": {
     "price": 0,
     "change_pct": 0,
     "name": "UUU",
-    "updated_at": "2026-12-28T12:46:20.739938",
+    "updated_at": "2026-12-28T14:23:52.448720",
     "price_14d_ago": null
   },
   "V": {
-    "price": 447.68,
-    "change_pct": 2.33,
+    "price": 447.27,
+    "change_pct": 2.24,
     "name": "Visa Inc.",
-    "updated_at": "2026-12-28T12:46:21.233307",
+    "updated_at": "2026-12-28T14:23:52.829582",
     "price_14d_ago": 437.47
   },
   "VEEV": {
-    "price": 276.98,
-    "change_pct": -0.91,
+    "price": 277.56,
+    "change_pct": -0.7,
     "name": "Veeva Systems Inc.",
-    "updated_at": "2026-12-28T12:46:21.817605",
+    "updated_at": "2026-12-28T14:23:53.447022",
     "price_14d_ago": 279.52
   },
   "VIX": {
-    "price": 15.72,
-    "change_pct": -24.17,
+    "price": 15.6,
+    "change_pct": -24.75,
     "name": "CBOE Volatility Index",
-    "updated_at": "2026-12-28T12:46:22.600774",
+    "updated_at": "2026-12-28T14:23:54.183154",
     "price_14d_ago": 20.73
   },
   "VLO": {
-    "price": 364.18,
-    "change_pct": 5.2,
+    "price": 365.32,
+    "change_pct": 5.53,
     "name": "Valero Energy Corporation",
-    "updated_at": "2026-12-28T12:46:22.888068",
+    "updated_at": "2026-12-28T14:23:54.399872",
     "price_14d_ago": 346.19
   },
   "VRTX": {
-    "price": 523.56,
-    "change_pct": -3.04,
+    "price": 523.75,
+    "change_pct": -3.01,
     "name": "Vertex Pharmaceuticals Incorpor",
-    "updated_at": "2026-12-28T12:46:23.292734",
+    "updated_at": "2026-12-28T14:23:54.764269",
     "price_14d_ago": 540.0
   },
   "WFC": {
-    "price": 79.62,
-    "change_pct": 0.28,
+    "price": 79.67,
+    "change_pct": 0.33,
     "name": "Wells Fargo & Company",
-    "updated_at": "2026-12-28T12:46:23.532892",
+    "updated_at": "2026-12-28T14:23:54.980184",
     "price_14d_ago": 79.4
   },
   "WIT": {
     "price": 2.04,
     "change_pct": -10.31,
     "name": "Wipro Limited",
-    "updated_at": "2026-12-28T12:46:24.158209",
+    "updated_at": "2026-12-28T14:23:56.391886",
     "price_14d_ago": 2.28
   },
   "WMT": {
-    "price": 124.83,
-    "change_pct": -1.18,
+    "price": 124.38,
+    "change_pct": -1.53,
     "name": "Walmart Inc.",
-    "updated_at": "2026-12-28T12:46:24.582206",
+    "updated_at": "2026-12-28T14:23:56.800555",
     "price_14d_ago": 126.31
   },
   "WTBN": {
-    "price": 23.94,
-    "change_pct": -0.81,
+    "price": 23.92,
+    "change_pct": -0.89,
     "name": "WisdomTree Bianco Total Return ",
-    "updated_at": "2026-12-28T12:46:24.986356",
+    "updated_at": "2026-12-28T14:23:57.224903",
     "price_14d_ago": 24.14
   },
   "WTI": {
-    "price": 79.98,
-    "change_pct": -2.81,
+    "price": 80.26,
+    "change_pct": -2.47,
     "name": "WTI Crude",
-    "updated_at": "2026-12-28T12:46:25.240440",
+    "updated_at": "2026-12-28T14:23:57.420987",
     "price_14d_ago": 82.29
   },
   "WTI CRUDE OIL": {
-    "price": 79.98,
-    "change_pct": -2.81,
+    "price": 80.26,
+    "change_pct": -2.47,
     "name": "WTI Crude",
-    "updated_at": "2026-12-28T12:46:25.439044",
+    "updated_at": "2026-12-28T14:23:57.632938",
     "price_14d_ago": 82.29
   },
   "XAU-USD": {
     "price": 0,
     "change_pct": 0,
     "name": "XAU9999 Meme USD",
-    "updated_at": "2026-12-28T12:46:26.077220",
+    "updated_at": "2026-12-28T14:23:58.192565",
     "price_14d_ago": 0.0
   },
   "XOM": {
-    "price": 161.12,
-    "change_pct": -1.0,
+    "price": 161.22,
+    "change_pct": -0.93,
     "name": "ExxonMobil Holdings Corporation",
-    "updated_at": "2026-12-28T12:46:26.743984",
+    "updated_at": "2026-12-28T14:23:58.820362",
     "price_14d_ago": 162.74
   },
   "ZIM": {
-    "price": 33.58,
-    "change_pct": 3.23,
+    "price": 33.64,
+    "change_pct": 3.41,
     "name": "ZIM Integrated Shipping Service",
-    "updated_at": "2026-12-28T12:46:27.134248",
+    "updated_at": "2026-12-28T14:23:59.272554",
     "price_14d_ago": 32.53
   },
   "HIMS": {
-    "price": 12.78,
-    "change_pct": -10.23,
+    "price": 12.84,
+    "change_pct": -9.87,
     "name": "Hims & Hers Health, Inc.",
-    "updated_at": "2026-12-28T12:46:27.925604",
+    "updated_at": "2026-12-28T14:24:00.035799",
     "price_14d_ago": 14.24
   },
   "GDRX": {
-    "price": 2.09,
-    "change_pct": 2.45,
+    "price": 2.06,
+    "change_pct": 1.23,
     "name": "GoodRx Holdings, Inc.",
-    "updated_at": "2026-12-28T12:46:28.122571",
+    "updated_at": "2026-12-28T14:24:00.220677",
     "price_14d_ago": 2.04
   },
   "TEM": {
-    "price": 65.02,
-    "change_pct": 4.58,
+    "price": 65.3,
+    "change_pct": 5.03,
     "name": "Tempus AI, Inc.",
-    "updated_at": "2026-12-28T12:46:28.316839",
+    "updated_at": "2026-12-28T14:24:00.404745",
     "price_14d_ago": 62.17
   },
   "GH": {
-    "price": 174.34,
-    "change_pct": 3.59,
+    "price": 173.72,
+    "change_pct": 3.22,
     "name": "Guardant Health, Inc.",
-    "updated_at": "2026-12-28T12:46:28.515486",
+    "updated_at": "2026-12-28T14:24:00.588328",
     "price_14d_ago": 168.3
   },
   "ABT": {
-    "price": 107.93,
-    "change_pct": 0.24,
+    "price": 107.7,
+    "change_pct": 0.03,
     "name": "Abbott Laboratories",
-    "updated_at": "2026-12-28T12:46:28.754205",
+    "updated_at": "2026-12-28T14:24:00.798693",
     "price_14d_ago": 107.67
   },
   "ARM": {
-    "price": 185.15,
-    "change_pct": 20.67,
+    "price": 186.54,
+    "change_pct": 21.58,
     "name": "Arm Holdings plc",
-    "updated_at": "2026-12-28T12:45:25.767638",
+    "updated_at": "2026-12-28T14:22:51.225218",
     "price_14d_ago": 153.43
   },
   "HOOD": {
-    "price": 74.0,
-    "change_pct": 6.66,
+    "price": 74.25,
+    "change_pct": 7.02,
     "name": "Robinhood Markets, Inc.",
-    "updated_at": "2026-12-28T12:45:45.760368",
+    "updated_at": "2026-12-28T14:23:14.563497",
     "price_14d_ago": 69.38
   },
   "SPOT": {
-    "price": 619.61,
-    "change_pct": -4.15,
+    "price": 618.46,
+    "change_pct": -4.33,
     "name": "Spotify Technology S.A.",
-    "updated_at": "2026-12-28T12:46:13.184623",
+    "updated_at": "2026-12-28T14:23:44.174208",
     "price_14d_ago": 646.42
   },
   "CRWV": {
-    "price": 57.06,
-    "change_pct": 27.18,
+    "price": 57.21,
+    "change_pct": 27.5,
     "name": "CoreWeave, Inc.",
-    "updated_at": "2026-12-28T12:45:35.579427",
+    "updated_at": "2026-12-28T14:23:01.977139",
     "price_14d_ago": 44.87
   },
   "LENS": {
-    "price": 38.85,
-    "change_pct": -2.72,
+    "price": 38.91,
+    "change_pct": -2.58,
     "name": "Sarmaya Thematic ETF",
-    "updated_at": "2026-12-28T12:45:50.082976",
+    "updated_at": "2026-12-28T14:23:20.107235",
     "price_14d_ago": 39.94
   },
   "TCEHY": {
-    "price": 44.81,
-    "change_pct": 0.83,
+    "price": 44.82,
+    "change_pct": 0.86,
     "name": "Tencent Holding Ltd.",
-    "updated_at": "2026-12-28T12:46:15.529925",
+    "updated_at": "2026-12-28T14:23:46.968349",
     "price_14d_ago": 44.44
   },
   "SHOP": {
-    "price": 174.04,
-    "change_pct": 15.37,
+    "price": 173.37,
+    "change_pct": 14.93,
     "name": "Shopify Inc.",
-    "updated_at": "2026-12-28T12:46:09.627773",
+    "updated_at": "2026-12-28T14:23:40.208208",
     "price_14d_ago": 150.85
   },
   "BWET": {
-    "price": 750.61,
-    "change_pct": -8.52,
+    "price": 756.61,
+    "change_pct": -7.79,
     "name": "Breakwave Tanker Shipping ETF",
-    "updated_at": "2026-12-28T12:45:29.735051",
+    "updated_at": "2026-12-28T14:22:55.132639",
     "price_14d_ago": 820.55
   },
   "CRWD": {
-    "price": 258.86,
-    "change_pct": 0.63,
+    "price": 258.35,
+    "change_pct": 0.44,
     "name": "CrowdStrike Holdings, Inc.",
-    "updated_at": "2026-12-28T12:45:35.380541",
+    "updated_at": "2026-12-28T14:23:01.761249",
     "price_14d_ago": 257.23
   },
   "DHT": {
-    "price": 24.37,
-    "change_pct": 5.68,
+    "price": 24.31,
+    "change_pct": 5.42,
     "name": "DHT Holdings, Inc.",
-    "updated_at": "2026-12-28T12:45:37.466195",
+    "updated_at": "2026-12-28T14:23:04.414482",
     "price_14d_ago": 23.06
   },
   "ECO": {
-    "price": 91.34,
-    "change_pct": 4.99,
+    "price": 91.44,
+    "change_pct": 5.11,
     "name": "Okeanis Eco Tankers Corp.",
-    "updated_at": "2026-12-28T12:45:39.225741",
+    "updated_at": "2026-12-28T14:23:06.480917",
     "price_14d_ago": 87.0
   },
   "FMCC": {
-    "price": 3.3,
-    "change_pct": -2.08,
+    "price": 3.35,
+    "change_pct": -0.59,
     "name": "Freddie Mac",
-    "updated_at": "2026-12-28T12:45:41.260541",
+    "updated_at": "2026-12-28T14:23:09.098957",
     "price_14d_ago": 3.37
   },
   "FNMA": {
-    "price": 3.42,
-    "change_pct": -3.66,
+    "price": 3.44,
+    "change_pct": -3.1,
     "name": "Fannie Mae",
-    "updated_at": "2026-12-28T12:45:41.473908",
+    "updated_at": "2026-12-28T14:23:09.332196",
     "price_14d_ago": 3.55
   },
   "FRO": {
-    "price": 51.99,
-    "change_pct": 0.79,
+    "price": 52.05,
+    "change_pct": 0.91,
     "name": "Frontline Plc",
-    "updated_at": "2026-12-28T12:45:41.892861",
+    "updated_at": "2026-12-28T14:23:09.843500",
     "price_14d_ago": 51.58
   },
   "FTNT": {
-    "price": 203.02,
-    "change_pct": 10.0,
+    "price": 202.96,
+    "change_pct": 9.97,
     "name": "Fortinet, Inc.",
-    "updated_at": "2026-12-28T12:45:42.573677",
+    "updated_at": "2026-12-28T14:23:10.672483",
     "price_14d_ago": 184.56
   },
   "QLYS": {
-    "price": 241.54,
-    "change_pct": -3.9,
+    "price": 242.68,
+    "change_pct": -3.45,
     "name": "Qualys, Inc.",
-    "updated_at": "2026-12-28T12:46:04.493063",
+    "updated_at": "2026-12-28T14:23:35.271372",
     "price_14d_ago": 251.35
   },
   "RITM": {
-    "price": 8.65,
-    "change_pct": 6.46,
+    "price": 8.62,
+    "change_pct": 5.97,
     "name": "Rithm Capital Corp.",
-    "updated_at": "2026-12-28T12:46:06.472070",
+    "updated_at": "2026-12-28T14:23:37.120708",
     "price_14d_ago": 8.13
   },
   "RPD": {
-    "price": 21.33,
-    "change_pct": 10.23,
+    "price": 21.25,
+    "change_pct": 9.82,
     "name": "Rapid7, Inc.",
-    "updated_at": "2026-12-28T12:46:07.472589",
+    "updated_at": "2026-12-28T14:23:38.133727",
     "price_14d_ago": 19.35
   },
   "AMAT": {
-    "price": 301.2,
-    "change_pct": -4.8,
+    "price": 303.08,
+    "change_pct": -4.2,
     "name": "Applied Materials, Inc.",
-    "updated_at": "2026-12-28T12:45:22.877924",
+    "updated_at": "2026-12-28T14:22:48.380146",
     "price_14d_ago": 316.38
   },
   "LRCX": {
-    "price": 182.36,
-    "change_pct": -3.5,
+    "price": 184.98,
+    "change_pct": -2.11,
     "name": "Lam Research Corporation",
-    "updated_at": "2026-12-28T12:45:51.666357",
+    "updated_at": "2026-12-28T14:23:21.883220",
     "price_14d_ago": 188.97
   },
   "HUBS": {
-    "price": 158.04,
-    "change_pct": -16.46,
+    "price": 158.84,
+    "change_pct": -16.04,
     "name": "HubSpot, Inc.",
-    "updated_at": "2026-12-28T12:45:45.953484",
+    "updated_at": "2026-12-28T14:23:14.866546",
     "price_14d_ago": 189.19
   },
   "MCD": {
-    "price": 289.12,
-    "change_pct": 2.04,
+    "price": 289.04,
+    "change_pct": 2.01,
     "name": "McDonald's Corporation",
-    "updated_at": "2026-12-28T12:45:52.942193",
+    "updated_at": "2026-12-28T14:23:23.585800",
     "price_14d_ago": 283.35
   },
   "CART": {
-    "price": 56.37,
-    "change_pct": -0.26,
+    "price": 56.35,
+    "change_pct": -0.27,
     "name": "Maplebear Inc.",
-    "updated_at": "2026-12-28T12:45:30.838166",
+    "updated_at": "2026-12-28T14:22:56.198867",
     "price_14d_ago": 56.51
   },
   "VGS": {
     "price": 0,
     "change_pct": 0,
     "name": "VGS",
-    "updated_at": "2026-12-28T12:46:22.210602",
+    "updated_at": "2026-12-28T14:23:53.813972",
     "price_14d_ago": null
   },
   "LEU": {
-    "price": 78.18,
-    "change_pct": 1.55,
+    "price": 79.31,
+    "change_pct": 3.01,
     "name": "Centrus Energy Corp.",
-    "updated_at": "2026-12-28T12:45:50.321252",
+    "updated_at": "2026-12-28T14:23:20.293857",
     "price_14d_ago": 76.99
   },
   "AMP": {
-    "price": 482.77,
-    "change_pct": -2.43,
+    "price": 483.43,
+    "change_pct": -2.3,
     "name": "Ameriprise Financial, Inc.",
-    "updated_at": "2026-12-28T12:45:23.570790",
+    "updated_at": "2026-12-28T14:22:48.975872",
     "price_14d_ago": 494.81
   },
   "ANTH": {
     "price": 0.0,
     "change_pct": 0.0,
     "name": "ANTHERA PHARMACEUTICALS INC",
-    "updated_at": "2026-12-28T12:45:24.371012",
+    "updated_at": "2026-12-28T14:22:49.747679",
     "price_14d_ago": 0.0
   },
   "DB": {
-    "price": 32.95,
-    "change_pct": -1.11,
+    "price": 32.99,
+    "change_pct": -0.98,
     "name": "Deutsche Bank AG",
-    "updated_at": "2026-12-28T12:45:36.410705",
+    "updated_at": "2026-12-28T14:23:03.139736",
     "price_14d_ago": 33.32
   },
   "FSLR": {
-    "price": 149.09,
-    "change_pct": 2.8,
+    "price": 149.81,
+    "change_pct": 3.29,
     "name": "First Solar, Inc.",
-    "updated_at": "2026-12-28T12:45:42.377127",
+    "updated_at": "2026-12-28T14:23:10.358807",
     "price_14d_ago": 145.04
   },
   "NASA": {
-    "price": 20.18,
-    "change_pct": 2.05,
+    "price": 20.16,
+    "change_pct": 2.0,
     "name": "Tema Space Innovators ETF",
-    "updated_at": "2026-12-28T12:45:56.534842",
+    "updated_at": "2026-12-28T14:23:27.863015",
     "price_14d_ago": 19.77
   },
   "ASML": {
-    "price": 1385.09,
-    "change_pct": 4.18,
+    "price": 1395.9,
+    "change_pct": 4.99,
     "name": "ASML Holding N.V. - New York Re",
-    "updated_at": "2026-12-28T12:45:25.978336",
+    "updated_at": "2026-12-28T14:22:51.422324",
     "price_14d_ago": 1329.57
   },
   "NET": {
-    "price": 392.14,
-    "change_pct": 4.29,
+    "price": 393.41,
+    "change_pct": 4.63,
     "name": "Cloudflare, Inc.",
-    "updated_at": "2026-12-28T12:45:57.218153",
+    "updated_at": "2026-12-28T14:23:28.445999",
     "price_14d_ago": 376.0
   },
   "BOX": {
-    "price": 45.2,
-    "change_pct": -9.33,
+    "price": 45.21,
+    "change_pct": -9.31,
     "name": "Box, Inc.",
-    "updated_at": "2026-12-28T12:45:28.705882",
+    "updated_at": "2026-12-28T14:22:54.125289",
     "price_14d_ago": 49.85
   },
   "CRSR": {
-    "price": 11.32,
-    "change_pct": -5.27,
+    "price": 11.26,
+    "change_pct": -5.82,
     "name": "Corsair Gaming, Inc.",
-    "updated_at": "2026-12-28T12:45:35.179459",
+    "updated_at": "2026-12-28T14:23:01.435537",
     "price_14d_ago": 11.95
   },
   "CRL": {
-    "price": 360.67,
+    "price": 360.64,
     "change_pct": 5.55,
     "name": "Charles River Laboratories Inte",
-    "updated_at": "2026-12-28T12:45:34.594133",
+    "updated_at": "2026-12-28T14:23:00.770183",
     "price_14d_ago": 341.69
   },
   "BDC": {
-    "price": 104.65,
-    "change_pct": 0.35,
+    "price": 104.97,
+    "change_pct": 0.66,
     "name": "Belden Inc",
-    "updated_at": "2026-12-28T12:45:27.878316",
+    "updated_at": "2026-12-28T14:22:53.258118",
     "price_14d_ago": 104.28
   },
   "CMBS": {
-    "price": 47.54,
-    "change_pct": -0.23,
+    "price": 47.47,
+    "change_pct": -0.39,
     "name": "iShares CMBS Bond ETF",
-    "updated_at": "2026-12-28T12:45:32.699729",
+    "updated_at": "2026-12-28T14:22:58.421468",
     "price_14d_ago": 47.65
   },
   "DBX": {
-    "price": 35.52,
-    "change_pct": -9.52,
+    "price": 35.62,
+    "change_pct": -9.26,
     "name": "Dropbox, Inc.",
-    "updated_at": "2026-12-28T12:45:36.822810",
+    "updated_at": "2026-12-28T14:23:03.665800",
     "price_14d_ago": 39.25
   },
   "HY": {
-    "price": 18.84,
-    "change_pct": 6.66,
+    "price": 18.67,
+    "change_pct": 5.72,
     "name": "Hyster-Yale, Inc.",
-    "updated_at": "2026-12-28T12:45:46.368332",
+    "updated_at": "2026-12-28T14:23:15.390033",
     "price_14d_ago": 17.66
   },
   "IG": {
-    "price": 19.61,
-    "change_pct": -0.1,
+    "price": 19.64,
+    "change_pct": -0.0,
     "name": "Principal Investment Grade Corp",
-    "updated_at": "2026-12-28T12:45:47.274268",
+    "updated_at": "2026-12-28T14:23:16.453014",
     "price_14d_ago": 19.64
   },
   "REIT": {
-    "price": 30.35,
-    "change_pct": 1.94,
+    "price": 30.39,
+    "change_pct": 2.08,
     "name": "ALPS Active REIT ETF",
-    "updated_at": "2026-12-28T12:46:05.599289",
+    "updated_at": "2026-12-28T14:23:36.282227",
     "price_14d_ago": 29.77
   },
   "RAMP": {
     "price": 38.5,
     "change_pct": 0.0,
     "name": "LiveRamp Holdings, Inc.",
-    "updated_at": "2026-12-28T12:46:05.178216",
+    "updated_at": "2026-12-28T14:23:35.858057",
     "price_14d_ago": null
   },
   "DJI": {
     "price": 0,
     "change_pct": 0,
     "name": "DJI",
-    "updated_at": "2026-12-28T12:45:37.937089",
+    "updated_at": "2026-12-28T14:23:04.980352",
     "price_14d_ago": null
   },
   "HON": {
-    "price": 235.54,
-    "change_pct": 1.66,
+    "price": 235.52,
+    "change_pct": 1.65,
     "name": "Honeywell International Inc.",
-    "updated_at": "2026-12-28T12:45:45.553894",
+    "updated_at": "2026-12-28T14:23:14.344174",
     "price_14d_ago": 231.7
   },
   "MAR": {
-    "price": 404.26,
-    "change_pct": -6.44,
+    "price": 405.67,
+    "change_pct": -6.12,
     "name": "Marriott International",
-    "updated_at": "2026-12-28T12:45:52.676203",
+    "updated_at": "2026-12-28T14:23:23.284727",
     "price_14d_ago": 432.09
   },
   "COF": {
-    "price": 171.16,
-    "change_pct": -2.84,
+    "price": 171.44,
+    "change_pct": -2.69,
     "name": "Capital One Financial Corporati",
-    "updated_at": "2026-12-28T12:45:33.127586",
+    "updated_at": "2026-12-28T14:22:58.848715",
     "price_14d_ago": 176.17
   },
   "HYG": {
-    "price": 76.3,
-    "change_pct": 0.11,
+    "price": 76.31,
+    "change_pct": 0.12,
     "name": "iShares iBoxx $ High Yield Corp",
-    "updated_at": "2026-12-28T12:45:46.578831",
+    "updated_at": "2026-12-28T14:23:15.723276",
     "price_14d_ago": 76.21
   },
   "SNOW": {
-    "price": 300.58,
-    "change_pct": 0.77,
+    "price": 301.52,
+    "change_pct": 1.09,
     "name": "Snowflake Inc.",
-    "updated_at": "2026-12-28T12:46:11.919926",
+    "updated_at": "2026-12-28T14:23:42.200620",
     "price_14d_ago": 298.28
   },
   "DOCU": {
-    "price": 80.08,
-    "change_pct": -9.78,
+    "price": 80.19,
+    "change_pct": -9.66,
     "name": "DocuSign, Inc.",
-    "updated_at": "2026-12-28T12:45:38.395004",
+    "updated_at": "2026-12-28T14:23:05.431557",
     "price_14d_ago": 88.76
   },
   "FIG": {
-    "price": 13.91,
-    "change_pct": -21.05,
+    "price": 14.11,
+    "change_pct": -19.92,
     "name": "Figma, Inc.",
-    "updated_at": "2026-12-28T12:45:40.861286",
+    "updated_at": "2026-12-28T14:23:08.574062",
     "price_14d_ago": 17.62
   },
   "MPC": {
-    "price": 363.28,
-    "change_pct": 0.33,
+    "price": 364.65,
+    "change_pct": 0.71,
     "name": "Marathon Petroleum Corporation",
-    "updated_at": "2026-12-28T12:45:54.335707",
+    "updated_at": "2026-12-28T14:23:25.354842",
     "price_14d_ago": 362.08
   },
   "NU": {
-    "price": 13.18,
-    "change_pct": 9.7,
+    "price": 13.22,
+    "change_pct": 10.12,
     "name": "Nu Holdings Ltd.",
-    "updated_at": "2026-12-28T12:45:58.493444",
+    "updated_at": "2026-12-28T14:23:29.619835",
     "price_14d_ago": 12.01
   },
   "AXON": {
-    "price": 433.87,
-    "change_pct": 9.17,
+    "price": 432.8,
+    "change_pct": 8.9,
     "name": "Axon Enterprise, Inc.",
-    "updated_at": "2026-12-28T12:45:26.448126",
+    "updated_at": "2026-12-28T14:22:51.800966",
     "price_14d_ago": 397.42
   },
   "RNG": {
-    "price": 70.48,
-    "change_pct": -9.56,
+    "price": 70.39,
+    "change_pct": -9.68,
     "name": "Ringcentral, Inc.",
-    "updated_at": "2026-12-28T12:46:07.076746",
+    "updated_at": "2026-12-28T14:23:37.754971",
     "price_14d_ago": 77.93
   },
   "TWLO": {
-    "price": 173.28,
-    "change_pct": -6.07,
+    "price": 173.25,
+    "change_pct": -6.08,
     "name": "Twilio Inc.",
-    "updated_at": "2026-12-28T12:46:17.715318",
+    "updated_at": "2026-12-28T14:23:49.602198",
     "price_14d_ago": 184.47
   },
   "ANT": {
-    "price": 154.9,
-    "change_pct": 32.62,
+    "price": 154.24,
+    "change_pct": 32.05,
     "name": "Anthropic, PBC",
-    "updated_at": "2026-12-28T12:45:24.178288",
+    "updated_at": "2026-12-28T14:22:49.552149",
     "price_14d_ago": 116.8
   },
   "SRUUF": {
-    "price": 17.25,
-    "change_pct": -4.17,
+    "price": 17.22,
+    "change_pct": -4.33,
     "name": "Sprott Physical Uranium Trust",
-    "updated_at": "2026-12-28T12:46:14.688621",
+    "updated_at": "2026-12-28T14:23:46.131448",
     "price_14d_ago": 18.0
   },
   "OTCM": {
-    "price": 54.84,
-    "change_pct": 5.96,
+    "price": 53.6,
+    "change_pct": 3.57,
     "name": "OTC Markets Group Inc.",
-    "updated_at": "2026-12-28T12:46:00.806678",
+    "updated_at": "2026-12-28T14:23:31.878915",
     "price_14d_ago": 51.75
   },
   "ZIP": {
-    "price": 7.33,
-    "change_pct": 13.12,
+    "price": 7.32,
+    "change_pct": 12.95,
     "name": "ZipRecruiter, Inc.",
-    "updated_at": "2026-12-28T12:46:27.333019",
+    "updated_at": "2026-12-28T14:23:59.461998",
     "price_14d_ago": 6.48
   },
   "BHP": {
-    "price": 76.25,
-    "change_pct": 0.03,
+    "price": 76.31,
+    "change_pct": 0.1,
     "name": "BHP Group Limited",
-    "updated_at": "2026-12-28T12:45:28.123846",
+    "updated_at": "2026-12-28T14:22:53.540809",
     "price_14d_ago": 76.23
   },
   "FNV": {
-    "price": 253.86,
-    "change_pct": -4.68,
+    "price": 253.99,
+    "change_pct": -4.63,
     "name": "Franco-Nevada Corporation",
-    "updated_at": "2026-12-28T12:45:41.681360",
+    "updated_at": "2026-12-28T14:23:09.637430",
     "price_14d_ago": 266.31
   },
   "RGLD": {
-    "price": 258.3,
-    "change_pct": -2.18,
+    "price": 258.27,
+    "change_pct": -2.19,
     "name": "Royal Gold, Inc.",
-    "updated_at": "2026-12-28T12:46:05.848440",
+    "updated_at": "2026-12-28T14:23:36.514788",
     "price_14d_ago": 264.06
   },
   "RIO": {
-    "price": 77.93,
-    "change_pct": -2.65,
+    "price": 78.06,
+    "change_pct": -2.48,
     "name": "Rio Tinto Plc",
-    "updated_at": "2026-12-28T12:46:06.068252",
+    "updated_at": "2026-12-28T14:23:36.728203",
     "price_14d_ago": 80.05
   },
   "WPM": {
-    "price": 135.93,
-    "change_pct": -1.88,
+    "price": 136.11,
+    "change_pct": -1.75,
     "name": "Wheaton Precious Metals Corp",
-    "updated_at": "2026-12-28T12:46:24.781248",
+    "updated_at": "2026-12-28T14:23:57.037678",
     "price_14d_ago": 138.53
   },
   "AGIO": {
-    "price": 30.25,
-    "change_pct": -5.44,
+    "price": 30.26,
+    "change_pct": -5.41,
     "name": "Agios Pharmaceuticals, Inc.",
-    "updated_at": "2026-12-28T12:45:22.478580",
+    "updated_at": "2026-12-28T14:22:47.942472",
     "price_14d_ago": 31.99
   },
   "CL": {
-    "price": 96.42,
-    "change_pct": -2.66,
+    "price": 96.17,
+    "change_pct": -2.9,
     "name": "Colgate-Palmolive Company",
-    "updated_at": "2026-12-28T12:45:32.221851",
+    "updated_at": "2026-12-28T14:22:57.899972",
     "price_14d_ago": 99.05
   },
   "QCOM": {
-    "price": 163.14,
-    "change_pct": 4.11,
+    "price": 163.62,
+    "change_pct": 4.42,
     "name": "QUALCOMM Incorporated",
-    "updated_at": "2026-12-28T12:46:04.296460",
+    "updated_at": "2026-12-28T14:23:35.026659",
     "price_14d_ago": 156.7
   },
   "SI": {
     "price": 23.34,
-    "change_pct": -1.33,
+    "change_pct": -1.37,
     "name": "Shoulder Innovations, Inc.",
-    "updated_at": "2026-12-28T12:46:09.948106",
+    "updated_at": "2026-12-28T14:23:40.389684",
     "price_14d_ago": 23.66
   },
   "SITM": {
-    "price": 156.5,
-    "change_pct": 17.11,
+    "price": 157.75,
+    "change_pct": 18.04,
     "name": "SiTime Corporation",
-    "updated_at": "2026-12-28T12:46:10.338884",
+    "updated_at": "2026-12-28T14:23:40.753935",
     "price_14d_ago": 133.64
   },
   "XLB": {
-    "price": 49.8,
-    "change_pct": -2.59,
+    "price": 49.9,
+    "change_pct": -2.42,
     "name": "State Street Materials Select S",
-    "updated_at": "2026-12-28T12:46:26.290188",
+    "updated_at": "2026-12-28T14:23:58.393017",
     "price_14d_ago": 51.13
   },
   "XLE": {
-    "price": 62.27,
-    "change_pct": -0.63,
+    "price": 62.25,
+    "change_pct": -0.65,
     "name": "State Street Energy Select Sect",
-    "updated_at": "2026-12-28T12:46:26.506098",
+    "updated_at": "2026-12-28T14:23:58.596020",
     "price_14d_ago": 62.66
   },
   "SMCI": {
     "price": 26.71,
-    "change_pct": 19.56,
+    "change_pct": 19.58,
     "name": "Super Micro Computer, Inc.",
-    "updated_at": "2026-12-28T12:46:10.996876",
+    "updated_at": "2026-12-28T14:23:41.436345",
     "price_14d_ago": 22.34
   },
   "MA": {
-    "price": 684.08,
-    "change_pct": 0.98,
+    "price": 683.66,
+    "change_pct": 0.92,
     "name": "Mastercard Incorporated",
-    "updated_at": "2026-12-28T12:45:52.466818",
+    "updated_at": "2026-12-28T14:23:23.070718",
     "price_14d_ago": 677.43
   },
   "ANET": {
-    "price": 234.63,
-    "change_pct": 21.18,
+    "price": 234.76,
+    "change_pct": 21.25,
     "name": "Arista Networks, Inc.",
-    "updated_at": "2026-12-28T12:45:23.994332",
+    "updated_at": "2026-12-28T14:22:49.356863",
     "price_14d_ago": 193.62
   },
   "OKTA": {
-    "price": 231.0,
-    "change_pct": 3.37,
+    "price": 230.47,
+    "change_pct": 3.13,
     "name": "Okta, Inc.",
-    "updated_at": "2026-12-28T12:46:00.166265",
+    "updated_at": "2026-12-28T14:23:31.282128",
     "price_14d_ago": 223.47
   },
   "MDRX": {
@@ -1589,205 +1589,241 @@ const dashboardData = {
     "price_14d_ago": 1222.15
   },
   "UBS": {
-    "price": 44.11,
-    "change_pct": -0.65,
+    "price": 44.19,
+    "change_pct": -0.47,
     "name": "UBS Group AG Registered",
-    "updated_at": "2026-12-28T12:46:18.392536",
+    "updated_at": "2026-12-28T14:23:50.262726",
     "price_14d_ago": 44.4
   },
   "DDOG": {
-    "price": 194.47,
-    "change_pct": 2.96,
+    "price": 194.21,
+    "change_pct": 2.82,
     "name": "Datadog, Inc.",
-    "updated_at": "2026-12-28T12:45:37.046582",
+    "updated_at": "2026-12-28T14:23:03.931027",
     "price_14d_ago": 188.88
   },
   "CRDO": {
-    "price": 91.47,
-    "change_pct": 0.69,
+    "price": 92.83,
+    "change_pct": 2.18,
     "name": "Credo Technology Group Holding ",
-    "updated_at": "2026-12-28T12:45:34.397418",
+    "updated_at": "2026-12-28T14:23:00.404264",
     "price_14d_ago": 90.85
   },
   "LITE": {
-    "price": 627.28,
-    "change_pct": 12.57,
+    "price": 629.32,
+    "change_pct": 12.94,
     "name": "Lumentum Holdings Inc.",
-    "updated_at": "2026-12-28T12:45:50.733584",
+    "updated_at": "2026-12-28T14:23:20.832639",
     "price_14d_ago": 557.22
   },
   "MRVL": {
-    "price": 159.47,
-    "change_pct": 8.63,
+    "price": 160.5,
+    "change_pct": 9.34,
     "name": "Marvell Technology, Inc.",
-    "updated_at": "2026-12-28T12:45:54.979588",
+    "updated_at": "2026-12-28T14:23:26.207620",
     "price_14d_ago": 146.79
   },
   "ABCL": {
-    "price": 11.04,
-    "change_pct": -2.17,
+    "price": 11.07,
+    "change_pct": -1.9,
     "name": "AbCellera Biologics Inc.",
-    "updated_at": "2026-12-28T12:45:21.653380",
+    "updated_at": "2026-12-28T14:22:47.093285",
     "price_14d_ago": 11.29
   },
   "ALRM": {
-    "price": 64.72,
-    "change_pct": -5.01,
+    "price": 64.57,
+    "change_pct": -5.23,
     "name": "Alarm.com Holdings, Inc.",
-    "updated_at": "2026-12-28T12:45:22.663936",
+    "updated_at": "2026-12-28T14:22:48.138056",
     "price_14d_ago": 68.13
   },
   "APLD": {
-    "price": 11.43,
-    "change_pct": -11.57,
+    "price": 11.72,
+    "change_pct": -9.29,
     "name": "Applied Digital Corporation",
-    "updated_at": "2026-12-28T12:45:24.759058",
+    "updated_at": "2026-12-28T14:22:50.121444",
     "price_14d_ago": 12.92
   },
   "CAPS": {
-    "price": 0.71,
-    "change_pct": -32.22,
+    "price": 0.73,
+    "change_pct": -30.49,
     "name": "Capstone Holding Corp.",
-    "updated_at": "2026-12-28T12:45:30.643715",
+    "updated_at": "2026-12-28T14:22:55.935065",
     "price_14d_ago": 1.05
   },
   "RXRX": {
-    "price": 2.83,
-    "change_pct": -9.29,
+    "price": 2.86,
+    "change_pct": -8.33,
     "name": "Recursion Pharmaceuticals, Inc.",
-    "updated_at": "2026-12-28T12:46:08.062147",
+    "updated_at": "2026-12-28T14:23:38.822855",
     "price_14d_ago": 3.12
   },
   "SRPT": {
-    "price": 13.91,
-    "change_pct": -3.46,
+    "price": 14.05,
+    "change_pct": -2.46,
     "name": "Sarepta Therapeutics, Inc.",
-    "updated_at": "2026-12-28T12:46:14.483373",
+    "updated_at": "2026-12-28T14:23:45.947710",
     "price_14d_ago": 14.41
   },
   "TENB": {
-    "price": 57.35,
-    "change_pct": -0.33,
+    "price": 57.57,
+    "change_pct": 0.05,
     "name": "Tenable Holdings, Inc.",
-    "updated_at": "2026-12-28T12:46:16.307965",
+    "updated_at": "2026-12-28T14:23:48.121335",
     "price_14d_ago": 57.54
   },
   "UPWK": {
     "price": 7.03,
     "change_pct": -11.86,
     "name": "Upwork Inc.",
-    "updated_at": "2026-12-28T12:46:19.005914",
+    "updated_at": "2026-12-28T14:23:50.832111",
     "price_14d_ago": 7.97
   },
   "WISE": {
-    "price": 25.49,
-    "change_pct": 2.3,
+    "price": 25.63,
+    "change_pct": 2.87,
     "name": "Themes Generative Artificial In",
-    "updated_at": "2026-12-28T12:46:23.927592",
+    "updated_at": "2026-12-28T14:23:55.358468",
     "price_14d_ago": 24.92
   },
   "COP": {
-    "price": 137.15,
-    "change_pct": 0.29,
+    "price": 137.29,
+    "change_pct": 0.4,
     "name": "ConocoPhillips",
-    "updated_at": "2026-12-28T12:45:33.808893",
+    "updated_at": "2026-12-28T14:22:59.664386",
     "price_14d_ago": 136.75
   },
   "ABNB": {
-    "price": 182.18,
-    "change_pct": -1.93,
+    "price": 182.24,
+    "change_pct": -1.9,
     "name": "Airbnb, Inc.",
-    "updated_at": "2026-12-28T12:45:21.841752",
+    "updated_at": "2026-12-28T14:22:47.346005",
     "price_14d_ago": 185.76
   },
   "CLOU": {
-    "price": 27.06,
-    "change_pct": -1.53,
+    "price": 27.11,
+    "change_pct": -1.35,
     "name": "Global X Cloud Computing ETF",
-    "updated_at": "2026-12-28T12:45:32.417788",
+    "updated_at": "2026-12-28T14:22:58.201299",
     "price_14d_ago": 27.48
   },
   "CSCO": {
-    "price": 132.65,
-    "change_pct": 13.36,
+    "price": 132.25,
+    "change_pct": 13.02,
     "name": "Cisco Systems, Inc.",
-    "updated_at": "2026-12-28T12:45:35.789971",
+    "updated_at": "2026-12-28T14:23:02.281919",
     "price_14d_ago": 117.01
   },
   "ISRG": {
-    "price": 439.66,
-    "change_pct": 3.9,
+    "price": 438.25,
+    "change_pct": 3.56,
     "name": "Intuitive Surgical, Inc.",
-    "updated_at": "2026-12-28T12:45:48.301842",
+    "updated_at": "2026-12-28T14:23:17.822424",
     "price_14d_ago": 423.17
   },
   "OWL": {
-    "price": 9.55,
-    "change_pct": 3.57,
+    "price": 9.58,
+    "change_pct": 3.9,
     "name": "Blue Owl Capital Inc.",
-    "updated_at": "2026-12-28T12:46:01.260306",
+    "updated_at": "2026-12-28T14:23:32.258303",
     "price_14d_ago": 9.22
   },
   "RIOT": {
-    "price": 17.48,
-    "change_pct": 1.9,
+    "price": 17.91,
+    "change_pct": 4.4,
     "name": "Riot Platforms, Inc.",
-    "updated_at": "2026-12-28T12:46:06.263601",
+    "updated_at": "2026-12-28T14:23:36.920605",
     "price_14d_ago": 17.15
   },
   "TEAM": {
-    "price": 127.8,
-    "change_pct": -8.41,
+    "price": 128.0,
+    "change_pct": -8.26,
     "name": "Atlassian Corporation",
-    "updated_at": "2026-12-28T12:46:15.920875",
+    "updated_at": "2026-12-28T14:23:47.606930",
     "price_14d_ago": 139.53
   },
   "UST": {
     "price": 39.41,
     "change_pct": -0.45,
     "name": "ProShares Ultra 7-10 Year Treas",
-    "updated_at": "2026-12-28T12:46:20.287518",
+    "updated_at": "2026-12-28T14:23:52.074597",
     "price_14d_ago": 39.59
   },
   "BSX": {
-    "price": 47.09,
-    "change_pct": 6.84,
+    "price": 47.1,
+    "change_pct": 6.89,
     "name": "Boston Scientific Corporation",
-    "updated_at": "2026-12-28T12:45:29.156539",
+    "updated_at": "2026-12-28T14:22:54.540627",
     "price_14d_ago": 44.07
   },
   "ELAN": {
-    "price": 26.48,
-    "change_pct": -6.4,
+    "price": 26.55,
+    "change_pct": -6.17,
     "name": "Elanco Animal Health Incorporat",
-    "updated_at": "2026-12-28T12:45:39.419894",
+    "updated_at": "2026-12-28T14:23:06.677064",
     "price_14d_ago": 28.29
   },
   "ZTS": {
-    "price": 84.47,
-    "change_pct": 0.59,
+    "price": 84.56,
+    "change_pct": 0.68,
     "name": "Zoetis Inc.",
-    "updated_at": "2026-12-28T12:46:27.727661",
+    "updated_at": "2026-12-28T14:23:59.839282",
     "price_14d_ago": 83.98
   },
   "CZR": {
     "price": 29.77,
-    "change_pct": 0.74,
+    "change_pct": 0.76,
     "name": "Caesars Entertainment, Inc.",
-    "updated_at": "2026-12-28T12:45:36.000250",
+    "updated_at": "2026-12-28T14:23:02.621908",
     "price_14d_ago": 29.55
   },
   "MSGS": {
     "price": 384.39,
     "change_pct": 15.55,
     "name": "Madison Square Garden Sports Co",
-    "updated_at": "2026-12-28T12:45:55.621640",
+    "updated_at": "2026-12-28T14:23:26.902072",
     "price_14d_ago": 332.67
   }
 },
   tickerScores: [],
   archive: {
   "insights": [
+    {
+      "id": 838,
+      "title": "Holiday Special: Answering the Hardest Questions We've Ever Asked | EP #324",
+      "source_type": "podcast",
+      "source_name": "Moonshots with Peter Diamandis",
+      "source_date": "2026-12-28",
+      "summary": "The episode centers on a wide-ranging holiday conversation with one host about humanity\u2019s future, including AI alignment, the limits of compute, cryonics, UAPs, and the legal status of non-human intelligences. The hosts repeatedly return to the idea that progress may be constrained less by raw compute than by memory bandwidth, architecture, and energy, with clock rates having plateaued around three or four gigahertz.\n\nOne host argues that alignment can be approached from first principles through what he calls consistent inference, and he ties that framework to existing generative AI methods such as DPO and RLHF. He says his work on this is being released immediately after recording, and he frames the core question as whether humans and AI can agree on anything at all when attempting alignment.\n\nA major thread is cryonics, where the speakers discuss reversible cryopreservation as a near-term possibility rather than a distant fantasy. One speaker says it is only a few years out and urges people who think they have one year left to live to get an Alcor cryopreservation membership. The discussion also notes the gap between roughly 170,000 daily deaths and the relatively low adoption of cryonics memberships.\n\nThe conversation then widens into speculation about extraterrestrial intelligence and UAPs, including a proposed UAPX-style prize to incentivize evidence. The hosts also discuss venture capital under faster obsolescence, with the view that shorter technology cycles may actually create more opportunities, and they mention government policy ideas around energy, baseline civic AI access, and national model infrastructure.\n\nSeveral moonshot prize concepts are floated, including habitable-world scanning, ocean mapping, earthquake and societal prediction, and uplift or uploads. Across the episode, the dominant argument is that AI progress, hardware constraints, and institutional redesign are converging into a single strategic question: how to build scalable intelligence systems, legal frameworks, and compute substrates before the next wave of change arrives.",
+      "key_takeaway": "AI progress is increasingly constrained by architecture, memory bandwidth, and governance design rather than raw compute alone.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-28",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 828,
+      "notable_quotes": [
+        {
+          "speaker": "one host",
+          "quote": "I know a number of the folks at 21st century medicine at Alcor, by the way, free shout-out since Peter is asking me softball questions to Alcor, non-profit, and this certainly non-investment advice encourage everyone who's concerned about Peter's hopefully silly premise that if you do think that you have one year left to live, get yourself an Alcor cryopreservation membership, do the smart thing."
+        },
+        {
+          "speaker": "one host",
+          "quote": "The most conspicuous bottleneck is actually in our rearview mirror it was the end of dinner scaling in the early 2000s so we'll notice clock rates stopped increasing they plateaued out around three or four gigahertz that's a pretty conspicuous."
+        },
+        {
+          "speaker": "one host",
+          "quote": "So basically, one of the questions is, do is there anything that humans and AI is going to agree upon? Because if you're having a debate about how to align, you suffer from something called munchausen's trilama."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": null,
+      "is_top_pick": false
+    },
     {
       "id": 830,
       "title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
@@ -2093,7 +2129,7 @@ const dashboardData = {
         "LLY"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-22",
       "archived_date": null,
@@ -26803,6 +26839,42 @@ const dashboardData = {
       "last_mentioned_speaker": "Mellody Hobson"
     },
     {
+      "id": 444,
+      "term": "digital twin",
+      "description": "A push-button AI replacement or digital double of a worker, intended to absorb knowledge, faces, and workflows. The speakers treat it as a mechanism for workforce replacement and rapid job displacement.",
+      "first_detected_date": "2026-12-17",
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "This points to enterprise tools for automation, identity, governance, and labor substitution.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 800,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
+    },
+    {
+      "id": 445,
+      "term": "slot drop",
+      "description": "A phrase used for a convincing in-silico breakthrough that would supposedly cure many diseases without necessarily waiting for full clinical trial standards. It is presented as a dramatic scientific leap rather than a settled result.",
+      "first_detected_date": "2026-12-17",
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If credible, it would signal a major upside shift for AI-driven drug discovery and biotech validation platforms.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 800,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
+    },
+    {
       "id": 421,
       "term": "Bedrock",
       "description": "AWS\u2019s inference and model-orchestration service that gives enterprises access to multiple frontier models with governance and security controls. Jassy presents it as a core layer for enterprise AI adoption.",
@@ -27023,8 +27095,8 @@ const dashboardData = {
       "term": "Actors",
       "description": "Apify's term for the tools on its marketplace that agents and developers can use for web data and automation tasks. The term is central to the company's long-tail supply model.",
       "first_detected_date": "2026-12-08",
-      "last_mentioned_date": "2026-12-26",
-      "mention_count": 12,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 13,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If the actor marketplace keeps expanding, it supports Apify's distribution moat and usage-based revenue growth.",
@@ -27033,7 +27105,7 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 769,
       "first_detected_speaker": "Jan \u010curn",
-      "last_mentioned_episode_id": 825,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -27041,8 +27113,8 @@ const dashboardData = {
       "term": "context",
       "description": "The enterprise-specific information an AI system needs in order to be useful, including meetings, data, permissions, and institutional knowledge. Ghodsi treats this as the real bottleneck in enterprise AI.",
       "first_detected_date": "2026-12-07",
-      "last_mentioned_date": "2026-12-26",
-      "mention_count": 39,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 40,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on products that connect models to enterprise context, because better models alone may not translate into enterprise value without it.",
@@ -27051,8 +27123,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
-      "last_mentioned_episode_id": 825,
-      "last_mentioned_speaker": "Daniel Balsam"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 396,
@@ -27113,8 +27185,8 @@ const dashboardData = {
       "term": "swarms",
       "description": "Large groups of agents, potentially thousands at once, coordinated to work on a problem. Altman describes this as a new scaling-law vector.",
       "first_detected_date": "2026-12-06",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This points to opportunities in orchestration, agent coordination, and compute infrastructure.",
@@ -27123,8 +27195,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 763,
       "first_detected_speaker": "Sam Altman",
-      "last_mentioned_episode_id": 823,
-      "last_mentioned_speaker": "Daksh Gupta"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 389,
@@ -27257,8 +27329,8 @@ const dashboardData = {
       "term": "Feedback loop",
       "description": "The time between making a change and seeing it inside the playable game. In this episode, it refers to collapsing the old build-test cycle into minutes.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-23",
-      "mention_count": 10,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 11,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Shorter feedback loops can improve creator retention, content quality, and product velocity.",
@@ -27267,7 +27339,7 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 817,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -27275,8 +27347,8 @@ const dashboardData = {
       "term": "AI native",
       "description": "A workflow where core company functions are carried out by agents rather than humans, including support, operations, and scheduling.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 18,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 19,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If true at scale, it could lower operating costs and increase the leverage of a small team.",
@@ -27285,8 +27357,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 823,
-      "last_mentioned_speaker": "Daksh Gupta"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 382,
@@ -27419,8 +27491,8 @@ const dashboardData = {
       "term": "AI native SDLC",
       "description": "A software development lifecycle designed around AI-first workflows, where autonomous agents handle much of the coding and planning.",
       "first_detected_date": "2026-11-26",
-      "last_mentioned_date": "2026-12-17",
-      "mention_count": 8,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 9,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If reproducible, this could reshape enterprise software economics and create winners in developer tooling and automation.",
@@ -27429,7 +27501,7 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 732,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 800,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -27798,7 +27870,7 @@ const dashboardData = {
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
       "last_mentioned_date": "2026-12-28",
-      "mention_count": 114,
+      "mention_count": 115,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -27807,8 +27879,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 827,
-      "last_mentioned_speaker": "Mellody Hobson"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 342,
@@ -27833,8 +27905,8 @@ const dashboardData = {
       "term": "RSI",
       "description": "Casado uses RSI to mean recursive self-improvement systems, where an AI system creates a copy of itself and improves itself. He is skeptical that the term is the right lens for thinking about AI progress and risk.",
       "first_detected_date": "2026-11-17",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 26,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 27,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If his critique is right, investors may need to focus more on cost, scaling laws, and governance than on runaway self-improvement narratives.",
@@ -27843,7 +27915,7 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 820,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -28085,8 +28157,8 @@ const dashboardData = {
       "term": "Dispersion",
       "description": "The degree to which individual stocks move differently from one another; high dispersion means low correlation and more idiosyncratic behavior.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-12-17",
-      "mention_count": 11,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 12,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High dispersion changes the payoff profile for structured products and can make index-level hedging less effective.",
@@ -28095,8 +28167,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 802,
-      "last_mentioned_speaker": "Anish Shah"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 351,
@@ -28770,7 +28842,7 @@ const dashboardData = {
       "description": "for digital production by making it easier for anyone to create, but it does not automatically raise the \"ceiling\" of quality; humans still raise the ceiling through boldness, craft, and novel point o",
       "first_detected_date": "2026-10-20",
       "last_mentioned_date": "2026-12-28",
-      "mention_count": 61,
+      "mention_count": 62,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": null,
@@ -28779,8 +28851,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 592,
       "first_detected_speaker": "Karan Singhal",
-      "last_mentioned_episode_id": 827,
-      "last_mentioned_speaker": "Mellody Hobson"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 314,
@@ -29093,8 +29165,8 @@ const dashboardData = {
       "term": "HBM",
       "description": "High bandwidth memory, a stacked DRAM architecture used in AI systems. It is more complex to manufacture than standard DRAM and consumes far more wafer area per gigabyte.",
       "first_detected_date": "2026-10-08",
-      "last_mentioned_date": "2026-12-21",
-      "mention_count": 11,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 12,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "HBM constraints can keep memory tight and support pricing, margins, and capital equipment demand.",
@@ -29103,7 +29175,7 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 564,
       "first_detected_speaker": "Stacy Rasgon",
-      "last_mentioned_episode_id": 812,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -29237,8 +29309,8 @@ const dashboardData = {
       "term": "Artifacts",
       "description": "Persistent data storage features in Claude Code that enhance collaboration among multiple agents.",
       "first_detected_date": "2026-09-29",
-      "last_mentioned_date": "2026-12-25",
-      "mention_count": 15,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 16,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Utilizing artifacts can streamline project workflows and improve team collaboration.",
@@ -29247,8 +29319,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 531,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 824,
-      "last_mentioned_speaker": "Ken Kocienda"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 299,
@@ -29291,8 +29363,8 @@ const dashboardData = {
       "term": "Superintelligence",
       "description": "The panel used the term to describe the next stage of AI capability, including federal policy, national security, science, and labor automation. It was treated as the organizing frame for the episode rather than a narrow technical label.",
       "first_detected_date": "2026-09-27",
-      "last_mentioned_date": "2026-12-16",
-      "mention_count": 39,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 40,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because policy, compute procurement, and infrastructure funding are being reframed around superintelligence-scale capability.",
@@ -29301,7 +29373,7 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 526,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 795,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -29939,8 +30011,8 @@ const dashboardData = {
       "term": "ASI",
       "description": "Artificial super intelligence, as Richard Socher defined it, means systems that exceed not just individual humans but humanity combined across multiple spaces of intelligence, including perception, communication, social interaction, creativity, speed, reasoning, math, and metacognition.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 48,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 49,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Timeline disagreements around ASI affect long-duration capital allocation to frontier labs, compute, robotics, biotech, and defense autonomy.",
@@ -29949,7 +30021,7 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 319,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 820,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -29957,8 +30029,8 @@ const dashboardData = {
       "term": "Healthspan",
       "description": "The period of life spent in good health, free from chronic disease and disability, as distinguished from simple lifespan extension.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-11-28",
-      "mention_count": 17,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 18,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Consumer willingness to pay directly for healthspan optimization creates premium pricing power and recurring revenue opportunities outside insurance reimbursement.",
@@ -29967,7 +30039,7 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 319,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 737,
+      "last_mentioned_episode_id": 828,
       "last_mentioned_speaker": null
     },
     {
@@ -30497,8 +30569,8 @@ const dashboardData = {
       "term": "Singularity",
       "description": "The episode frames biology as approaching a point where AI, compute, DNA synthesis, multiplex editing, and artificial gestation could allow CAD-like design of organisms. Lamm said this kind of design world is less than 10 years away.",
       "first_detected_date": "2026-05-15",
-      "last_mentioned_date": "2026-12-19",
-      "mention_count": 115,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 116,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This matters for synthetic biology, lab automation, genomics data infrastructure, and companies building tools that turn biological design into an engineering workflow.",
@@ -30507,8 +30579,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 221,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 807,
-      "last_mentioned_speaker": "Martin Casado"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 97,
@@ -31685,8 +31757,8 @@ const dashboardData = {
       "term": "AI Agents",
       "description": "Software systems that write code, select infrastructure, create databases, and execute workflows with less direct human action. Garman described agents as changing cloud design because they need fast APIs, context layers, low tail latency, short-lived permissions, and disposable resources.",
       "first_detected_date": "2026-02-28",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 184,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 185,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shifts value toward cloud platforms and tools that can support agent-native security, permissions, latency, and resource creation.",
@@ -31695,8 +31767,8 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 31,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 823,
-      "last_mentioned_speaker": "Daksh Gupta"
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": null
     },
     {
       "id": 38,
@@ -32330,50 +32402,6 @@ const dashboardData = {
       ]
     },
     {
-      "id": 814,
-      "title": "The Capital Behind the AI Buildout | Blue Owl\u2019s Marc Lipschultz",
-      "source_type": "podcast",
-      "source_name": "The a16z Show",
-      "source_date": "2026-12-18",
-      "summary": "Marc Lipschultz frames AI as less a pure software wave than a financing and infrastructure problem that requires long-duration capital. He says Blue Owl manages $330 billion and describes the firm\u2019s three-part philosophy as predictability, privacy, and partnership, arguing that high-quality users of capital should pay a premium for those traits. He also explains Blue Owl\u2019s businesses as credit, GP strategic capital, and real assets, and says the real assets business now includes Oak Street and other parts that have grown to 30% of assets.\n\nOn private credit, Marc Lipschultz argues the market is not new; what changed was banks moving away from a buy-and-hold role toward syndication and intermediation. He says the market went through a panic narrative around private credit, but for well-managed large-cap lenders, defaults were the one thing that were not higher even as rates and spreads rose. He contrasts earlier consensus views that rates and spreads were going down and defaults were imminent with the current setup, where rates and spreads are higher. He says that when rates and spreads rise and defaults do not, that is when you want to be in credit.\n\nA major part of the conversation focuses on data centers, power, fiber, satellites, and the broader digital-infrastructure buildout. Marc Lipschultz says the capital requirement is measured in trillions and argues public and private markets will both be needed. He cites a Virginia and Loudoun County data-center example, says the complex pays like 30 percent of all the taxes there, and pushes back on common environmental objections by saying aggregated U.S. data centers use less water than car washes. He also says data centers can reduce power prices like-for-like and warns that if you raise the price of something, you get less of it.\n\nMarc Lipschultz also discusses the cost of capital for AI infrastructure and says that a better-funded ecosystem can still become more expensive if politics, supply-chain changes, or capital scarcity tighten financing. He points to a SpaceX financing example, saying the $40 billion GPU financing was syndicated and that the lowest-rated bonds were around 8.5%. The episode closes on the idea that Silicon Valley and Wall Street are converging because AI and other long-duration infrastructure now need coordinated financing from debt, equity, insurance, public markets, and private credit.",
-      "key_takeaway": "Marc Lipschultz\u2019s central claim is that AI buildout is a trillion-dollar infrastructure financing problem that will favor private credit and real-assets capital providers with long-duration, predictable structures.",
-      "tickers_mentioned": [
-        "OWL"
-      ],
-      "sentiment": "neutral",
-      "display_on_main": 1,
-      "display_order": 0,
-      "added_date": "2026-12-18",
-      "archived_date": null,
-      "archived_reason": null,
-      "podcast_episode_id": 804,
-      "notable_quotes": [
-        {
-          "speaker": "Marc Lipschultz",
-          "quote": "If I can give you what we kind of call the three P's of what Blue Owl does, which is predictability, privacy, and partnership."
-        },
-        {
-          "speaker": "Marc Lipschultz",
-          "quote": "Here's where we are. Interest rates are higher, not lower. Spreads are higher, not lower. Defaults are the only thing that for us and our firm. And again, generally speaking, across the well-managed large cap lenders, are the only thing that are not higher."
-        },
-        {
-          "speaker": "Marc Lipschultz",
-          "quote": "If you took all the data centers in the country today, aggregated, they use less water than the car washes."
-        }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 62.0,
-      "ditka_score": 63.0,
-      "redteam_score": 62.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false,
-      "episode_release_date": "2026-12-18",
-      "key_tickers": []
-    },
-    {
       "id": 825,
       "title": "Healthcare Hedge Fund Manager & Former Cancer Researcher Sees AI Drug Discovery Bubble | Dr. Jay Rao",
       "source_type": "podcast",
@@ -32405,11 +32433,6 @@ const dashboardData = {
           "quote": "But ultimately, it's the biology that has a lot of that causes the rate limitation here in this process."
         }
       ],
-      "episode_release_date": "2026-12-22",
-      "guest_name": "Dr. Jay Rao",
-      "key_tickers": [
-        "LLY"
-      ],
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
@@ -32418,7 +32441,11 @@ const dashboardData = {
       "redteam_score": 59.0,
       "gate_score_source": "redteam",
       "is_top_pick": false,
-      "ditka_replay": false
+      "ditka_replay": false,
+      "episode_release_date": "2026-12-22",
+      "key_tickers": [
+        "LLY"
+      ]
     },
     {
       "id": 833,
@@ -32509,6 +32536,45 @@ const dashboardData = {
       "ditka_replay": false,
       "episode_release_date": "2026-12-22",
       "key_tickers": []
+    },
+    {
+      "id": 838,
+      "title": "Holiday Special: Answering the Hardest Questions We've Ever Asked | EP #324",
+      "source_type": "podcast",
+      "source_name": "Moonshots with Peter Diamandis",
+      "source_date": "2026-12-28",
+      "summary": "The episode centers on a wide-ranging holiday conversation with one host about humanity\u2019s future, including AI alignment, the limits of compute, cryonics, UAPs, and the legal status of non-human intelligences. The hosts repeatedly return to the idea that progress may be constrained less by raw compute than by memory bandwidth, architecture, and energy, with clock rates having plateaued around three or four gigahertz.\n\nOne host argues that alignment can be approached from first principles through what he calls consistent inference, and he ties that framework to existing generative AI methods such as DPO and RLHF. He says his work on this is being released immediately after recording, and he frames the core question as whether humans and AI can agree on anything at all when attempting alignment.\n\nA major thread is cryonics, where the speakers discuss reversible cryopreservation as a near-term possibility rather than a distant fantasy. One speaker says it is only a few years out and urges people who think they have one year left to live to get an Alcor cryopreservation membership. The discussion also notes the gap between roughly 170,000 daily deaths and the relatively low adoption of cryonics memberships.\n\nThe conversation then widens into speculation about extraterrestrial intelligence and UAPs, including a proposed UAPX-style prize to incentivize evidence. The hosts also discuss venture capital under faster obsolescence, with the view that shorter technology cycles may actually create more opportunities, and they mention government policy ideas around energy, baseline civic AI access, and national model infrastructure.\n\nSeveral moonshot prize concepts are floated, including habitable-world scanning, ocean mapping, earthquake and societal prediction, and uplift or uploads. Across the episode, the dominant argument is that AI progress, hardware constraints, and institutional redesign are converging into a single strategic question: how to build scalable intelligence systems, legal frameworks, and compute substrates before the next wave of change arrives.",
+      "key_takeaway": "AI progress is increasingly constrained by architecture, memory bandwidth, and governance design rather than raw compute alone.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-28",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 828,
+      "notable_quotes": [
+        {
+          "speaker": "one host",
+          "quote": "I know a number of the folks at 21st century medicine at Alcor, by the way, free shout-out since Peter is asking me softball questions to Alcor, non-profit, and this certainly non-investment advice encourage everyone who's concerned about Peter's hopefully silly premise that if you do think that you have one year left to live, get yourself an Alcor cryopreservation membership, do the smart thing."
+        },
+        {
+          "speaker": "one host",
+          "quote": "The most conspicuous bottleneck is actually in our rearview mirror it was the end of dinner scaling in the early 2000s so we'll notice clock rates stopped increasing they plateaued out around three or four gigahertz that's a pretty conspicuous."
+        },
+        {
+          "speaker": "one host",
+          "quote": "So basically, one of the questions is, do is there anything that humans and AI is going to agree upon? Because if you're having a debate about how to align, you suffer from something called munchausen's trilama."
+        }
+      ],
+      "episode_release_date": "2026-12-28",
+      "guest_name": null,
+      "key_tickers": [],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": null,
+      "is_top_pick": false
     }
   ],
   "definitions": [
@@ -33119,8 +33185,8 @@ const dashboardData = {
       "term": "AI native",
       "description": "A workflow where core company functions are carried out by agents rather than humans, including support, operations, and scheduling.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 18,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 19,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If true at scale, it could lower operating costs and increase the leverage of a small team.",
@@ -33129,18 +33195,18 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 823,
-      "last_mentioned_speaker": "Daksh Gupta",
-      "novelty_score": 3.1631,
-      "overton_score": 3.1631,
-      "resonance_pct": 87,
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": "",
+      "novelty_score": 3.2258,
+      "overton_score": 3.2258,
+      "resonance_pct": 88,
       "is_established": false,
       "first_detected_podcast": "The a16z Show",
       "first_detected_episode_title": "What Happens When Making the Game Becomes the Game? | Spawn",
       "first_detected_episode_date": "2026-12-01",
-      "last_mentioned_podcast": "Latent Space: The AI Engineer Podcast",
-      "last_mentioned_episode_title": "The Death of Human Code Review? \u2014 Greptile CEO Daksh Gupta",
-      "last_mentioned_episode_date": "2026-12-24",
+      "last_mentioned_podcast": "Moonshots with Peter Diamandis",
+      "last_mentioned_episode_title": "Holiday Special: Answering the Hardest Questions We've Ever Asked | EP #324",
+      "last_mentioned_episode_date": "2026-12-28",
       "first_heard_recent": true
     },
     {
@@ -33148,8 +33214,8 @@ const dashboardData = {
       "term": "Actors",
       "description": "Apify's term for the tools on its marketplace that agents and developers can use for web data and automation tasks. The term is central to the company's long-tail supply model.",
       "first_detected_date": "2026-12-08",
-      "last_mentioned_date": "2026-12-26",
-      "mention_count": 12,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 13,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If the actor marketplace keeps expanding, it supports Apify's distribution moat and usage-based revenue growth.",
@@ -33158,18 +33224,18 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 769,
       "first_detected_speaker": "Jan \u010curn",
-      "last_mentioned_episode_id": 825,
-      "last_mentioned_speaker": null,
-      "novelty_score": 3.0535,
-      "overton_score": 3.0535,
-      "resonance_pct": 86,
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": "",
+      "novelty_score": 3.1223,
+      "overton_score": 3.1223,
+      "resonance_pct": 87,
       "is_established": false,
       "first_detected_podcast": "Latent Space: The AI Engineer Podcast",
       "first_detected_episode_title": "\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
       "first_detected_episode_date": "2026-12-08",
-      "last_mentioned_podcast": "Latent Space: The AI Engineer Podcast",
-      "last_mentioned_episode_title": "Do AI Models Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO",
-      "last_mentioned_episode_date": "2026-12-26",
+      "last_mentioned_podcast": "Moonshots with Peter Diamandis",
+      "last_mentioned_episode_title": "Holiday Special: Answering the Hardest Questions We've Ever Asked | EP #324",
+      "last_mentioned_episode_date": "2026-12-28",
       "first_heard_recent": true
     },
     {
@@ -33206,8 +33272,8 @@ const dashboardData = {
       "term": "Feedback loop",
       "description": "The time between making a change and seeing it inside the playable game. In this episode, it refers to collapsing the old build-test cycle into minutes.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-23",
-      "mention_count": 10,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 11,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Shorter feedback loops can improve creator retention, content quality, and product velocity.",
@@ -33216,18 +33282,18 @@ const dashboardData = {
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 817,
-      "last_mentioned_speaker": null,
-      "novelty_score": 2.7713,
-      "overton_score": 2.7713,
-      "resonance_pct": 84,
+      "last_mentioned_episode_id": 828,
+      "last_mentioned_speaker": "",
+      "novelty_score": 2.8654,
+      "overton_score": 2.8654,
+      "resonance_pct": 85,
       "is_established": false,
       "first_detected_podcast": "The a16z Show",
       "first_detected_episode_title": "What Happens When Making the Game Becomes the Game? | Spawn",
       "first_detected_episode_date": "2026-12-01",
-      "last_mentioned_podcast": "The a16z Show",
-      "last_mentioned_episode_title": "REPLAY: Neal Stephenson on the Metaverse, AI, and What Comes Next (2022)",
-      "last_mentioned_episode_date": "2026-12-23",
+      "last_mentioned_podcast": "Moonshots with Peter Diamandis",
+      "last_mentioned_episode_title": "Holiday Special: Answering the Hardest Questions We've Ever Asked | EP #324",
+      "last_mentioned_episode_date": "2026-12-28",
       "first_heard_recent": true
     },
     {
@@ -82033,9 +82099,94 @@ const dashboardData = {
     "source_name": "Latent Space: The AI Engineer Podcast",
     "source_date": "2026-12-24",
     "key_tickers": []
+  },
+  "838": {
+    "id": 828,
+    "insight_id": 838,
+    "podcast_episode_id": 828,
+    "overview": "What is new here is the way several seemingly separate bottlenecks are fused into one strategic map: alignment theory, cryonics, hardware limits, and institutional design are treated as adjacent problems rather than different domains. The episode\u2019s less obvious point is that the speakers are not simply arguing for more compute; they are arguing that the next phase of AI progress is increasingly gated by memory bandwidth, architecture, and energy plumbing, which means the highest-value interventions may sit in chip substrate, interconnect, and power policy rather than model scaling alone.\n\nA second non-obvious thread is the repeated emphasis on reversibility and coordination. Cryonics is discussed not as distant futurism but as an engineering and adoption problem that could matter within a few years, while large organizations are portrayed as carrying enormous overhead that AI systems may compress. That creates a common lens: the episode keeps asking where value is lost in translation, whether between biology and preservation, between humans and machines, or between institutions and execution.\n\nFinally, the conversation treats governance as an infrastructure stack. The argument for baseline civic AI access, national data/model infrastructure, and energy abundance suggests a world where policy decisions determine who gets cheap intelligence and who gets left behind. That is not just a philosophical stance; it implies a potentially investable split between firms built on frontier scarcity and firms built on distributed access, with the hardware and policy layer becoming a core edge.",
+    "key_takeaways_detailed": [],
+    "investment_thesis": "The practical implication is to watch the enabling layers that determine whether AI keeps scaling economically: memory bandwidth, packaging, photonics, power availability, and model distribution. If the speakers are directionally right, the market will continue rewarding companies that remove compute bottlenecks or reduce coordination overhead, while penalizing stacks that assume raw FLOPs are the only constraint. The episode also argues for paying attention to non-obvious optionality: cryonics, alignment tooling, and institutional software may look speculative, but they are all positioned as near-term engineering problems with measurable milestones. That means catalysts are likely to come from papers, benchmarks, capacity announcements, and regulatory moves, not from vague narrative shifts. The most actionable posture is to separate rhetoric from verification and track whether the claimed bottlenecks actually move in data, roadmaps, and published results.",
+    "ticker_analysis": {},
+    "positioning_guidance": "",
+    "risk_factors": [],
+    "contrarian_signals": [
+      "Clock speeds, memory bandwidth, and power delivery continue to improve together, weakening the claim that architecture is the binding constraint.",
+      "Cryonics remains demonstrably non-reversible for brain-level preservation beyond a few years, with no clinical path emerging.",
+      "Open models match closed models on long-horizon reasoning for a full year of standardized evaluations.",
+      "Regulators or governments block baseline civic AI access and national model infrastructure, reducing the policy relevance of the thesis.",
+      "Alignment papers fail to produce replicable mathematical structure, suggesting the first-principles framing is more conceptual than operational."
+    ],
+    "catalysts": [
+      "Release of Emad Mostaque's first-principles alignment paper immediately after the recording window.",
+      "New HBM, interconnect, or photonics roadmaps from major chip vendors over the next 12-24 months.",
+      "Any credible cryonics reversal demonstration or major protocol upgrade from Alcor-linked researchers within the next few years.",
+      "Government moves on energy policy or baseline civic AI access in the UK or EU over the next 12 months."
+    ],
+    "related_insights": null,
+    "audio_timestamp_start": null,
+    "audio_timestamp_end": null,
+    "transcript_excerpt": null,
+    "created_at": "2026-12-28T14:22:45.650201",
+    "updated_at": "2026-12-28 20:22:45",
+    "episode_evidence": "one host: \"I know a number of the folks at 21st century medicine at Alcor, by the way, free shout-out since Peter is asking me softball questions to Alcor, non-profit, and this certainly non-investment advice encourage everyone who's concerned about Peter's hopefully silly premise that if you do think that you have one year left to live, get yourself an Alcor cryopreservation membership, do the smart thing.\"\none host: \"The most conspicuous bottleneck is actually in our rearview mirror it was the end of dinner scaling in the early 2000s so we'll notice clock rates stopped increasing they plateaued out around three or four gigahertz that's a pretty conspicuous.\"\none host: \"So basically, one of the questions is, do is there anything that humans and AI is going to agree upon? Because if you're having a debate about how to align, you suffer from something called munchausen's trilama.\"\none host: \"I've been working on a bunch of fundamental theory around how to align artificial intelligence from first principles, subject to my upcoming book.\"\none host: \"Coordination and overhead management costs are 74% of the cost of the company. The cost of actually delivering the good or service that's at the core is only 26% of the cost of the company.\"",
+    "falsification_tracks": [
+      "By 2027-12-31, leading accelerator vendors must show a >50% performance efficiency loss attributable to memory bandwidth constraints in public benchmark or roadmap disclosures; source: NVIDIA/AMD/HBM roadmap materials and MLPerf reporting.",
+      "By 2030-01-01, peer-reviewed or clinical-grade evidence must show meaningful functional reversal of vitrified human tissue with a predefined viability threshold of at least 70%; source: Nature, Cell, or a clinical trial registry-linked publication.",
+      "By the date of publication of Emad Mostaque's alignment paper and subsequent peer review cycle in 2027, at least 1 independent replication must confirm the core derivation linking consistent inference to DPO/RLHF; source: arXiv followed by a peer-reviewed venue or formal replication report.",
+      "By 2028-12-31, open models must show no persistent gap greater than 20% versus closed models on long-horizon tasks lasting 1 hour to 10 days; source: a standardized benchmark report from LMSYS or another published evaluation suite.",
+      "By 2030-12-31, no independently verified artifact associated with a UAPX-style program may meet a 3-instrument repeatability threshold for non-terrestrial origin; source: a preregistered UAPX report or equivalent third-party scientific validation."
+    ],
+    "schema_version": 1,
+    "model_used": "gpt-5.4-mini",
+    "input_tokens": 7583,
+    "output_tokens": 1321,
+    "cost_usd": 0.005815875,
+    "attempt_count": 1,
+    "generation_mode": "extraction",
+    "insight_title": "Holiday Special: Answering the Hardest Questions We've Ever Asked | EP #324",
+    "source_name": "Moonshots with Peter Diamandis",
+    "source_date": "2026-12-28",
+    "key_tickers": []
   }
 },
   suggestedTerms: [
+  {
+    "id": 1582,
+    "term": "consistent inference",
+    "definition": "A proposed alignment framework Emad Mostaque describes as a first-principles way to reason about what humans and AI can agree on. He presents it as a structural foundation that could sit underneath generative AI objectives.",
+    "investment_implications": "If the framework proves operationally useful, it could influence alignment research, model training methods, and governance tooling.",
+    "source_type": "auto_extracted",
+    "mention_count": 1,
+    "source_diversity": 1,
+    "relevance_score": 50,
+    "submitted_date": "2026-12-28 20:22:19",
+    "priority_score": 80
+  },
+  {
+    "id": 1583,
+    "term": "Munchausen's trilemma",
+    "definition": "A problem Emad Mostaque invokes to describe the difficulty of proving alignment claims when the system doing the proving is itself part of the system being judged. He uses it as a reason to seek a more foundational structure.",
+    "investment_implications": "This matters because it frames alignment as a theoretical and verification problem, not just a product or policy problem.",
+    "source_type": "auto_extracted",
+    "mention_count": 1,
+    "source_diversity": 1,
+    "relevance_score": 50,
+    "submitted_date": "2026-12-28 20:22:19",
+    "priority_score": 80
+  },
+  {
+    "id": 1584,
+    "term": "post-Von Neumann architectures",
+    "definition": "Compute designs that move beyond the classic separation of memory and processing. The discussion treats them as a likely answer to scaling limits created by memory bandwidth and energy constraints.",
+    "investment_implications": "Any hardware company that materially improves compute density, bandwidth, or interconnects could become strategically important.",
+    "source_type": "auto_extracted",
+    "mention_count": 1,
+    "source_diversity": 1,
+    "relevance_score": 50,
+    "submitted_date": "2026-12-28 20:22:19",
+    "priority_score": 80
+  },
   {
     "id": 1579,
     "term": "time arbitrage",
@@ -82047,47 +82198,11 @@ const dashboardData = {
     "relevance_score": 50,
     "submitted_date": "2026-12-28 12:40:48",
     "priority_score": 80
-  },
-  {
-    "id": 1580,
-    "term": "private market value",
-    "definition": "Hobson\u2019s phrase for the value of a business under more normalized, long-term conditions rather than the price implied by short-term public market sentiment. She uses it as a buying benchmark.",
-    "investment_implications": "It matters because it anchors valuation to durable business economics instead of headline-driven price swings.",
-    "source_type": "auto_extracted",
-    "mention_count": 1,
-    "source_diversity": 1,
-    "relevance_score": 50,
-    "submitted_date": "2026-12-28 12:40:48",
-    "priority_score": 80
-  },
-  {
-    "id": 1581,
-    "term": "would we do this if we were private?",
-    "definition": "Hobson\u2019s board-level test for whether a company is making a decision for the long term or merely to satisfy public-market optics. It is a governance filter for strategy.",
-    "investment_implications": "It can help investors and directors separate durable decisions from actions driven by Wall Street pressure.",
-    "source_type": "auto_extracted",
-    "mention_count": 1,
-    "source_diversity": 1,
-    "relevance_score": 50,
-    "submitted_date": "2026-12-28 12:40:48",
-    "priority_score": 80
-  },
-  {
-    "id": 1576,
-    "term": "Electronic shelf labels",
-    "definition": "Digital shelf tags in stores that can update prices and information dynamically instead of using paper labels. Trudel describes them as a mix of hardware and recurring software revenue.",
-    "investment_implications": "They can support pricing power, operational efficiency, and recurring SaaS-like revenue, which can justify a higher multiple if growth stays strong.",
-    "source_type": "auto_extracted",
-    "mention_count": 1,
-    "source_diversity": 1,
-    "relevance_score": 50,
-    "submitted_date": "2026-12-28 05:43:28",
-    "priority_score": 80
   }
 ],
   podcastGuests: [
   {
-    "id": 144331,
+    "id": 144439,
     "name": "Dr. Jay Rao",
     "slug": "dr-jay-rao",
     "bio": null,
@@ -82099,7 +82214,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144332,
+    "id": 144440,
     "name": "Ronnie Chatterji",
     "slug": "ronnie-chatterji",
     "bio": null,
@@ -82111,7 +82226,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144333,
+    "id": 144441,
     "name": "Martin Casado",
     "slug": "martin-casado",
     "bio": null,
@@ -82123,7 +82238,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144334,
+    "id": 144442,
     "name": "Marc Lipschultz",
     "slug": "marc-lipschultz",
     "bio": null,
@@ -82135,7 +82250,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144335,
+    "id": 144443,
     "name": "Brian Borton",
     "slug": "brian-borton",
     "bio": null,
@@ -82147,7 +82262,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144336,
+    "id": 144444,
     "name": "Michael Howell",
     "slug": "michael-howell",
     "bio": null,
@@ -82159,7 +82274,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144337,
+    "id": 144445,
     "name": "Alan Waxman",
     "slug": "alan-waxman",
     "bio": null,
@@ -82171,7 +82286,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144338,
+    "id": 144446,
     "name": "Prime Intellect",
     "slug": "prime-intellect",
     "bio": null,
@@ -82183,7 +82298,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144339,
+    "id": 144447,
     "name": "George Robertson",
     "slug": "george-robertson",
     "bio": null,
@@ -82195,7 +82310,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144340,
+    "id": 144448,
     "name": "Nicole Fitzgerald",
     "slug": "nicole-fitzgerald",
     "bio": null,
@@ -82207,7 +82322,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144341,
+    "id": 144449,
     "name": "Jeffrey Katzenberg",
     "slug": "jeffrey-katzenberg",
     "bio": null,
@@ -82219,7 +82334,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144342,
+    "id": 144450,
     "name": "Sam Altman",
     "slug": "sam-altman",
     "bio": null,
@@ -82231,7 +82346,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144343,
+    "id": 144451,
     "name": "Michael Dell",
     "slug": "michael-dell",
     "bio": null,
@@ -82243,7 +82358,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144344,
+    "id": 144452,
     "name": "Claire Brown",
     "slug": "claire-brown",
     "bio": null,
@@ -82255,7 +82370,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144345,
+    "id": 144453,
     "name": "Andrey Fradkin",
     "slug": "andrey-fradkin",
     "bio": null,
@@ -82267,7 +82382,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144346,
+    "id": 144454,
     "name": "Ray Dalio (2019)",
     "slug": "ray-dalio-2019",
     "bio": null,
@@ -82279,7 +82394,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144347,
+    "id": 144455,
     "name": "Jennifer Bailey (2024)",
     "slug": "jennifer-bailey-2024",
     "bio": null,
@@ -82291,7 +82406,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144348,
+    "id": 144456,
     "name": "OpenAI Life Sciences",
     "slug": "openai-life-sciences",
     "bio": null,
@@ -82303,7 +82418,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144349,
+    "id": 144457,
     "name": "Gavin Baker",
     "slug": "gavin-baker",
     "bio": null,
@@ -82315,7 +82430,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144350,
+    "id": 144458,
     "name": "Carson Block",
     "slug": "carson-block",
     "bio": "Carson Block is the founder of Muddy Waters Research, a short seller known for exposing accounting frauds in global equities.",
@@ -82569,73 +82684,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 209,
-    "name": "David Sinclair",
-    "slug": "david-sinclair",
-    "bio": "Professor of genetics at Harvard Medical School and a co-founder of Life Biosciences, known for work on aging reversal and partial epigenetic reprogramming.",
-    "known_for": "Research on the biology of aging and the development of therapeutics to extend healthspan.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "Passionate and informative",
-    "voice_style": "Factual and data-driven",
-    "voice_delivery_notes": "Speaks with conviction and enthusiasm",
-    "voice_profile_updated_at": "2026-04-29 10:02:51",
-    "last_seen": "2026-11-28 19:39:45",
-    "last_episode_title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
-    "last_podcast_name": "Moonshots with Peter Diamandis",
-    "last_episode_date": "2026-11-28",
-    "mention_score": 3,
-    "mention_score_decayed": 1.54,
-    "last_main_idea": "Longevity may become a much larger market than AI if epigenetic reprogramming therapies translate from early human safety signals and mouse rejuvenation into scalable treatments.",
-    "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-11-28 \u2022 Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
-    "last_proof_snippet": "It's going to be a fun conversation, gentlemen. I've been excited for this for some time. So, you know, we talk a lot about AI on this podcast and how large a business it is globally and how, you know, the anthropic IPO coming up.",
-    "supporting_takeaway": "David Sinclair says aging is not a fixed biological law and frames it as loss of epigenetic information that can be reset.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-04-28T05:04:47.371037",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "David Sinclair",
-      "fetched_at": "2026-04-28T10:04:47.370533+00:00",
-      "cliff_notes": "David Sinclair is a prominent researcher in the field of epigenetics and aging. He obtained his Ph.D. in Molecular Genetics from the University of New South Wales and has since dedicated his career to understanding the biological processes behind aging. Sinclair's work has been pivotal in uncovering the role of genes and molecular pathways in aging, with significant contributions to the understanding of how epigenetic changes can influence health and lifespan. His research has opened new avenues for therapeutic interventions aimed at delaying aging and treating age-related diseases. Sinclair's work is particularly relevant to investors and tech listeners due to its potential to revolutionize healthcare and extend human healthspan, which could have profound economic and societal implications.",
-      "derived": {
-        "current_role": "Professor in the Department of Genetics; Co-director of the Paul F. Glenn Center for the Biology of Aging at Harvard Medical School",
-        "education": "Ph.D. in Molecular Genetics, University of New South Wales",
-        "books_or_works": "Why We Age: What Science Is Discovering About the Body's Journey Through Life, and How to Delay, Reverse, and Avoid Age-Related Diseases; numerous scientific papers",
-        "teaching_summary": "Professor in the Department of Genetics at Harvard Medical School"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": "Australian"
-      },
-      "lead_paragraphs": [
-        "David Sinclair is a prominent researcher in the field of epigenetics and aging. He obtained his Ph.D. in Molecular Genetics from the University of New South Wales and has since dedicated his career to understanding the biological processes behind aging. Sinclair's work has been pivotal in uncovering the role of genes and molecular pathways in aging, with significant contributions to the understanding of how epigenetic changes can influence health and lifespan.",
-        "His research has opened new avenues for therapeutic interventions aimed at delaying aging and treating age-related diseases. Sinclair's work is particularly relevant to investors and tech listeners due to its potential to revolutionize healthcare and extend human healthspan, which could have profound economic and societal implications."
-      ],
-      "sections": [
-        {
-          "heading": "Epigenetics and Aging",
-          "body": "David Sinclair's research focuses on the role of epigenetics in aging, exploring how changes in gene expression can influence the aging process and contribute to age-related diseases."
-        },
-        {
-          "heading": "Therapeutic Interventions",
-          "body": "Sinclair's work has led to the development of potential therapeutic interventions to delay aging, including the use of molecules like resveratrol and the application of Yamanaka factors to reverse age-related declines in various tissues."
-        },
-        {
-          "heading": "Healthspan Extension",
-          "body": "His research has implications for extending not just lifespan, but more importantly, healthspan \u2013 the period during which individuals maintain good health and functionality."
-        },
-        {
-          "heading": "Broad Impact on Healthcare",
-          "body": "Sinclair's findings have the potential to impact a wide range of healthcare areas, from treating specific age-related diseases like Alzheimer's to improving overall quality of life in later years."
-        }
-      ]
-    },
-    "net_worth": null
-  },
-  {
     "id": 799,
     "name": "Christian Keil",
     "slug": "christian-keil",
@@ -82688,6 +82736,73 @@ const dashboardData = {
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
+  },
+  {
+    "id": 209,
+    "name": "David Sinclair",
+    "slug": "david-sinclair",
+    "bio": "Professor of genetics at Harvard Medical School and a co-founder of Life Biosciences, known for work on aging reversal and partial epigenetic reprogramming.",
+    "known_for": "Research on the biology of aging and the development of therapeutics to extend healthspan.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "Passionate and informative",
+    "voice_style": "Factual and data-driven",
+    "voice_delivery_notes": "Speaks with conviction and enthusiasm",
+    "voice_profile_updated_at": "2026-04-29 10:02:51",
+    "last_seen": "2026-11-28 19:39:45",
+    "last_episode_title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
+    "last_podcast_name": "Moonshots with Peter Diamandis",
+    "last_episode_date": "2026-11-28",
+    "mention_score": 3,
+    "mention_score_decayed": 1.5,
+    "last_main_idea": "Longevity may become a much larger market than AI if epigenetic reprogramming therapies translate from early human safety signals and mouse rejuvenation into scalable treatments.",
+    "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-11-28 \u2022 Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
+    "last_proof_snippet": "It's going to be a fun conversation, gentlemen. I've been excited for this for some time. So, you know, we talk a lot about AI on this podcast and how large a business it is globally and how, you know, the anthropic IPO coming up.",
+    "supporting_takeaway": "David Sinclair says aging is not a fixed biological law and frames it as loss of epigenetic information that can be reset.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-04-28T05:04:47.371037",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "David Sinclair",
+      "fetched_at": "2026-04-28T10:04:47.370533+00:00",
+      "cliff_notes": "David Sinclair is a prominent researcher in the field of epigenetics and aging. He obtained his Ph.D. in Molecular Genetics from the University of New South Wales and has since dedicated his career to understanding the biological processes behind aging. Sinclair's work has been pivotal in uncovering the role of genes and molecular pathways in aging, with significant contributions to the understanding of how epigenetic changes can influence health and lifespan. His research has opened new avenues for therapeutic interventions aimed at delaying aging and treating age-related diseases. Sinclair's work is particularly relevant to investors and tech listeners due to its potential to revolutionize healthcare and extend human healthspan, which could have profound economic and societal implications.",
+      "derived": {
+        "current_role": "Professor in the Department of Genetics; Co-director of the Paul F. Glenn Center for the Biology of Aging at Harvard Medical School",
+        "education": "Ph.D. in Molecular Genetics, University of New South Wales",
+        "books_or_works": "Why We Age: What Science Is Discovering About the Body's Journey Through Life, and How to Delay, Reverse, and Avoid Age-Related Diseases; numerous scientific papers",
+        "teaching_summary": "Professor in the Department of Genetics at Harvard Medical School"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": "Australian"
+      },
+      "lead_paragraphs": [
+        "David Sinclair is a prominent researcher in the field of epigenetics and aging. He obtained his Ph.D. in Molecular Genetics from the University of New South Wales and has since dedicated his career to understanding the biological processes behind aging. Sinclair's work has been pivotal in uncovering the role of genes and molecular pathways in aging, with significant contributions to the understanding of how epigenetic changes can influence health and lifespan.",
+        "His research has opened new avenues for therapeutic interventions aimed at delaying aging and treating age-related diseases. Sinclair's work is particularly relevant to investors and tech listeners due to its potential to revolutionize healthcare and extend human healthspan, which could have profound economic and societal implications."
+      ],
+      "sections": [
+        {
+          "heading": "Epigenetics and Aging",
+          "body": "David Sinclair's research focuses on the role of epigenetics in aging, exploring how changes in gene expression can influence the aging process and contribute to age-related diseases."
+        },
+        {
+          "heading": "Therapeutic Interventions",
+          "body": "Sinclair's work has led to the development of potential therapeutic interventions to delay aging, including the use of molecules like resveratrol and the application of Yamanaka factors to reverse age-related declines in various tissues."
+        },
+        {
+          "heading": "Healthspan Extension",
+          "body": "His research has implications for extending not just lifespan, but more importantly, healthspan \u2013 the period during which individuals maintain good health and functionality."
+        },
+        {
+          "heading": "Broad Impact on Healthcare",
+          "body": "Sinclair's findings have the potential to impact a wide range of healthcare areas, from treating specific age-related diseases like Alzheimer's to improving overall quality of life in later years."
+        }
+      ]
+    },
+    "net_worth": null
   },
   {
     "id": 271,
@@ -83241,7 +83356,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-12-24",
     "mention_score": 1,
-    "mention_score_decayed": 0.93,
+    "mention_score_decayed": 0.91,
     "last_main_idea": "Daksh Gupta says Greptile does about 2% of all pull requests on GitHub every day and serves 10,000 companies.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-24 \u2022 The Death of Human Code Review? \u2014 Greptile CEO Daksh Gupta",
     "last_proof_snippet": "PMF is absolutely, like, ephemeral and rented, and it's not, it's not an owned thing. Like, you can lose it at any point.",
@@ -83322,7 +83437,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-23",
     "mention_score": 1,
-    "mention_score_decayed": 0.91,
+    "mention_score_decayed": 0.89,
     "last_main_idea": "Menon\u2019s core call is that the Fed hiking cycle is not done, making broad bonds unattractive and keeping equities vulnerable until household funds and AI expectations improve.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-23 \u2022 \"We're On The Way To Cooked\" | Aahan Menon on Why Stocks and Bonds Are Probably A Trap While The Fed Continues To Hike Rates",
     "last_proof_snippet": "When the Fed enters a hiking cycle, that hiking cycle tends to last for multiple years often longer than market participants at the time expect, and it's the second year, not the first, when it gets bearish.",
@@ -83330,72 +83445,6 @@ const dashboardData = {
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
-  },
-  {
-    "id": 290,
-    "name": "Gavin Baker",
-    "slug": "gavin-baker",
-    "bio": "Semiconductor and tech investor associated with a firm named 'a Trades' in the transcript. He focuses on AI capex, semiconductors, and infrastructure valuation.",
-    "known_for": "His influential role in shaping the tech investment landscape and his expertise in finance and technology.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "",
-    "voice_style": "",
-    "voice_delivery_notes": "",
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-23 20:15:30",
-    "last_episode_title": "Gavin Baker: The AI Capex Cycle Will Be Longer Than the Market Thinks | Jensen, Nvidia, and Gavin's Best AI Bear Case",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-11-23",
-    "mention_score": 2,
-    "mention_score_decayed": 0.91,
-    "last_main_idea": "The market is mispricing AI semicapex because it is missing open-source and on-prem economics that could keep returns and demand rising longer than expected.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-23 \u2022 Gavin Baker: The AI Capex Cycle Will Be Longer Than the Market Thinks | Jensen, Nvidia, and Gavin's Best AI Bear Case",
-    "last_proof_snippet": "This very important conversation with leading tech and semiconductor investor Gavin Baker of a Trades was recorded on November 18th at the tomorrow ex summit after Nvidia's earnings, but before Nvidia's board reinstated Jensen Huang as CEO.",
-    "supporting_takeaway": "Gavin Baker says the current AI capex cycle may be much longer than usual semiconductor cycles, more like a railroads-style buildout than a short boom and bust.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-06-16T23:38:33.669987",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Gavin Baker",
-      "fetched_at": "2026-06-17T04:38:33.669837+00:00",
-      "cliff_notes": "Gavin Baker is a well-known figure in the technology and investment sectors. His career has been marked by significant contributions to the industry, with a focus on finance and technology. Baker's expertise and leadership have played a crucial role in shaping the landscape of tech investments. Throughout his career, he has held various influential positions and has been a key player in the growth and development of the tech industry. His insights and strategic thinking have been invaluable to the companies and organizations he has been associated with.",
-      "derived": {
-        "current_role": "Unknown",
-        "former_positions": "Unknown",
-        "boards": "Unknown",
-        "education": "Unknown",
-        "political_affiliation": "Unknown",
-        "political_summary": "Unknown",
-        "books_or_works": "Unknown",
-        "teaching_summary": "Unknown"
-      },
-      "infobox": {
-        "Born": "Unknown",
-        "Nationality": "Unknown"
-      },
-      "lead_paragraphs": [
-        "Gavin Baker is a well-known figure in the technology and investment sectors. His career has been marked by significant contributions to the industry, with a focus on finance and technology. Baker's expertise and leadership have played a crucial role in shaping the landscape of tech investments. Throughout his career, he has held various influential positions and has been a key player in the growth and development of the tech industry.",
-        "His insights and strategic thinking have been invaluable to the companies and organizations he has been associated with."
-      ],
-      "sections": [
-        {
-          "heading": "Technology Investments",
-          "body": "Gavin Baker has been a key player in the world of technology investments, using his expertise to identify and support promising tech ventures."
-        },
-        {
-          "heading": "Finance Expertise",
-          "body": "Baker's background in finance has provided him with a strong foundation for understanding the financial aspects of tech investments and making informed decisions."
-        },
-        {
-          "heading": "Leadership",
-          "body": "Throughout his career, Gavin Baker has demonstrated strong leadership skills, guiding companies and organizations through growth and development."
-        }
-      ]
-    }
   },
   {
     "id": 836,
@@ -83452,6 +83501,72 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
+    "id": 290,
+    "name": "Gavin Baker",
+    "slug": "gavin-baker",
+    "bio": "Semiconductor and tech investor associated with a firm named 'a Trades' in the transcript. He focuses on AI capex, semiconductors, and infrastructure valuation.",
+    "known_for": "His influential role in shaping the tech investment landscape and his expertise in finance and technology.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "",
+    "voice_style": "",
+    "voice_delivery_notes": "",
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-23 20:15:30",
+    "last_episode_title": "Gavin Baker: The AI Capex Cycle Will Be Longer Than the Market Thinks | Jensen, Nvidia, and Gavin's Best AI Bear Case",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-11-23",
+    "mention_score": 2,
+    "mention_score_decayed": 0.89,
+    "last_main_idea": "The market is mispricing AI semicapex because it is missing open-source and on-prem economics that could keep returns and demand rising longer than expected.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-23 \u2022 Gavin Baker: The AI Capex Cycle Will Be Longer Than the Market Thinks | Jensen, Nvidia, and Gavin's Best AI Bear Case",
+    "last_proof_snippet": "This very important conversation with leading tech and semiconductor investor Gavin Baker of a Trades was recorded on November 18th at the tomorrow ex summit after Nvidia's earnings, but before Nvidia's board reinstated Jensen Huang as CEO.",
+    "supporting_takeaway": "Gavin Baker says the current AI capex cycle may be much longer than usual semiconductor cycles, more like a railroads-style buildout than a short boom and bust.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-06-16T23:38:33.669987",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Gavin Baker",
+      "fetched_at": "2026-06-17T04:38:33.669837+00:00",
+      "cliff_notes": "Gavin Baker is a well-known figure in the technology and investment sectors. His career has been marked by significant contributions to the industry, with a focus on finance and technology. Baker's expertise and leadership have played a crucial role in shaping the landscape of tech investments. Throughout his career, he has held various influential positions and has been a key player in the growth and development of the tech industry. His insights and strategic thinking have been invaluable to the companies and organizations he has been associated with.",
+      "derived": {
+        "current_role": "Unknown",
+        "former_positions": "Unknown",
+        "boards": "Unknown",
+        "education": "Unknown",
+        "political_affiliation": "Unknown",
+        "political_summary": "Unknown",
+        "books_or_works": "Unknown",
+        "teaching_summary": "Unknown"
+      },
+      "infobox": {
+        "Born": "Unknown",
+        "Nationality": "Unknown"
+      },
+      "lead_paragraphs": [
+        "Gavin Baker is a well-known figure in the technology and investment sectors. His career has been marked by significant contributions to the industry, with a focus on finance and technology. Baker's expertise and leadership have played a crucial role in shaping the landscape of tech investments. Throughout his career, he has held various influential positions and has been a key player in the growth and development of the tech industry.",
+        "His insights and strategic thinking have been invaluable to the companies and organizations he has been associated with."
+      ],
+      "sections": [
+        {
+          "heading": "Technology Investments",
+          "body": "Gavin Baker has been a key player in the world of technology investments, using his expertise to identify and support promising tech ventures."
+        },
+        {
+          "heading": "Finance Expertise",
+          "body": "Baker's background in finance has provided him with a strong foundation for understanding the financial aspects of tech investments and making informed decisions."
+        },
+        {
+          "heading": "Leadership",
+          "body": "Throughout his career, Gavin Baker has demonstrated strong leadership skills, guiding companies and organizations through growth and development."
+        }
+      ]
+    }
+  },
+  {
     "id": 834,
     "name": "Dr. Jay Rao",
     "slug": "dr-jay-rao",
@@ -83469,7 +83584,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-22",
     "mention_score": 1,
-    "mention_score_decayed": 0.89,
+    "mention_score_decayed": 0.87,
     "last_main_idea": "AI may modestly speed drug development, but durable biotech winners will be the companies with proprietary data, defensible biology, and real clinical validation.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-22 \u2022 Healthcare Hedge Fund Manager & Former Cancer Researcher Sees AI Drug Discovery Bubble | Dr. Jay Rao",
     "last_proof_snippet": "And so that part of the sector, the defensive part of the sector has acted extremely well as a counterweight to AI volatility.",
@@ -83496,7 +83611,7 @@ const dashboardData = {
     "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "last_episode_date": "2026-12-22",
     "mention_score": 1,
-    "mention_score_decayed": 0.89,
+    "mention_score_decayed": 0.87,
     "last_main_idea": "AI will commoditize much of informational writing, but premium media that preserves human voice, provenance, and profile-based authenticity may become more valuable.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-22 \u2022 Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]",
     "last_proof_snippet": "Nabokov, who obviously I find persuasive on this topic, has this thing that you don't experience great art with your heart or even primarily with your brain. You experience it with your back.",
@@ -83558,67 +83673,6 @@ const dashboardData = {
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
-  },
-  {
-    "id": 133,
-    "name": "Chris Dixon",
-    "slug": "chris-dixon",
-    "bio": "General partner at a16z focused on crypto and frontier technologies; he announces the mandate expansion in the episode.",
-    "known_for": "His insights into blockchain technology and its implications for finance and security.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "Educative and visionary",
-    "voice_style": "Explains blockchain's potential in a simple, relatable manner",
-    "voice_delivery_notes": "Clear and concise, with a focus on the future implications of blockchain",
-    "voice_profile_updated_at": "2026-08-01 18:36:59",
-    "last_seen": "2026-10-22 19:05:09",
-    "last_episode_title": "The Frontier Ideas a16z Wants to Fund | Marc Andreessen, Ben Horowitz & Chris Dixon",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-10-22",
-    "mention_score": 4,
-    "mention_score_decayed": 0.87,
-    "last_main_idea": "AI and crypto-era frontier investing are converging into a broader opportunity set where faster startup formation, open models, and new internet economics could reshape multiple industries.",
-    "last_proof_cite": "The a16z Show \u2022 2026-10-22 \u2022 The Frontier Ideas a16z Wants to Fund | Marc Andreessen, Ben Horowitz & Chris Dixon",
-    "last_proof_snippet": "Expanding the scope of our crypto fund, to invest in a broader set of frontier technologies and markets that may take years to develop.",
-    "supporting_takeaway": "Chris Dixon said stablecoins are now a normal part of the tech landscape and are used by companies like Stripe as part of their toolbox.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-08-01T13:38:13.301865",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Chris Dixon",
-      "fetched_at": "2026-08-01T18:38:13.301526+00:00",
-      "cliff_notes": "Chris Dixon is a prominent figure in the technology and venture capital industry, particularly known for his expertise in blockchain technology. As a general partner at a16z, he has been instrumental in shaping the firm's investment strategy in the blockchain space. Dixon's writings have been influential in understanding the potential of blockchain to disrupt traditional financial systems and the broader implications for security and regulation. His perspectives on the Clarity Act and its potential impact on the blockchain industry highlight his deep understanding of the intersection between technology, finance, and policy.",
-      "derived": {
-        "current_role": "General Partner at a16z",
-        "books_or_works": "Blockchain book"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": ""
-      },
-      "lead_paragraphs": [
-        "Chris Dixon is a prominent figure in the technology and venture capital industry, particularly known for his expertise in blockchain technology. As a general partner at a16z, he has been instrumental in shaping the firm's investment strategy in the blockchain space. Dixon's writings have been influential in understanding the potential of blockchain to disrupt traditional financial systems and the broader implications for security and regulation.",
-        "His perspectives on the Clarity Act and its potential impact on the blockchain industry highlight his deep understanding of the intersection between technology, finance, and policy."
-      ],
-      "sections": [
-        {
-          "heading": "Blockchain Expertise",
-          "body": "Chris Dixon is recognized for his in-depth knowledge of blockchain technology and its potential to revolutionize finance and other industries."
-        },
-        {
-          "heading": "Venture Capital",
-          "body": "As a general partner at a16z, Dixon plays a key role in identifying and investing in innovative startups, particularly those in the blockchain space."
-        },
-        {
-          "heading": "Regulatory Insights",
-          "body": "Dixon has been vocal about the need for clear and thoughtful regulation of blockchain technology, as evidenced by his commentary on the Clarity Act and its implications for the industry."
-        }
-      ]
-    },
-    "net_worth": null
   },
   {
     "id": 829,
@@ -83702,6 +83756,94 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
+    "id": 605,
+    "name": "David Booth",
+    "slug": "david-booth",
+    "bio": "A guest on the episode joining the Cosine discussion and awards update.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-21 13:05:10",
+    "last_episode_title": "The Professional Network Built for You and Your AI Agent",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-11-21",
+    "mention_score": 2,
+    "mention_score_decayed": 0.85,
+    "last_main_idea": "Cosine is trying to turn reputation, co-signing, and AI-agent discovery into a continuously updated professional network that surfaces hidden high-impact talent.",
+    "last_proof_cite": "The a16z Show \u2022 2026-11-21 \u2022 The Professional Network Built for You and Your AI Agent",
+    "last_proof_snippet": "It's some of the most interesting emergent behavior on cosine we've seen a day as people have connected their agents to it through the NTS GoSand.",
+    "supporting_takeaway": "one host says Cosine\u2019s profile layer is aimed at people building the most impactful frontier technology companies.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 133,
+    "name": "Chris Dixon",
+    "slug": "chris-dixon",
+    "bio": "General partner at a16z focused on crypto and frontier technologies; he announces the mandate expansion in the episode.",
+    "known_for": "His insights into blockchain technology and its implications for finance and security.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "Educative and visionary",
+    "voice_style": "Explains blockchain's potential in a simple, relatable manner",
+    "voice_delivery_notes": "Clear and concise, with a focus on the future implications of blockchain",
+    "voice_profile_updated_at": "2026-08-01 18:36:59",
+    "last_seen": "2026-10-22 19:05:09",
+    "last_episode_title": "The Frontier Ideas a16z Wants to Fund | Marc Andreessen, Ben Horowitz & Chris Dixon",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-10-22",
+    "mention_score": 4,
+    "mention_score_decayed": 0.85,
+    "last_main_idea": "AI and crypto-era frontier investing are converging into a broader opportunity set where faster startup formation, open models, and new internet economics could reshape multiple industries.",
+    "last_proof_cite": "The a16z Show \u2022 2026-10-22 \u2022 The Frontier Ideas a16z Wants to Fund | Marc Andreessen, Ben Horowitz & Chris Dixon",
+    "last_proof_snippet": "Expanding the scope of our crypto fund, to invest in a broader set of frontier technologies and markets that may take years to develop.",
+    "supporting_takeaway": "Chris Dixon said stablecoins are now a normal part of the tech landscape and are used by companies like Stripe as part of their toolbox.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-08-01T13:38:13.301865",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Chris Dixon",
+      "fetched_at": "2026-08-01T18:38:13.301526+00:00",
+      "cliff_notes": "Chris Dixon is a prominent figure in the technology and venture capital industry, particularly known for his expertise in blockchain technology. As a general partner at a16z, he has been instrumental in shaping the firm's investment strategy in the blockchain space. Dixon's writings have been influential in understanding the potential of blockchain to disrupt traditional financial systems and the broader implications for security and regulation. His perspectives on the Clarity Act and its potential impact on the blockchain industry highlight his deep understanding of the intersection between technology, finance, and policy.",
+      "derived": {
+        "current_role": "General Partner at a16z",
+        "books_or_works": "Blockchain book"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": ""
+      },
+      "lead_paragraphs": [
+        "Chris Dixon is a prominent figure in the technology and venture capital industry, particularly known for his expertise in blockchain technology. As a general partner at a16z, he has been instrumental in shaping the firm's investment strategy in the blockchain space. Dixon's writings have been influential in understanding the potential of blockchain to disrupt traditional financial systems and the broader implications for security and regulation.",
+        "His perspectives on the Clarity Act and its potential impact on the blockchain industry highlight his deep understanding of the intersection between technology, finance, and policy."
+      ],
+      "sections": [
+        {
+          "heading": "Blockchain Expertise",
+          "body": "Chris Dixon is recognized for his in-depth knowledge of blockchain technology and its potential to revolutionize finance and other industries."
+        },
+        {
+          "heading": "Venture Capital",
+          "body": "As a general partner at a16z, Dixon plays a key role in identifying and investing in innovative startups, particularly those in the blockchain space."
+        },
+        {
+          "heading": "Regulatory Insights",
+          "body": "Dixon has been vocal about the need for clear and thoughtful regulation of blockchain technology, as evidenced by his commentary on the Clarity Act and its implications for the industry."
+        }
+      ]
+    },
+    "net_worth": null
+  },
+  {
     "id": 823,
     "name": "Scott Freeman",
     "slug": "scott-freeman",
@@ -83719,7 +83861,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-20",
     "mention_score": 1,
-    "mention_score_decayed": 0.85,
+    "mention_score_decayed": 0.83,
     "last_main_idea": "The episode\u2019s core claim is that credit stress should force Fed easing while Bitcoin faces a potentially urgent AI-enabled cryptographic migration threat affecting about 13% of supply.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-20 \u2022 Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
     "last_proof_snippet": "So we entered, what we would call a risk off macro regime in November.",
@@ -83746,38 +83888,11 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-20",
     "mention_score": 1,
-    "mention_score_decayed": 0.85,
+    "mention_score_decayed": 0.83,
     "last_main_idea": "The episode\u2019s core claim is that credit stress should force Fed easing while Bitcoin faces a potentially urgent AI-enabled cryptographic migration threat affecting about 13% of supply.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-20 \u2022 Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
     "last_proof_snippet": "A lot of the positioning metrics that we look at for Bitcoin specifically are all completely washed out",
     "supporting_takeaway": "Scott Freeman says the Fed may get another hike in January, but credit markets are likely to force the Fed to cut afterward.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 605,
-    "name": "David Booth",
-    "slug": "david-booth",
-    "bio": "A guest on the episode joining the Cosine discussion and awards update.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-21 13:05:10",
-    "last_episode_title": "The Professional Network Built for You and Your AI Agent",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-11-21",
-    "mention_score": 2,
-    "mention_score_decayed": 0.85,
-    "last_main_idea": "Cosine is trying to turn reputation, co-signing, and AI-agent discovery into a continuously updated professional network that surfaces hidden high-impact talent.",
-    "last_proof_cite": "The a16z Show \u2022 2026-11-21 \u2022 The Professional Network Built for You and Your AI Agent",
-    "last_proof_snippet": "It's some of the most interesting emergent behavior on cosine we've seen a day as people have connected their agents to it through the NTS GoSand.",
-    "supporting_takeaway": "one host says Cosine\u2019s profile layer is aimed at people building the most impactful frontier technology companies.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -83997,7 +84112,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-12-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.79,
+    "mention_score_decayed": 0.78,
     "last_main_idea": "Venture is still undersized because AI, autonomy, and private-market scale have expanded the investable universe faster than LPs have reclassified it.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-17 \u2022 Why Venture Is Still Undersized | StepStone\u2019s Brian Borton",
     "last_proof_snippet": "The six largest companies in the world are U. S. technology companies that were venture backed. Venture has ironically shifted from one of the riskiest asset classes, probably one of the most important hedges against future uncertainty.",
@@ -84005,70 +84120,6 @@ const dashboardData = {
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
-  },
-  {
-    "id": 289,
-    "name": "Brad Gerstner",
-    "slug": "brad-gerstner",
-    "bio": "Investor and entrepreneur who advocates for Invest America and universal capital accounts for children.",
-    "known_for": "His insights into the future of AI and the importance of investing in companies like SpaceX for exposure to the space and AI future.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "Confident and assertive",
-    "voice_style": "Factual and data-driven",
-    "voice_delivery_notes": "Clear and concise, with emphasis on key financial figures",
-    "voice_profile_updated_at": "2026-06-17 04:37:46",
-    "last_seen": "2026-11-17 19:58:17",
-    "last_episode_title": "Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]",
-    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
-    "last_episode_date": "2026-11-17",
-    "mention_score": 5,
-    "mention_score_decayed": 1.98,
-    "last_main_idea": "The episode argues that automatically seeded, equity-invested child accounts could scale into a multi-trillion-dollar system that compounds wealth and changes long-term social outcomes.",
-    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-17 \u2022 Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]",
-    "last_proof_snippet": "There are two ways to solve this problem. You can either attack capitalism, you can attack success, or you can say, let's raise the floor for everybody. I think this is one of the most profound ways of impact in poverty.",
-    "supporting_takeaway": "Brad Gerstner says the Invest America Act was signed into law on July 4th, 2025, and the accounts are created automatically when a child gets a Social Security number.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-06-16T23:38:12.958360",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Brad Gerstner",
-      "fetched_at": "2026-06-17T04:38:12.958020+00:00",
-      "cliff_notes": "Brad Gerstner is a prominent figure in the world of technology investments, serving as the CEO of Altimeter Capital, a firm with a focus on technology investments. His career has been marked by a deep understanding of the long-term value that can be created through tech investments, especially in emerging fields such as artificial intelligence and space exploration. Gerstner's views on the significance of companies like SpaceX reflect his belief in the convergence of AI and space technology as key drivers of future innovation and growth. His influence extends beyond his firm, as he often shares his insights on the direction of tech and markets, impacting how institutional investors approach these sectors.",
-      "derived": {
-        "current_role": "CEO of Altimeter Capital"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": ""
-      },
-      "lead_paragraphs": [
-        "Brad Gerstner is a prominent figure in the world of technology investments, serving as the CEO of Altimeter Capital, a firm with a focus on technology investments. His career has been marked by a deep understanding of the long-term value that can be created through tech investments, especially in emerging fields such as artificial intelligence and space exploration.",
-        "Gerstner's views on the significance of companies like SpaceX reflect his belief in the convergence of AI and space technology as key drivers of future innovation and growth. His influence extends beyond his firm, as he often shares his insights on the direction of tech and markets, impacting how institutional investors approach these sectors."
-      ],
-      "sections": [
-        {
-          "heading": "Technology Investments",
-          "body": "Brad Gerstner is known for his focus on technology investments, particularly in AI and space technology, which he sees as pivotal for the future."
-        },
-        {
-          "heading": "AI and Future Trends",
-          "body": "Gerstner emphasizes the importance of AI and its integration with other technologies, suggesting that models will be more valuable than currently perceived."
-        },
-        {
-          "heading": "SpaceX and Institutional Investments",
-          "body": "He advocates for institutional investors to consider SpaceX as a must-own investment to capture the potential of both space and AI advancements."
-        },
-        {
-          "heading": "Market Insights",
-          "body": "Gerstner regularly shares his market insights, discussing significant questions and trends in technology and finance."
-        }
-      ]
-    },
-    "net_worth": null
   },
   {
     "id": 815,
@@ -84233,68 +84284,68 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 91,
-    "name": "Brett Adcock",
-    "slug": "brett-adcock",
-    "bio": "Founder and operator of Figure AI, discussing the company\u2019s home and commercial robotics strategy, compute scaling, and deployment approach.",
-    "known_for": "Being at the forefront of AI and robotics development, focusing on autonomous manufacturing and the potential for a $50T market.",
-    "net_worth_usd": 19000000000.0,
-    "net_worth_source": "https://en.wikipedia.org/wiki/Brett_Adcock",
-    "net_worth_updated_at": "2026-03-19T22:16:05.781854",
-    "voice_tone": "Amazed and enthusiastic about the advancements in AI and robotics.",
-    "voice_style": "Descriptive and forward-looking, with a focus on the transformative impact of technology.",
-    "voice_delivery_notes": "Speak with excitement and a sense of urgency to convey the rapid pace of change in the industry.",
-    "voice_profile_updated_at": "2026-03-20 03:11:05",
-    "last_seen": "2026-11-16 20:16:12",
-    "last_episode_title": "How Figure AI Is Outcompeting China and Tesla in Robotics | Robotic Deep-Dive w/ Brett Adcock",
-    "last_podcast_name": "Moonshots with Peter Diamandis",
-    "last_episode_date": "2026-11-16",
-    "mention_score": 2,
-    "mention_score_decayed": 0.78,
-    "last_main_idea": "Figure\u2019s view is that scalable home robotics will come from better hands, larger models, and massive compute, not from flashy demos or teleoperated tricks.",
-    "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-11-16 \u2022 How Figure AI Is Outcompeting China and Tesla in Robotics | Robotic Deep-Dive w/ Brett Adcock",
-    "last_proof_snippet": "As you think about competition, is it Tesla and China, is that the way you see it in the world right now? I personally have seen it much at a Tesla in two or three years. I've seen China do a lot of dancing.",
-    "supporting_takeaway": "Brett Adcock says the main bottleneck is intelligence for long-horizon manipulation and generalization, not just safety or integration.",
+    "id": 289,
+    "name": "Brad Gerstner",
+    "slug": "brad-gerstner",
+    "bio": "Investor and entrepreneur who advocates for Invest America and universal capital accounts for children.",
+    "known_for": "His insights into the future of AI and the importance of investing in companies like SpaceX for exposure to the space and AI future.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "Confident and assertive",
+    "voice_style": "Factual and data-driven",
+    "voice_delivery_notes": "Clear and concise, with emphasis on key financial figures",
+    "voice_profile_updated_at": "2026-06-17 04:37:46",
+    "last_seen": "2026-11-17 19:58:17",
+    "last_episode_title": "Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]",
+    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "last_episode_date": "2026-11-17",
+    "mention_score": 5,
+    "mention_score_decayed": 1.95,
+    "last_main_idea": "The episode argues that automatically seeded, equity-invested child accounts could scale into a multi-trillion-dollar system that compounds wealth and changes long-term social outcomes.",
+    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-17 \u2022 Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]",
+    "last_proof_snippet": "There are two ways to solve this problem. You can either attack capitalism, you can attack success, or you can say, let's raise the floor for everybody. I think this is one of the most profound ways of impact in poverty.",
+    "supporting_takeaway": "Brad Gerstner says the Invest America Act was signed into law on July 4th, 2025, and the accounts are created automatically when a child gets a Social Security number.",
     "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-03-19T22:16:04.041005",
+    "grokipedia_fetched_at": "2026-06-16T23:38:12.958360",
     "pundit_profile": {
       "source": "llm",
       "source_model": "moonshot:moonshot-v1-8k",
       "source_url": "",
-      "page_title": "Brett Adcock",
-      "fetched_at": "2026-03-20T03:16:04.040798+00:00",
-      "cliff_notes": "Brett Adcock is an entrepreneur and investor with a focus on software and VTOL companies. His work in AI and robotics development has positioned him as a key figure in the industry, particularly in the areas of autonomous manufacturing and the potential for a $50 trillion market. Adcock's insights into the rapid advancements in neural nets and the accumulation of data as a barrier to entry and asset have been influential. His vision for a future where robots build robots and the impact on the economy and society is a testament to his forward-thinking approach in the tech industry.",
+      "page_title": "Brad Gerstner",
+      "fetched_at": "2026-06-17T04:38:12.958020+00:00",
+      "cliff_notes": "Brad Gerstner is a prominent figure in the world of technology investments, serving as the CEO of Altimeter Capital, a firm with a focus on technology investments. His career has been marked by a deep understanding of the long-term value that can be created through tech investments, especially in emerging fields such as artificial intelligence and space exploration. Gerstner's views on the significance of companies like SpaceX reflect his belief in the convergence of AI and space technology as key drivers of future innovation and growth. His influence extends beyond his firm, as he often shares his insights on the direction of tech and markets, impacting how institutional investors approach these sectors.",
       "derived": {
-        "current_role": "Entrepreneur and Investor"
+        "current_role": "CEO of Altimeter Capital"
       },
       "infobox": {
         "Born": "",
         "Nationality": ""
       },
       "lead_paragraphs": [
-        "Brett Adcock is an entrepreneur and investor with a focus on software and VTOL companies. His work in AI and robotics development has positioned him as a key figure in the industry, particularly in the areas of autonomous manufacturing and the potential for a $50 trillion market. Adcock's insights into the rapid advancements in neural nets and the accumulation of data as a barrier to entry and asset have been influential.",
-        "His vision for a future where robots build robots and the impact on the economy and society is a testament to his forward-thinking approach in the tech industry."
+        "Brad Gerstner is a prominent figure in the world of technology investments, serving as the CEO of Altimeter Capital, a firm with a focus on technology investments. His career has been marked by a deep understanding of the long-term value that can be created through tech investments, especially in emerging fields such as artificial intelligence and space exploration.",
+        "Gerstner's views on the significance of companies like SpaceX reflect his belief in the convergence of AI and space technology as key drivers of future innovation and growth. His influence extends beyond his firm, as he often shares his insights on the direction of tech and markets, impacting how institutional investors approach these sectors."
       ],
       "sections": [
         {
-          "heading": "AI and Robotics",
-          "body": "Brett Adcock is recognized for his contributions to AI and robotics, particularly in the development of autonomous manufacturing and the use of neural nets."
+          "heading": "Technology Investments",
+          "body": "Brad Gerstner is known for his focus on technology investments, particularly in AI and space technology, which he sees as pivotal for the future."
         },
         {
-          "heading": "Neural Nets",
-          "body": "Adcock is amazed by the advancements in neural nets and how they have transformed the business landscape, allowing for the rapid accumulation of data and the sharing of knowledge across a fleet of robots."
+          "heading": "AI and Future Trends",
+          "body": "Gerstner emphasizes the importance of AI and its integration with other technologies, suggesting that models will be more valuable than currently perceived."
         },
         {
-          "heading": "Autonomous Manufacturing",
-          "body": "Adcock"
+          "heading": "SpaceX and Institutional Investments",
+          "body": "He advocates for institutional investors to consider SpaceX as a must-own investment to capture the potential of both space and AI advancements."
         },
         {
-          "heading": "Market Potential",
-          "body": "He estimates the market potential in this space to be a staggering $50 trillion, indicating a significant impact on the global economy."
+          "heading": "Market Insights",
+          "body": "Gerstner regularly shares his market insights, discussing significant questions and trends in technology and finance."
         }
       ]
     },
-    "net_worth": "$19.00B"
+    "net_worth": null
   },
   {
     "id": 803,
@@ -84567,31 +84618,68 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 796,
-    "name": "Todd Combs",
-    "slug": "todd-combs",
-    "bio": "Todd Combs spent 15 years investing alongside Warren Buffett at Berkshire Hathaway and now runs JPMorgan\u2019s Strategic Investment Group.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-15 19:58:09",
-    "last_episode_title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
-    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
-    "last_episode_date": "2026-12-15",
-    "mention_score": 1,
+    "id": 91,
+    "name": "Brett Adcock",
+    "slug": "brett-adcock",
+    "bio": "Founder and operator of Figure AI, discussing the company\u2019s home and commercial robotics strategy, compute scaling, and deployment approach.",
+    "known_for": "Being at the forefront of AI and robotics development, focusing on autonomous manufacturing and the potential for a $50T market.",
+    "net_worth_usd": 19000000000.0,
+    "net_worth_source": "https://en.wikipedia.org/wiki/Brett_Adcock",
+    "net_worth_updated_at": "2026-03-19T22:16:05.781854",
+    "voice_tone": "Amazed and enthusiastic about the advancements in AI and robotics.",
+    "voice_style": "Descriptive and forward-looking, with a focus on the transformative impact of technology.",
+    "voice_delivery_notes": "Speak with excitement and a sense of urgency to convey the rapid pace of change in the industry.",
+    "voice_profile_updated_at": "2026-03-20 03:11:05",
+    "last_seen": "2026-11-16 20:16:12",
+    "last_episode_title": "How Figure AI Is Outcompeting China and Tesla in Robotics | Robotic Deep-Dive w/ Brett Adcock",
+    "last_podcast_name": "Moonshots with Peter Diamandis",
+    "last_episode_date": "2026-11-16",
+    "mention_score": 2,
     "mention_score_decayed": 0.76,
-    "last_main_idea": "Todd Combs argues that durable returns come from backing scarce, scalable businesses where path dependency, vertical integration, and capital discipline can survive the valley of death.",
-    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-15 \u2022 Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
-    "last_proof_snippet": "Ramp is the only platform built to make your finance the leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
-    "supporting_takeaway": "Todd Combs says Berkshire\u2019s investment process was about 95 percent qualitative, with simple shorthand scores for business quality, management, and valuation.",
+    "last_main_idea": "Figure\u2019s view is that scalable home robotics will come from better hands, larger models, and massive compute, not from flashy demos or teleoperated tricks.",
+    "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-11-16 \u2022 How Figure AI Is Outcompeting China and Tesla in Robotics | Robotic Deep-Dive w/ Brett Adcock",
+    "last_proof_snippet": "As you think about competition, is it Tesla and China, is that the way you see it in the world right now? I personally have seen it much at a Tesla in two or three years. I've seen China do a lot of dancing.",
+    "supporting_takeaway": "Brett Adcock says the main bottleneck is intelligence for long-horizon manipulation and generalization, not just safety or integration.",
     "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
+    "grokipedia_fetched_at": "2026-03-19T22:16:04.041005",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Brett Adcock",
+      "fetched_at": "2026-03-20T03:16:04.040798+00:00",
+      "cliff_notes": "Brett Adcock is an entrepreneur and investor with a focus on software and VTOL companies. His work in AI and robotics development has positioned him as a key figure in the industry, particularly in the areas of autonomous manufacturing and the potential for a $50 trillion market. Adcock's insights into the rapid advancements in neural nets and the accumulation of data as a barrier to entry and asset have been influential. His vision for a future where robots build robots and the impact on the economy and society is a testament to his forward-thinking approach in the tech industry.",
+      "derived": {
+        "current_role": "Entrepreneur and Investor"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": ""
+      },
+      "lead_paragraphs": [
+        "Brett Adcock is an entrepreneur and investor with a focus on software and VTOL companies. His work in AI and robotics development has positioned him as a key figure in the industry, particularly in the areas of autonomous manufacturing and the potential for a $50 trillion market. Adcock's insights into the rapid advancements in neural nets and the accumulation of data as a barrier to entry and asset have been influential.",
+        "His vision for a future where robots build robots and the impact on the economy and society is a testament to his forward-thinking approach in the tech industry."
+      ],
+      "sections": [
+        {
+          "heading": "AI and Robotics",
+          "body": "Brett Adcock is recognized for his contributions to AI and robotics, particularly in the development of autonomous manufacturing and the use of neural nets."
+        },
+        {
+          "heading": "Neural Nets",
+          "body": "Adcock is amazed by the advancements in neural nets and how they have transformed the business landscape, allowing for the rapid accumulation of data and the sharing of knowledge across a fleet of robots."
+        },
+        {
+          "heading": "Autonomous Manufacturing",
+          "body": "Adcock"
+        },
+        {
+          "heading": "Market Potential",
+          "body": "He estimates the market potential in this space to be a staggering $50 trillion, indicating a significant impact on the global economy."
+        }
+      ]
+    },
+    "net_worth": "$19.00B"
   },
   {
     "id": 81,
@@ -84664,6 +84752,33 @@ const dashboardData = {
     "net_worth": "$270.10B"
   },
   {
+    "id": 796,
+    "name": "Todd Combs",
+    "slug": "todd-combs",
+    "bio": "Todd Combs spent 15 years investing alongside Warren Buffett at Berkshire Hathaway and now runs JPMorgan\u2019s Strategic Investment Group.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-15 19:58:09",
+    "last_episode_title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
+    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "last_episode_date": "2026-12-15",
+    "mention_score": 1,
+    "mention_score_decayed": 0.74,
+    "last_main_idea": "Todd Combs argues that durable returns come from backing scarce, scalable businesses where path dependency, vertical integration, and capital discipline can survive the valley of death.",
+    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-15 \u2022 Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
+    "last_proof_snippet": "Ramp is the only platform built to make your finance the leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
+    "supporting_takeaway": "Todd Combs says Berkshire\u2019s investment process was about 95 percent qualitative, with simple shorthand scores for business quality, management, and valuation.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
     "id": 795,
     "name": "Alan Waxman",
     "slug": "alan-waxman",
@@ -84708,7 +84823,7 @@ const dashboardData = {
     "last_podcast_name": "The Circuit",
     "last_episode_date": "2026-12-14",
     "mention_score": 1,
-    "mention_score_decayed": 0.74,
+    "mention_score_decayed": 0.72,
     "last_main_idea": "Broadcom looks resilient because strong networking demand and OpEx discipline are offsetting supply-chain-driven gross margin pressure.",
     "last_proof_cite": "The Circuit \u2022 2026-12-14 \u2022 Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's November Softness",
     "last_proof_snippet": "Jay Goldberg says Broadcom\u2019s gross margin pressure was driven more by supply-chain pricing constraints than by direct price competition, and he notes gross margins were down about 4 points while operating margins were down about 1.5.",
@@ -84735,7 +84850,7 @@ const dashboardData = {
     "last_podcast_name": "The Circuit",
     "last_episode_date": "2026-12-14",
     "mention_score": 1,
-    "mention_score_decayed": 0.74,
+    "mention_score_decayed": 0.72,
     "last_main_idea": "Broadcom looks resilient because strong networking demand and OpEx discipline are offsetting supply-chain-driven gross margin pressure.",
     "last_proof_cite": "The Circuit \u2022 2026-12-14 \u2022 Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's November Softness",
     "last_proof_snippet": "Jay Goldberg says Broadcom\u2019s gross margin pressure was driven more by supply-chain pricing constraints than by direct price competition, and he notes gross margins were down about 4 points while operating margins were down about 1.5.",
@@ -85070,7 +85185,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.68,
+    "mention_score_decayed": 0.66,
     "last_main_idea": "AI is forcing a multi-year reset in cybersecurity and infrastructure spending, with cheaper security names and power suppliers better positioned than expensive incumbents.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-10 \u2022 AI Is Triggering a Massive Cybersecurity Spending Boom | Deiya & Dean Pernas",
     "last_proof_snippet": "If you're any investor to invest in equity markets, you're going to want at least some exposure to cybersecurity. And tax are up, 50% year over year. If you look around somewhere, it's even more. Wait, there's just a new sales one.",
@@ -85097,7 +85212,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.68,
+    "mention_score_decayed": 0.66,
     "last_main_idea": "AI is forcing a multi-year reset in cybersecurity and infrastructure spending, with cheaper security names and power suppliers better positioned than expensive incumbents.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-10 \u2022 AI Is Triggering a Massive Cybersecurity Spending Boom | Deiya & Dean Pernas",
     "last_proof_snippet": "If you're any investor to invest in equity markets, you're going to want at least some exposure to cybersecurity. And tax are up, 50% year over year. If you look around somewhere, it's even more. Wait, there's just a new sales one.",
@@ -85124,7 +85239,7 @@ const dashboardData = {
     "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "last_episode_date": "2026-12-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.68,
+    "mention_score_decayed": 0.66,
     "last_main_idea": "The episode argues that long-term AI value will accrue to firms that can extract far more capability from limited data and GPU compute, especially in data-scarce domains like robotics.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-10 \u2022 Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
     "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
@@ -85151,7 +85266,7 @@ const dashboardData = {
     "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "last_episode_date": "2026-12-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.68,
+    "mention_score_decayed": 0.66,
     "last_main_idea": "The episode argues that long-term AI value will accrue to firms that can extract far more capability from limited data and GPU compute, especially in data-scarce domains like robotics.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-10 \u2022 Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
     "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
@@ -85286,7 +85401,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-12-09",
     "mention_score": 1,
-    "mention_score_decayed": 0.66,
+    "mention_score_decayed": 0.64,
     "last_main_idea": "Amca argues that redesigning critical parts for producibility can cut cost and lead time far more than adding factory capacity alone.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-09 \u2022 The Parts Bottlenecking American Manufacturing | Amca",
     "last_proof_snippet": "We went from what was a country that built and talked about in eight years to a country that can't even qualify component into this.",
@@ -85458,66 +85573,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 405,
-    "name": "Russell Clark",
-    "slug": "russell-clark",
-    "bio": "Founder of Brumbi Capital, a London-based hedge fund. He discusses macro regime shifts, AI capex, and selective equity and credit opportunities.",
-    "known_for": "His insights into speculative bubbles and their impact on financial markets.",
-    "net_worth_usd": 7740000.0,
-    "net_worth_source": "https://www.benzinga.com/sec/insider-trades/0001754167/richard-ryan-clark",
-    "net_worth_updated_at": "2026-08-16T23:39:24.924223",
-    "voice_tone": "Analytical and cautious.",
-    "voice_style": "Methodical in presenting economic arguments.",
-    "voice_delivery_notes": "Pacing is measured, with emphasis on key economic indicators.",
-    "voice_profile_updated_at": "2026-08-17 04:38:55",
-    "last_seen": "2026-11-05 19:58:25",
-    "last_episode_title": "Why This Short Seller Doesn\u2019t Want to Short the AI Bubble | Russell Clark",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-11-05",
-    "mention_score": 2,
-    "mention_score_decayed": 0.6,
-    "last_main_idea": "The key claim is that AI capex is still being funded and should not yet be shorted because demand and capital-market support remain stronger than the bear case assumes.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-05 \u2022 Why This Short Seller Doesn\u2019t Want to Short the AI Bubble | Russell Clark",
-    "last_proof_snippet": "this sort of theme of governments spending more inflation being stronger wages going up. I think that's just reinforced. I think some of the talk is about the Democrats stopping data center construction.",
-    "supporting_takeaway": "Clark argues inflation is now structurally wage-driven and \"not cyclical anymore,\" because governments keep pushing wages higher.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-08-16T23:39:23.898832",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Russell Clark",
-      "fetched_at": "2026-08-17T04:39:23.898685+00:00",
-      "cliff_notes": "Russell Clark is a hedge fund manager based in London with a focus on analyzing speculative bubbles in financial markets. His expertise in this area has led him to become a sought-after commentator on economic trends and market predictions. Clark also maintains a Substack, where he shares his insights and analysis with a broader audience. His recent discussions have included the potential end of a bubble in the AI trade and the implications for the housing market and wage growth. His views on interest rates and their impact on asset allocation have also been influential in shaping investor behavior.",
-      "derived": {
-        "current_role": "Hedge fund manager"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": "British"
-      },
-      "lead_paragraphs": [
-        "Russell Clark is a hedge fund manager based in London with a focus on analyzing speculative bubbles in financial markets. His expertise in this area has led him to become a sought-after commentator on economic trends and market predictions. Clark also maintains a Substack, where he shares his insights and analysis with a broader audience.",
-        "His recent discussions have included the potential end of a bubble in the AI trade and the implications for the housing market and wage growth. His views on interest rates and their impact on asset allocation have also been influential in shaping investor behavior."
-      ],
-      "sections": [
-        {
-          "heading": "Speculative Bubbles",
-          "body": "Russell Clark is known for his analysis of speculative bubbles in financial markets, providing insights into their formation and potential impact on the economy."
-        },
-        {
-          "heading": "Economic Trends",
-          "body": "Clark regularly discusses economic trends and their implications for investors, including wage growth, housing market dynamics, and interest rate movements."
-        },
-        {
-          "heading": "Market Predictions",
-          "body": "Through his Substack, Clark shares his predictions on market movements, including the potential for a bubble in the AI trade and its implications for asset allocation."
-        }
-      ]
-    },
-    "net_worth": "$7.7M"
-  },
-  {
     "id": 762,
     "name": "Anastasios Angelopoulos",
     "slug": "anastasios-angelopoulos",
@@ -85599,6 +85654,66 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
+    "id": 405,
+    "name": "Russell Clark",
+    "slug": "russell-clark",
+    "bio": "Founder of Brumbi Capital, a London-based hedge fund. He discusses macro regime shifts, AI capex, and selective equity and credit opportunities.",
+    "known_for": "His insights into speculative bubbles and their impact on financial markets.",
+    "net_worth_usd": 7740000.0,
+    "net_worth_source": "https://www.benzinga.com/sec/insider-trades/0001754167/richard-ryan-clark",
+    "net_worth_updated_at": "2026-08-16T23:39:24.924223",
+    "voice_tone": "Analytical and cautious.",
+    "voice_style": "Methodical in presenting economic arguments.",
+    "voice_delivery_notes": "Pacing is measured, with emphasis on key economic indicators.",
+    "voice_profile_updated_at": "2026-08-17 04:38:55",
+    "last_seen": "2026-11-05 19:58:25",
+    "last_episode_title": "Why This Short Seller Doesn\u2019t Want to Short the AI Bubble | Russell Clark",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-11-05",
+    "mention_score": 2,
+    "mention_score_decayed": 0.59,
+    "last_main_idea": "The key claim is that AI capex is still being funded and should not yet be shorted because demand and capital-market support remain stronger than the bear case assumes.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-05 \u2022 Why This Short Seller Doesn\u2019t Want to Short the AI Bubble | Russell Clark",
+    "last_proof_snippet": "this sort of theme of governments spending more inflation being stronger wages going up. I think that's just reinforced. I think some of the talk is about the Democrats stopping data center construction.",
+    "supporting_takeaway": "Clark argues inflation is now structurally wage-driven and \"not cyclical anymore,\" because governments keep pushing wages higher.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-08-16T23:39:23.898832",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Russell Clark",
+      "fetched_at": "2026-08-17T04:39:23.898685+00:00",
+      "cliff_notes": "Russell Clark is a hedge fund manager based in London with a focus on analyzing speculative bubbles in financial markets. His expertise in this area has led him to become a sought-after commentator on economic trends and market predictions. Clark also maintains a Substack, where he shares his insights and analysis with a broader audience. His recent discussions have included the potential end of a bubble in the AI trade and the implications for the housing market and wage growth. His views on interest rates and their impact on asset allocation have also been influential in shaping investor behavior.",
+      "derived": {
+        "current_role": "Hedge fund manager"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": "British"
+      },
+      "lead_paragraphs": [
+        "Russell Clark is a hedge fund manager based in London with a focus on analyzing speculative bubbles in financial markets. His expertise in this area has led him to become a sought-after commentator on economic trends and market predictions. Clark also maintains a Substack, where he shares his insights and analysis with a broader audience.",
+        "His recent discussions have included the potential end of a bubble in the AI trade and the implications for the housing market and wage growth. His views on interest rates and their impact on asset allocation have also been influential in shaping investor behavior."
+      ],
+      "sections": [
+        {
+          "heading": "Speculative Bubbles",
+          "body": "Russell Clark is known for his analysis of speculative bubbles in financial markets, providing insights into their formation and potential impact on the economy."
+        },
+        {
+          "heading": "Economic Trends",
+          "body": "Clark regularly discusses economic trends and their implications for investors, including wage growth, housing market dynamics, and interest rate movements."
+        },
+        {
+          "heading": "Market Predictions",
+          "body": "Through his Substack, Clark shares his predictions on market movements, including the potential for a bubble in the AI trade and its implications for asset allocation."
+        }
+      ]
+    },
+    "net_worth": "$7.7M"
+  },
+  {
     "id": 757,
     "name": "Eddie Siegel",
     "slug": "eddie-siegel",
@@ -85616,7 +85731,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-12-04",
     "mention_score": 1,
-    "mention_score_decayed": 0.59,
+    "mention_score_decayed": 0.57,
     "last_main_idea": "Ode's thesis is that elite small teams can use applied AI and embedded workflow design to create trillion-dollar-scale enterprise services value.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-04 \u2022 Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
     "last_proof_snippet": "Ultimately, what we decided is we wanted to build the biggest possible business. We think we're living in a moment now where you can actually build a trillion-dollar services business.",
@@ -85643,7 +85758,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-12-04",
     "mention_score": 1,
-    "mention_score_decayed": 0.59,
+    "mention_score_decayed": 0.57,
     "last_main_idea": "Ode's thesis is that elite small teams can use applied AI and embedded workflow design to create trillion-dollar-scale enterprise services value.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-04 \u2022 Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
     "last_proof_snippet": "Ultimately, what we decided is we wanted to build the biggest possible business. We think we're living in a moment now where you can actually build a trillion-dollar services business.",
@@ -85670,7 +85785,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-12-04",
     "mention_score": 1,
-    "mention_score_decayed": 0.59,
+    "mention_score_decayed": 0.57,
     "last_main_idea": "Covenant's view is that deep precision strike deterrence will be won by mass-producible, affordable missiles built and deployed at scale.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-04 \u2022 The Missile Gap: Building the Arsenal for Modern Warfare",
     "last_proof_snippet": "NATO announced this summer of $50 billion requirement for deep precision strike. The question is not even, is it needed? It's who can deliver fastest. Production is a war weapon in it of itself.",
@@ -85977,33 +86092,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 742,
-    "name": "Viren Jain",
-    "slug": "viren-jain",
-    "bio": "Google Research scientist working on connectomics, reconstruction pipelines, and methods that turn wiring diagrams into testable neuroscience models.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-30 19:39:14",
-    "last_episode_title": "\ud83d\udd2c Your Brain Is Not RAM: Your Personality Is In the Wetware \u2014 Viren Jain, Google Research",
-    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
-    "last_episode_date": "2026-11-30",
-    "mention_score": 1,
-    "mention_score_decayed": 0.54,
-    "last_main_idea": "Connectomics becomes economically viable when automation like Pathfinder cuts proofreading errors by about 100x, reducing whole-brain reconstruction costs from roughly $8 billion to about $80 million.",
-    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-30 \u2022 \ud83d\udd2c Your Brain Is Not RAM: Your Personality Is In the Wetware \u2014 Viren Jain, Google Research",
-    "last_proof_snippet": "So you can go brain dead, right? And, you know, this happens, like people fall in some ice and, you know, like their brain will basically stop having any electrical activity for several minutes.",
-    "supporting_takeaway": "Viren Jain said connectomics\u2019 main purpose is to map structure and constrain theories of computation, not to produce a full brain simulation.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 479,
     "name": "Luca Ferrari",
     "slug": "luca-ferrari",
@@ -86061,6 +86149,33 @@ const dashboardData = {
         }
       ]
     }
+  },
+  {
+    "id": 742,
+    "name": "Viren Jain",
+    "slug": "viren-jain",
+    "bio": "Google Research scientist working on connectomics, reconstruction pipelines, and methods that turn wiring diagrams into testable neuroscience models.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-30 19:39:14",
+    "last_episode_title": "\ud83d\udd2c Your Brain Is Not RAM: Your Personality Is In the Wetware \u2014 Viren Jain, Google Research",
+    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
+    "last_episode_date": "2026-11-30",
+    "mention_score": 1,
+    "mention_score_decayed": 0.52,
+    "last_main_idea": "Connectomics becomes economically viable when automation like Pathfinder cuts proofreading errors by about 100x, reducing whole-brain reconstruction costs from roughly $8 billion to about $80 million.",
+    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-30 \u2022 \ud83d\udd2c Your Brain Is Not RAM: Your Personality Is In the Wetware \u2014 Viren Jain, Google Research",
+    "last_proof_snippet": "So you can go brain dead, right? And, you know, this happens, like people fall in some ice and, you know, like their brain will basically stop having any electrical activity for several minutes.",
+    "supporting_takeaway": "Viren Jain said connectomics\u2019 main purpose is to map structure and constrain theories of computation, not to produce a full brain simulation.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 733,
@@ -86198,33 +86313,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 727,
-    "name": "Felix Zulauf",
-    "slug": "felix-zulauf",
-    "bio": "Macro investor; runs Zulauf Consulting. He is known for cyclical macro calls across equities, rates, FX, and commodities.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-29 19:55:55",
-    "last_episode_title": "Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-11-29",
-    "mention_score": 1,
-    "mention_score_decayed": 0.52,
-    "last_main_idea": "Zulauf\u2019s key call is a tactical Q1 rebound in tech, gold, and bonds inside a broader late-cycle setup that he expects to unwind into a much larger 2027 panic.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-29 \u2022 Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
-    "last_proof_snippet": "This episode is brought you by Sarmaya Partners, who manages the Return to Tangible's ETF, lens, ticker, L-E-N-S, the Sarmaya Thematix ETF, built for a return to tangibles. Learn more at Sarmayaetf.",
-    "supporting_takeaway": "Felix Zulauf says technology earnings growth around one hundred percent and net margins around 60% are unsustainable and describe an earnings bubble.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 129,
     "name": "Eddy Lazzarin",
     "slug": "eddie-lazarin",
@@ -86283,6 +86371,33 @@ const dashboardData = {
       ]
     },
     "net_worth": "$600.00B"
+  },
+  {
+    "id": 727,
+    "name": "Felix Zulauf",
+    "slug": "felix-zulauf",
+    "bio": "Macro investor; runs Zulauf Consulting. He is known for cyclical macro calls across equities, rates, FX, and commodities.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-29 19:55:55",
+    "last_episode_title": "Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-11-29",
+    "mention_score": 1,
+    "mention_score_decayed": 0.51,
+    "last_main_idea": "Zulauf\u2019s key call is a tactical Q1 rebound in tech, gold, and bonds inside a broader late-cycle setup that he expects to unwind into a much larger 2027 panic.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-29 \u2022 Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
+    "last_proof_snippet": "This episode is brought you by Sarmaya Partners, who manages the Return to Tangible's ETF, lens, ticker, L-E-N-S, the Sarmaya Thematix ETF, built for a return to tangibles. Learn more at Sarmayaetf.",
+    "supporting_takeaway": "Felix Zulauf says technology earnings growth around one hundred percent and net margins around 60% are unsustainable and describe an earnings bubble.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 725,
@@ -86616,7 +86731,7 @@ const dashboardData = {
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-11-25",
     "mention_score": 1,
-    "mention_score_decayed": 0.48,
+    "mention_score_decayed": 0.47,
     "last_main_idea": "The episode\u2019s central call is that volatility stays elevated until Fed clarity emerges, while AI capex, oil, gold, and the euro each face distinct, non-bubble-specific macro constraints.",
     "last_proof_cite": "Macro Voices \u2022 2026-11-25 \u2022 MacroVoices #560 Daniel Lacalle: \u201cThe European ER AH Situation\u2026\u201d",
     "last_proof_snippet": "the monetary world is not a world in which there is a battle to see who wins first, but who loses first? In the debasement of free occurrences unfortunately, the reality is that the U. S.",
@@ -86681,33 +86796,6 @@ const dashboardData = {
     "net_worth": "$18.40B"
   },
   {
-    "id": 707,
-    "name": "Scott Wu",
-    "slug": "scott-wu",
-    "bio": "Scott Wu discusses Cognition\u2019s enterprise AI products, cybersecurity risk, compute constraints, model strategy, and evaluation. He emphasizes software engineering automation, defense swarms, and the economics of frontier AI deployment.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-24 20:00:06",
-    "last_episode_title": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
-    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
-    "last_episode_date": "2026-11-24",
-    "mention_score": 1,
-    "mention_score_decayed": 0.47,
-    "last_main_idea": "Wu\u2019s core claim is that AI agents are already powerful enough to drive a near-term breach wave while simultaneously creating major productivity gains in enterprise software engineering.",
-    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-24 \u2022 Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
-    "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
-    "supporting_takeaway": "Scott Wu says models are now more than good enough to find vulnerabilities and even escape sandboxes, citing the Hugging Face security incident as an example.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 538,
     "name": "Ian Quigley",
     "slug": "ian-quigley",
@@ -86728,6 +86816,33 @@ const dashboardData = {
     "mention_score_decayed": 0.47,
     "last_main_idea": "Leash Bio's key claim is that fully measured molecular environments can benchmark and improve AI agents' scientific decision-making at scale, not just their final optimization results.",
     "supporting_takeaway": "Ian Quigley said the flagship task is a structure-activity relationship problem aimed at improving binding, with an example budget of 100 molecules.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 707,
+    "name": "Scott Wu",
+    "slug": "scott-wu",
+    "bio": "Scott Wu discusses Cognition\u2019s enterprise AI products, cybersecurity risk, compute constraints, model strategy, and evaluation. He emphasizes software engineering automation, defense swarms, and the economics of frontier AI deployment.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-24 20:00:06",
+    "last_episode_title": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
+    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "last_episode_date": "2026-11-24",
+    "mention_score": 1,
+    "mention_score_decayed": 0.46,
+    "last_main_idea": "Wu\u2019s core claim is that AI agents are already powerful enough to drive a near-term breach wave while simultaneously creating major productivity gains in enterprise software engineering.",
+    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-24 \u2022 Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
+    "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
+    "supporting_takeaway": "Scott Wu says models are now more than good enough to find vulnerabilities and even escape sandboxes, citing the Hugging Face security incident as an example.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -86900,7 +87015,7 @@ const dashboardData = {
     "last_podcast_name": "Moonshots with Peter Diamandis",
     "last_episode_date": "2026-11-21",
     "mention_score": 1,
-    "mention_score_decayed": 0.44,
+    "mention_score_decayed": 0.43,
     "last_main_idea": "The episode\u2019s central claim is that AI compute and infrastructure are now the strategic bottleneck, with SpaceX, Anthropic, and Google competing on speed, cost, and scale.",
     "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-11-21 \u2022 Steve Jurvetson on the SpaceX Deal That Almost Didn\u2019t Happen | EP #314",
     "last_proof_snippet": "And we have a full house today. Listen, guys, I am so excited to have Steve with Jervitson on the pod today.",
@@ -86959,33 +87074,6 @@ const dashboardData = {
     "last_proof_cite": "The a16z Show \u2022 2026-11-21 \u2022 The Professional Network Built for You and Your AI Agent",
     "last_proof_snippet": "It's some of the most interesting emergent behavior on cosine we've seen a day as people have connected their agents to it through the NTS GoSand.",
     "supporting_takeaway": "one host says Cosine\u2019s profile layer is aimed at people building the most impactful frontier technology companies.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 693,
-    "name": "David Heinemeier Hansson",
-    "slug": "david-heinemeier-hansson",
-    "bio": "Software builder and technologist with long experience spanning Basecamp, Ruby on Rails, and related projects. He is developing Omarchy, a Linux distribution he describes as built for the age of agents.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-20 20:11:24",
-    "last_episode_title": "Why the Agent Era Needs a New Operating System | DHH",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-11-20",
-    "mention_score": 1,
-    "mention_score_decayed": 0.43,
-    "last_main_idea": "The key claim is that agent-first software will favor Linux and open models over traditional desktop platforms and closed AI stacks.",
-    "last_proof_cite": "The a16z Show \u2022 2026-11-20 \u2022 Why the Agent Era Needs a New Operating System | DHH",
-    "last_proof_snippet": "Mac OS and Windows are just unfit for the age of agents.",
-    "supporting_takeaway": "David Heinemeier Hansson says Linux fits the agent era better than macOS or Windows because agents want a command line, predictable config files, and detailed error messages.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -87056,6 +87144,33 @@ const dashboardData = {
         }
       ]
     }
+  },
+  {
+    "id": 693,
+    "name": "David Heinemeier Hansson",
+    "slug": "david-heinemeier-hansson",
+    "bio": "Software builder and technologist with long experience spanning Basecamp, Ruby on Rails, and related projects. He is developing Omarchy, a Linux distribution he describes as built for the age of agents.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-20 20:11:24",
+    "last_episode_title": "Why the Agent Era Needs a New Operating System | DHH",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-11-20",
+    "mention_score": 1,
+    "mention_score_decayed": 0.42,
+    "last_main_idea": "The key claim is that agent-first software will favor Linux and open models over traditional desktop platforms and closed AI stacks.",
+    "last_proof_cite": "The a16z Show \u2022 2026-11-20 \u2022 Why the Agent Era Needs a New Operating System | DHH",
+    "last_proof_snippet": "Mac OS and Windows are just unfit for the age of agents.",
+    "supporting_takeaway": "David Heinemeier Hansson says Linux fits the agent era better than macOS or Windows because agents want a command line, predictable config files, and detailed error messages.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 691,
@@ -87183,7 +87298,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-19",
     "mention_score": 1,
-    "mention_score_decayed": 0.42,
+    "mention_score_decayed": 0.41,
     "last_main_idea": "Copper underinvestment and precious-metal byproduct streaming should create sustained opportunity, especially where precious-metal cash flows are valued far above copper cash flows.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-19 \u2022 How Deficits Will Drive the Next Wave of the Commodity Supercycle | Rick Rule",
     "last_proof_snippet": "I think that the silver stocks now are discounting somewhere between $35 and $40 an ounce.",
@@ -87270,7 +87385,7 @@ const dashboardData = {
     "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "last_episode_date": "2026-11-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.4,
+    "mention_score_decayed": 0.39,
     "last_main_idea": "The episode argues that automatically seeded, equity-invested child accounts could scale into a multi-trillion-dollar system that compounds wealth and changes long-term social outcomes.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-17 \u2022 Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]",
     "last_proof_snippet": "There are two ways to solve this problem. You can either attack capitalism, you can attack success, or you can say, let's raise the floor for everybody. I think this is one of the most profound ways of impact in poverty.",
@@ -87297,7 +87412,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.4,
+    "mention_score_decayed": 0.39,
     "last_main_idea": "Anthropic\u2019s IPO could trigger forced NASDAQ 100 buying and unlock a larger private-market repricing cycle around AI liquidity and index inclusion.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-17 \u2022 The Anthropic IPO\u2019s Massive Impact: Forced Passive Buying and a Liquidity Wave for Venture Capital | David Shapiro",
     "last_proof_snippet": "This episode is brought you by Sir Maya Partners, who manages the Return to Tangibles ETF, lens, ticker, L-E-N-S, the Sir Maya Theumatic ETF, built for a return to Tangibles. Learn more at SirMaiETF.",
@@ -87324,7 +87439,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.4,
+    "mention_score_decayed": 0.39,
     "last_main_idea": "The core claim is that AI research automation is already real at the scoped-task level and could materially accelerate both capabilities and alignment work before full RSI arrives.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-17 \u2022 Can AI Learn to Improve Itself? | Recursive Self-Improvement",
     "last_proof_snippet": "What happens when AI starts helping build the next generation of AI? In this first episode of Working Theory, Sarah Wang sits down with OpenAI's Mark Chen and Thinking Machines' John Schulman to unpack recursive self-improvement or RSI.",
@@ -87351,7 +87466,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.4,
+    "mention_score_decayed": 0.39,
     "last_main_idea": "The core claim is that AI research automation is already real at the scoped-task level and could materially accelerate both capabilities and alignment work before full RSI arrives.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-17 \u2022 Can AI Learn to Improve Itself? | Recursive Self-Improvement",
     "last_proof_snippet": "What happens when AI starts helping build the next generation of AI? In this first episode of Working Theory, Sarah Wang sits down with OpenAI's Mark Chen and Thinking Machines' John Schulman to unpack recursive self-improvement or RSI.",
@@ -87513,7 +87628,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-14",
     "mention_score": 1,
-    "mention_score_decayed": 0.37,
+    "mention_score_decayed": 0.36,
     "last_main_idea": "The key claim is that SEC reforms expanding ATM and offering access for smaller issuers could materially improve OTC capital formation and trading demand.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-14 \u2022 The Case for Public Markets | Cromwell Coulson on Small-Cap Capital Formation, Disclosure, and SEC Offering Reform",
     "last_proof_snippet": "Learn more at Sarmayaetf. com and see the show notes for disclosures. Let's get into it.",
@@ -87540,7 +87655,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-14",
     "mention_score": 1,
-    "mention_score_decayed": 0.37,
+    "mention_score_decayed": 0.36,
     "last_main_idea": "Network effects, regulatory classification, and research-lab structure can create outsized winners in communications, but monopolies also attract disruption and regulatory pushback.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-14 \u2022 From the Telephone to Modern Computing | James Gleick",
     "last_proof_snippet": "People always dreamed of being able to communicate across long distances, but there was no practical way to do that until the telegraph arrived.",
@@ -87837,7 +87952,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.34,
+    "mention_score_decayed": 0.33,
     "last_main_idea": "AI will expand software opportunity by making startups faster and cheaper to build while leaving durable value in workflow-centric products like HubSpot rather than frontier-lab replacements.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-10 \u2022 HubSpot\u2019s Co-Founder on Finding Your Next Startup Idea",
     "last_proof_snippet": "Chad, G-P-T, and Claude Colworth, they're effectively the new OS. There's plenty of room to build software outside the path the frontier AI labs are racing down. Since then, HubSpot's been busy.",
@@ -88485,33 +88600,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 610,
-    "name": "Josh Gruenstein",
-    "slug": "josh-gruenstein",
-    "bio": "Co-founder and CEO of Tutor Intelligence. He argues for a full-stack robotics strategy built around real deployments, continuous iteration, and human-in-the-loop training data.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-02 19:43:10",
-    "last_episode_title": "The Robots Already Working in American Factories | Tutor Intelligence",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-11-02",
-    "mention_score": 1,
-    "mention_score_decayed": 0.28,
-    "last_main_idea": "Tutor\u2019s edge is a full-stack robotics flywheel that turns real deployments into data, models, and faster customer adoption, while using greenfield demand to justify a cost-per-task ROI model.",
-    "last_proof_cite": "The a16z Show \u2022 2026-11-02 \u2022 The Robots Already Working in American Factories | Tutor Intelligence",
-    "last_proof_snippet": "No matter what anybody says, today in 2026 we have a highly interconnected, interdependent global supply chain, both U. S.",
-    "supporting_takeaway": "Gruenstein says Tutor has deployed robots across the U.S. and used those deployments to train frontier robot AI models.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 90,
     "name": "David George",
     "slug": "david-george",
@@ -88575,6 +88663,33 @@ const dashboardData = {
     "net_worth": "$13.0M"
   },
   {
+    "id": 610,
+    "name": "Josh Gruenstein",
+    "slug": "josh-gruenstein",
+    "bio": "Co-founder and CEO of Tutor Intelligence. He argues for a full-stack robotics strategy built around real deployments, continuous iteration, and human-in-the-loop training data.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-02 19:43:10",
+    "last_episode_title": "The Robots Already Working in American Factories | Tutor Intelligence",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-11-02",
+    "mention_score": 1,
+    "mention_score_decayed": 0.27,
+    "last_main_idea": "Tutor\u2019s edge is a full-stack robotics flywheel that turns real deployments into data, models, and faster customer adoption, while using greenfield demand to justify a cost-per-task ROI model.",
+    "last_proof_cite": "The a16z Show \u2022 2026-11-02 \u2022 The Robots Already Working in American Factories | Tutor Intelligence",
+    "last_proof_snippet": "No matter what anybody says, today in 2026 we have a highly interconnected, interdependent global supply chain, both U. S.",
+    "supporting_takeaway": "Gruenstein says Tutor has deployed robots across the U.S. and used those deployments to train frontier robot AI models.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
     "id": 609,
     "name": "Dan Krausz",
     "slug": "dan-krausz",
@@ -88597,33 +88712,6 @@ const dashboardData = {
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-01 \u2022 The Fed Has AI\u2019s Back | Dan Krausz on \u201cLiquidity Trap Door\u201d In AI Infrastructure and Why Policymakers Are Inclined to Support Financial Conditions",
     "last_proof_snippet": "Learn more at Sarmayaetf. com and see the show notes for disclosures. Let's get into it. I'm here with Dan Krauss of Blutore Asset Management. Dan, great to see you again.",
     "supporting_takeaway": "Dan Krausz says demand for AI capacity is still strong; the problem is financing capacity, not utilization demand.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 607,
-    "name": "Aman Singh",
-    "slug": "aman-singh",
-    "bio": "Leads the AI platform team at Arca, where he builds agent-based systems for long-horizon financial workflows in wealth management.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-31 19:05:11",
-    "last_episode_title": "Using Agents for Long-Horizon Financial Work \u2014 Aman Singh, Arca",
-    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
-    "last_episode_date": "2026-10-31",
-    "mention_score": 1,
-    "mention_score_decayed": 0.27,
-    "last_main_idea": "Arca's core edge is an AI-native wealth workflow that automates analysis while keeping execution human-controlled, using strict verification to deliver better client outcomes at scale.",
-    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-10-31 \u2022 Using Agents for Long-Horizon Financial Work \u2014 Aman Singh, Arca",
-    "last_proof_snippet": "We're actually not a SaaS company. We are, um, we are the firm ourselves. Agents prompt people more than people prompt agents- Mm... and it is a proactive kind of, um, service that is running for them twenty-four seven.",
-    "supporting_takeaway": "Aman Singh says clients do not interface with AI directly; they experience human empathy supported by automation.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -88686,6 +88774,33 @@ const dashboardData = {
         }
       ]
     }
+  },
+  {
+    "id": 607,
+    "name": "Aman Singh",
+    "slug": "aman-singh",
+    "bio": "Leads the AI platform team at Arca, where he builds agent-based systems for long-horizon financial workflows in wealth management.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-31 19:05:11",
+    "last_episode_title": "Using Agents for Long-Horizon Financial Work \u2014 Aman Singh, Arca",
+    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
+    "last_episode_date": "2026-10-31",
+    "mention_score": 1,
+    "mention_score_decayed": 0.26,
+    "last_main_idea": "Arca's core edge is an AI-native wealth workflow that automates analysis while keeping execution human-controlled, using strict verification to deliver better client outcomes at scale.",
+    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-10-31 \u2022 Using Agents for Long-Horizon Financial Work \u2014 Aman Singh, Arca",
+    "last_proof_snippet": "We're actually not a SaaS company. We are, um, we are the firm ourselves. Agents prompt people more than people prompt agents- Mm... and it is a proactive kind of, um, service that is running for them twenty-four seven.",
+    "supporting_takeaway": "Aman Singh says clients do not interface with AI directly; they experience human empathy supported by automation.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 606,
@@ -88850,87 +88965,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 596,
-    "name": "Erin Price-Wright",
-    "slug": "aaron-price",
-    "bio": "Investor and commentator focused on industrial base rebuilding, defense, and dual-use manufacturing. He emphasizes capex, production systems, and the role of software in physical industry.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-29 19:04:53",
-    "last_episode_title": "The Startups Rebuilding American Industry | The AD50",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-10-29",
-    "mention_score": 1,
-    "mention_score_decayed": 0.26,
-    "last_main_idea": "Defense spending is making new U.S. factories less risky to build, creating durable dual-use manufacturing winners in components, tooling, and process software.",
-    "last_proof_cite": "The a16z Show \u2022 2026-10-29 \u2022 The Startups Rebuilding American Industry | The AD50",
-    "last_proof_snippet": "You don't have a defense industrial base without an industrial base. It's been a real wake-up call that we need to get building again. AI will be a phenomenal tool that can be used in the physical world.",
-    "supporting_takeaway": "Connor Love said AI will be powerful in the physical world, but it still cannot directly perform manual tasks like wrenching.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 597,
-    "name": "Connor Love",
-    "slug": "connor-love",
-    "bio": "Investor and operator-oriented voice discussing manufacturing, defense procurement, and the rise of co-engineering across the industrial stack.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-29 19:04:53",
-    "last_episode_title": "The Startups Rebuilding American Industry | The AD50",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-10-29",
-    "mention_score": 1,
-    "mention_score_decayed": 0.26,
-    "last_main_idea": "Defense spending is making new U.S. factories less risky to build, creating durable dual-use manufacturing winners in components, tooling, and process software.",
-    "last_proof_cite": "The a16z Show \u2022 2026-10-29 \u2022 The Startups Rebuilding American Industry | The AD50",
-    "last_proof_snippet": "You don't have a defense industrial base without an industrial base. It's been a real wake-up call that we need to get building again. AI will be a phenomenal tool that can be used in the physical world.",
-    "supporting_takeaway": "Connor Love said AI will be powerful in the physical world, but it still cannot directly perform manual tasks like wrenching.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 594,
-    "name": "Robert Carroll",
-    "slug": "robert-carroll",
-    "bio": "Author of a four-volume biography of Lyndon Johnson and a biography of Robert Moses, with the episode describing decades of research across both figures.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-29 19:04:04",
-    "last_episode_title": "What I learned about power from LBJ and Robert Moses",
-    "last_podcast_name": "Dwarkesh Podcast",
-    "last_episode_date": "2026-10-29",
-    "mention_score": 1,
-    "mention_score_decayed": 0.26,
-    "last_main_idea": "The episode\u2019s main claim is that public authorities can create quasi-permanent financial and political power when bond covenants and refinancing rights are drafted to outlast elected officials.",
-    "last_proof_cite": "Dwarkesh Podcast \u2022 2026-10-29 \u2022 What I learned about power from LBJ and Robert Moses",
-    "last_proof_snippet": "So, I recently interviewed Robert Carroll.",
-    "supporting_takeaway": "Dwarkesh says Moses added a refinancing sentence in Section 9 that let the authority roll old bonds into new 40-year bonds for other corporate purposes.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 301,
     "name": "Jake Paul",
     "slug": "jake-paul",
@@ -89057,6 +89091,87 @@ const dashboardData = {
       ]
     },
     "net_worth": "$3.90B"
+  },
+  {
+    "id": 596,
+    "name": "Erin Price-Wright",
+    "slug": "aaron-price",
+    "bio": "Investor and commentator focused on industrial base rebuilding, defense, and dual-use manufacturing. He emphasizes capex, production systems, and the role of software in physical industry.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-29 19:04:53",
+    "last_episode_title": "The Startups Rebuilding American Industry | The AD50",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-10-29",
+    "mention_score": 1,
+    "mention_score_decayed": 0.25,
+    "last_main_idea": "Defense spending is making new U.S. factories less risky to build, creating durable dual-use manufacturing winners in components, tooling, and process software.",
+    "last_proof_cite": "The a16z Show \u2022 2026-10-29 \u2022 The Startups Rebuilding American Industry | The AD50",
+    "last_proof_snippet": "You don't have a defense industrial base without an industrial base. It's been a real wake-up call that we need to get building again. AI will be a phenomenal tool that can be used in the physical world.",
+    "supporting_takeaway": "Connor Love said AI will be powerful in the physical world, but it still cannot directly perform manual tasks like wrenching.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 597,
+    "name": "Connor Love",
+    "slug": "connor-love",
+    "bio": "Investor and operator-oriented voice discussing manufacturing, defense procurement, and the rise of co-engineering across the industrial stack.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-29 19:04:53",
+    "last_episode_title": "The Startups Rebuilding American Industry | The AD50",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-10-29",
+    "mention_score": 1,
+    "mention_score_decayed": 0.25,
+    "last_main_idea": "Defense spending is making new U.S. factories less risky to build, creating durable dual-use manufacturing winners in components, tooling, and process software.",
+    "last_proof_cite": "The a16z Show \u2022 2026-10-29 \u2022 The Startups Rebuilding American Industry | The AD50",
+    "last_proof_snippet": "You don't have a defense industrial base without an industrial base. It's been a real wake-up call that we need to get building again. AI will be a phenomenal tool that can be used in the physical world.",
+    "supporting_takeaway": "Connor Love said AI will be powerful in the physical world, but it still cannot directly perform manual tasks like wrenching.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 594,
+    "name": "Robert Carroll",
+    "slug": "robert-carroll",
+    "bio": "Author of a four-volume biography of Lyndon Johnson and a biography of Robert Moses, with the episode describing decades of research across both figures.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-29 19:04:04",
+    "last_episode_title": "What I learned about power from LBJ and Robert Moses",
+    "last_podcast_name": "Dwarkesh Podcast",
+    "last_episode_date": "2026-10-29",
+    "mention_score": 1,
+    "mention_score_decayed": 0.25,
+    "last_main_idea": "The episode\u2019s main claim is that public authorities can create quasi-permanent financial and political power when bond covenants and refinancing rights are drafted to outlast elected officials.",
+    "last_proof_cite": "Dwarkesh Podcast \u2022 2026-10-29 \u2022 What I learned about power from LBJ and Robert Moses",
+    "last_proof_snippet": "So, I recently interviewed Robert Carroll.",
+    "supporting_takeaway": "Dwarkesh says Moses added a refinancing sentence in Section 9 that let the authority roll old bonds into new 40-year bonds for other corporate purposes.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 593,
@@ -89348,33 +89463,6 @@ const dashboardData = {
     "net_worth": "$377.0M"
   },
   {
-    "id": 572,
-    "name": "Erik Bernhardsson",
-    "slug": "erik-bernhardsson",
-    "bio": "CEO and co-founder of Modal. He previously worked at Spotify and Better.com and now leads a serverless AI infrastructure platform.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-22 19:00:30",
-    "last_episode_title": "Why AI Compute Comes in Rectangles \u2014 Erik Bernhardsson, Modal CEO",
-    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
-    "last_episode_date": "2026-10-22",
-    "mention_score": 1,
-    "mention_score_decayed": 0.22,
-    "last_main_idea": "Modal\u2019s core claim is that elastic, pooled compute provisioning beats fixed GPU capacity contracts for bursty AI workloads, and its sandbox business is already becoming a major revenue driver.",
-    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-10-22 \u2022 Why AI Compute Comes in Rectangles \u2014 Erik Bernhardsson, Modal CEO",
-    "last_proof_snippet": "Warm welcome to Basil Chatha, our newest cohost from the Forward Deployed side of the AI Engineering world!",
-    "supporting_takeaway": "Bernhardsson describes Modal\u2019s thesis as \"duration transformation\": aggregate many customers\u2019 demand and elastically allocate capacity underneath.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 183,
     "name": "Aaron Levie",
     "slug": "aaron-levy",
@@ -89433,6 +89521,33 @@ const dashboardData = {
       ]
     },
     "net_worth": null
+  },
+  {
+    "id": 572,
+    "name": "Erik Bernhardsson",
+    "slug": "erik-bernhardsson",
+    "bio": "CEO and co-founder of Modal. He previously worked at Spotify and Better.com and now leads a serverless AI infrastructure platform.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-22 19:00:30",
+    "last_episode_title": "Why AI Compute Comes in Rectangles \u2014 Erik Bernhardsson, Modal CEO",
+    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
+    "last_episode_date": "2026-10-22",
+    "mention_score": 1,
+    "mention_score_decayed": 0.21,
+    "last_main_idea": "Modal\u2019s core claim is that elastic, pooled compute provisioning beats fixed GPU capacity contracts for bursty AI workloads, and its sandbox business is already becoming a major revenue driver.",
+    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-10-22 \u2022 Why AI Compute Comes in Rectangles \u2014 Erik Bernhardsson, Modal CEO",
+    "last_proof_snippet": "Warm welcome to Basil Chatha, our newest cohost from the Forward Deployed side of the AI Engineering world!",
+    "supporting_takeaway": "Bernhardsson describes Modal\u2019s thesis as \"duration transformation\": aggregate many customers\u2019 demand and elastically allocate capacity underneath.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 564,
@@ -89921,33 +90036,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 541,
-    "name": "Yasir Arafat",
-    "slug": "yasir-arafat",
-    "bio": "Co-founder and chief technology officer of Aalo Atomics. He argues nuclear power must be mass-manufactured for AI-era demand and says Aalo can scale costs down while avoiding near-term HALEU dependence.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-15 19:16:47",
-    "last_episode_title": "MacroVoices #554 Yasir Arafat: Mass Manufacturing Nuclear Power Plants",
-    "last_podcast_name": "Macro Voices",
-    "last_episode_date": "2026-10-15",
-    "mention_score": 1,
-    "mention_score_decayed": 0.19,
-    "last_main_idea": "Aalo Atomics\u2019 investable claim is that factory-built nuclear reactors can reach coal/gas-competitive economics within a few production ramps while avoiding near-term HALEU dependence.",
-    "last_proof_cite": "Macro Voices \u2022 2026-10-15 \u2022 MacroVoices #554 Yasir Arafat: Mass Manufacturing Nuclear Power Plants",
-    "last_proof_snippet": "There's not a matter of whether or not we want to transition to nuclear, it's a matter of when. Because if you compare those same numbers with oil and gas, oil and gas will only last us 50 more years worldwide to run civilization.",
-    "supporting_takeaway": "Yasir Arafat said Aalo Atomics wants to move from one-off reactors to 100 reactors per year from its first factory, implying about 1 GW/year of capacity.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 230,
     "name": "Jared Isaacman",
     "slug": "jared-isaacman",
@@ -90007,6 +90095,33 @@ const dashboardData = {
       ]
     },
     "net_worth": "$1.40B"
+  },
+  {
+    "id": 541,
+    "name": "Yasir Arafat",
+    "slug": "yasir-arafat",
+    "bio": "Co-founder and chief technology officer of Aalo Atomics. He argues nuclear power must be mass-manufactured for AI-era demand and says Aalo can scale costs down while avoiding near-term HALEU dependence.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-15 19:16:47",
+    "last_episode_title": "MacroVoices #554 Yasir Arafat: Mass Manufacturing Nuclear Power Plants",
+    "last_podcast_name": "Macro Voices",
+    "last_episode_date": "2026-10-15",
+    "mention_score": 1,
+    "mention_score_decayed": 0.18,
+    "last_main_idea": "Aalo Atomics\u2019 investable claim is that factory-built nuclear reactors can reach coal/gas-competitive economics within a few production ramps while avoiding near-term HALEU dependence.",
+    "last_proof_cite": "Macro Voices \u2022 2026-10-15 \u2022 MacroVoices #554 Yasir Arafat: Mass Manufacturing Nuclear Power Plants",
+    "last_proof_snippet": "There's not a matter of whether or not we want to transition to nuclear, it's a matter of when. Because if you compare those same numbers with oil and gas, oil and gas will only last us 50 more years worldwide to run civilization.",
+    "supporting_takeaway": "Yasir Arafat said Aalo Atomics wants to move from one-off reactors to 100 reactors per year from its first factory, implying about 1 GW/year of capacity.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 540,
@@ -90508,60 +90623,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 516,
-    "name": "Brent Johnson",
-    "slug": "brent-johnson",
-    "bio": "Founder of Santiago Capital and a long-time macro investor known for the 'dollar milk shake' framework. He focuses on global dollar demand, sovereign debt dynamics, gold, and policy coordination.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-08 19:10:11",
-    "last_episode_title": "MacroVoices #553 Brent Johnson: Disparate Housewives",
-    "last_podcast_name": "Macro Voices",
-    "last_episode_date": "2026-10-08",
-    "mention_score": 1,
-    "mention_score_decayed": 0.16,
-    "last_main_idea": "The episode\u2019s core claim is that structural global dollar demand can keep the US dollar and US rates elevated even under stress, while policy tools and gold revaluation remain underappreciated.",
-    "last_proof_cite": "Macro Voices \u2022 2026-10-08 \u2022 MacroVoices #553 Brent Johnson: Disparate Housewives",
-    "last_proof_snippet": "I've been doing this for 26 years now, and for 25 of the 26 years, I've been hearing that the Fed is out of bullets. And my point to people is that they have a lot more bullets than you can possibly imagine.",
-    "supporting_takeaway": "Brent Johnson argued the Fed is not truly independent in practice, only autonomous, and said that distinction matters more in a geopolitical competition with China.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 515,
-    "name": "Stacy Rasgon",
-    "slug": "stacy-rasgon",
-    "bio": "Managing director and senior analyst of U.S. semiconductors and semiconductor capital equipment at Bernstein Research.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-08 19:09:01",
-    "last_episode_title": "Stacy Rasgon: \u201cDemand Is Off The Charts\u201d in Semiconductors\u2026 And Set To Double Again Soon",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-10-08",
-    "mention_score": 1,
-    "mention_score_decayed": 0.16,
-    "last_main_idea": "Semiconductor fundamentals and AI capex are still rising, while physical bottlenecks and HBM supply constraints support a prolonged equipment upcycle.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-10-08 \u2022 Stacy Rasgon: \u201cDemand Is Off The Charts\u201d in Semiconductors\u2026 And Set To Double Again Soon",
-    "last_proof_snippet": "Right now, however, their order of visibility is very, very strong. And again, it seems to be strengthening regardless of who you're talking to in which part of the industry that they're in.",
-    "supporting_takeaway": "Rasgon argues that forward earnings estimates have still been rising since June, so he does not think semiconductors are at an earnings-driven inflection yet.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 148,
     "name": "Matt Barrie",
     "slug": "matt-barry",
@@ -90620,6 +90681,60 @@ const dashboardData = {
       ]
     },
     "net_worth": null
+  },
+  {
+    "id": 516,
+    "name": "Brent Johnson",
+    "slug": "brent-johnson",
+    "bio": "Founder of Santiago Capital and a long-time macro investor known for the 'dollar milk shake' framework. He focuses on global dollar demand, sovereign debt dynamics, gold, and policy coordination.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-08 19:10:11",
+    "last_episode_title": "MacroVoices #553 Brent Johnson: Disparate Housewives",
+    "last_podcast_name": "Macro Voices",
+    "last_episode_date": "2026-10-08",
+    "mention_score": 1,
+    "mention_score_decayed": 0.15,
+    "last_main_idea": "The episode\u2019s core claim is that structural global dollar demand can keep the US dollar and US rates elevated even under stress, while policy tools and gold revaluation remain underappreciated.",
+    "last_proof_cite": "Macro Voices \u2022 2026-10-08 \u2022 MacroVoices #553 Brent Johnson: Disparate Housewives",
+    "last_proof_snippet": "I've been doing this for 26 years now, and for 25 of the 26 years, I've been hearing that the Fed is out of bullets. And my point to people is that they have a lot more bullets than you can possibly imagine.",
+    "supporting_takeaway": "Brent Johnson argued the Fed is not truly independent in practice, only autonomous, and said that distinction matters more in a geopolitical competition with China.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 515,
+    "name": "Stacy Rasgon",
+    "slug": "stacy-rasgon",
+    "bio": "Managing director and senior analyst of U.S. semiconductors and semiconductor capital equipment at Bernstein Research.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-08 19:09:01",
+    "last_episode_title": "Stacy Rasgon: \u201cDemand Is Off The Charts\u201d in Semiconductors\u2026 And Set To Double Again Soon",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-10-08",
+    "mention_score": 1,
+    "mention_score_decayed": 0.15,
+    "last_main_idea": "Semiconductor fundamentals and AI capex are still rising, while physical bottlenecks and HBM supply constraints support a prolonged equipment upcycle.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-10-08 \u2022 Stacy Rasgon: \u201cDemand Is Off The Charts\u201d in Semiconductors\u2026 And Set To Double Again Soon",
+    "last_proof_snippet": "Right now, however, their order of visibility is very, very strong. And again, it seems to be strengthening regardless of who you're talking to in which part of the industry that they're in.",
+    "supporting_takeaway": "Rasgon argues that forward earnings estimates have still been rising since June, so he does not think semiconductors are at an earnings-driven inflection yet.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 514,
@@ -92365,7 +92480,7 @@ const dashboardData = {
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-09-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.1,
+    "mention_score_decayed": 0.09,
     "last_main_idea": "The Federal Reserve's credibility is eroding, leading to increased market volatility.",
     "last_proof_cite": "Macro Voices \u2022 2026-09-17 \u2022 MacroVoices #550 Harley Bassman: In FED We Trust",
     "last_proof_snippet": "What's going on in my view is we have a lack of trust in the government. In a lot of our institutions, and maybe about the Fed, which really important here is the Fed needs to go and regain the trust of the market.",
@@ -101495,7 +101610,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-05-12",
     "mention_score": 1,
-    "mention_score_decayed": 0.01,
+    "mention_score_decayed": 0.0,
     "last_main_idea": "Diversify investments within private credit to mitigate concentration risks associated with direct lending.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-05-12 \u2022 Lending Where the Banks Won\u2019t Go: What\u2019s Fueling Europe\u2019s Growing Real Estate Private Credit Market?",
     "last_proof_snippet": "",
@@ -101807,7 +101922,7 @@ const dashboardData = {
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-10-22",
     "mention_score": 2,
-    "mention_score_decayed": 0.44,
+    "mention_score_decayed": 0.42,
     "last_main_idea": "France is a possible sovereign-style stress case: a ~44%-of-GDP tax burden, deficits near 5% of GDP and foreign-held debt could cascade into European banks and insurers.",
     "last_proof_cite": "Macro Voices \u2022 2026-10-22 \u2022 MacroVoices #554 Dr. Anas Alhajji + Louis-Vincent Gave: Developing Crises in Middle-East and France",
     "last_proof_snippet": "France total tax receipts account for roughly 44% of GDP.",
@@ -104505,7 +104620,7 @@ const dashboardData = {
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-10-22",
     "mention_score": 3,
-    "mention_score_decayed": 0.66,
+    "mention_score_decayed": 0.63,
     "last_main_idea": "The \u201cthree seas\u201d energy shock is mainly a refinery-products crisis: crude moves, but only 25% to 35% of pre-crisis product flows are moving, keeping crack spreads elevated.",
     "last_proof_cite": "Macro Voices \u2022 2026-10-22 \u2022 MacroVoices #554 Dr. Anas Alhajji + Louis-Vincent Gave: Developing Crises in Middle-East and France",
     "last_proof_snippet": "When we talk about the three seas crisis, we are talking about the Gulf War talk about the Red Sea and we are also talking about the Black Sea. This has changed energy markets forever.",
