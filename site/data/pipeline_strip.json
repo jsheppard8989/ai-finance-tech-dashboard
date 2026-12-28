@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-27T13:49:15-06:00",
+  "generated_at": "2026-12-27T22:02:18-06:00",
   "as_of_date": "2026-12-27",
   "window": {
     "start": "2026-12-21",
@@ -14,14 +14,13 @@
       "source": "podcast_feeds.txt"
     },
     "scored_week": {
-      "value": 18,
-      "as_of": "2026-12-26T21:29:08-06:00",
+      "value": 17,
+      "as_of": "2026-12-27T21:22:48-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
-        "2026-12-20",
-        "2026-12-26"
-      ],
-      "carried_forward": true
+        "2026-12-21",
+        "2026-12-27"
+      ]
     },
     "summaries_week": {
       "value": 9,
@@ -38,8 +37,8 @@
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 22,
-      "as_of": "2026-12-27T12:16:21-06:00",
+      "value": 23,
+      "as_of": "2026-12-27T13:50:41-06:00",
       "source": "git history of origin/main",
       "window": [
         "2026-12-21",
@@ -56,19 +55,17 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 25",
-      "carried_forward": true
+      "when": "Dec 25"
     },
     "ditka": {
-      "now": "picked 11 episodes this week. Monetary Matters with Jack Farley leads.",
-      "now_as_of": "2026-12-26T21:29:08-06:00",
+      "now": "picked 9 episodes this week. Latent Space: The AI Engineer Podcast leads.",
+      "now_as_of": "2026-12-27T21:22:48-06:00",
       "now_source": "showrunner_scores.json: episodes published in the 7-day window with publish=true",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 26",
-      "carried_forward": true
+      "when": "39m ago"
     },
     "ric": {
       "now": "recap for week of Dec 24 is out.",
@@ -92,14 +89,13 @@
     },
     "gandolf": {
       "now": "completed daily site sweep.",
-      "now_as_of": "2026-12-26T07:00:00-06:00",
+      "now_as_of": "2026-12-27T07:00:00-06:00",
       "now_source": "editor sweep log: latest daily sweep",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 26",
-      "carried_forward": true
+      "when": "today 7:00 AM CT"
     },
     "redteam": {
       "now": "scored 13 episodes. 12 matched Ditka.",
@@ -112,14 +108,14 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1203.",
-      "now_as_of": "2026-12-27T12:16:21-06:00",
+      "now": "shipped #1204.",
+      "now_as_of": "2026-12-27T13:50:41-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "1h ago"
+      "when": "today 1:50 PM CT"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -156,20 +152,20 @@
       "source": "showrunner_scores.json (episode scoring ledger)",
       "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
       "label": "episodes scored (window)",
-      "value": 18,
-      "as_of": "2026-12-26T21:29:08-06:00",
-      "status": "carried_forward",
+      "value": 17,
+      "as_of": "2026-12-27T21:22:48-06:00",
+      "status": "fresh",
       "window": [
-        "2026-12-20",
-        "2026-12-26"
+        "2026-12-21",
+        "2026-12-27"
       ]
     },
     "publishes_week": {
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 22,
-      "as_of": "2026-12-27T12:16:21-06:00",
+      "value": 23,
+      "as_of": "2026-12-27T13:50:41-06:00",
       "status": "fresh",
       "window": [
         "2026-12-21",
