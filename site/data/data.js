@@ -1941,7 +1941,7 @@ const dashboardData = {
         },
         {
           "speaker": "Jared Parker",
-          "quote": "Estimates for how much AI is contributing to GDP growth or somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy."
+          "quote": "Estimates for how much AI is contributing to GDP growth are somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy."
         },
         {
           "speaker": "Jared Parker",
@@ -2985,7 +2985,7 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "The a16z Show",
       "source_date": "2026-12-13",
-      "summary": "Tim Roughgarden argues that P versus NP should not be viewed as a purely doom-and-gloom, zero-sum question. He says AI has already been good at finding new algorithms, and more recently has started helping with lower-bound arguments too, which may matter for how quickly separation problems get resolved. He frames the episode around Russell Impagliazzo\u2019s Five Worlds as a way to reason about whether we get both algorithmic progress and cryptographic security.\n\nRoughgarden\u2019s central \u201cwild and optimistic\u201d idea is that we may get the best of both worlds: computers can solve the tasks we want them to solve, while still failing on the things we do not want them to do, such as breaking cryptography. He emphasizes that even if P equals NP in theory, complexity-theory efficiency allows very high-degree polynomial algorithms, such as N^100, which could be mathematically efficient but practically useless. He also notes that information-theoretic cryptography can remain secure even against unlimited compute, though it changes infrastructure assumptions.\n\nHe walks through Impagliazzo\u2019s worlds: Algorithmica and Juristica on the algorithmic side, then Pessiland, Many crypts, and Cryptomania on the cryptography side. In Many crypts, one-way functions exist and support some cryptography like signatures, but not necessarily public-key encryption; in Cryptomania, public-key encryption and the full cryptographic stack are possible. Roughgarden says the standard slogan that \u201cP = NP implies cryptography is dead\u201d is too simple.\n\nHe also distinguishes classical and quantum threats. Curve-based cryptography is vulnerable to Shor\u2019s discrete log algorithm on sufficiently capable quantum computers, while lattice-based cryptography is expected to remain a major post-quantum candidate. He closes by saying he would be shocked if P = NP led to practically fast algorithms for all NP problems, and that the more realistic future may involve \u201cgalactic algorithms\u201d rather than truly usable attacks.",
+      "summary": "Tim Roughgarden argues that P versus NP should not be viewed as a purely doom-and-gloom, zero-sum question. He says AI has already been good at finding new algorithms, and more recently has started helping with lower-bound arguments too, which may matter for how quickly separation problems get resolved. He frames the episode around Russell Impagliazzo\u2019s Five Worlds as a way to reason about whether we get both algorithmic progress and cryptographic security.\n\nRoughgarden\u2019s central \u201cwild and optimistic\u201d idea is that we may get the best of both worlds: computers can solve the tasks we want them to solve, while still failing on the things we do not want them to do, such as breaking cryptography. He emphasizes that even if P equals NP in theory, complexity-theory efficiency allows very high-degree polynomial algorithms, such as N^100, which could be mathematically efficient but practically useless. He also notes that information-theoretic cryptography can remain secure even against unlimited compute, though it changes infrastructure assumptions.\n\nHe walks through Impagliazzo\u2019s worlds: Algorithmica and Heuristica on the algorithmic side, then Pessiland, Minicrypt, and Cryptomania on the cryptography side. In Minicrypt, one-way functions exist and support some cryptography like signatures, but not necessarily public-key encryption; in Cryptomania, public-key encryption and the full cryptographic stack are possible. Roughgarden says the standard slogan that \u201cP = NP implies cryptography is dead\u201d is too simple.\n\nHe also distinguishes classical and quantum threats. Curve-based cryptography is vulnerable to Shor\u2019s discrete log algorithm on sufficiently capable quantum computers, while lattice-based cryptography is expected to remain a major post-quantum candidate. He closes by saying he would be shocked if P = NP led to practically fast algorithms for all NP problems, and that the more realistic future may involve \u201cgalactic algorithms\u201d rather than truly usable attacks.",
       "key_takeaway": "Tim Roughgarden says AI has been increasingly useful not only for new algorithms but also for lower-bound arguments, which could affect the timeline for P versus NP-type separations.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
@@ -10887,7 +10887,7 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "The a16z Show",
       "source_date": "2026-10-18",
-      "summary": "Mario Martone argues that building AI for housing and healthcare is fundamentally harder than lab benchmarks suggest because small error rates become huge failure counts at production scale. He says a system that is 90% accurate may look good in a paper, but at millions of interactions that remaining 10% is unacceptable for consequential decisions.\n\nHe explains that EliseAI does not rely on LLMs alone. Instead, it combines LLMs with traditional machine learning and other production systems because many problems in its workflows are better handled deterministically or with calibrated models, especially where reliability and reproducibility matter.\n\nMartone also emphasizes voice as a particularly difficult product surface: he says voice systems must complete tens or hundreds of operations in about 1.5 seconds, creating severe software and hardware constraints. He describes EliseAI\u2019s use of internal benchmarks, closed-loop evaluation, and large-scale monitoring across millions of conversations per day to manage these constraints.\n\nOn product roadmap, he says EliseAI has already automated large portions of leasing and maintenance workflows and could continue automating more of the lease journey end-to-end. For full physical repair automation, however, he suggests robotics or human labor will still be needed. He also frames healthcare as a major future opportunity, noting it is about 40% of U.S. GDP and therefore a large but demanding market.",
+      "summary": "Mario Martone argues that building AI for housing and healthcare is fundamentally harder than lab benchmarks suggest because small error rates become huge failure counts at production scale. He says a system that is 90% accurate may look good in a paper, but at millions of interactions that remaining 10% is unacceptable for consequential decisions.\n\nHe explains that EliseAI does not rely on LLMs alone. Instead, it combines LLMs with traditional machine learning and other production systems because many problems in its workflows are better handled deterministically or with calibrated models, especially where reliability and reproducibility matter.\n\nMartone also emphasizes voice as a particularly difficult product surface: he says voice systems must complete tens or hundreds of operations in about 1.5 seconds, creating severe software and hardware constraints. He describes EliseAI\u2019s use of internal benchmarks, closed-loop evaluation, and large-scale monitoring across millions of conversations per day to manage these constraints.\n\nOn product roadmap, he says EliseAI has already automated large portions of leasing and maintenance workflows and could continue automating more of the lease journey end-to-end. For full physical repair automation, however, he suggests robotics or human labor will still be needed. He also frames housing and healthcare as major opportunities, noting the two together are about 40% of U.S. GDP and therefore a large but demanding market.",
       "key_takeaway": "Mario Martone says 90% accuracy is not acceptable in housing and healthcare because at millions of conversations the failure count becomes too large.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
@@ -26981,7 +26981,7 @@ const dashboardData = {
       "first_detected_episode_id": 769,
       "first_detected_speaker": "Jan \u010curn",
       "last_mentioned_episode_id": 825,
-      "last_mentioned_speaker": "Daniel Balsam"
+      "last_mentioned_speaker": null
     },
     {
       "id": 394,
@@ -32071,7 +32071,7 @@ const dashboardData = {
         },
         {
           "speaker": "Jared Parker",
-          "quote": "Estimates for how much AI is contributing to GDP growth or somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy."
+          "quote": "Estimates for how much AI is contributing to GDP growth are somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy."
         },
         {
           "speaker": "Jared Parker",
@@ -33107,7 +33107,7 @@ const dashboardData = {
       "first_detected_episode_id": 769,
       "first_detected_speaker": "Jan \u010curn",
       "last_mentioned_episode_id": 825,
-      "last_mentioned_speaker": "Daniel Balsam",
+      "last_mentioned_speaker": null,
       "novelty_score": 3.0816,
       "overton_score": 3.0816,
       "resonance_pct": 86,
@@ -81735,7 +81735,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-23T12:20:24.719145",
     "updated_at": "2026-12-23 18:20:24",
-    "episode_evidence": "Jared Parker: \"I think we are going to see an uptick in defaults. I think we are going to see more bankruptcies, I think the can kicking on the LME is coming to an end.\"\nJared Parker: \"When we've gone back and looked at prior dislocations, almost in every one of them, you could point to a sector that was driving the opportunity set for investors. So if you think about the dot-com burst, that was led by over-exuberance in technology and telecom.\"\nJared Parker: \"Estimates for how much AI is contributing to GDP growth or somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy.\"\nJared Parker: \"The biggest risk is that everything's fine. The biggest risk is Jensen is exonerated and everyone is happy with the circular financing around AI and people come to work in 2027 with a clean scorecard and start to get excited about the new issue that's coming.\"\nJared Parker: \"I saw a statistic that through August, on average, there was something like 20 issues a month that might have a move of more than 10 points in a day. And since then, it's over 80.\"",
+    "episode_evidence": "Jared Parker: \"I think we are going to see an uptick in defaults. I think we are going to see more bankruptcies, I think the can kicking on the LME is coming to an end.\"\nJared Parker: \"When we've gone back and looked at prior dislocations, almost in every one of them, you could point to a sector that was driving the opportunity set for investors. So if you think about the dot-com burst, that was led by over-exuberance in technology and telecom.\"\nJared Parker: \"Estimates for how much AI is contributing to GDP growth are somewhere between 25 and 40%. And so if we see a pullback in AI-related activity, you'll pull a pretty healthy amount of what's helping GDP out of the economy.\"\nJared Parker: \"The biggest risk is that everything's fine. The biggest risk is Jensen is exonerated and everyone is happy with the circular financing around AI and people come to work in 2027 with a clean scorecard and start to get excited about the new issue that's coming.\"\nJared Parker: \"I saw a statistic that through August, on average, there was something like 20 issues a month that might have a move of more than 10 points in a day. And since then, it's over 80.\"",
     "falsification_tracks": [
       "By 2027-12-31, the US high-yield default rate does not rise by at least 200 bps from the 2024 level; source: Moody's Default Monitor.",
       "By 2027-12-31, less than 40% of the 2027-2029 maturity wall has been refinanced, extended, or amended on non-distressed terms; source: Dealogic maturity database.",
@@ -82010,7 +82010,7 @@ const dashboardData = {
   },
   {
     "id": 1575,
-    "term": "loop transformers",
+    "term": "looped transformers",
     "definition": "Transformer variants that reuse or loop internal layers. Balsam suggests they may improve some safety-related properties but also create new deception and chain-of-thought control risks.",
     "investment_implications": "They could improve reasoning and constitution adherence, but they may also make strategic hiding easier, so they are a key safety tradeoff to watch.",
     "source_type": "auto_extracted",
