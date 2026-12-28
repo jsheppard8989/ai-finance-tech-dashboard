@@ -24313,8 +24313,8 @@
       "term": "CAPS",
       "description": "Katzenberg describes CAPS as a computer animation process that his team built and that was starting to have real value within their own work. It is presented as an early example of technology becoming part of the creative pipeline.",
       "first_detected_date": "2026-12-08",
-      "last_mentioned_date": "2026-12-23",
-      "mention_count": 10,
+      "last_mentioned_date": "2026-12-27",
+      "mention_count": 11,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shows how studio-owned tooling can become a bridge between creative labor and new technology, a useful model for AI workflow products.",
@@ -24323,8 +24323,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 768,
       "first_detected_speaker": "Jeffrey Katzenberg",
-      "last_mentioned_episode_id": 819,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 826,
+      "last_mentioned_speaker": "L\u00e9o-Pierre Trudel"
     },
     {
       "id": 403,
@@ -25105,8 +25105,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-26",
-      "mention_count": 112,
+      "last_mentioned_date": "2026-12-27",
+      "mention_count": 113,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -25115,8 +25115,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 825,
-      "last_mentioned_speaker": "Daniel Balsam"
+      "last_mentioned_episode_id": 826,
+      "last_mentioned_speaker": "L\u00e9o-Pierre Trudel"
     },
     {
       "id": 342,
