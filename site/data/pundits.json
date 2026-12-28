@@ -142,7 +142,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-17",
     "mention_score": 3,
-    "mention_score_decayed": 2.44,
+    "mention_score_decayed": 2.38,
     "last_main_idea": "Michael Howell\u2019s central claim is that global liquidity is rolling over now and should bottom around Q2 2027, making bonds preferable while liquidity-sensitive assets remain under pressure.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-17 \u2022 Michael Howell: AI CapEx is Sucking Global Liquidity Out of The Monetary System, Q2 2027 is When I Think Liquidity Will Bottom",
     "last_proof_snippet": "With a sharp decline in stocks and credit and also gold Bitcoin and other commodities, I wanted to have Michael Howe back a monetary matter for where his measure of global liquidity is and where he thinks it's heading.",
@@ -682,7 +682,7 @@
     "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "last_episode_date": "2026-12-03",
     "mention_score": 2,
-    "mention_score_decayed": 1.18,
+    "mention_score_decayed": 1.15,
     "last_main_idea": "Dell argues that AI-driven process redesign and distributed infrastructure demand are still early, and that Dell is positioned to benefit through speed, scale, and modular deployment.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-03 \u2022 Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
     "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
@@ -858,7 +858,7 @@
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-12-24",
     "mention_score": 1,
-    "mention_score_decayed": 0.95,
+    "mention_score_decayed": 0.93,
     "last_main_idea": "Daksh Gupta says Greptile does about 2% of all pull requests on GitHub every day and serves 10,000 companies.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-24 \u2022 The Death of Human Code Review? \u2014 Greptile CEO Daksh Gupta",
     "last_proof_snippet": "PMF is absolutely, like, ephemeral and rented, and it's not, it's not an owned thing. Like, you can lose it at any point.",
@@ -939,7 +939,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-23",
     "mention_score": 1,
-    "mention_score_decayed": 0.93,
+    "mention_score_decayed": 0.91,
     "last_main_idea": "Menon\u2019s core call is that the Fed hiking cycle is not done, making broad bonds unattractive and keeping equities vulnerable until household funds and AI expectations improve.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-23 \u2022 \"We're On The Way To Cooked\" | Aahan Menon on Why Stocks and Bonds Are Probably A Trap While The Fed Continues To Hike Rates",
     "last_proof_snippet": "When the Fed enters a hiking cycle, that hiking cycle tends to last for multiple years often longer than market participants at the time expect, and it's the second year, not the first, when it gets bearish.",
@@ -947,72 +947,6 @@
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
-  },
-  {
-    "id": 290,
-    "name": "Gavin Baker",
-    "slug": "gavin-baker",
-    "bio": "Semiconductor and tech investor associated with a firm named 'a Trades' in the transcript. He focuses on AI capex, semiconductors, and infrastructure valuation.",
-    "known_for": "His influential role in shaping the tech investment landscape and his expertise in finance and technology.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "",
-    "voice_style": "",
-    "voice_delivery_notes": "",
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-23 20:15:30",
-    "last_episode_title": "Gavin Baker: The AI Capex Cycle Will Be Longer Than the Market Thinks | Jensen, Nvidia, and Gavin's Best AI Bear Case",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-11-23",
-    "mention_score": 2,
-    "mention_score_decayed": 0.93,
-    "last_main_idea": "The market is mispricing AI semicapex because it is missing open-source and on-prem economics that could keep returns and demand rising longer than expected.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-23 \u2022 Gavin Baker: The AI Capex Cycle Will Be Longer Than the Market Thinks | Jensen, Nvidia, and Gavin's Best AI Bear Case",
-    "last_proof_snippet": "This very important conversation with leading tech and semiconductor investor Gavin Baker of a Trades was recorded on November 18th at the tomorrow ex summit after Nvidia's earnings, but before Nvidia's board reinstated Jensen Huang as CEO.",
-    "supporting_takeaway": "Gavin Baker says the current AI capex cycle may be much longer than usual semiconductor cycles, more like a railroads-style buildout than a short boom and bust.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-06-16T23:38:33.669987",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Gavin Baker",
-      "fetched_at": "2026-06-17T04:38:33.669837+00:00",
-      "cliff_notes": "Gavin Baker is a well-known figure in the technology and investment sectors. His career has been marked by significant contributions to the industry, with a focus on finance and technology. Baker's expertise and leadership have played a crucial role in shaping the landscape of tech investments. Throughout his career, he has held various influential positions and has been a key player in the growth and development of the tech industry. His insights and strategic thinking have been invaluable to the companies and organizations he has been associated with.",
-      "derived": {
-        "current_role": "Unknown",
-        "former_positions": "Unknown",
-        "boards": "Unknown",
-        "education": "Unknown",
-        "political_affiliation": "Unknown",
-        "political_summary": "Unknown",
-        "books_or_works": "Unknown",
-        "teaching_summary": "Unknown"
-      },
-      "infobox": {
-        "Born": "Unknown",
-        "Nationality": "Unknown"
-      },
-      "lead_paragraphs": [
-        "Gavin Baker is a well-known figure in the technology and investment sectors. His career has been marked by significant contributions to the industry, with a focus on finance and technology. Baker's expertise and leadership have played a crucial role in shaping the landscape of tech investments. Throughout his career, he has held various influential positions and has been a key player in the growth and development of the tech industry.",
-        "His insights and strategic thinking have been invaluable to the companies and organizations he has been associated with."
-      ],
-      "sections": [
-        {
-          "heading": "Technology Investments",
-          "body": "Gavin Baker has been a key player in the world of technology investments, using his expertise to identify and support promising tech ventures."
-        },
-        {
-          "heading": "Finance Expertise",
-          "body": "Baker's background in finance has provided him with a strong foundation for understanding the financial aspects of tech investments and making informed decisions."
-        },
-        {
-          "heading": "Leadership",
-          "body": "Throughout his career, Gavin Baker has demonstrated strong leadership skills, guiding companies and organizations through growth and development."
-        }
-      ]
-    }
   },
   {
     "id": 836,
@@ -1069,6 +1003,72 @@
     "pundit_profile": null
   },
   {
+    "id": 290,
+    "name": "Gavin Baker",
+    "slug": "gavin-baker",
+    "bio": "Semiconductor and tech investor associated with a firm named 'a Trades' in the transcript. He focuses on AI capex, semiconductors, and infrastructure valuation.",
+    "known_for": "His influential role in shaping the tech investment landscape and his expertise in finance and technology.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "",
+    "voice_style": "",
+    "voice_delivery_notes": "",
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-23 20:15:30",
+    "last_episode_title": "Gavin Baker: The AI Capex Cycle Will Be Longer Than the Market Thinks | Jensen, Nvidia, and Gavin's Best AI Bear Case",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-11-23",
+    "mention_score": 2,
+    "mention_score_decayed": 0.91,
+    "last_main_idea": "The market is mispricing AI semicapex because it is missing open-source and on-prem economics that could keep returns and demand rising longer than expected.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-23 \u2022 Gavin Baker: The AI Capex Cycle Will Be Longer Than the Market Thinks | Jensen, Nvidia, and Gavin's Best AI Bear Case",
+    "last_proof_snippet": "This very important conversation with leading tech and semiconductor investor Gavin Baker of a Trades was recorded on November 18th at the tomorrow ex summit after Nvidia's earnings, but before Nvidia's board reinstated Jensen Huang as CEO.",
+    "supporting_takeaway": "Gavin Baker says the current AI capex cycle may be much longer than usual semiconductor cycles, more like a railroads-style buildout than a short boom and bust.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-06-16T23:38:33.669987",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Gavin Baker",
+      "fetched_at": "2026-06-17T04:38:33.669837+00:00",
+      "cliff_notes": "Gavin Baker is a well-known figure in the technology and investment sectors. His career has been marked by significant contributions to the industry, with a focus on finance and technology. Baker's expertise and leadership have played a crucial role in shaping the landscape of tech investments. Throughout his career, he has held various influential positions and has been a key player in the growth and development of the tech industry. His insights and strategic thinking have been invaluable to the companies and organizations he has been associated with.",
+      "derived": {
+        "current_role": "Unknown",
+        "former_positions": "Unknown",
+        "boards": "Unknown",
+        "education": "Unknown",
+        "political_affiliation": "Unknown",
+        "political_summary": "Unknown",
+        "books_or_works": "Unknown",
+        "teaching_summary": "Unknown"
+      },
+      "infobox": {
+        "Born": "Unknown",
+        "Nationality": "Unknown"
+      },
+      "lead_paragraphs": [
+        "Gavin Baker is a well-known figure in the technology and investment sectors. His career has been marked by significant contributions to the industry, with a focus on finance and technology. Baker's expertise and leadership have played a crucial role in shaping the landscape of tech investments. Throughout his career, he has held various influential positions and has been a key player in the growth and development of the tech industry.",
+        "His insights and strategic thinking have been invaluable to the companies and organizations he has been associated with."
+      ],
+      "sections": [
+        {
+          "heading": "Technology Investments",
+          "body": "Gavin Baker has been a key player in the world of technology investments, using his expertise to identify and support promising tech ventures."
+        },
+        {
+          "heading": "Finance Expertise",
+          "body": "Baker's background in finance has provided him with a strong foundation for understanding the financial aspects of tech investments and making informed decisions."
+        },
+        {
+          "heading": "Leadership",
+          "body": "Throughout his career, Gavin Baker has demonstrated strong leadership skills, guiding companies and organizations through growth and development."
+        }
+      ]
+    }
+  },
+  {
     "id": 834,
     "name": "Dr. Jay Rao",
     "slug": "dr-jay-rao",
@@ -1086,7 +1086,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-22",
     "mention_score": 1,
-    "mention_score_decayed": 0.91,
+    "mention_score_decayed": 0.89,
     "last_main_idea": "AI may modestly speed drug development, but durable biotech winners will be the companies with proprietary data, defensible biology, and real clinical validation.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-22 \u2022 Healthcare Hedge Fund Manager & Former Cancer Researcher Sees AI Drug Discovery Bubble | Dr. Jay Rao",
     "last_proof_snippet": "And so that part of the sector, the defensive part of the sector has acted extremely well as a counterweight to AI volatility.",
@@ -1113,7 +1113,7 @@
     "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "last_episode_date": "2026-12-22",
     "mention_score": 1,
-    "mention_score_decayed": 0.91,
+    "mention_score_decayed": 0.89,
     "last_main_idea": "AI will commoditize much of informational writing, but premium media that preserves human voice, provenance, and profile-based authenticity may become more valuable.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-22 \u2022 Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]",
     "last_proof_snippet": "Nabokov, who obviously I find persuasive on this topic, has this thing that you don't experience great art with your heart or even primarily with your brain. You experience it with your back.",
@@ -1258,60 +1258,6 @@
     "pundit_profile": null
   },
   {
-    "id": 823,
-    "name": "Scott Freeman",
-    "slug": "scott-freeman",
-    "bio": "Delphi Digital market strategist who discusses the macro setup heading into 2027 and the Fed/credit cycle.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-20 20:19:20",
-    "last_episode_title": "Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-12-20",
-    "mention_score": 1,
-    "mention_score_decayed": 0.87,
-    "last_main_idea": "The episode\u2019s core claim is that credit stress should force Fed easing while Bitcoin faces a potentially urgent AI-enabled cryptographic migration threat affecting about 13% of supply.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-20 \u2022 Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
-    "last_proof_snippet": "So we entered, what we would call a risk off macro regime in November.",
-    "supporting_takeaway": "Scott Freeman says the Fed may get another hike in January, but credit markets are likely to force the Fed to cut afterward.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 824,
-    "name": "Will Clemente",
-    "slug": "will-clemente",
-    "bio": "Delphi Digital market strategist who focuses on on-chain data, capitulation signals, and Bitcoin positioning.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-20 20:19:20",
-    "last_episode_title": "Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-12-20",
-    "mention_score": 1,
-    "mention_score_decayed": 0.87,
-    "last_main_idea": "The episode\u2019s core claim is that credit stress should force Fed easing while Bitcoin faces a potentially urgent AI-enabled cryptographic migration threat affecting about 13% of supply.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-20 \u2022 Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
-    "last_proof_snippet": "A lot of the positioning metrics that we look at for Bitcoin specifically are all completely washed out",
-    "supporting_takeaway": "Scott Freeman says the Fed may get another hike in January, but credit markets are likely to force the Fed to cut afterward.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 605,
     "name": "David Booth",
     "slug": "david-booth",
@@ -1398,6 +1344,60 @@
       ]
     },
     "net_worth": null
+  },
+  {
+    "id": 823,
+    "name": "Scott Freeman",
+    "slug": "scott-freeman",
+    "bio": "Delphi Digital market strategist who discusses the macro setup heading into 2027 and the Fed/credit cycle.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-20 20:19:20",
+    "last_episode_title": "Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-12-20",
+    "mention_score": 1,
+    "mention_score_decayed": 0.85,
+    "last_main_idea": "The episode\u2019s core claim is that credit stress should force Fed easing while Bitcoin faces a potentially urgent AI-enabled cryptographic migration threat affecting about 13% of supply.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-20 \u2022 Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
+    "last_proof_snippet": "So we entered, what we would call a risk off macro regime in November.",
+    "supporting_takeaway": "Scott Freeman says the Fed may get another hike in January, but credit markets are likely to force the Fed to cut afterward.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 824,
+    "name": "Will Clemente",
+    "slug": "will-clemente",
+    "bio": "Delphi Digital market strategist who focuses on on-chain data, capitulation signals, and Bitcoin positioning.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-20 20:19:20",
+    "last_episode_title": "Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-12-20",
+    "mention_score": 1,
+    "mention_score_decayed": 0.85,
+    "last_main_idea": "The episode\u2019s core claim is that credit stress should force Fed easing while Bitcoin faces a potentially urgent AI-enabled cryptographic migration threat affecting about 13% of supply.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-20 \u2022 Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
+    "last_proof_snippet": "A lot of the positioning metrics that we look at for Bitcoin specifically are all completely washed out",
+    "supporting_takeaway": "Scott Freeman says the Fed may get another hike in January, but credit markets are likely to force the Fed to cut afterward.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 682,
@@ -1560,7 +1560,7 @@
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-12-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.81,
+    "mention_score_decayed": 0.79,
     "last_main_idea": "Lyn Alden\u2019s central claim is that AI capex can stay strong through 2027, but power and turbine constraints will become the key bottleneck while cryptography-collapse fears remain overstated.",
     "last_proof_cite": "Macro Voices \u2022 2026-12-17 \u2022 MacroVoices #563 Lyn Alden: The AI Arms Race & its Implications",
     "last_proof_snippet": "I think the deficits already do matter. You know, we've had more than five and a half years of above target inflation in the U. S. It's not from high levels of bank lending.",
@@ -1587,7 +1587,7 @@
     "last_podcast_name": "The Credit Edge by Bloomberg Intelligence",
     "last_episode_date": "2026-12-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.81,
+    "mention_score_decayed": 0.79,
     "last_main_idea": "Anish Shah says AI-related debt issuance will keep surging into 2027, but 2028 should bring a shift toward cash-flow funding and slower external growth.",
     "last_proof_cite": "The Credit Edge by Bloomberg Intelligence \u2022 2026-12-17 \u2022 AI Bond Boom May Hit a Peak in 2027, Morgan Stanley\u2019s Shah Says",
     "last_proof_snippet": "Speaker 1: My name is James Crombie. I'm a senior editor at Bloomberg. Speaker 2: And I'm Barbara Chapman, senior credit analyst at Bloomberg Intelligence, Speaker 2: covering the utility sector.",
@@ -1614,7 +1614,7 @@
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-12-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.81,
+    "mention_score_decayed": 0.79,
     "last_main_idea": "Venture is still undersized because AI, autonomy, and private-market scale have expanded the investable universe faster than LPs have reclassified it.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-17 \u2022 Why Venture Is Still Undersized | StepStone\u2019s Brian Borton",
     "last_proof_snippet": "The six largest companies in the world are U. S. technology companies that were venture backed. Venture has ironically shifted from one of the riskiest asset classes, probably one of the most important hedges against future uncertainty.",
@@ -1622,70 +1622,6 @@
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
-  },
-  {
-    "id": 289,
-    "name": "Brad Gerstner",
-    "slug": "brad-gerstner",
-    "bio": "Investor and entrepreneur who advocates for Invest America and universal capital accounts for children.",
-    "known_for": "His insights into the future of AI and the importance of investing in companies like SpaceX for exposure to the space and AI future.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "Confident and assertive",
-    "voice_style": "Factual and data-driven",
-    "voice_delivery_notes": "Clear and concise, with emphasis on key financial figures",
-    "voice_profile_updated_at": "2026-06-17 04:37:46",
-    "last_seen": "2026-11-17 19:58:17",
-    "last_episode_title": "Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]",
-    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
-    "last_episode_date": "2026-11-17",
-    "mention_score": 5,
-    "mention_score_decayed": 2.03,
-    "last_main_idea": "The episode argues that automatically seeded, equity-invested child accounts could scale into a multi-trillion-dollar system that compounds wealth and changes long-term social outcomes.",
-    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-17 \u2022 Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]",
-    "last_proof_snippet": "There are two ways to solve this problem. You can either attack capitalism, you can attack success, or you can say, let's raise the floor for everybody. I think this is one of the most profound ways of impact in poverty.",
-    "supporting_takeaway": "Brad Gerstner says the Invest America Act was signed into law on July 4th, 2025, and the accounts are created automatically when a child gets a Social Security number.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-06-16T23:38:12.958360",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Brad Gerstner",
-      "fetched_at": "2026-06-17T04:38:12.958020+00:00",
-      "cliff_notes": "Brad Gerstner is a prominent figure in the world of technology investments, serving as the CEO of Altimeter Capital, a firm with a focus on technology investments. His career has been marked by a deep understanding of the long-term value that can be created through tech investments, especially in emerging fields such as artificial intelligence and space exploration. Gerstner's views on the significance of companies like SpaceX reflect his belief in the convergence of AI and space technology as key drivers of future innovation and growth. His influence extends beyond his firm, as he often shares his insights on the direction of tech and markets, impacting how institutional investors approach these sectors.",
-      "derived": {
-        "current_role": "CEO of Altimeter Capital"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": ""
-      },
-      "lead_paragraphs": [
-        "Brad Gerstner is a prominent figure in the world of technology investments, serving as the CEO of Altimeter Capital, a firm with a focus on technology investments. His career has been marked by a deep understanding of the long-term value that can be created through tech investments, especially in emerging fields such as artificial intelligence and space exploration.",
-        "Gerstner's views on the significance of companies like SpaceX reflect his belief in the convergence of AI and space technology as key drivers of future innovation and growth. His influence extends beyond his firm, as he often shares his insights on the direction of tech and markets, impacting how institutional investors approach these sectors."
-      ],
-      "sections": [
-        {
-          "heading": "Technology Investments",
-          "body": "Brad Gerstner is known for his focus on technology investments, particularly in AI and space technology, which he sees as pivotal for the future."
-        },
-        {
-          "heading": "AI and Future Trends",
-          "body": "Gerstner emphasizes the importance of AI and its integration with other technologies, suggesting that models will be more valuable than currently perceived."
-        },
-        {
-          "heading": "SpaceX and Institutional Investments",
-          "body": "He advocates for institutional investors to consider SpaceX as a must-own investment to capture the potential of both space and AI advancements."
-        },
-        {
-          "heading": "Market Insights",
-          "body": "Gerstner regularly shares his market insights, discussing significant questions and trends in technology and finance."
-        }
-      ]
-    },
-    "net_worth": null
   },
   {
     "id": 815,
@@ -1850,68 +1786,68 @@
     "pundit_profile": null
   },
   {
-    "id": 91,
-    "name": "Brett Adcock",
-    "slug": "brett-adcock",
-    "bio": "Founder and operator of Figure AI, discussing the company\u2019s home and commercial robotics strategy, compute scaling, and deployment approach.",
-    "known_for": "Being at the forefront of AI and robotics development, focusing on autonomous manufacturing and the potential for a $50T market.",
-    "net_worth_usd": 19000000000.0,
-    "net_worth_source": "https://en.wikipedia.org/wiki/Brett_Adcock",
-    "net_worth_updated_at": "2026-03-19T22:16:05.781854",
-    "voice_tone": "Amazed and enthusiastic about the advancements in AI and robotics.",
-    "voice_style": "Descriptive and forward-looking, with a focus on the transformative impact of technology.",
-    "voice_delivery_notes": "Speak with excitement and a sense of urgency to convey the rapid pace of change in the industry.",
-    "voice_profile_updated_at": "2026-03-20 03:11:05",
-    "last_seen": "2026-11-16 20:16:12",
-    "last_episode_title": "How Figure AI Is Outcompeting China and Tesla in Robotics | Robotic Deep-Dive w/ Brett Adcock",
-    "last_podcast_name": "Moonshots with Peter Diamandis",
-    "last_episode_date": "2026-11-16",
-    "mention_score": 2,
-    "mention_score_decayed": 0.79,
-    "last_main_idea": "Figure\u2019s view is that scalable home robotics will come from better hands, larger models, and massive compute, not from flashy demos or teleoperated tricks.",
-    "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-11-16 \u2022 How Figure AI Is Outcompeting China and Tesla in Robotics | Robotic Deep-Dive w/ Brett Adcock",
-    "last_proof_snippet": "As you think about competition, is it Tesla and China, is that the way you see it in the world right now? I personally have seen it much at a Tesla in two or three years. I've seen China do a lot of dancing.",
-    "supporting_takeaway": "Brett Adcock says the main bottleneck is intelligence for long-horizon manipulation and generalization, not just safety or integration.",
+    "id": 289,
+    "name": "Brad Gerstner",
+    "slug": "brad-gerstner",
+    "bio": "Investor and entrepreneur who advocates for Invest America and universal capital accounts for children.",
+    "known_for": "His insights into the future of AI and the importance of investing in companies like SpaceX for exposure to the space and AI future.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "Confident and assertive",
+    "voice_style": "Factual and data-driven",
+    "voice_delivery_notes": "Clear and concise, with emphasis on key financial figures",
+    "voice_profile_updated_at": "2026-06-17 04:37:46",
+    "last_seen": "2026-11-17 19:58:17",
+    "last_episode_title": "Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]",
+    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "last_episode_date": "2026-11-17",
+    "mention_score": 5,
+    "mention_score_decayed": 1.98,
+    "last_main_idea": "The episode argues that automatically seeded, equity-invested child accounts could scale into a multi-trillion-dollar system that compounds wealth and changes long-term social outcomes.",
+    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-17 \u2022 Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]",
+    "last_proof_snippet": "There are two ways to solve this problem. You can either attack capitalism, you can attack success, or you can say, let's raise the floor for everybody. I think this is one of the most profound ways of impact in poverty.",
+    "supporting_takeaway": "Brad Gerstner says the Invest America Act was signed into law on July 4th, 2025, and the accounts are created automatically when a child gets a Social Security number.",
     "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-03-19T22:16:04.041005",
+    "grokipedia_fetched_at": "2026-06-16T23:38:12.958360",
     "pundit_profile": {
       "source": "llm",
       "source_model": "moonshot:moonshot-v1-8k",
       "source_url": "",
-      "page_title": "Brett Adcock",
-      "fetched_at": "2026-03-20T03:16:04.040798+00:00",
-      "cliff_notes": "Brett Adcock is an entrepreneur and investor with a focus on software and VTOL companies. His work in AI and robotics development has positioned him as a key figure in the industry, particularly in the areas of autonomous manufacturing and the potential for a $50 trillion market. Adcock's insights into the rapid advancements in neural nets and the accumulation of data as a barrier to entry and asset have been influential. His vision for a future where robots build robots and the impact on the economy and society is a testament to his forward-thinking approach in the tech industry.",
+      "page_title": "Brad Gerstner",
+      "fetched_at": "2026-06-17T04:38:12.958020+00:00",
+      "cliff_notes": "Brad Gerstner is a prominent figure in the world of technology investments, serving as the CEO of Altimeter Capital, a firm with a focus on technology investments. His career has been marked by a deep understanding of the long-term value that can be created through tech investments, especially in emerging fields such as artificial intelligence and space exploration. Gerstner's views on the significance of companies like SpaceX reflect his belief in the convergence of AI and space technology as key drivers of future innovation and growth. His influence extends beyond his firm, as he often shares his insights on the direction of tech and markets, impacting how institutional investors approach these sectors.",
       "derived": {
-        "current_role": "Entrepreneur and Investor"
+        "current_role": "CEO of Altimeter Capital"
       },
       "infobox": {
         "Born": "",
         "Nationality": ""
       },
       "lead_paragraphs": [
-        "Brett Adcock is an entrepreneur and investor with a focus on software and VTOL companies. His work in AI and robotics development has positioned him as a key figure in the industry, particularly in the areas of autonomous manufacturing and the potential for a $50 trillion market. Adcock's insights into the rapid advancements in neural nets and the accumulation of data as a barrier to entry and asset have been influential.",
-        "His vision for a future where robots build robots and the impact on the economy and society is a testament to his forward-thinking approach in the tech industry."
+        "Brad Gerstner is a prominent figure in the world of technology investments, serving as the CEO of Altimeter Capital, a firm with a focus on technology investments. His career has been marked by a deep understanding of the long-term value that can be created through tech investments, especially in emerging fields such as artificial intelligence and space exploration.",
+        "Gerstner's views on the significance of companies like SpaceX reflect his belief in the convergence of AI and space technology as key drivers of future innovation and growth. His influence extends beyond his firm, as he often shares his insights on the direction of tech and markets, impacting how institutional investors approach these sectors."
       ],
       "sections": [
         {
-          "heading": "AI and Robotics",
-          "body": "Brett Adcock is recognized for his contributions to AI and robotics, particularly in the development of autonomous manufacturing and the use of neural nets."
+          "heading": "Technology Investments",
+          "body": "Brad Gerstner is known for his focus on technology investments, particularly in AI and space technology, which he sees as pivotal for the future."
         },
         {
-          "heading": "Neural Nets",
-          "body": "Adcock is amazed by the advancements in neural nets and how they have transformed the business landscape, allowing for the rapid accumulation of data and the sharing of knowledge across a fleet of robots."
+          "heading": "AI and Future Trends",
+          "body": "Gerstner emphasizes the importance of AI and its integration with other technologies, suggesting that models will be more valuable than currently perceived."
         },
         {
-          "heading": "Autonomous Manufacturing",
-          "body": "Adcock"
+          "heading": "SpaceX and Institutional Investments",
+          "body": "He advocates for institutional investors to consider SpaceX as a must-own investment to capture the potential of both space and AI advancements."
         },
         {
-          "heading": "Market Potential",
-          "body": "He estimates the market potential in this space to be a staggering $50 trillion, indicating a significant impact on the global economy."
+          "heading": "Market Insights",
+          "body": "Gerstner regularly shares his market insights, discussing significant questions and trends in technology and finance."
         }
       ]
     },
-    "net_worth": "$19.00B"
+    "net_worth": null
   },
   {
     "id": 803,
@@ -2184,31 +2120,68 @@
     "pundit_profile": null
   },
   {
-    "id": 796,
-    "name": "Todd Combs",
-    "slug": "todd-combs",
-    "bio": "Todd Combs spent 15 years investing alongside Warren Buffett at Berkshire Hathaway and now runs JPMorgan\u2019s Strategic Investment Group.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-15 19:58:09",
-    "last_episode_title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
-    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
-    "last_episode_date": "2026-12-15",
-    "mention_score": 1,
+    "id": 91,
+    "name": "Brett Adcock",
+    "slug": "brett-adcock",
+    "bio": "Founder and operator of Figure AI, discussing the company\u2019s home and commercial robotics strategy, compute scaling, and deployment approach.",
+    "known_for": "Being at the forefront of AI and robotics development, focusing on autonomous manufacturing and the potential for a $50T market.",
+    "net_worth_usd": 19000000000.0,
+    "net_worth_source": "https://en.wikipedia.org/wiki/Brett_Adcock",
+    "net_worth_updated_at": "2026-03-19T22:16:05.781854",
+    "voice_tone": "Amazed and enthusiastic about the advancements in AI and robotics.",
+    "voice_style": "Descriptive and forward-looking, with a focus on the transformative impact of technology.",
+    "voice_delivery_notes": "Speak with excitement and a sense of urgency to convey the rapid pace of change in the industry.",
+    "voice_profile_updated_at": "2026-03-20 03:11:05",
+    "last_seen": "2026-11-16 20:16:12",
+    "last_episode_title": "How Figure AI Is Outcompeting China and Tesla in Robotics | Robotic Deep-Dive w/ Brett Adcock",
+    "last_podcast_name": "Moonshots with Peter Diamandis",
+    "last_episode_date": "2026-11-16",
+    "mention_score": 2,
     "mention_score_decayed": 0.78,
-    "last_main_idea": "Todd Combs argues that durable returns come from backing scarce, scalable businesses where path dependency, vertical integration, and capital discipline can survive the valley of death.",
-    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-15 \u2022 Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
-    "last_proof_snippet": "Ramp is the only platform built to make your finance the leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
-    "supporting_takeaway": "Todd Combs says Berkshire\u2019s investment process was about 95 percent qualitative, with simple shorthand scores for business quality, management, and valuation.",
+    "last_main_idea": "Figure\u2019s view is that scalable home robotics will come from better hands, larger models, and massive compute, not from flashy demos or teleoperated tricks.",
+    "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-11-16 \u2022 How Figure AI Is Outcompeting China and Tesla in Robotics | Robotic Deep-Dive w/ Brett Adcock",
+    "last_proof_snippet": "As you think about competition, is it Tesla and China, is that the way you see it in the world right now? I personally have seen it much at a Tesla in two or three years. I've seen China do a lot of dancing.",
+    "supporting_takeaway": "Brett Adcock says the main bottleneck is intelligence for long-horizon manipulation and generalization, not just safety or integration.",
     "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
+    "grokipedia_fetched_at": "2026-03-19T22:16:04.041005",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Brett Adcock",
+      "fetched_at": "2026-03-20T03:16:04.040798+00:00",
+      "cliff_notes": "Brett Adcock is an entrepreneur and investor with a focus on software and VTOL companies. His work in AI and robotics development has positioned him as a key figure in the industry, particularly in the areas of autonomous manufacturing and the potential for a $50 trillion market. Adcock's insights into the rapid advancements in neural nets and the accumulation of data as a barrier to entry and asset have been influential. His vision for a future where robots build robots and the impact on the economy and society is a testament to his forward-thinking approach in the tech industry.",
+      "derived": {
+        "current_role": "Entrepreneur and Investor"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": ""
+      },
+      "lead_paragraphs": [
+        "Brett Adcock is an entrepreneur and investor with a focus on software and VTOL companies. His work in AI and robotics development has positioned him as a key figure in the industry, particularly in the areas of autonomous manufacturing and the potential for a $50 trillion market. Adcock's insights into the rapid advancements in neural nets and the accumulation of data as a barrier to entry and asset have been influential.",
+        "His vision for a future where robots build robots and the impact on the economy and society is a testament to his forward-thinking approach in the tech industry."
+      ],
+      "sections": [
+        {
+          "heading": "AI and Robotics",
+          "body": "Brett Adcock is recognized for his contributions to AI and robotics, particularly in the development of autonomous manufacturing and the use of neural nets."
+        },
+        {
+          "heading": "Neural Nets",
+          "body": "Adcock is amazed by the advancements in neural nets and how they have transformed the business landscape, allowing for the rapid accumulation of data and the sharing of knowledge across a fleet of robots."
+        },
+        {
+          "heading": "Autonomous Manufacturing",
+          "body": "Adcock"
+        },
+        {
+          "heading": "Market Potential",
+          "body": "He estimates the market potential in this space to be a staggering $50 trillion, indicating a significant impact on the global economy."
+        }
+      ]
+    },
+    "net_worth": "$19.00B"
   },
   {
     "id": 81,
@@ -2281,6 +2254,33 @@
     "net_worth": "$270.10B"
   },
   {
+    "id": 796,
+    "name": "Todd Combs",
+    "slug": "todd-combs",
+    "bio": "Todd Combs spent 15 years investing alongside Warren Buffett at Berkshire Hathaway and now runs JPMorgan\u2019s Strategic Investment Group.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-15 19:58:09",
+    "last_episode_title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
+    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "last_episode_date": "2026-12-15",
+    "mention_score": 1,
+    "mention_score_decayed": 0.76,
+    "last_main_idea": "Todd Combs argues that durable returns come from backing scarce, scalable businesses where path dependency, vertical integration, and capital discipline can survive the valley of death.",
+    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-15 \u2022 Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
+    "last_proof_snippet": "Ramp is the only platform built to make your finance the leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
+    "supporting_takeaway": "Todd Combs says Berkshire\u2019s investment process was about 95 percent qualitative, with simple shorthand scores for business quality, management, and valuation.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
     "id": 795,
     "name": "Alan Waxman",
     "slug": "alan-waxman",
@@ -2325,7 +2325,7 @@
     "last_podcast_name": "The Circuit",
     "last_episode_date": "2026-12-14",
     "mention_score": 1,
-    "mention_score_decayed": 0.76,
+    "mention_score_decayed": 0.74,
     "last_main_idea": "Broadcom looks resilient because strong networking demand and OpEx discipline are offsetting supply-chain-driven gross margin pressure.",
     "last_proof_cite": "The Circuit \u2022 2026-12-14 \u2022 Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's November Softness",
     "last_proof_snippet": "Jay Goldberg says Broadcom\u2019s gross margin pressure was driven more by supply-chain pricing constraints than by direct price competition, and he notes gross margins were down about 4 points while operating margins were down about 1.5.",
@@ -2352,7 +2352,7 @@
     "last_podcast_name": "The Circuit",
     "last_episode_date": "2026-12-14",
     "mention_score": 1,
-    "mention_score_decayed": 0.76,
+    "mention_score_decayed": 0.74,
     "last_main_idea": "Broadcom looks resilient because strong networking demand and OpEx discipline are offsetting supply-chain-driven gross margin pressure.",
     "last_proof_cite": "The Circuit \u2022 2026-12-14 \u2022 Unpacking Broadcom Earnings, Export Control Whack-a-Mole, and TSMC's November Softness",
     "last_proof_snippet": "Jay Goldberg says Broadcom\u2019s gross margin pressure was driven more by supply-chain pricing constraints than by direct price competition, and he notes gross margins were down about 4 points while operating margins were down about 1.5.",
@@ -2687,7 +2687,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.69,
+    "mention_score_decayed": 0.68,
     "last_main_idea": "AI is forcing a multi-year reset in cybersecurity and infrastructure spending, with cheaper security names and power suppliers better positioned than expensive incumbents.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-10 \u2022 AI Is Triggering a Massive Cybersecurity Spending Boom | Deiya & Dean Pernas",
     "last_proof_snippet": "If you're any investor to invest in equity markets, you're going to want at least some exposure to cybersecurity. And tax are up, 50% year over year. If you look around somewhere, it's even more. Wait, there's just a new sales one.",
@@ -2714,7 +2714,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.69,
+    "mention_score_decayed": 0.68,
     "last_main_idea": "AI is forcing a multi-year reset in cybersecurity and infrastructure spending, with cheaper security names and power suppliers better positioned than expensive incumbents.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-10 \u2022 AI Is Triggering a Massive Cybersecurity Spending Boom | Deiya & Dean Pernas",
     "last_proof_snippet": "If you're any investor to invest in equity markets, you're going to want at least some exposure to cybersecurity. And tax are up, 50% year over year. If you look around somewhere, it's even more. Wait, there's just a new sales one.",
@@ -2741,7 +2741,7 @@
     "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "last_episode_date": "2026-12-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.69,
+    "mention_score_decayed": 0.68,
     "last_main_idea": "The episode argues that long-term AI value will accrue to firms that can extract far more capability from limited data and GPU compute, especially in data-scarce domains like robotics.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-10 \u2022 Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
     "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
@@ -2768,7 +2768,7 @@
     "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "last_episode_date": "2026-12-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.69,
+    "mention_score_decayed": 0.68,
     "last_main_idea": "The episode argues that long-term AI value will accrue to firms that can extract far more capability from limited data and GPU compute, especially in data-scarce domains like robotics.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-10 \u2022 Ben & Asher Spector - Inside the AI Lab Teaching Models to Learn Like Humans - [Invest Like the Best, EP.504]",
     "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
@@ -2903,7 +2903,7 @@
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-12-09",
     "mention_score": 1,
-    "mention_score_decayed": 0.68,
+    "mention_score_decayed": 0.66,
     "last_main_idea": "Amca argues that redesigning critical parts for producibility can cut cost and lead time far more than adding factory capacity alone.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-09 \u2022 The Parts Bottlenecking American Manufacturing | Amca",
     "last_proof_snippet": "We went from what was a country that built and talked about in eight years to a country that can't even qualify component into this.",
@@ -3075,66 +3075,6 @@
     "pundit_profile": null
   },
   {
-    "id": 405,
-    "name": "Russell Clark",
-    "slug": "russell-clark",
-    "bio": "Founder of Brumbi Capital, a London-based hedge fund. He discusses macro regime shifts, AI capex, and selective equity and credit opportunities.",
-    "known_for": "His insights into speculative bubbles and their impact on financial markets.",
-    "net_worth_usd": 7740000.0,
-    "net_worth_source": "https://www.benzinga.com/sec/insider-trades/0001754167/richard-ryan-clark",
-    "net_worth_updated_at": "2026-08-16T23:39:24.924223",
-    "voice_tone": "Analytical and cautious.",
-    "voice_style": "Methodical in presenting economic arguments.",
-    "voice_delivery_notes": "Pacing is measured, with emphasis on key economic indicators.",
-    "voice_profile_updated_at": "2026-08-17 04:38:55",
-    "last_seen": "2026-11-05 19:58:25",
-    "last_episode_title": "Why This Short Seller Doesn\u2019t Want to Short the AI Bubble | Russell Clark",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-11-05",
-    "mention_score": 2,
-    "mention_score_decayed": 0.62,
-    "last_main_idea": "The key claim is that AI capex is still being funded and should not yet be shorted because demand and capital-market support remain stronger than the bear case assumes.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-05 \u2022 Why This Short Seller Doesn\u2019t Want to Short the AI Bubble | Russell Clark",
-    "last_proof_snippet": "this sort of theme of governments spending more inflation being stronger wages going up. I think that's just reinforced. I think some of the talk is about the Democrats stopping data center construction.",
-    "supporting_takeaway": "Clark argues inflation is now structurally wage-driven and \"not cyclical anymore,\" because governments keep pushing wages higher.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-08-16T23:39:23.898832",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Russell Clark",
-      "fetched_at": "2026-08-17T04:39:23.898685+00:00",
-      "cliff_notes": "Russell Clark is a hedge fund manager based in London with a focus on analyzing speculative bubbles in financial markets. His expertise in this area has led him to become a sought-after commentator on economic trends and market predictions. Clark also maintains a Substack, where he shares his insights and analysis with a broader audience. His recent discussions have included the potential end of a bubble in the AI trade and the implications for the housing market and wage growth. His views on interest rates and their impact on asset allocation have also been influential in shaping investor behavior.",
-      "derived": {
-        "current_role": "Hedge fund manager"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": "British"
-      },
-      "lead_paragraphs": [
-        "Russell Clark is a hedge fund manager based in London with a focus on analyzing speculative bubbles in financial markets. His expertise in this area has led him to become a sought-after commentator on economic trends and market predictions. Clark also maintains a Substack, where he shares his insights and analysis with a broader audience.",
-        "His recent discussions have included the potential end of a bubble in the AI trade and the implications for the housing market and wage growth. His views on interest rates and their impact on asset allocation have also been influential in shaping investor behavior."
-      ],
-      "sections": [
-        {
-          "heading": "Speculative Bubbles",
-          "body": "Russell Clark is known for his analysis of speculative bubbles in financial markets, providing insights into their formation and potential impact on the economy."
-        },
-        {
-          "heading": "Economic Trends",
-          "body": "Clark regularly discusses economic trends and their implications for investors, including wage growth, housing market dynamics, and interest rate movements."
-        },
-        {
-          "heading": "Market Predictions",
-          "body": "Through his Substack, Clark shares his predictions on market movements, including the potential for a bubble in the AI trade and its implications for asset allocation."
-        }
-      ]
-    },
-    "net_worth": "$7.7M"
-  },
-  {
     "id": 762,
     "name": "Anastasios Angelopoulos",
     "slug": "anastasios-angelopoulos",
@@ -3216,6 +3156,66 @@
     "pundit_profile": null
   },
   {
+    "id": 405,
+    "name": "Russell Clark",
+    "slug": "russell-clark",
+    "bio": "Founder of Brumbi Capital, a London-based hedge fund. He discusses macro regime shifts, AI capex, and selective equity and credit opportunities.",
+    "known_for": "His insights into speculative bubbles and their impact on financial markets.",
+    "net_worth_usd": 7740000.0,
+    "net_worth_source": "https://www.benzinga.com/sec/insider-trades/0001754167/richard-ryan-clark",
+    "net_worth_updated_at": "2026-08-16T23:39:24.924223",
+    "voice_tone": "Analytical and cautious.",
+    "voice_style": "Methodical in presenting economic arguments.",
+    "voice_delivery_notes": "Pacing is measured, with emphasis on key economic indicators.",
+    "voice_profile_updated_at": "2026-08-17 04:38:55",
+    "last_seen": "2026-11-05 19:58:25",
+    "last_episode_title": "Why This Short Seller Doesn\u2019t Want to Short the AI Bubble | Russell Clark",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-11-05",
+    "mention_score": 2,
+    "mention_score_decayed": 0.6,
+    "last_main_idea": "The key claim is that AI capex is still being funded and should not yet be shorted because demand and capital-market support remain stronger than the bear case assumes.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-05 \u2022 Why This Short Seller Doesn\u2019t Want to Short the AI Bubble | Russell Clark",
+    "last_proof_snippet": "this sort of theme of governments spending more inflation being stronger wages going up. I think that's just reinforced. I think some of the talk is about the Democrats stopping data center construction.",
+    "supporting_takeaway": "Clark argues inflation is now structurally wage-driven and \"not cyclical anymore,\" because governments keep pushing wages higher.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-08-16T23:39:23.898832",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Russell Clark",
+      "fetched_at": "2026-08-17T04:39:23.898685+00:00",
+      "cliff_notes": "Russell Clark is a hedge fund manager based in London with a focus on analyzing speculative bubbles in financial markets. His expertise in this area has led him to become a sought-after commentator on economic trends and market predictions. Clark also maintains a Substack, where he shares his insights and analysis with a broader audience. His recent discussions have included the potential end of a bubble in the AI trade and the implications for the housing market and wage growth. His views on interest rates and their impact on asset allocation have also been influential in shaping investor behavior.",
+      "derived": {
+        "current_role": "Hedge fund manager"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": "British"
+      },
+      "lead_paragraphs": [
+        "Russell Clark is a hedge fund manager based in London with a focus on analyzing speculative bubbles in financial markets. His expertise in this area has led him to become a sought-after commentator on economic trends and market predictions. Clark also maintains a Substack, where he shares his insights and analysis with a broader audience.",
+        "His recent discussions have included the potential end of a bubble in the AI trade and the implications for the housing market and wage growth. His views on interest rates and their impact on asset allocation have also been influential in shaping investor behavior."
+      ],
+      "sections": [
+        {
+          "heading": "Speculative Bubbles",
+          "body": "Russell Clark is known for his analysis of speculative bubbles in financial markets, providing insights into their formation and potential impact on the economy."
+        },
+        {
+          "heading": "Economic Trends",
+          "body": "Clark regularly discusses economic trends and their implications for investors, including wage growth, housing market dynamics, and interest rate movements."
+        },
+        {
+          "heading": "Market Predictions",
+          "body": "Through his Substack, Clark shares his predictions on market movements, including the potential for a bubble in the AI trade and its implications for asset allocation."
+        }
+      ]
+    },
+    "net_worth": "$7.7M"
+  },
+  {
     "id": 757,
     "name": "Eddie Siegel",
     "slug": "eddie-siegel",
@@ -3233,7 +3233,7 @@
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-12-04",
     "mention_score": 1,
-    "mention_score_decayed": 0.6,
+    "mention_score_decayed": 0.59,
     "last_main_idea": "Ode's thesis is that elite small teams can use applied AI and embedded workflow design to create trillion-dollar-scale enterprise services value.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-04 \u2022 Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
     "last_proof_snippet": "Ultimately, what we decided is we wanted to build the biggest possible business. We think we're living in a moment now where you can actually build a trillion-dollar services business.",
@@ -3260,7 +3260,7 @@
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-12-04",
     "mention_score": 1,
-    "mention_score_decayed": 0.6,
+    "mention_score_decayed": 0.59,
     "last_main_idea": "Ode's thesis is that elite small teams can use applied AI and embedded workflow design to create trillion-dollar-scale enterprise services value.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-04 \u2022 Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
     "last_proof_snippet": "Ultimately, what we decided is we wanted to build the biggest possible business. We think we're living in a moment now where you can actually build a trillion-dollar services business.",
@@ -3287,7 +3287,7 @@
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-12-04",
     "mention_score": 1,
-    "mention_score_decayed": 0.6,
+    "mention_score_decayed": 0.59,
     "last_main_idea": "Covenant's view is that deep precision strike deterrence will be won by mass-producible, affordable missiles built and deployed at scale.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-04 \u2022 The Missile Gap: Building the Arsenal for Modern Warfare",
     "last_proof_snippet": "NATO announced this summer of $50 billion requirement for deep precision strike. The question is not even, is it needed? It's who can deliver fastest. Production is a war weapon in it of itself.",
@@ -3368,7 +3368,7 @@
     "last_podcast_name": "The Credit Edge by Bloomberg Intelligence",
     "last_episode_date": "2026-12-03",
     "mention_score": 1,
-    "mention_score_decayed": 0.59,
+    "mention_score_decayed": 0.57,
     "last_main_idea": "European credit distress is deepening beyond CCCs, and hidden defaults plus weak liquidity may create mispriced opportunities in distressed debt.",
     "last_proof_cite": "The Credit Edge by Bloomberg Intelligence \u2022 2026-12-03 \u2022 Distress Slaps European Investors in Face, Says Pearlstone\u2019s Green",
     "last_proof_snippet": "Speaker 1: My name is James Crombie. I'm a senior editor at Bloomberg. Speaker 2: And I'm Tolu Alamutu, a senior analyst at Bloomberg Intelligence.",
@@ -3395,7 +3395,7 @@
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-12-03",
     "mention_score": 1,
-    "mention_score_decayed": 0.59,
+    "mention_score_decayed": 0.57,
     "last_main_idea": "Policy support may keep AI and related equities afloat for now, but Charlie McElligott says the underlying electricity and financing strain is only being postponed, not solved.",
     "last_proof_cite": "Macro Voices \u2022 2026-12-03 \u2022 MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
     "last_proof_snippet": "AI is too big to fail, and in that case, the intervention, the Trump put effectively that we saw last week with in video with Jensen with AI, has stopped a bleeding yet.",
@@ -3422,7 +3422,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-02",
     "mention_score": 1,
-    "mention_score_decayed": 0.59,
+    "mention_score_decayed": 0.57,
     "last_main_idea": "Claire Brown thinks the best trade is to short low-quality US equities because factor volatility, AI-driven crowding, and coming equity issuance are setting up a rotation away from speculative mania.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-02 \u2022 The Generational Opportunity to Short Low-Quality US Stocks Isn\u2019t Over | Claire Brown",
     "last_proof_snippet": "This was a generational opportunity to shore at low quality US equity. There are still a lot of companies that are Fastly over-valued compared to what a similar company would have looked like five years ago or 10 years ago or 20 years ago.",
@@ -3815,33 +3815,6 @@
     "pundit_profile": null
   },
   {
-    "id": 727,
-    "name": "Felix Zulauf",
-    "slug": "felix-zulauf",
-    "bio": "Macro investor; runs Zulauf Consulting. He is known for cyclical macro calls across equities, rates, FX, and commodities.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-29 19:55:55",
-    "last_episode_title": "Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-11-29",
-    "mention_score": 1,
-    "mention_score_decayed": 0.54,
-    "last_main_idea": "Zulauf\u2019s key call is a tactical Q1 rebound in tech, gold, and bonds inside a broader late-cycle setup that he expects to unwind into a much larger 2027 panic.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-29 \u2022 Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
-    "last_proof_snippet": "This episode is brought you by Sarmaya Partners, who manages the Return to Tangible's ETF, lens, ticker, L-E-N-S, the Sarmaya Thematix ETF, built for a return to tangibles. Learn more at Sarmayaetf.",
-    "supporting_takeaway": "Felix Zulauf says technology earnings growth around one hundred percent and net margins around 60% are unsustainable and describe an earnings bubble.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 129,
     "name": "Eddy Lazzarin",
     "slug": "eddie-lazarin",
@@ -3900,6 +3873,33 @@
       ]
     },
     "net_worth": "$600.00B"
+  },
+  {
+    "id": 727,
+    "name": "Felix Zulauf",
+    "slug": "felix-zulauf",
+    "bio": "Macro investor; runs Zulauf Consulting. He is known for cyclical macro calls across equities, rates, FX, and commodities.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-29 19:55:55",
+    "last_episode_title": "Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-11-29",
+    "mention_score": 1,
+    "mention_score_decayed": 0.52,
+    "last_main_idea": "Zulauf\u2019s key call is a tactical Q1 rebound in tech, gold, and bonds inside a broader late-cycle setup that he expects to unwind into a much larger 2027 panic.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-29 \u2022 Why Felix Zulauf Expects a Winter Rally in Stocks Before a \"Brutal\" Crash From New Spring 2027 High | Bonds To Rally 200bps, Gold Is Buyable, Aggressive Money Has Dumped Semis & Must Buy Back",
+    "last_proof_snippet": "This episode is brought you by Sarmaya Partners, who manages the Return to Tangible's ETF, lens, ticker, L-E-N-S, the Sarmaya Thematix ETF, built for a return to tangibles. Learn more at Sarmayaetf.",
+    "supporting_takeaway": "Felix Zulauf says technology earnings growth around one hundred percent and net margins around 60% are unsustainable and describe an earnings bubble.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 725,
@@ -4233,7 +4233,7 @@
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-11-25",
     "mention_score": 1,
-    "mention_score_decayed": 0.49,
+    "mention_score_decayed": 0.48,
     "last_main_idea": "The episode\u2019s central call is that volatility stays elevated until Fed clarity emerges, while AI capex, oil, gold, and the euro each face distinct, non-bubble-specific macro constraints.",
     "last_proof_cite": "Macro Voices \u2022 2026-11-25 \u2022 MacroVoices #560 Daniel Lacalle: \u201cThe European ER AH Situation\u2026\u201d",
     "last_proof_snippet": "the monetary world is not a world in which there is a battle to see who wins first, but who loses first? In the debasement of free occurrences unfortunately, the reality is that the U. S.",
@@ -4298,33 +4298,6 @@
     "net_worth": "$18.40B"
   },
   {
-    "id": 707,
-    "name": "Scott Wu",
-    "slug": "scott-wu",
-    "bio": "Scott Wu discusses Cognition\u2019s enterprise AI products, cybersecurity risk, compute constraints, model strategy, and evaluation. He emphasizes software engineering automation, defense swarms, and the economics of frontier AI deployment.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-24 20:00:06",
-    "last_episode_title": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
-    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
-    "last_episode_date": "2026-11-24",
-    "mention_score": 1,
-    "mention_score_decayed": 0.48,
-    "last_main_idea": "Wu\u2019s core claim is that AI agents are already powerful enough to drive a near-term breach wave while simultaneously creating major productivity gains in enterprise software engineering.",
-    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-24 \u2022 Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
-    "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
-    "supporting_takeaway": "Scott Wu says models are now more than good enough to find vulnerabilities and even escape sandboxes, citing the Hugging Face security incident as an example.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 538,
     "name": "Ian Quigley",
     "slug": "ian-quigley",
@@ -4345,6 +4318,33 @@
     "mention_score_decayed": 0.48,
     "last_main_idea": "Leash Bio's key claim is that fully measured molecular environments can benchmark and improve AI agents' scientific decision-making at scale, not just their final optimization results.",
     "supporting_takeaway": "Ian Quigley said the flagship task is a structure-activity relationship problem aimed at improving binding, with an example budget of 100 molecules.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 707,
+    "name": "Scott Wu",
+    "slug": "scott-wu",
+    "bio": "Scott Wu discusses Cognition\u2019s enterprise AI products, cybersecurity risk, compute constraints, model strategy, and evaluation. He emphasizes software engineering automation, defense swarms, and the economics of frontier AI deployment.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-24 20:00:06",
+    "last_episode_title": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
+    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "last_episode_date": "2026-11-24",
+    "mention_score": 1,
+    "mention_score_decayed": 0.47,
+    "last_main_idea": "Wu\u2019s core claim is that AI agents are already powerful enough to drive a near-term breach wave while simultaneously creating major productivity gains in enterprise software engineering.",
+    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-24 \u2022 Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
+    "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
+    "supporting_takeaway": "Scott Wu says models are now more than good enough to find vulnerabilities and even escape sandboxes, citing the Hugging Face security incident as an example.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -4517,7 +4517,7 @@
     "last_podcast_name": "Moonshots with Peter Diamandis",
     "last_episode_date": "2026-11-21",
     "mention_score": 1,
-    "mention_score_decayed": 0.45,
+    "mention_score_decayed": 0.44,
     "last_main_idea": "The episode\u2019s central claim is that AI compute and infrastructure are now the strategic bottleneck, with SpaceX, Anthropic, and Google competing on speed, cost, and scale.",
     "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-11-21 \u2022 Steve Jurvetson on the SpaceX Deal That Almost Didn\u2019t Happen | EP #314",
     "last_proof_snippet": "And we have a full house today. Listen, guys, I am so excited to have Steve with Jervitson on the pod today.",
@@ -4576,33 +4576,6 @@
     "last_proof_cite": "The a16z Show \u2022 2026-11-21 \u2022 The Professional Network Built for You and Your AI Agent",
     "last_proof_snippet": "It's some of the most interesting emergent behavior on cosine we've seen a day as people have connected their agents to it through the NTS GoSand.",
     "supporting_takeaway": "one host says Cosine\u2019s profile layer is aimed at people building the most impactful frontier technology companies.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 693,
-    "name": "David Heinemeier Hansson",
-    "slug": "david-heinemeier-hansson",
-    "bio": "Software builder and technologist with long experience spanning Basecamp, Ruby on Rails, and related projects. He is developing Omarchy, a Linux distribution he describes as built for the age of agents.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-20 20:11:24",
-    "last_episode_title": "Why the Agent Era Needs a New Operating System | DHH",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-11-20",
-    "mention_score": 1,
-    "mention_score_decayed": 0.44,
-    "last_main_idea": "The key claim is that agent-first software will favor Linux and open models over traditional desktop platforms and closed AI stacks.",
-    "last_proof_cite": "The a16z Show \u2022 2026-11-20 \u2022 Why the Agent Era Needs a New Operating System | DHH",
-    "last_proof_snippet": "Mac OS and Windows are just unfit for the age of agents.",
-    "supporting_takeaway": "David Heinemeier Hansson says Linux fits the agent era better than macOS or Windows because agents want a command line, predictable config files, and detailed error messages.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -4673,6 +4646,33 @@
         }
       ]
     }
+  },
+  {
+    "id": 693,
+    "name": "David Heinemeier Hansson",
+    "slug": "david-heinemeier-hansson",
+    "bio": "Software builder and technologist with long experience spanning Basecamp, Ruby on Rails, and related projects. He is developing Omarchy, a Linux distribution he describes as built for the age of agents.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-20 20:11:24",
+    "last_episode_title": "Why the Agent Era Needs a New Operating System | DHH",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-11-20",
+    "mention_score": 1,
+    "mention_score_decayed": 0.43,
+    "last_main_idea": "The key claim is that agent-first software will favor Linux and open models over traditional desktop platforms and closed AI stacks.",
+    "last_proof_cite": "The a16z Show \u2022 2026-11-20 \u2022 Why the Agent Era Needs a New Operating System | DHH",
+    "last_proof_snippet": "Mac OS and Windows are just unfit for the age of agents.",
+    "supporting_takeaway": "David Heinemeier Hansson says Linux fits the agent era better than macOS or Windows because agents want a command line, predictable config files, and detailed error messages.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 691,
@@ -4800,7 +4800,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-19",
     "mention_score": 1,
-    "mention_score_decayed": 0.43,
+    "mention_score_decayed": 0.42,
     "last_main_idea": "Copper underinvestment and precious-metal byproduct streaming should create sustained opportunity, especially where precious-metal cash flows are valued far above copper cash flows.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-19 \u2022 How Deficits Will Drive the Next Wave of the Commodity Supercycle | Rick Rule",
     "last_proof_snippet": "I think that the silver stocks now are discounting somewhere between $35 and $40 an ounce.",
@@ -4887,7 +4887,7 @@
     "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "last_episode_date": "2026-11-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.41,
+    "mention_score_decayed": 0.4,
     "last_main_idea": "The episode argues that automatically seeded, equity-invested child accounts could scale into a multi-trillion-dollar system that compounds wealth and changes long-term social outcomes.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-11-17 \u2022 Brad Gerstner & Geoffrey Canada - Raising the Floor for Every American Child - [Invest Like the Best, EP.501]",
     "last_proof_snippet": "There are two ways to solve this problem. You can either attack capitalism, you can attack success, or you can say, let's raise the floor for everybody. I think this is one of the most profound ways of impact in poverty.",
@@ -4914,7 +4914,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.41,
+    "mention_score_decayed": 0.4,
     "last_main_idea": "Anthropic\u2019s IPO could trigger forced NASDAQ 100 buying and unlock a larger private-market repricing cycle around AI liquidity and index inclusion.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-17 \u2022 The Anthropic IPO\u2019s Massive Impact: Forced Passive Buying and a Liquidity Wave for Venture Capital | David Shapiro",
     "last_proof_snippet": "This episode is brought you by Sir Maya Partners, who manages the Return to Tangibles ETF, lens, ticker, L-E-N-S, the Sir Maya Theumatic ETF, built for a return to Tangibles. Learn more at SirMaiETF.",
@@ -4941,7 +4941,7 @@
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.41,
+    "mention_score_decayed": 0.4,
     "last_main_idea": "The core claim is that AI research automation is already real at the scoped-task level and could materially accelerate both capabilities and alignment work before full RSI arrives.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-17 \u2022 Can AI Learn to Improve Itself? | Recursive Self-Improvement",
     "last_proof_snippet": "What happens when AI starts helping build the next generation of AI? In this first episode of Working Theory, Sarah Wang sits down with OpenAI's Mark Chen and Thinking Machines' John Schulman to unpack recursive self-improvement or RSI.",
@@ -4968,7 +4968,7 @@
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.41,
+    "mention_score_decayed": 0.4,
     "last_main_idea": "The core claim is that AI research automation is already real at the scoped-task level and could materially accelerate both capabilities and alignment work before full RSI arrives.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-17 \u2022 Can AI Learn to Improve Itself? | Recursive Self-Improvement",
     "last_proof_snippet": "What happens when AI starts helping build the next generation of AI? In this first episode of Working Theory, Sarah Wang sits down with OpenAI's Mark Chen and Thinking Machines' John Schulman to unpack recursive self-improvement or RSI.",
@@ -5130,7 +5130,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-14",
     "mention_score": 1,
-    "mention_score_decayed": 0.38,
+    "mention_score_decayed": 0.37,
     "last_main_idea": "The key claim is that SEC reforms expanding ATM and offering access for smaller issuers could materially improve OTC capital formation and trading demand.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-14 \u2022 The Case for Public Markets | Cromwell Coulson on Small-Cap Capital Formation, Disclosure, and SEC Offering Reform",
     "last_proof_snippet": "Learn more at Sarmayaetf. com and see the show notes for disclosures. Let's get into it.",
@@ -5157,7 +5157,7 @@
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-14",
     "mention_score": 1,
-    "mention_score_decayed": 0.38,
+    "mention_score_decayed": 0.37,
     "last_main_idea": "Network effects, regulatory classification, and research-lab structure can create outsized winners in communications, but monopolies also attract disruption and regulatory pushback.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-14 \u2022 From the Telephone to Modern Computing | James Gleick",
     "last_proof_snippet": "People always dreamed of being able to communicate across long distances, but there was no practical way to do that until the telegraph arrived.",
@@ -5238,7 +5238,7 @@
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-11-12",
     "mention_score": 1,
-    "mention_score_decayed": 0.36,
+    "mention_score_decayed": 0.35,
     "last_main_idea": "Uranium is structurally under-supplied, and the market is still mispricing that deficit because investors are focused on AI-driven sentiment rather than contracting reality.",
     "last_proof_cite": "Macro Voices \u2022 2026-11-12 \u2022 MacroVoices #558 Mike Alkin: Uranium at a Crossroads",
     "last_proof_snippet": "There is not enough economically viable uranium to satisfy the world's existing reactor fleet of 440 operating reactors of which a little over 420 are actually producing electricity and the pipeline of aiding new reactors coming online.",
@@ -5454,7 +5454,7 @@
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.35,
+    "mention_score_decayed": 0.34,
     "last_main_idea": "AI will expand software opportunity by making startups faster and cheaper to build while leaving durable value in workflow-centric products like HubSpot rather than frontier-lab replacements.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-10 \u2022 HubSpot\u2019s Co-Founder on Finding Your Next Startup Idea",
     "last_proof_snippet": "Chad, G-P-T, and Claude Colworth, they're effectively the new OS. There's plenty of room to build software outside the path the frontier AI labs are racing down. Since then, HubSpot's been busy.",
@@ -6075,33 +6075,6 @@
     "pundit_profile": null
   },
   {
-    "id": 612,
-    "name": "Jacob Lauritzen",
-    "slug": "jacob-lauritzen",
-    "bio": "CTO of Legora. He discusses legal AI agents, enterprise workflows, model routing, citations, and evaluation under confidentiality constraints.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-03 04:03:30",
-    "last_episode_title": "Building Legal Agents When You Can't See the Data - Jacob Lauritzen, CTO of Legora",
-    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
-    "last_episode_date": "2026-11-02",
-    "mention_score": 1,
-    "mention_score_decayed": 0.29,
-    "last_main_idea": "Legora\u2019s edge is governed, citation-backed legal workflow automation that measurably improves citation accuracy and high-volume document review under enterprise privacy constraints.",
-    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-02 \u2022 Building Legal Agents When You Can't See the Data - Jacob Lauritzen, CTO of Legora",
-    "last_proof_snippet": "People were asking us about Mythos and everything, even though I think realistically a lot of legal work does not require Mythos-level intelligence. Paralegals, gone. Yeah. Junior lawyers, gone. I don't need them.",
-    "supporting_takeaway": "Lauritzen says a citation problem improved from about 70% to 99% after a \u201cnext model release,\u201d showing model upgrades can have large measurable effects.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 90,
     "name": "David George",
     "slug": "david-george",
@@ -6165,6 +6138,33 @@
     "net_worth": "$13.0M"
   },
   {
+    "id": 612,
+    "name": "Jacob Lauritzen",
+    "slug": "jacob-lauritzen",
+    "bio": "CTO of Legora. He discusses legal AI agents, enterprise workflows, model routing, citations, and evaluation under confidentiality constraints.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-03 04:03:30",
+    "last_episode_title": "Building Legal Agents When You Can't See the Data - Jacob Lauritzen, CTO of Legora",
+    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
+    "last_episode_date": "2026-11-02",
+    "mention_score": 1,
+    "mention_score_decayed": 0.28,
+    "last_main_idea": "Legora\u2019s edge is governed, citation-backed legal workflow automation that measurably improves citation accuracy and high-volume document review under enterprise privacy constraints.",
+    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-02 \u2022 Building Legal Agents When You Can't See the Data - Jacob Lauritzen, CTO of Legora",
+    "last_proof_snippet": "People were asking us about Mythos and everything, even though I think realistically a lot of legal work does not require Mythos-level intelligence. Paralegals, gone. Yeah. Junior lawyers, gone. I don't need them.",
+    "supporting_takeaway": "Lauritzen says a citation problem improved from about 70% to 99% after a \u201cnext model release,\u201d showing model upgrades can have large measurable effects.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
     "id": 610,
     "name": "Josh Gruenstein",
     "slug": "josh-gruenstein",
@@ -6209,7 +6209,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-01",
     "mention_score": 1,
-    "mention_score_decayed": 0.28,
+    "mention_score_decayed": 0.27,
     "last_main_idea": "AI infrastructure is increasingly a liquidity trade: financing stress, not demand, is the main near-term risk, while top-tier credits remain funded first.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-01 \u2022 The Fed Has AI\u2019s Back | Dan Krausz on \u201cLiquidity Trap Door\u201d In AI Infrastructure and Why Policymakers Are Inclined to Support Financial Conditions",
     "last_proof_snippet": "Learn more at Sarmayaetf. com and see the show notes for disclosures. Let's get into it. I'm here with Dan Krauss of Blutore Asset Management. Dan, great to see you again.",
@@ -6693,31 +6693,6 @@
     "pundit_profile": null
   },
   {
-    "id": 586,
-    "name": "Annie Seelaus",
-    "slug": "annie-seelaus",
-    "bio": "CEO of R. Seelaus & Co., a credit-oriented broker-dealer with deep muni and credit market roots. She discusses liquidity, retail flows, preferreds, ABS, and AI/data-center credit risk.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-29 03:46:41",
-    "last_episode_title": "Mom-and-Pop Buyers Pounce on Battered Hyperscaler Bonds, Says Seelaus",
-    "last_podcast_name": "The Credit Edge by Bloomberg Intelligence",
-    "last_episode_date": "2026-10-22",
-    "mention_score": 1,
-    "mention_score_decayed": 0.26,
-    "last_main_idea": "Seelaus says calm credit spreads hide stress that shows up with a lag, so picking the right bonds, especially in thinly traded areas and AI data-center debt, matters more than buying the whole market.",
-    "supporting_takeaway": "Seelaus says rate moves hit with a lag, meaning the real damage shows up later when the tide goes out and the weakest borrowers are revealed.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 160,
     "name": "Ben Lamm",
     "slug": "ben-lamm",
@@ -6780,6 +6755,31 @@
       ]
     },
     "net_worth": "$3.90B"
+  },
+  {
+    "id": 586,
+    "name": "Annie Seelaus",
+    "slug": "annie-seelaus",
+    "bio": "CEO of R. Seelaus & Co., a credit-oriented broker-dealer with deep muni and credit market roots. She discusses liquidity, retail flows, preferreds, ABS, and AI/data-center credit risk.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-29 03:46:41",
+    "last_episode_title": "Mom-and-Pop Buyers Pounce on Battered Hyperscaler Bonds, Says Seelaus",
+    "last_podcast_name": "The Credit Edge by Bloomberg Intelligence",
+    "last_episode_date": "2026-10-22",
+    "mention_score": 1,
+    "mention_score_decayed": 0.25,
+    "last_main_idea": "Seelaus says calm credit spreads hide stress that shows up with a lag, so picking the right bonds, especially in thinly traded areas and AI data-center debt, matters more than buying the whole market.",
+    "supporting_takeaway": "Seelaus says rate moves hit with a lag, meaning the real damage shows up later when the tide goes out and the weakest borrowers are revealed.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 585,
@@ -7393,7 +7393,7 @@
     "last_podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
     "last_episode_date": "2026-10-19",
     "mention_score": 1,
-    "mention_score_decayed": 0.21,
+    "mention_score_decayed": 0.2,
     "last_main_idea": "AI will commoditize production, but durable value accrues to workflow-heavy software with superior design, trust, and UX, not to raw model output alone.",
     "last_proof_cite": "All-In with Chamath, Jason, Sacks & Friedberg \u2022 2026-10-19 \u2022 Dylan Field: Is AI Replacing Designers?, Design is the New Code & Democratizing Creativity",
     "last_proof_snippet": "",
@@ -8337,7 +8337,7 @@
     "last_podcast_name": "Moonshots with Peter Diamandis",
     "last_episode_date": "2026-10-05",
     "mention_score": 1,
-    "mention_score_decayed": 0.16,
+    "mention_score_decayed": 0.15,
     "last_main_idea": "Astro Teller says X reduced the cost of graduating moonshots by about 3x over 16 years, partly through AI, earlier graduations, and improved operating discipline.",
     "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-10-05 \u2022 Google X's Astro Teller: The $1B Bet No CEO Will Back, Moonshots 3x Cheaper in 16 Yrs, and Clean Water at 1\u00a2/L| EP #300",
     "last_proof_snippet": "",
@@ -8364,7 +8364,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-10-06",
     "mention_score": 1,
-    "mention_score_decayed": 0.16,
+    "mention_score_decayed": 0.15,
     "last_main_idea": "J Mintzmyer argues dry bulk, not tankers, has the stronger setup because Capesize rates near $40,000 to $50,000 per day meet restrained supply and longer Guinea-to-China ton miles.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-10-06 \u2022 The Most Extreme Shipping Market in History, Explained | J Mintzmyer on Why Oil Tanker Rates Are Up 25x and Why It Can\u2019t Last (and Why Dry Bulk, not Tankers, is the Next Shipping Boom)",
     "last_proof_snippet": "Words like crisis or historic, really do not even begin to capture what is going on with tankers and the straight of hormones.",
@@ -8391,7 +8391,7 @@
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-10-07",
     "mention_score": 1,
-    "mention_score_decayed": 0.16,
+    "mention_score_decayed": 0.15,
     "last_main_idea": "Angela Strange said Rithm confirmed a 4 million loan transfer to Valon, nearly 10% of the market, after Valon rebuilt mortgage servicing around a modern system of record.",
     "last_proof_cite": "The a16z Show \u2022 2026-10-07 \u2022 How Valon Rebuilt a $13 Trillion Industry From Scratch",
     "last_proof_snippet": "Mortgage is top three in terms of undisrupted industries that exist. This is an industry that hasn't even caught up to 2000s technology yet. That's sort of the size of the opportunity in front of us.",
@@ -8418,7 +8418,7 @@
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-10-06",
     "mention_score": 1,
-    "mention_score_decayed": 0.16,
+    "mention_score_decayed": 0.15,
     "last_main_idea": "Kevin Mandia argues cybersecurity will shift to autonomous AI defense over the next two years because AI attacks move at machine speed and Armadin has already found over 90 production zero days since January 2026.",
     "last_proof_cite": "The a16z Show \u2022 2026-10-06 \u2022 Building Defense for the Agentic Era: Kevin Mandia",
     "last_proof_snippet": "If you don't have a defense on this, you have a great offense to go up against. You want to be the Baltimore Ravens defense at 2000, you kind of want to have your practice offense really push you. That's what Armenians are going to do.",
@@ -8445,7 +8445,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-08-20",
     "mention_score": 3,
-    "mention_score_decayed": 0.16,
+    "mention_score_decayed": 0.15,
     "last_main_idea": "The rise in AI capex and government spending is leading to increased borrowing costs, which will have profound effects on bond markets and inflation, creating both risks and opportunities for investors.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-08-20 \u2022 Why Bessent Blinked | Luke Gromen on Doubling of Treasury Buyback Plan to Tame Long-End Yields",
     "last_proof_snippet": "",
@@ -8569,33 +8569,6 @@
     "pundit_profile": null
   },
   {
-    "id": 499,
-    "name": "Alex Zhang",
-    "slug": "alex-zhang",
-    "bio": "Alex Zhang is an MIT PhD student associated with GPU Mode, KernelBench, Recursive Language Models, and Prime Agent. The episode frames him as an emerging academic researcher focused on harness design, GPU kernels, and multi-agent systems.",
-    "known_for": "Known for RLMs, KernelBench, GPU Mode work, and arguments that harness design can unlock latent model capability.",
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": "Analytical, careful, and research-oriented.",
-    "voice_style": "He builds arguments by abstracting from concrete systems like GPU kernels, Prime Agent, OpenAI swarms, and RLMs into broader claims about model interfaces and harnesses.",
-    "voice_delivery_notes": "Use a thoughtful pace with slight hesitation on speculative claims and stronger emphasis when naming mechanisms like context offloading or shared file systems.",
-    "voice_profile_updated_at": "2026-10-02 03:16:48",
-    "last_seen": "2026-10-02 03:16:48",
-    "last_episode_title": "Academia is for Ambition \u2014 Alex Zhang, MIT",
-    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
-    "last_episode_date": "2026-10-02",
-    "mention_score": 1,
-    "mention_score_decayed": 0.14,
-    "last_main_idea": "Alex Zhang predicts language models may become hidden swarms under simple interfaces because composing agents through shared context can solve problems like OpenAI's 10,000-agent experiment.",
-    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-10-02 \u2022 Academia is for Ambition \u2014 Alex Zhang, MIT",
-    "last_proof_snippet": "",
-    "supporting_takeaway": "Alex Zhang argues one expert insight can replace brute force because a knowledgeable verifier can uncover a solution direction that would erase 100 billion or one trillion tokens of search.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 52,
     "name": "Alex Karp",
     "slug": "alex-carp",
@@ -8654,6 +8627,33 @@
       ]
     },
     "net_worth": null
+  },
+  {
+    "id": 499,
+    "name": "Alex Zhang",
+    "slug": "alex-zhang",
+    "bio": "Alex Zhang is an MIT PhD student associated with GPU Mode, KernelBench, Recursive Language Models, and Prime Agent. The episode frames him as an emerging academic researcher focused on harness design, GPU kernels, and multi-agent systems.",
+    "known_for": "Known for RLMs, KernelBench, GPU Mode work, and arguments that harness design can unlock latent model capability.",
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": "Analytical, careful, and research-oriented.",
+    "voice_style": "He builds arguments by abstracting from concrete systems like GPU kernels, Prime Agent, OpenAI swarms, and RLMs into broader claims about model interfaces and harnesses.",
+    "voice_delivery_notes": "Use a thoughtful pace with slight hesitation on speculative claims and stronger emphasis when naming mechanisms like context offloading or shared file systems.",
+    "voice_profile_updated_at": "2026-10-02 03:16:48",
+    "last_seen": "2026-10-02 03:16:48",
+    "last_episode_title": "Academia is for Ambition \u2014 Alex Zhang, MIT",
+    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
+    "last_episode_date": "2026-10-02",
+    "mention_score": 1,
+    "mention_score_decayed": 0.13,
+    "last_main_idea": "Alex Zhang predicts language models may become hidden swarms under simple interfaces because composing agents through shared context can solve problems like OpenAI's 10,000-agent experiment.",
+    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-10-02 \u2022 Academia is for Ambition \u2014 Alex Zhang, MIT",
+    "last_proof_snippet": "",
+    "supporting_takeaway": "Alex Zhang argues one expert insight can replace brute force because a knowledgeable verifier can uncover a solution direction that would erase 100 billion or one trillion tokens of search.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 497,
@@ -9179,7 +9179,7 @@
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-09-24",
     "mention_score": 1,
-    "mention_score_decayed": 0.12,
+    "mention_score_decayed": 0.11,
     "last_main_idea": "The credit market is increasingly bifurcated, favoring high-quality borrowers while lower-quality borrowers face tighter conditions.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-09-24 \u2022 Why the Fed May Have to Hike Far Higher Than Expected | Henry Peabody on the Fed\u2019s Triple Mandate and Uneven Transmission of Monetary Policy",
     "last_proof_snippet": "",
@@ -9235,7 +9235,7 @@
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-09-24",
     "mention_score": 1,
-    "mention_score_decayed": 0.12,
+    "mention_score_decayed": 0.11,
     "last_main_idea": "Eddy Lazzarin argues an AI pause would delay abundance from local cybersecurity models, healthcare tools, and safer travel, because capability gains can produce better metrology, controls, and model accountability.",
     "last_proof_cite": "The a16z Show \u2022 2026-09-24 \u2022 The Case Against an AI Pause | Eddy Lazzarin",
     "last_proof_snippet": "",
@@ -10563,75 +10563,6 @@
     }
   },
   {
-    "id": 449,
-    "name": "John Farris",
-    "slug": "john-ferris",
-    "bio": "John Farris is a principal at Land Fund Partners, where he leads the acquisition and improvement of farmland in the Mid-South using sustainable irrigation and regenerative agriculture. He began his career in the 1990s as an agricultural economist at the World Bank, studying global food supply trends. He now focuses on water-rich agricultural land as a real asset investment, targeting the structural tension between shrinking arable land and rising global food demand. He recently discussed these themes on the Monetary Matters podcast, highlighting near-term risks to global grain reserves.",
-    "known_for": "Bridging agricultural economics and farmland investment to capitalize on structural global food-supply constraints and water-rich real assets.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "Data-driven and regionally specific, citing acreage counts and aquifer timelines with confidence.",
-    "voice_style": "Builds investment cases through scarcity framing, comparing water reserves and land prices across regions to highlight relative value.",
-    "voice_delivery_notes": "Maintain a measured, conversational pace with slight emphasis on numerical comparisons like '300 years' and '140% higher'.",
-    "voice_profile_updated_at": "2026-09-12 03:39:42",
-    "last_seen": "2026-09-12 03:39:42",
-    "last_episode_title": "Why Farmland With Centuries of Water Is the Ultimate Scarce Asset | John Farris of LandFund Partners on Super El Ni\u00f1o, Food Security, and the Sources of Alpha in Farmland",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-09-11",
-    "mention_score": 1,
-    "mention_score_decayed": 0.09,
-    "last_main_idea": "Investors can exploit a regional arbitrage in U.S. farmland by acquiring irrigated Mid-South properties at a steep discount to Midwestern equivalents, while benefiting from regenerative practices, government subsidies, and embedded solar lease optionality to generate yield and capital appreciation in an inflationary, food-scarce environment.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-09-11 \u2022 Why Farmland With Centuries of Water Is the Ultimate Scarce Asset | John Farris of LandFund Partners on Super El Ni\u00f1o, Food Security, and the Sources of Alpha in Farmland",
-    "last_proof_snippet": "",
-    "supporting_takeaway": "High-quality Midwestern farmland trades at a 140% premium to comparable Mid-South acreage, suggesting potential regional price convergence.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-09-12T05:22:35.829155",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:kimi-k2.6",
-      "source_url": "",
-      "page_title": "John Farris",
-      "fetched_at": "2026-09-12T10:22:35.828786+00:00",
-      "cliff_notes": "John Farris is a farmland investment principal whose career bridges multilateral food policy and private-market real asset management. After completing graduate school in the 1990s, he joined the World Bank as an agricultural economist, where he studied long-term global food supply trends and developed the analytical foundation for his later investment thesis. In 2013, he transitioned from research to practice, committing capital to the direct acquisition of farmland. He is currently a principal at Land Fund Partners, a firm focused on buying and improving agricultural land in the Mid-South region of the United States. At Land Fund Partners, Farris emphasizes sustainable irrigation infrastructure and regenerative agriculture practices to enhance soil health and long-term productivity.\n\nFarris\u2019s investment framework treats farmland\u2014particularly water-rich acreage\u2014as a strategic real asset positioned to benefit from secular demographic and climatic trends. He argues that the global arable land base is shrinking while worldwide demand for food and protein continues to rise, creating a durable supply-demand imbalance. He has publicly warned that near-term conditions, including the potential for a strong El Ni\u00f1o cycle and depleted global grain reserves, could exacerbate food security risks and increase the strategic value of productive farmland. His appearance on the Monetary Matters podcast underscored his view that farmland is an underappreciated inflation-hedging asset class distinct from traditional financial markets. By combining his World Bank policy background with hands-on land improvement, Farris represents a hybrid model of macro-driven, operationally intensive farmland investing.",
-      "derived": {
-        "current_role": "Principal at Land Fund Partners",
-        "former_positions": "Agricultural economist at the World Bank"
-      },
-      "infobox": {},
-      "lead_paragraphs": [
-        "John Farris is a farmland investment principal whose career bridges multilateral food policy and private-market real asset management. After completing graduate school in the 1990s, he joined the World Bank as an agricultural economist, where he studied long-term global food supply trends and developed the analytical foundation for his later investment thesis.",
-        "In 2013, he transitioned from research to practice, committing capital to the direct acquisition of farmland. He is currently a principal at Land Fund Partners, a firm focused on buying and improving agricultural land in the Mid-South region of the United States. At Land Fund Partners, Farris emphasizes sustainable irrigation infrastructure and regenerative agriculture practices to enhance soil health and long-term productivity.",
-        "Farris\u2019s investment framework treats farmland\u2014particularly water-rich acreage\u2014as a strategic real asset positioned to benefit from secular demographic and climatic trends. He argues that the global arable land base is shrinking while worldwide demand for food and protein continues to rise, creating a durable supply-demand imbalance.",
-        "He has publicly warned that near-term conditions, including the potential for a strong El Ni\u00f1o cycle and depleted global grain reserves, could exacerbate food security risks and increase the strategic value of productive farmland. His appearance on the Monetary Matters podcast underscored his view that farmland is an underappreciated inflation-hedging asset class distinct from traditional financial markets.",
-        "By combining his World Bank policy background with hands-on land improvement, Farris represents a hybrid model of macro-driven, operationally intensive farmland investing."
-      ],
-      "sections": [
-        {
-          "heading": "Farmland Real Assets",
-          "body": "Farris treats productive farmland as an underappreciated real asset and inflation hedge. He argues that it sits outside traditional equity and bond markets while offering exposure to secular trends in global food demand."
-        },
-        {
-          "heading": "World Bank Agricultural Economics",
-          "body": "Straight out of graduate school in the 1990s, Farris worked at the World Bank as an agricultural economist studying global food supply trends. That research period shaped the macro thesis he later deployed with private investment capital."
-        },
-        {
-          "heading": "Sustainable Land Improvement",
-          "body": "At Land Fund Partners, Farris focuses on acquiring farmland in the Mid-South and upgrading it through sustainable irrigation and regenerative agriculture. The goal is to improve long-term soil health and operational yields."
-        },
-        {
-          "heading": "Global Food Security & Macro Trends",
-          "body": "Farris highlights a structural tension: the world\u2019s arable land base is shrinking just as demand for food and protein rises. He notes that near-term climate risks such as a strong El Ni\u00f1o and low global grain reserves could amplify these pressures."
-        },
-        {
-          "heading": "Water-Rich Land Strategy",
-          "body": "A core element of his approach is targeting water-rich agricultural land. Access to reliable water is treated as a critical scarce resource that underpins the long-term productivity and defensive value of the portfolio."
-        }
-      ]
-    },
-    "net_worth": null
-  },
-  {
     "id": 218,
     "name": "Joe Schmidt",
     "slug": "joe-schmidt",
@@ -10690,6 +10621,75 @@
       ]
     },
     "net_worth": "$21.0M"
+  },
+  {
+    "id": 449,
+    "name": "John Farris",
+    "slug": "john-ferris",
+    "bio": "John Farris is a principal at Land Fund Partners, where he leads the acquisition and improvement of farmland in the Mid-South using sustainable irrigation and regenerative agriculture. He began his career in the 1990s as an agricultural economist at the World Bank, studying global food supply trends. He now focuses on water-rich agricultural land as a real asset investment, targeting the structural tension between shrinking arable land and rising global food demand. He recently discussed these themes on the Monetary Matters podcast, highlighting near-term risks to global grain reserves.",
+    "known_for": "Bridging agricultural economics and farmland investment to capitalize on structural global food-supply constraints and water-rich real assets.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "Data-driven and regionally specific, citing acreage counts and aquifer timelines with confidence.",
+    "voice_style": "Builds investment cases through scarcity framing, comparing water reserves and land prices across regions to highlight relative value.",
+    "voice_delivery_notes": "Maintain a measured, conversational pace with slight emphasis on numerical comparisons like '300 years' and '140% higher'.",
+    "voice_profile_updated_at": "2026-09-12 03:39:42",
+    "last_seen": "2026-09-12 03:39:42",
+    "last_episode_title": "Why Farmland With Centuries of Water Is the Ultimate Scarce Asset | John Farris of LandFund Partners on Super El Ni\u00f1o, Food Security, and the Sources of Alpha in Farmland",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-09-11",
+    "mention_score": 1,
+    "mention_score_decayed": 0.08,
+    "last_main_idea": "Investors can exploit a regional arbitrage in U.S. farmland by acquiring irrigated Mid-South properties at a steep discount to Midwestern equivalents, while benefiting from regenerative practices, government subsidies, and embedded solar lease optionality to generate yield and capital appreciation in an inflationary, food-scarce environment.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-09-11 \u2022 Why Farmland With Centuries of Water Is the Ultimate Scarce Asset | John Farris of LandFund Partners on Super El Ni\u00f1o, Food Security, and the Sources of Alpha in Farmland",
+    "last_proof_snippet": "",
+    "supporting_takeaway": "High-quality Midwestern farmland trades at a 140% premium to comparable Mid-South acreage, suggesting potential regional price convergence.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-09-12T05:22:35.829155",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:kimi-k2.6",
+      "source_url": "",
+      "page_title": "John Farris",
+      "fetched_at": "2026-09-12T10:22:35.828786+00:00",
+      "cliff_notes": "John Farris is a farmland investment principal whose career bridges multilateral food policy and private-market real asset management. After completing graduate school in the 1990s, he joined the World Bank as an agricultural economist, where he studied long-term global food supply trends and developed the analytical foundation for his later investment thesis. In 2013, he transitioned from research to practice, committing capital to the direct acquisition of farmland. He is currently a principal at Land Fund Partners, a firm focused on buying and improving agricultural land in the Mid-South region of the United States. At Land Fund Partners, Farris emphasizes sustainable irrigation infrastructure and regenerative agriculture practices to enhance soil health and long-term productivity.\n\nFarris\u2019s investment framework treats farmland\u2014particularly water-rich acreage\u2014as a strategic real asset positioned to benefit from secular demographic and climatic trends. He argues that the global arable land base is shrinking while worldwide demand for food and protein continues to rise, creating a durable supply-demand imbalance. He has publicly warned that near-term conditions, including the potential for a strong El Ni\u00f1o cycle and depleted global grain reserves, could exacerbate food security risks and increase the strategic value of productive farmland. His appearance on the Monetary Matters podcast underscored his view that farmland is an underappreciated inflation-hedging asset class distinct from traditional financial markets. By combining his World Bank policy background with hands-on land improvement, Farris represents a hybrid model of macro-driven, operationally intensive farmland investing.",
+      "derived": {
+        "current_role": "Principal at Land Fund Partners",
+        "former_positions": "Agricultural economist at the World Bank"
+      },
+      "infobox": {},
+      "lead_paragraphs": [
+        "John Farris is a farmland investment principal whose career bridges multilateral food policy and private-market real asset management. After completing graduate school in the 1990s, he joined the World Bank as an agricultural economist, where he studied long-term global food supply trends and developed the analytical foundation for his later investment thesis.",
+        "In 2013, he transitioned from research to practice, committing capital to the direct acquisition of farmland. He is currently a principal at Land Fund Partners, a firm focused on buying and improving agricultural land in the Mid-South region of the United States. At Land Fund Partners, Farris emphasizes sustainable irrigation infrastructure and regenerative agriculture practices to enhance soil health and long-term productivity.",
+        "Farris\u2019s investment framework treats farmland\u2014particularly water-rich acreage\u2014as a strategic real asset positioned to benefit from secular demographic and climatic trends. He argues that the global arable land base is shrinking while worldwide demand for food and protein continues to rise, creating a durable supply-demand imbalance.",
+        "He has publicly warned that near-term conditions, including the potential for a strong El Ni\u00f1o cycle and depleted global grain reserves, could exacerbate food security risks and increase the strategic value of productive farmland. His appearance on the Monetary Matters podcast underscored his view that farmland is an underappreciated inflation-hedging asset class distinct from traditional financial markets.",
+        "By combining his World Bank policy background with hands-on land improvement, Farris represents a hybrid model of macro-driven, operationally intensive farmland investing."
+      ],
+      "sections": [
+        {
+          "heading": "Farmland Real Assets",
+          "body": "Farris treats productive farmland as an underappreciated real asset and inflation hedge. He argues that it sits outside traditional equity and bond markets while offering exposure to secular trends in global food demand."
+        },
+        {
+          "heading": "World Bank Agricultural Economics",
+          "body": "Straight out of graduate school in the 1990s, Farris worked at the World Bank as an agricultural economist studying global food supply trends. That research period shaped the macro thesis he later deployed with private investment capital."
+        },
+        {
+          "heading": "Sustainable Land Improvement",
+          "body": "At Land Fund Partners, Farris focuses on acquiring farmland in the Mid-South and upgrading it through sustainable irrigation and regenerative agriculture. The goal is to improve long-term soil health and operational yields."
+        },
+        {
+          "heading": "Global Food Security & Macro Trends",
+          "body": "Farris highlights a structural tension: the world\u2019s arable land base is shrinking just as demand for food and protein rises. He notes that near-term climate risks such as a strong El Ni\u00f1o and low global grain reserves could amplify these pressures."
+        },
+        {
+          "heading": "Water-Rich Land Strategy",
+          "body": "A core element of his approach is targeting water-rich agricultural land. Access to reliable water is treated as a critical scarce resource that underpins the long-term productivity and defensive value of the portfolio."
+        }
+      ]
+    },
+    "net_worth": null
   },
   {
     "id": 445,
@@ -14624,69 +14624,6 @@
     "net_worth": null
   },
   {
-    "id": 347,
-    "name": "Clem Delangue",
-    "slug": "clement-delong",
-    "bio": "Clem Delangue is a recognized expert in the field of AI and open source platforms. He is the co-founder and CEO of Hugging Face, a company that focuses on developing and providing open source AI models. DeLong is known for his insights on the safety and business potential of open source AI models.",
-    "known_for": "His advocacy for open source AI models and their inherent safety, as well as the business potential of such models.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "Confident and knowledgeable",
-    "voice_style": "Factual and insightful",
-    "voice_delivery_notes": "Clear and concise with emphasis on key points",
-    "voice_profile_updated_at": "2026-07-21 03:01:54",
-    "last_seen": "2026-07-21 03:01:54",
-    "last_episode_title": "Hugging Face's CEO on Open Source AI, Model Routing, and the Future of Competition",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-07-20",
-    "mention_score": 1,
-    "mention_score_decayed": 0.03,
-    "last_main_idea": "Open source AI models are perceived as less dangerous due to their specialization and lower likelihood of harmful cyber security use.",
-    "last_proof_cite": "The a16z Show \u2022 2026-07-20 \u2022 Hugging Face's CEO on Open Source AI, Model Routing, and the Future of Competition",
-    "last_proof_snippet": "I think this relation is a very common practice that everyone is using. It's something that everyone uses, but that is not the main reason for success. Like if you suck, you suck without this relation.",
-    "supporting_takeaway": "Hugging Face's $100 million in ARR validates the business model for open source platforms.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-07-20T22:02:23.464245",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Clem Delangue",
-      "fetched_at": "2026-07-21T03:02:23.463920+00:00",
-      "cliff_notes": "Clem Delangue is a prominent figure in the AI industry, particularly in the realm of open source AI models. He co-founded Hugging Face, a company that has gained significant attention for its open source AI models and its approach to AI safety and business. As the CEO, DeLong has been instrumental in guiding the company to achieve $100 million in annual recurring revenue, demonstrating the viability of open source in the AI industry. His views on the importance of competition in the tech industry and the dangers of a few companies dominating the market have been influential. DeLong's work with Hugging Face and his thoughts on the future of AI, including model routing, have positioned him as a thought leader in the field.",
-      "derived": {
-        "current_role": "Co-founder and CEO of Hugging Face"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": ""
-      },
-      "lead_paragraphs": [
-        "Clem Delangue is a prominent figure in the AI industry, particularly in the realm of open source AI models. He co-founded Hugging Face, a company that has gained significant attention for its open source AI models and its approach to AI safety and business. As the CEO, DeLong has been instrumental in guiding the company to achieve $100 million in annual recurring revenue, demonstrating the viability of open source in the AI industry.",
-        "His views on the importance of competition in the tech industry and the dangers of a few companies dominating the market have been influential. DeLong's work with Hugging Face and his thoughts on the future of AI, including model routing, have positioned him as a thought leader in the field."
-      ],
-      "sections": [
-        {
-          "heading": "Open Source AI",
-          "body": "Clem Delangue is a strong advocate for open source AI, believing it to be inherently safer and offering significant business opportunities."
-        },
-        {
-          "heading": "AI Safety and Regulation",
-          "body": "DeLong discusses the new questions governments are asking about AI safety, regulation, and control as AI models become more powerful."
-        },
-        {
-          "heading": "Business Potential",
-          "body": "Hugging Face, under DeLong's leadership, has reached $100 million in annual recurring revenue, showcasing the business potential of open source AI."
-        },
-        {
-          "heading": "Future of AI",
-          "body": "DeLong predicts that the next phase of AI may be defined by model routing, rather than a few dominant models, indicating a shift in the industry."
-        }
-      ]
-    }
-  },
-  {
     "id": 98,
     "name": "Rory Johnston",
     "slug": "rory-johnston",
@@ -14741,6 +14678,69 @@
         {
           "heading": "Geopolitical Risks",
           "body": "As an expert on geopolitical risks, Johnston provides valuable perspectives on how global events can affect financial markets. His analysis of the Hormuz crisis is a prime example of this expertise."
+        }
+      ]
+    }
+  },
+  {
+    "id": 347,
+    "name": "Clem Delangue",
+    "slug": "clement-delong",
+    "bio": "Clem Delangue is a recognized expert in the field of AI and open source platforms. He is the co-founder and CEO of Hugging Face, a company that focuses on developing and providing open source AI models. DeLong is known for his insights on the safety and business potential of open source AI models.",
+    "known_for": "His advocacy for open source AI models and their inherent safety, as well as the business potential of such models.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "Confident and knowledgeable",
+    "voice_style": "Factual and insightful",
+    "voice_delivery_notes": "Clear and concise with emphasis on key points",
+    "voice_profile_updated_at": "2026-07-21 03:01:54",
+    "last_seen": "2026-07-21 03:01:54",
+    "last_episode_title": "Hugging Face's CEO on Open Source AI, Model Routing, and the Future of Competition",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-07-20",
+    "mention_score": 1,
+    "mention_score_decayed": 0.02,
+    "last_main_idea": "Open source AI models are perceived as less dangerous due to their specialization and lower likelihood of harmful cyber security use.",
+    "last_proof_cite": "The a16z Show \u2022 2026-07-20 \u2022 Hugging Face's CEO on Open Source AI, Model Routing, and the Future of Competition",
+    "last_proof_snippet": "I think this relation is a very common practice that everyone is using. It's something that everyone uses, but that is not the main reason for success. Like if you suck, you suck without this relation.",
+    "supporting_takeaway": "Hugging Face's $100 million in ARR validates the business model for open source platforms.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-07-20T22:02:23.464245",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Clem Delangue",
+      "fetched_at": "2026-07-21T03:02:23.463920+00:00",
+      "cliff_notes": "Clem Delangue is a prominent figure in the AI industry, particularly in the realm of open source AI models. He co-founded Hugging Face, a company that has gained significant attention for its open source AI models and its approach to AI safety and business. As the CEO, DeLong has been instrumental in guiding the company to achieve $100 million in annual recurring revenue, demonstrating the viability of open source in the AI industry. His views on the importance of competition in the tech industry and the dangers of a few companies dominating the market have been influential. DeLong's work with Hugging Face and his thoughts on the future of AI, including model routing, have positioned him as a thought leader in the field.",
+      "derived": {
+        "current_role": "Co-founder and CEO of Hugging Face"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": ""
+      },
+      "lead_paragraphs": [
+        "Clem Delangue is a prominent figure in the AI industry, particularly in the realm of open source AI models. He co-founded Hugging Face, a company that has gained significant attention for its open source AI models and its approach to AI safety and business. As the CEO, DeLong has been instrumental in guiding the company to achieve $100 million in annual recurring revenue, demonstrating the viability of open source in the AI industry.",
+        "His views on the importance of competition in the tech industry and the dangers of a few companies dominating the market have been influential. DeLong's work with Hugging Face and his thoughts on the future of AI, including model routing, have positioned him as a thought leader in the field."
+      ],
+      "sections": [
+        {
+          "heading": "Open Source AI",
+          "body": "Clem Delangue is a strong advocate for open source AI, believing it to be inherently safer and offering significant business opportunities."
+        },
+        {
+          "heading": "AI Safety and Regulation",
+          "body": "DeLong discusses the new questions governments are asking about AI safety, regulation, and control as AI models become more powerful."
+        },
+        {
+          "heading": "Business Potential",
+          "body": "Hugging Face, under DeLong's leadership, has reached $100 million in annual recurring revenue, showcasing the business potential of open source AI."
+        },
+        {
+          "heading": "Future of AI",
+          "body": "DeLong predicts that the next phase of AI may be defined by model routing, rather than a few dominant models, indicating a shift in the industry."
         }
       ]
     }
