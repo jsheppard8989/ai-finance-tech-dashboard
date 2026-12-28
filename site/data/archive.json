@@ -254,7 +254,7 @@
         "ABB"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-22",
       "archived_date": null,
@@ -24111,6 +24111,24 @@
       "last_mentioned_speaker": "Sergey Levine"
     },
     {
+      "id": 443,
+      "term": "product cycles",
+      "description": "Borton\u2019s framework for how venture returns should be underwritten over a 7 to 10 year horizon. He contrasts this with trying to predict short-term capital-cycle moves.",
+      "first_detected_date": "2026-12-17",
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "It matters because he says good venture investing depends on product evolution, not on timing liquidity or fund-raising cycles.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 799,
+      "first_detected_speaker": "Brian Borton",
+      "last_mentioned_episode_id": 827,
+      "last_mentioned_speaker": "Mellody Hobson"
+    },
+    {
       "id": 421,
       "term": "Bedrock",
       "description": "AWS\u2019s inference and model-orchestration service that gives enterprises access to multiple frontier models with governance and security controls. Jassy presents it as a core layer for enterprise AI adoption.",
@@ -25105,8 +25123,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-27",
-      "mention_count": 113,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 114,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -25115,8 +25133,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 826,
-      "last_mentioned_speaker": "L\u00e9o-Pierre Trudel"
+      "last_mentioned_episode_id": 827,
+      "last_mentioned_speaker": "Mellody Hobson"
     },
     {
       "id": 342,
@@ -26077,8 +26095,8 @@
       "term": "floor",
       "description": "for digital production by making it easier for anyone to create, but it does not automatically raise the \"ceiling\" of quality; humans still raise the ceiling through boldness, craft, and novel point o",
       "first_detected_date": "2026-10-20",
-      "last_mentioned_date": "2026-12-26",
-      "mention_count": 60,
+      "last_mentioned_date": "2026-12-28",
+      "mention_count": 61,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": null,
@@ -26087,8 +26105,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 592,
       "first_detected_speaker": "Karan Singhal",
-      "last_mentioned_episode_id": 825,
-      "last_mentioned_speaker": "Daniel Balsam"
+      "last_mentioned_episode_id": 827,
+      "last_mentioned_speaker": "Mellody Hobson"
     },
     {
       "id": 314,
