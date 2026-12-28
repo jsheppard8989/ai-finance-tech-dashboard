@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-28T12:48:43-06:00",
+  "generated_at": "2026-12-28T14:24:56-06:00",
   "as_of_date": "2026-12-28",
   "window": {
     "start": "2026-12-22",
@@ -24,8 +24,8 @@
       "carried_forward": true
     },
     "summaries_week": {
-      "value": 7,
-      "as_of": "2026-12-28T12:48:15-06:00",
+      "value": 8,
+      "as_of": "2026-12-28T14:24:46-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
         "2026-12-22",
@@ -33,13 +33,13 @@
       ]
     },
     "summaries_library": {
-      "value": 609,
-      "as_of": "2026-12-28T12:48:15-06:00",
+      "value": 610,
+      "as_of": "2026-12-28T14:24:46-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 27,
-      "as_of": "2026-12-28T06:44:35-06:00",
+      "value": 28,
+      "as_of": "2026-12-28T12:50:54-06:00",
       "source": "git history of origin/main",
       "window": [
         "2026-12-22",
@@ -112,14 +112,14 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1210.",
-      "now_as_of": "2026-12-28T06:44:35-06:00",
+      "now": "shipped #1211.",
+      "now_as_of": "2026-12-28T12:50:54-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "today 6:44 AM CT"
+      "when": "1h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -136,8 +136,8 @@
       "source": "site/data/podcast_summaries.json",
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
-      "value": 7,
-      "as_of": "2026-12-28T12:48:15-06:00",
+      "value": 8,
+      "as_of": "2026-12-28T14:24:46-06:00",
       "status": "fresh",
       "window": [
         "2026-12-22",
@@ -148,8 +148,8 @@
       "source": "site/data/podcast_summaries.json",
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
-      "value": 609,
-      "as_of": "2026-12-28T12:48:15-06:00",
+      "value": 610,
+      "as_of": "2026-12-28T14:24:46-06:00",
       "status": "fresh"
     },
     "scored_week": {
@@ -168,8 +168,8 @@
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 27,
-      "as_of": "2026-12-28T06:44:35-06:00",
+      "value": 28,
+      "as_of": "2026-12-28T12:50:54-06:00",
       "status": "fresh",
       "window": [
         "2026-12-22",

@@ -1,5 +1,29 @@
 [
   {
+    "id": 828,
+    "podcast_name": "Moonshots with Peter Diamandis",
+    "episode_title": "Holiday Special: Answering the Hardest Questions We've Ever Asked | EP #324",
+    "episode_date": "2026-12-28",
+    "summary": "The episode centers on a wide-ranging holiday conversation with one host about humanity\u2019s future, including AI alignment, the limits of compute, cryonics, UAPs, and the legal status of non-human intelligences. The hosts repeatedly return to the idea that progress may be constrained less by raw compute than by memory bandwidth, architecture, and energy, with clock rates having plateaued around three or four gigahertz.\n\nOne host argues that alignment can be approached from first principles through what he calls consistent inference, and he ties that framework to existing generative AI methods such as DPO and RLHF. He says his work on this is being released immediately after recording, and he frames the core question as whether humans and AI can agree on anything at all when attempting alignment.\n\nA major thread is cryonics, where the speakers discuss reversible cryopreservation as a near-term possibility rather than a distant fantasy. One speaker says it is only a few years out and urges people who think they have one year left to live to get an Alcor cryopreservation membership. The discussion also notes the gap between roughly 170,000 daily deaths and the relatively low adoption of cryonics memberships.\n\nThe conversation then widens into speculation about extraterrestrial intelligence and UAPs, including a proposed UAPX-style prize to incentivize evidence. The hosts also discuss venture capital under faster obsolescence, with the view that shorter technology cycles may actually create more opportunities, and they mention government policy ideas around energy, baseline civic AI access, and national model infrastructure.\n\nSeveral moonshot prize concepts are floated, including habitable-world scanning, ocean mapping, earthquake and societal prediction, and uplift or uploads. Across the episode, the dominant argument is that AI progress, hardware constraints, and institutional redesign are converging into a single strategic question: how to build scalable intelligence systems, legal frameworks, and compute substrates before the next wave of change arrives.",
+    "key_takeaways": [
+      "A speaker says reversible cryopreservation is only a few years out, and that people who think they have one year left to live should get an Alcor cryopreservation membership.",
+      "A speaker says clock rates stopped increasing and plateaued around three or four gigahertz, which he treats as a conspicuous historical bottleneck.",
+      "One host says he has been working on fundamental theory for aligning artificial intelligence from first principles, and that a first-principles paper is being released immediately after recording.",
+      "One host says the central alignment question is whether humans and AI can agree on anything, because debating alignment runs into Munchausen\u2019s trilemma.",
+      "The hosts argue that the first major scaling ceiling for AI may be memory bandwidth and architecture rather than total compute, with post-Von Neumann designs, HBM, and photonics presented as key directions.",
+      "A speaker says coordination and overhead management costs are 74% of the cost of a company, while the core good or service is only 26%, and uses that to argue AI can dramatically reduce organizational drag.",
+      "The discussion on non-human intelligence favors the view that if such intelligence exists on Earth, the most probable explanation is species from other star systems rather than some lower-probability alternative.",
+      "The episode proposes multiple XPRIZE-style efforts, including a UAPX bounty, habitable-world scanning, ocean mapping, earthquake prediction, and societal prediction."
+    ],
+    "investment_thesis": "AI progress is increasingly constrained by architecture, memory bandwidth, and governance design rather than raw compute alone.",
+    "key_tickers": null,
+    "publish": true,
+    "publish_block_reason": null,
+    "top_pick": false,
+    "score": null,
+    "is_top_pick": false
+  },
+  {
     "id": 823,
     "podcast_name": "Latent Space: The AI Engineer Podcast",
     "episode_title": "The Death of Human Code Review? \u2014 Greptile CEO Daksh Gupta",
