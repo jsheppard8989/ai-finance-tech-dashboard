@@ -170,7 +170,7 @@
       "key_takeaway": "Jared Parker says $1.7 trillion of debt matures over the next three years, and he calls that the biggest number Oaktree has seen in its firm\u2019s lifetime.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-23",
       "archived_date": null,
@@ -20549,8 +20549,8 @@
       "term": "CAPS",
       "description": "Katzenberg describes CAPS as a computer animation process that his team built and that was starting to have real value within their own work. It is presented as an early example of technology becoming part of the creative pipeline.",
       "first_detected_date": "2026-12-08",
-      "last_mentioned_date": "2026-12-27",
-      "mention_count": 11,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 12,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shows how studio-owned tooling can become a bridge between creative labor and new technology, a useful model for AI workflow products.",
@@ -20559,8 +20559,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 768,
       "first_detected_speaker": "Jeffrey Katzenberg",
-      "last_mentioned_episode_id": 826,
-      "last_mentioned_speaker": "L\u00e9o-Pierre Trudel"
+      "last_mentioned_episode_id": 831,
+      "last_mentioned_speaker": null
     },
     {
       "id": 403,
@@ -21159,20 +21159,20 @@
     {
       "id": 365,
       "term": "Second derivative",
-      "description": "Baker uses this to describe the pace of change in AI capex returns and market expectations, rather than the absolute level of spending. He says semiconductor cycle turning points often happen when that second derivative peaks.",
+      "description": "In this context, the rate of change of growth or momentum slowing even if growth is still positive. Luca Paolini uses it to describe AI as decelerating from very strong gains rather than collapsing.",
       "first_detected_date": "2026-11-23",
-      "last_mentioned_date": "2026-11-29",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
-      "investment_implications": "If the second derivative is still improving, semis may have more room to run; if it peaks, the cycle may be nearing a valuation turn.",
+      "investment_implications": "A slowing second derivative can compress multiples even when earnings remain healthy.",
       "display_on_main": 0,
       "archived_date": null,
       "archived_reason": null,
       "first_detected_episode_id": 719,
       "first_detected_speaker": "Gavin Baker",
-      "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulauf"
+      "last_mentioned_episode_id": 831,
+      "last_mentioned_speaker": "Luca Paolini"
     },
     {
       "id": 393,
@@ -21342,7 +21342,7 @@
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
       "last_mentioned_date": "2026-12-29",
-      "mention_count": 117,
+      "mention_count": 118,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -21351,8 +21351,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 830,
-      "last_mentioned_speaker": "Max Levchin"
+      "last_mentioned_episode_id": 831,
+      "last_mentioned_speaker": null
     },
     {
       "id": 342,
@@ -21479,6 +21479,24 @@
       "first_detected_speaker": null,
       "last_mentioned_episode_id": 804,
       "last_mentioned_speaker": "Marc Lipschultz"
+    },
+    {
+      "id": 447,
+      "term": "Visual intelligence",
+      "description": "Black Forest Labs' framing for models that learn from natural signals like images, video, audio, and actions rather than only generating pictures.",
+      "first_detected_date": "2026-11-16",
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "This suggests a broader platform strategy that could support multiple products and applications from one core model stack.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 688,
+      "first_detected_speaker": "Andreas Blattmann",
+      "last_mentioned_episode_id": 831,
+      "last_mentioned_speaker": "Andreas Blattmann"
     },
     {
       "id": 346,
@@ -21629,8 +21647,8 @@
       "term": "Dispersion",
       "description": "The degree to which individual stocks move differently from one another; high dispersion means low correlation and more idiosyncratic behavior.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 12,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 13,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High dispersion changes the payoff profile for structured products and can make index-level hedging less effective.",
@@ -21639,7 +21657,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 828,
+      "last_mentioned_episode_id": 831,
       "last_mentioned_speaker": null
     },
     {
@@ -23555,8 +23573,8 @@
       "term": "Hyperscalers",
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 104,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 105,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -23565,8 +23583,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 821,
-      "last_mentioned_speaker": "Nat Bullard"
+      "last_mentioned_episode_id": 831,
+      "last_mentioned_speaker": null
     },
     {
       "id": 256,
@@ -23591,8 +23609,8 @@
       "term": "Electrification",
       "description": "The process of converting systems or industries to use electricity as the primary power source.",
       "first_detected_date": "2026-06-18",
-      "last_mentioned_date": "2026-12-18",
-      "mention_count": 13,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 14,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on companies involved in the electrification of the grid and power generation, as demand for electricity is projected to increase.",
@@ -23601,8 +23619,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 297,
       "first_detected_speaker": "Chris Semenuk",
-      "last_mentioned_episode_id": 804,
-      "last_mentioned_speaker": "Marc Lipschultz"
+      "last_mentioned_episode_id": 831,
+      "last_mentioned_speaker": null
     },
     {
       "id": 258,
