@@ -27088,7 +27088,7 @@ const dashboardData = {
       "first_detected_episode_id": 768,
       "first_detected_speaker": "Jeffrey Katzenberg",
       "last_mentioned_episode_id": 826,
-      "last_mentioned_speaker": "L\u00e9o-Pierre Trudel"
+      "last_mentioned_speaker": null
     },
     {
       "id": 403,
@@ -33254,7 +33254,7 @@ const dashboardData = {
       "first_detected_episode_id": 768,
       "first_detected_speaker": "Jeffrey Katzenberg",
       "last_mentioned_episode_id": 826,
-      "last_mentioned_speaker": "L\u00e9o-Pierre Trudel",
+      "last_mentioned_speaker": null,
       "novelty_score": 3.0006,
       "overton_score": 3.0006,
       "resonance_pct": 86,
@@ -83251,7 +83251,7 @@ const dashboardData = {
     "mention_score_decayed": 1,
     "last_main_idea": "Mellody Hobson argues that Ariel creates value by patiently buying mispriced businesses at a 40% discount to worth and waiting for normalized economics to show through.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-28 \u2022 REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
-    "last_proof_snippet": "How do you find your way to investing and develop the judgment to stay there?",
+    "last_proof_snippet": "We want to buy companies when they're selling at a 40% discount to what they're worth.",
     "supporting_takeaway": "Mellody Hobson says Ariel wants to buy companies at a 40% discount to what they are worth, which she ties to intrinsic value discipline.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -83278,7 +83278,7 @@ const dashboardData = {
     "mention_score_decayed": 1,
     "last_main_idea": "The episode\u2019s core claim is that 2027 will favor underappreciated cyclical and operational bottlenecks, especially pet drugs, offshore drilling, and uranium, rather than a simple continuation of the AI trade.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-27 \u2022 16 Trades For 2027 Beyond AI (From Stockpicking Team up 109%) | Aurelion Research\u2019s L\u00e9o-Pierre Trudel",
-    "last_proof_snippet": "If the past few months have shown anything, it's that investors can't mindlessly rely on AI and tech hardware for easier performance.",
+    "last_proof_snippet": null,
     "supporting_takeaway": "L\u00e9o-Pierre Trudel says AI will not eliminate the need for drug testing, because you can test drugs directly on animals and regulators still require evidence.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
