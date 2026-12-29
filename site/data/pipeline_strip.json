@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-29T14:15:54-06:00",
+  "generated_at": "2026-12-29T15:46:42-06:00",
   "as_of_date": "2026-12-29",
   "window": {
     "start": "2026-12-23",
@@ -38,8 +38,8 @@
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 33,
-      "as_of": "2026-12-29T12:38:54-06:00",
+      "value": 34,
+      "as_of": "2026-12-29T14:17:25-06:00",
       "source": "git history of origin/main",
       "window": [
         "2026-12-23",
@@ -112,8 +112,8 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1221.",
-      "now_as_of": "2026-12-29T12:38:54-06:00",
+      "now": "shipped #1222.",
+      "now_as_of": "2026-12-29T14:17:25-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
@@ -168,8 +168,8 @@
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 33,
-      "as_of": "2026-12-29T12:38:54-06:00",
+      "value": 34,
+      "as_of": "2026-12-29T14:17:25-06:00",
       "status": "fresh",
       "window": [
         "2026-12-23",
