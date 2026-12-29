@@ -3,1561 +3,1561 @@
 
 const dashboardData = {
   schemaVersion: 2,
-  generatedAt: "2026-12-28T14:24:56.249614",
-  chartsVersion: "2026-12-28T14:24:11.010878",
+  generatedAt: "2026-12-28T22:44:07.293890",
+  chartsVersion: "2026-12-28T22:42:56.117812",
   priceSnapshot: {
   "AAPL": {
-    "price": 344.49,
-    "change_pct": -2.7,
+    "price": 343.76,
+    "change_pct": -2.91,
     "name": "Apple Inc.",
-    "updated_at": "2026-12-28T14:22:46.643251",
+    "updated_at": "2026-12-28T22:41:38.836168",
     "price_14d_ago": 354.05
   },
   "AEP": {
-    "price": 127.1,
-    "change_pct": 0.72,
+    "price": 126.9,
+    "change_pct": 0.56,
     "name": "American Electric Power Company",
-    "updated_at": "2026-12-28T14:22:47.756687",
+    "updated_at": "2026-12-28T22:41:39.806672",
     "price_14d_ago": 126.19
   },
   "AMD": {
-    "price": 479.64,
-    "change_pct": 14.48,
+    "price": 484.13,
+    "change_pct": 15.56,
     "name": "Advanced Micro Devices, Inc.",
-    "updated_at": "2026-12-28T14:22:48.581457",
+    "updated_at": "2026-12-28T22:41:40.659708",
     "price_14d_ago": 418.96
   },
   "AMGN": {
-    "price": 475.96,
-    "change_pct": -1.07,
+    "price": 474.83,
+    "change_pct": -1.31,
     "name": "Amgen Inc.",
-    "updated_at": "2026-12-28T14:22:48.777310",
+    "updated_at": "2026-12-28T22:41:40.863156",
     "price_14d_ago": 481.12
   },
   "AMZN": {
-    "price": 273.8,
-    "change_pct": 5.54,
+    "price": 274.04,
+    "change_pct": 5.63,
     "name": "Amazon.com, Inc.",
-    "updated_at": "2026-12-28T14:22:49.164913",
+    "updated_at": "2026-12-28T22:41:41.252206",
     "price_14d_ago": 259.43
   },
   "APO": {
-    "price": 117.72,
-    "change_pct": -0.48,
+    "price": 118.01,
+    "change_pct": -0.24,
     "name": "Apollo Global Management, Inc. ",
-    "updated_at": "2026-12-28T14:22:50.358075",
+    "updated_at": "2026-12-28T22:41:42.384925",
     "price_14d_ago": 118.29
   },
   "APTV": {
-    "price": 37.59,
-    "change_pct": 3.37,
+    "price": 37.73,
+    "change_pct": 3.77,
     "name": "Aptiv PLC",
-    "updated_at": "2026-12-28T14:22:50.548743",
+    "updated_at": "2026-12-28T22:41:42.576338",
     "price_14d_ago": 36.36
   },
   "AVGO": {
-    "price": 402.19,
-    "change_pct": 28.89,
+    "price": 404.12,
+    "change_pct": 29.51,
     "name": "Broadcom Inc.",
-    "updated_at": "2026-12-28T14:22:51.616896",
+    "updated_at": "2026-12-28T22:41:43.536901",
     "price_14d_ago": 312.04
   },
   "BA": {
-    "price": 161.63,
-    "change_pct": -1.4,
+    "price": 161.74,
+    "change_pct": -1.33,
     "name": "Boeing Company (The)",
-    "updated_at": "2026-12-28T14:22:52.231126",
+    "updated_at": "2026-12-28T22:41:44.139488",
     "price_14d_ago": 163.92
   },
   "BABA": {
-    "price": 83.38,
-    "change_pct": -4.11,
+    "price": 83.26,
+    "change_pct": -4.24,
     "name": "Alibaba Group Holding Limited",
-    "updated_at": "2026-12-28T14:22:52.432620",
+    "updated_at": "2026-12-28T22:41:44.335561",
     "price_14d_ago": 86.95
   },
   "BAC": {
     "price": 47.23,
-    "change_pct": 1.49,
+    "change_pct": 1.48,
     "name": "Bank of America Corporation",
-    "updated_at": "2026-12-28T14:22:52.649490",
+    "updated_at": "2026-12-28T22:41:44.547737",
     "price_14d_ago": 46.54
   },
   "BAM": {
-    "price": 52.37,
-    "change_pct": -2.78,
+    "price": 52.41,
+    "change_pct": -2.69,
     "name": "Brookfield Asset Management Inc",
-    "updated_at": "2026-12-28T14:22:52.858703",
+    "updated_at": "2026-12-28T22:41:44.805113",
     "price_14d_ago": 53.86
   },
   "BIDU": {
-    "price": 60.99,
-    "change_pct": -2.68,
+    "price": 60.9,
+    "change_pct": -2.82,
     "name": "Baidu, Inc.",
-    "updated_at": "2026-12-28T14:22:53.734129",
+    "updated_at": "2026-12-28T22:41:45.587558",
     "price_14d_ago": 62.67
   },
   "BP": {
-    "price": 43.66,
-    "change_pct": -2.15,
+    "price": 43.71,
+    "change_pct": -2.04,
     "name": "BP p.l.c.",
-    "updated_at": "2026-12-28T14:22:54.357056",
+    "updated_at": "2026-12-28T22:41:46.193044",
     "price_14d_ago": 44.62
   },
   "BTC": {
-    "price": 48669.1,
-    "change_pct": 10.03,
+    "price": 49178.9,
+    "change_pct": 11.8,
     "name": "Bitcoin USD",
-    "updated_at": "2026-12-28T14:22:54.745620",
-    "price_14d_ago": 44234.39
+    "updated_at": "2026-12-28T22:41:46.595535",
+    "price_14d_ago": 43988.54
   },
   "BTC-USD": {
-    "price": 48669.1,
-    "change_pct": 10.03,
+    "price": 49178.9,
+    "change_pct": 11.8,
     "name": "Bitcoin USD",
-    "updated_at": "2026-12-28T14:22:54.935102",
-    "price_14d_ago": 44234.39
+    "updated_at": "2026-12-28T22:41:46.791326",
+    "price_14d_ago": 43988.54
   },
   "BX": {
-    "price": 115.53,
-    "change_pct": -3.91,
+    "price": 115.25,
+    "change_pct": -4.14,
     "name": "Blackstone Inc.",
-    "updated_at": "2026-12-28T14:22:55.343452",
+    "updated_at": "2026-12-28T22:41:47.171147",
     "price_14d_ago": 120.23
   },
   "BYD": {
-    "price": 77.95,
-    "change_pct": 1.81,
+    "price": 77.93,
+    "change_pct": 1.78,
     "name": "Boyd Gaming Corporation",
-    "updated_at": "2026-12-28T14:22:55.554844",
+    "updated_at": "2026-12-28T22:41:47.372306",
     "price_14d_ago": 76.57
   },
   "CAT": {
-    "price": 586.3,
+    "price": 586.31,
     "change_pct": 4.07,
     "name": "Caterpillar, Inc.",
-    "updated_at": "2026-12-28T14:22:56.514015",
+    "updated_at": "2026-12-28T22:41:48.151870",
     "price_14d_ago": 563.4
   },
   "CCJ": {
-    "price": 67.06,
-    "change_pct": 2.56,
+    "price": 67.08,
+    "change_pct": 2.6,
     "name": "Cameco Corporation",
-    "updated_at": "2026-12-28T14:22:56.717122",
+    "updated_at": "2026-12-28T22:41:48.359024",
     "price_14d_ago": 65.38
   },
   "CEG": {
-    "price": 275.08,
-    "change_pct": 14.56,
+    "price": 275.06,
+    "change_pct": 14.55,
     "name": "Constellation Energy Corporatio",
-    "updated_at": "2026-12-28T14:22:57.042396",
+    "updated_at": "2026-12-28T22:41:48.552540",
     "price_14d_ago": 240.12
   },
   "COIN": {
-    "price": 98.45,
-    "change_pct": -0.22,
+    "price": 98.08,
+    "change_pct": -0.6,
     "name": "Coinbase Global, Inc.",
-    "updated_at": "2026-12-28T14:22:59.324220",
+    "updated_at": "2026-12-28T22:41:50.345768",
     "price_14d_ago": 98.67
   },
   "COPPER": {
     "price": 5.48,
-    "change_pct": -0.34,
+    "change_pct": -1.69,
     "name": "Copper",
-    "updated_at": "2026-12-28T14:22:59.862352",
-    "price_14d_ago": 5.5
+    "updated_at": "2026-12-28T22:41:50.739274",
+    "price_14d_ago": 5.58
   },
   "CORN": {
-    "price": 16.74,
-    "change_pct": -2.45,
+    "price": 16.72,
+    "change_pct": -2.56,
     "name": "Teucrium Corn Fund ETV",
-    "updated_at": "2026-12-28T14:23:00.206114",
+    "updated_at": "2026-12-28T22:41:50.923502",
     "price_14d_ago": 17.16
   },
   "CRM": {
-    "price": 155.51,
-    "change_pct": -15.2,
+    "price": 156.03,
+    "change_pct": -14.91,
     "name": "Salesforce, Inc.",
-    "updated_at": "2026-12-28T14:23:01.046005",
+    "updated_at": "2026-12-28T22:41:51.494283",
     "price_14d_ago": 183.38
   },
   "CROWD": {
-    "price": 258.35,
-    "change_pct": 0.44,
+    "price": 259.28,
+    "change_pct": 0.8,
     "name": "CrowdStrike Holdings, Inc.",
-    "updated_at": "2026-12-28T14:23:01.246495",
+    "updated_at": "2026-12-28T22:41:51.765613",
     "price_14d_ago": 257.23
   },
   "DBC": {
-    "price": 28.11,
-    "change_pct": -4.82,
+    "price": 28.07,
+    "change_pct": -4.98,
     "name": "Invesco DB Commodity Index Trac",
-    "updated_at": "2026-12-28T14:23:03.385284",
+    "updated_at": "2026-12-28T22:41:53.302959",
     "price_14d_ago": 29.54
   },
   "DELL": {
-    "price": 355.52,
-    "change_pct": 3.96,
+    "price": 357.63,
+    "change_pct": 4.57,
     "name": "Dell Technologies Inc.",
-    "updated_at": "2026-12-28T14:23:04.200880",
+    "updated_at": "2026-12-28T22:41:53.962059",
     "price_14d_ago": 341.99
   },
   "DIS": {
-    "price": 135.2,
-    "change_pct": 1.6,
+    "price": 135.3,
+    "change_pct": 1.68,
     "name": "Walt Disney Company (The)",
-    "updated_at": "2026-12-28T14:23:04.712320",
+    "updated_at": "2026-12-28T22:41:54.384217",
     "price_14d_ago": 133.07
   },
   "DOCS": {
-    "price": 29.86,
-    "change_pct": -0.99,
+    "price": 30.04,
+    "change_pct": -0.4,
     "name": "Doximity, Inc.",
-    "updated_at": "2026-12-28T14:23:05.240503",
+    "updated_at": "2026-12-28T22:41:54.760031",
     "price_14d_ago": 30.16
   },
   "DVN": {
-    "price": 43.35,
-    "change_pct": -0.07,
+    "price": 43.41,
+    "change_pct": 0.07,
     "name": "Devon Energy Corporation",
-    "updated_at": "2026-12-28T14:23:05.768875",
+    "updated_at": "2026-12-28T22:41:55.190565",
     "price_14d_ago": 43.38
   },
   "EBAY": {
-    "price": 97.0,
-    "change_pct": -10.31,
+    "price": 97.47,
+    "change_pct": -9.88,
     "name": "eBay Inc.",
-    "updated_at": "2026-12-28T14:23:06.154441",
+    "updated_at": "2026-12-28T22:41:55.562342",
     "price_14d_ago": 108.15
   },
   "ETH-USD": {
-    "price": 1554.48,
-    "change_pct": 12.68,
+    "price": 1582.22,
+    "change_pct": 16.44,
     "name": "Ethereum USD",
-    "updated_at": "2026-12-28T14:23:07.333312",
-    "price_14d_ago": 1379.59
+    "updated_at": "2026-12-28T22:41:56.435411",
+    "price_14d_ago": 1358.84
   },
   "F": {
-    "price": 12.57,
-    "change_pct": 6.66,
+    "price": 12.55,
+    "change_pct": 6.45,
     "name": "Ford Motor Company",
-    "updated_at": "2026-12-28T14:23:07.562911",
+    "updated_at": "2026-12-28T22:41:56.956231",
     "price_14d_ago": 11.79
   },
   "FB": {
-    "price": 44.34,
-    "change_pct": 1.01,
+    "price": 44.3,
+    "change_pct": 0.91,
     "name": "ProShares S&P 500 Dynamic Buffe",
-    "updated_at": "2026-12-28T14:23:07.747965",
+    "updated_at": "2026-12-28T22:41:57.144062",
     "price_14d_ago": 43.9
   },
   "FCX": {
-    "price": 51.34,
-    "change_pct": -2.78,
+    "price": 51.47,
+    "change_pct": -2.54,
     "name": "Freeport-McMoRan, Inc.",
-    "updated_at": "2026-12-28T14:23:08.053562",
+    "updated_at": "2026-12-28T22:41:57.356538",
     "price_14d_ago": 52.81
   },
   "FSK": {
-    "price": 10.99,
-    "change_pct": -0.41,
+    "price": 10.94,
+    "change_pct": -0.91,
     "name": "FS KKR Capital Corp.",
-    "updated_at": "2026-12-28T14:23:10.147588",
+    "updated_at": "2026-12-28T22:41:58.922228",
     "price_14d_ago": 11.04
   },
   "GC": {
     "price": 0,
     "change_pct": 0,
     "name": "Gold",
-    "updated_at": "2026-12-28T14:23:10.872295",
+    "updated_at": "2026-12-28T22:41:59.481132",
     "price_14d_ago": null
   },
   "GD": {
-    "price": 381.31,
-    "change_pct": 1.16,
+    "price": 380.61,
+    "change_pct": 0.98,
     "name": "General Dynamics Corporation",
-    "updated_at": "2026-12-28T14:23:11.198704",
+    "updated_at": "2026-12-28T22:41:59.704885",
     "price_14d_ago": 376.93
   },
   "GE": {
-    "price": 359.63,
-    "change_pct": 7.45,
+    "price": 359.23,
+    "change_pct": 7.33,
     "name": "GE Aerospace",
-    "updated_at": "2026-12-28T14:23:11.428338",
+    "updated_at": "2026-12-28T22:41:59.928654",
     "price_14d_ago": 334.71
   },
   "GLD": {
-    "price": 329.0,
-    "change_pct": -4.53,
+    "price": 329.02,
+    "change_pct": -4.52,
     "name": "SPDR Gold Shares",
-    "updated_at": "2026-12-28T14:23:11.724687",
+    "updated_at": "2026-12-28T22:42:00.111152",
     "price_14d_ago": 344.61
   },
   "GME": {
-    "price": 21.46,
-    "change_pct": -15.53,
+    "price": 21.5,
+    "change_pct": -15.39,
     "name": "GameStop Corporation",
-    "updated_at": "2026-12-28T14:23:11.934751",
+    "updated_at": "2026-12-28T22:42:00.308265",
     "price_14d_ago": 25.41
   },
   "GOLD": {
-    "price": 3605.0,
-    "change_pct": -5.06,
+    "price": 3623.9,
+    "change_pct": -4.68,
     "name": "Gold",
-    "updated_at": "2026-12-28T14:23:12.243160",
-    "price_14d_ago": 3797.1
+    "updated_at": "2026-12-28T22:42:00.488427",
+    "price_14d_ago": 3801.8
   },
   "GOOG": {
-    "price": 286.81,
-    "change_pct": 2.41,
+    "price": 285.76,
+    "change_pct": 2.04,
     "name": "Alphabet Inc.",
-    "updated_at": "2026-12-28T14:23:12.445997",
+    "updated_at": "2026-12-28T22:42:00.675956",
     "price_14d_ago": 280.06
   },
   "GOOGL": {
-    "price": 291.1,
-    "change_pct": 2.3,
+    "price": 290.16,
+    "change_pct": 1.97,
     "name": "Alphabet Inc.",
-    "updated_at": "2026-12-28T14:23:12.771664",
+    "updated_at": "2026-12-28T22:42:00.957885",
     "price_14d_ago": 284.55
   },
   "GS": {
-    "price": 817.66,
-    "change_pct": 1.42,
+    "price": 817.37,
+    "change_pct": 1.38,
     "name": "Goldman Sachs Group, Inc. (The)",
-    "updated_at": "2026-12-28T14:23:13.291930",
+    "updated_at": "2026-12-28T22:42:01.341238",
     "price_14d_ago": 806.23
   },
   "Gold": {
-    "price": 38.09,
-    "change_pct": -6.34,
+    "price": 38.11,
+    "change_pct": -6.29,
     "name": "Gold.com, Inc.",
-    "updated_at": "2026-12-28T14:23:13.504253",
+    "updated_at": "2026-12-28T22:42:01.544102",
     "price_14d_ago": 40.67
   },
   "HFGM": {
-    "price": 24.43,
-    "change_pct": -9.12,
+    "price": 24.4,
+    "change_pct": -9.23,
     "name": "Unlimited HFGM Global Macro ETF",
-    "updated_at": "2026-12-28T14:23:13.817532",
+    "updated_at": "2026-12-28T22:42:01.734541",
     "price_14d_ago": 26.88
   },
   "HG": {
-    "price": 36.35,
-    "change_pct": -2.74,
+    "price": 36.26,
+    "change_pct": -3.0,
     "name": "Hamilton Insurance Group, Ltd.",
-    "updated_at": "2026-12-28T14:23:14.006077",
+    "updated_at": "2026-12-28T22:42:01.917972",
     "price_14d_ago": 37.38
   },
   "IBM": {
-    "price": 282.46,
-    "change_pct": -1.3,
+    "price": 281.79,
+    "change_pct": -1.54,
     "name": "International Business Machines",
-    "updated_at": "2026-12-28T14:23:15.953094",
+    "updated_at": "2026-12-28T22:42:03.421097",
     "price_14d_ago": 286.19
   },
   "IEF": {
-    "price": 90.69,
-    "change_pct": -0.2,
+    "price": 90.72,
+    "change_pct": -0.17,
     "name": "iShares 7-10 Year Treasury Bond",
-    "updated_at": "2026-12-28T14:23:16.153637",
+    "updated_at": "2026-12-28T22:42:03.627696",
     "price_14d_ago": 90.87
   },
   "INDA": {
-    "price": 51.78,
-    "change_pct": -2.72,
+    "price": 51.74,
+    "change_pct": -2.8,
     "name": "Ishares MSCI India ETF",
-    "updated_at": "2026-12-28T14:23:16.657312",
+    "updated_at": "2026-12-28T22:42:04.088539",
     "price_14d_ago": 53.23
   },
   "INFY": {
-    "price": 11.84,
-    "change_pct": -12.55,
+    "price": 11.82,
+    "change_pct": -12.7,
     "name": "Infosys Limited",
-    "updated_at": "2026-12-28T14:23:17.168966",
+    "updated_at": "2026-12-28T22:42:04.554545",
     "price_14d_ago": 13.54
   },
   "INTC": {
-    "price": 58.14,
-    "change_pct": 5.03,
+    "price": 58.44,
+    "change_pct": 5.58,
     "name": "Intel Corporation",
-    "updated_at": "2026-12-28T14:23:17.522444",
+    "updated_at": "2026-12-28T22:42:04.769026",
     "price_14d_ago": 55.35
   },
   "IWD": {
-    "price": 256.09,
-    "change_pct": -0.45,
+    "price": 255.89,
+    "change_pct": -0.52,
     "name": "iShares Russell 1000 Value Inde",
-    "updated_at": "2026-12-28T14:23:18.049720",
+    "updated_at": "2026-12-28T22:42:05.159099",
     "price_14d_ago": 257.24
   },
   "IWF": {
-    "price": 113.8,
-    "change_pct": 4.74,
+    "price": 113.78,
+    "change_pct": 4.72,
     "name": "iShares Russell 1000 Growth Fun",
-    "updated_at": "2026-12-28T14:23:18.355508",
+    "updated_at": "2026-12-28T22:42:05.363197",
     "price_14d_ago": 108.65
   },
   "IWM": {
-    "price": 267.31,
-    "change_pct": -1.18,
+    "price": 267.21,
+    "change_pct": -1.21,
     "name": "iShares Russell 2000 Index Fund",
-    "updated_at": "2026-12-28T14:23:18.576156",
+    "updated_at": "2026-12-28T22:42:05.573389",
     "price_14d_ago": 270.49
   },
   "JNJ": {
-    "price": 260.23,
-    "change_pct": -2.84,
+    "price": 259.13,
+    "change_pct": -3.25,
     "name": "Johnson & Johnson",
-    "updated_at": "2026-12-28T14:23:18.953674",
+    "updated_at": "2026-12-28T22:42:05.801605",
     "price_14d_ago": 267.84
   },
   "JPM": {
-    "price": 311.63,
-    "change_pct": 0.03,
+    "price": 311.42,
+    "change_pct": -0.04,
     "name": "JP Morgan Chase & Co.",
-    "updated_at": "2026-12-28T14:23:19.225290",
+    "updated_at": "2026-12-28T22:42:06.017360",
     "price_14d_ago": 311.53
   },
   "KKR": {
-    "price": 93.97,
-    "change_pct": 0.9,
+    "price": 93.94,
+    "change_pct": 0.86,
     "name": "KKR & Co. Inc.",
-    "updated_at": "2026-12-28T14:23:19.784749",
+    "updated_at": "2026-12-28T22:42:06.417415",
     "price_14d_ago": 93.14
   },
   "LLY": {
-    "price": 1349.0,
-    "change_pct": -5.27,
+    "price": 1346.24,
+    "change_pct": -5.47,
     "name": "Eli Lilly and Company",
-    "updated_at": "2026-12-28T14:23:21.158009",
+    "updated_at": "2026-12-28T22:42:07.421708",
     "price_14d_ago": 1424.1
   },
   "LMT": {
-    "price": 625.37,
-    "change_pct": 0.38,
+    "price": 623.61,
+    "change_pct": 0.1,
     "name": "Lockheed Martin Corporation",
-    "updated_at": "2026-12-28T14:23:21.393843",
+    "updated_at": "2026-12-28T22:42:07.723030",
     "price_14d_ago": 623.01
   },
   "LYFT": {
-    "price": 16.03,
-    "change_pct": 4.02,
+    "price": 15.99,
+    "change_pct": 3.76,
     "name": "Lyft, Inc.",
-    "updated_at": "2026-12-28T14:23:22.643451",
+    "updated_at": "2026-12-28T22:42:08.676265",
     "price_14d_ago": 15.41
   },
   "META": {
-    "price": 729.53,
-    "change_pct": 10.43,
+    "price": 729.11,
+    "change_pct": 10.37,
     "name": "Meta Platforms, Inc.",
-    "updated_at": "2026-12-28T14:23:23.983567",
+    "updated_at": "2026-12-28T22:42:09.727057",
     "price_14d_ago": 660.62
   },
   "MGM": {
-    "price": 33.15,
-    "change_pct": -1.66,
+    "price": 33.33,
+    "change_pct": -1.13,
     "name": "MGM Resorts International",
-    "updated_at": "2026-12-28T14:23:24.520488",
+    "updated_at": "2026-12-28T22:42:10.107373",
     "price_14d_ago": 33.71
   },
   "MINE": {
-    "price": 1.77,
-    "change_pct": -11.06,
+    "price": 1.76,
+    "change_pct": -11.56,
     "name": "Mayfair Gold Corp.",
-    "updated_at": "2026-12-28T14:23:24.826775",
+    "updated_at": "2026-12-28T22:42:10.288661",
     "price_14d_ago": 1.99
   },
   "MRK": {
-    "price": 138.54,
-    "change_pct": -3.69,
+    "price": 138.22,
+    "change_pct": -3.91,
     "name": "Merck & Company, Inc.",
-    "updated_at": "2026-12-28T14:23:25.579549",
+    "updated_at": "2026-12-28T22:42:10.894658",
     "price_14d_ago": 143.85
   },
   "MRNA": {
-    "price": 233.25,
-    "change_pct": -9.13,
+    "price": 234.82,
+    "change_pct": -8.52,
     "name": "Moderna, Inc.",
-    "updated_at": "2026-12-28T14:23:25.859306",
+    "updated_at": "2026-12-28T22:42:11.082491",
     "price_14d_ago": 256.68
   },
   "MS": {
-    "price": 168.0,
-    "change_pct": -0.3,
+    "price": 167.95,
+    "change_pct": -0.33,
     "name": "Morgan Stanley",
-    "updated_at": "2026-12-28T14:23:26.433441",
+    "updated_at": "2026-12-28T22:42:11.496077",
     "price_14d_ago": 168.5
   },
   "MSFT": {
-    "price": 464.67,
-    "change_pct": -2.56,
+    "price": 463.73,
+    "change_pct": -2.76,
     "name": "Microsoft Corporation",
-    "updated_at": "2026-12-28T14:23:26.634964",
+    "updated_at": "2026-12-28T22:42:11.700620",
     "price_14d_ago": 476.88
   },
   "MSTR": {
-    "price": 64.02,
-    "change_pct": -0.59,
+    "price": 63.6,
+    "change_pct": -1.24,
     "name": "Strategy Inc",
-    "updated_at": "2026-12-28T14:23:27.126276",
+    "updated_at": "2026-12-28T22:42:12.074310",
     "price_14d_ago": 64.4
   },
   "MU": {
-    "price": 743.26,
-    "change_pct": 11.74,
+    "price": 746.26,
+    "change_pct": 12.19,
     "name": "Micron Technology, Inc.",
-    "updated_at": "2026-12-28T14:23:27.421740",
+    "updated_at": "2026-12-28T22:42:12.309641",
     "price_14d_ago": 665.15
   },
   "NEE": {
-    "price": 84.22,
-    "change_pct": -1.37,
+    "price": 84.14,
+    "change_pct": -1.46,
     "name": "NextEra Energy, Inc.",
-    "updated_at": "2026-12-28T14:23:28.262199",
+    "updated_at": "2026-12-28T22:42:13.175559",
     "price_14d_ago": 85.39
   },
   "NFLX": {
-    "price": 64.84,
-    "change_pct": 9.04,
+    "price": 64.6,
+    "change_pct": 8.64,
     "name": "Netflix, Inc.",
-    "updated_at": "2026-12-28T14:23:28.644263",
+    "updated_at": "2026-12-28T22:42:13.565316",
     "price_14d_ago": 59.46
   },
   "NKE": {
-    "price": 33.76,
-    "change_pct": -1.82,
+    "price": 33.69,
+    "change_pct": -2.01,
     "name": "Nike, Inc.",
-    "updated_at": "2026-12-28T14:23:29.221186",
+    "updated_at": "2026-12-28T22:42:14.148693",
     "price_14d_ago": 34.38
   },
   "NOC": {
-    "price": 581.95,
-    "change_pct": 1.41,
+    "price": 580.26,
+    "change_pct": 1.12,
     "name": "Northrop Grumman Corporation",
-    "updated_at": "2026-12-28T14:23:29.435220",
+    "updated_at": "2026-12-28T22:42:14.362209",
     "price_14d_ago": 573.85
   },
   "NVDA": {
-    "price": 142.16,
-    "change_pct": 9.48,
+    "price": 141.85,
+    "change_pct": 9.23,
     "name": "NVIDIA Corporation",
-    "updated_at": "2026-12-28T14:23:29.813646",
+    "updated_at": "2026-12-28T22:42:14.742603",
     "price_14d_ago": 129.86
   },
   "NVS": {
-    "price": 152.24,
-    "change_pct": -2.57,
+    "price": 151.92,
+    "change_pct": -2.77,
     "name": "Novartis AG",
-    "updated_at": "2026-12-28T14:23:30.195299",
+    "updated_at": "2026-12-28T22:42:15.120800",
     "price_14d_ago": 156.25
   },
   "Nasdaq": {
-    "price": 678.49,
-    "change_pct": 4.43,
+    "price": 678.67,
+    "change_pct": 4.45,
     "name": "Invesco QQQ Trust, Series 1",
-    "updated_at": "2026-12-28T14:23:30.466128",
+    "updated_at": "2026-12-28T22:42:15.319384",
     "price_14d_ago": 649.73
   },
   "OKLO": {
-    "price": 20.35,
-    "change_pct": 6.64,
+    "price": 20.44,
+    "change_pct": 7.13,
     "name": "Oklo Inc.",
-    "updated_at": "2026-12-28T14:23:31.084535",
+    "updated_at": "2026-12-28T22:42:15.928608",
     "price_14d_ago": 19.08
   },
   "ORCL": {
-    "price": 117.56,
-    "change_pct": 20.97,
+    "price": 117.71,
+    "change_pct": 21.13,
     "name": "Oracle Corporation",
-    "updated_at": "2026-12-28T14:23:31.668388",
+    "updated_at": "2026-12-28T22:42:16.701088",
     "price_14d_ago": 97.18
   },
   "PALL": {
-    "price": 16.77,
-    "change_pct": -1.61,
+    "price": 16.75,
+    "change_pct": -1.76,
     "name": "abrdn Physical Palladium Shares",
-    "updated_at": "2026-12-28T14:23:32.443482",
+    "updated_at": "2026-12-28T22:42:17.598947",
     "price_14d_ago": 17.05
   },
   "PANW": {
-    "price": 499.53,
-    "change_pct": 6.03,
+    "price": 500.11,
+    "change_pct": 6.16,
     "name": "Palo Alto Networks, Inc.",
-    "updated_at": "2026-12-28T14:23:32.640173",
+    "updated_at": "2026-12-28T22:42:17.784261",
     "price_14d_ago": 471.11
   },
   "PBR": {
-    "price": 16.5,
-    "change_pct": 0.92,
+    "price": 16.54,
+    "change_pct": 1.16,
     "name": "Petroleo Brasileiro S.A. Petrob",
-    "updated_at": "2026-12-28T14:23:32.860086",
+    "updated_at": "2026-12-28T22:42:17.983139",
     "price_14d_ago": 16.35
   },
   "PFE": {
-    "price": 26.75,
-    "change_pct": -6.91,
+    "price": 26.72,
+    "change_pct": -7.0,
     "name": "Pfizer, Inc.",
-    "updated_at": "2026-12-28T14:23:33.262957",
+    "updated_at": "2026-12-28T22:42:18.380875",
     "price_14d_ago": 28.73
   },
   "PLTM": {
-    "price": 13.19,
-    "change_pct": 2.09,
+    "price": 13.17,
+    "change_pct": 1.93,
     "name": "GraniteShares Platinum Shares E",
-    "updated_at": "2026-12-28T14:23:33.640496",
+    "updated_at": "2026-12-28T22:42:18.828970",
     "price_14d_ago": 12.92
   },
   "PLTR": {
-    "price": 207.48,
-    "change_pct": 12.5,
+    "price": 206.82,
+    "change_pct": 12.15,
     "name": "Palantir Technologies Inc.",
-    "updated_at": "2026-12-28T14:23:33.834072",
+    "updated_at": "2026-12-28T22:42:19.017597",
     "price_14d_ago": 184.42
   },
   "PQT": {
     "price": 0,
     "change_pct": 0,
     "name": "PQT",
-    "updated_at": "2026-12-28T14:23:34.266999",
+    "updated_at": "2026-12-28T22:42:19.388528",
     "price_14d_ago": null
   },
   "PQUS": {
-    "price": 27.63,
-    "change_pct": 2.03,
+    "price": 27.65,
+    "change_pct": 2.09,
     "name": "Pictet AI Enhanced US Equity ET",
-    "updated_at": "2026-12-28T14:23:34.449857",
+    "updated_at": "2026-12-28T22:42:19.572638",
     "price_14d_ago": 27.08
   },
   "PSBD": {
-    "price": 9.3,
-    "change_pct": 3.22,
+    "price": 9.31,
+    "change_pct": 3.33,
     "name": "Palmer Square Capital BDC Inc.",
-    "updated_at": "2026-12-28T14:23:34.636810",
+    "updated_at": "2026-12-28T22:42:19.767686",
     "price_14d_ago": 9.01
   },
   "PYPL": {
-    "price": 56.85,
-    "change_pct": -0.45,
+    "price": 56.81,
+    "change_pct": -0.53,
     "name": "PayPal Holdings, Inc.",
-    "updated_at": "2026-12-28T14:23:34.826652",
+    "updated_at": "2026-12-28T22:42:19.953641",
     "price_14d_ago": 57.11
   },
   "QQQ": {
-    "price": 678.47,
-    "change_pct": 4.42,
+    "price": 678.67,
+    "change_pct": 4.45,
     "name": "Invesco QQQ Trust, Series 1",
-    "updated_at": "2026-12-28T14:23:35.465674",
+    "updated_at": "2026-12-28T22:42:20.545947",
     "price_14d_ago": 649.73
   },
   "QTA": {
     "price": 0,
     "change_pct": 0,
     "name": "QTA",
-    "updated_at": "2026-12-28T14:23:35.665458",
+    "updated_at": "2026-12-28T22:42:20.737899",
     "price_14d_ago": null
   },
   "RBLX": {
-    "price": 78.5,
-    "change_pct": 14.72,
+    "price": 78.48,
+    "change_pct": 14.69,
     "name": "Roblox Corporation",
-    "updated_at": "2026-12-28T14:23:36.045663",
+    "updated_at": "2026-12-28T22:42:21.119234",
     "price_14d_ago": 68.43
   },
   "RKLB": {
-    "price": 54.23,
-    "change_pct": -5.08,
+    "price": 54.2,
+    "change_pct": -5.14,
     "name": "Rocket Lab Corporation",
-    "updated_at": "2026-12-28T14:23:37.316334",
+    "updated_at": "2026-12-28T22:42:22.353159",
     "price_14d_ago": 57.14
   },
   "Russell": {
-    "price": 267.37,
-    "change_pct": -1.15,
+    "price": 267.21,
+    "change_pct": -1.21,
     "name": "iShares Russell 2000 Index Fund",
-    "updated_at": "2026-12-28T14:23:39.039327",
+    "updated_at": "2026-12-28T22:42:23.921872",
     "price_14d_ago": 270.49
   },
   "S&P": {
-    "price": 7422.32,
-    "change_pct": 2.28,
+    "price": 7418.97,
+    "change_pct": 2.23,
     "name": "S&P 500",
-    "updated_at": "2026-12-28T14:23:39.219451",
+    "updated_at": "2026-12-28T22:42:24.103163",
     "price_14d_ago": 7257.08
   },
   "S&P 500": {
-    "price": 7422.32,
-    "change_pct": 2.28,
+    "price": 7418.97,
+    "change_pct": 2.23,
     "name": "S&P 500",
-    "updated_at": "2026-12-28T14:23:39.404377",
+    "updated_at": "2026-12-28T22:42:24.281808",
     "price_14d_ago": 7257.08
   },
   "SAMSUNG ELECTRONICS": {
-    "price": 178700.0,
-    "change_pct": -4.44,
+    "price": 179800.0,
+    "change_pct": -1.43,
     "name": "SamsungElec",
-    "updated_at": "2026-12-28T14:23:39.605745",
-    "price_14d_ago": 187000.0
+    "updated_at": "2026-12-28T22:42:24.556380",
+    "price_14d_ago": 182400.0
   },
   "SAP": {
-    "price": 204.83,
-    "change_pct": -2.03,
+    "price": 204.8,
+    "change_pct": -2.04,
     "name": "SAP  SE",
-    "updated_at": "2026-12-28T14:23:39.812260",
+    "updated_at": "2026-12-28T22:42:24.756724",
     "price_14d_ago": 209.07
   },
   "SF": {
-    "price": 64.94,
-    "change_pct": -2.25,
+    "price": 64.97,
+    "change_pct": -2.21,
     "name": "Stifel Financial Corporation",
-    "updated_at": "2026-12-28T14:23:40.018957",
+    "updated_at": "2026-12-28T22:42:25.054844",
     "price_14d_ago": 66.44
   },
   "SK HYNIX": {
-    "price": 1134000.0,
-    "change_pct": -10.71,
+    "price": 1157000.0,
+    "change_pct": -5.86,
     "name": "SK hynix",
-    "updated_at": "2026-12-28T14:23:41.031546",
-    "price_14d_ago": 1270000.0
+    "updated_at": "2026-12-28T22:42:26.006487",
+    "price_14d_ago": 1229000.0
   },
   "SLB": {
-    "price": 47.23,
-    "change_pct": -1.84,
+    "price": 47.4,
+    "change_pct": -1.5,
     "name": "SLB Limited",
-    "updated_at": "2026-12-28T14:23:41.252134",
+    "updated_at": "2026-12-28T22:42:26.225493",
     "price_14d_ago": 48.12
   },
   "SMH": {
-    "price": 450.56,
-    "change_pct": 6.54,
+    "price": 451.88,
+    "change_pct": 6.85,
     "name": "VanEck Semiconductor ETF",
-    "updated_at": "2026-12-28T14:23:41.644186",
+    "updated_at": "2026-12-28T22:42:26.631335",
     "price_14d_ago": 422.91
   },
   "SMR": {
-    "price": 3.04,
-    "change_pct": -5.56,
+    "price": 3.05,
+    "change_pct": -5.28,
     "name": "NuScale Power Corporation",
-    "updated_at": "2026-12-28T14:23:41.825490",
+    "updated_at": "2026-12-28T22:42:26.812515",
     "price_14d_ago": 3.22
   },
   "SNAP": {
-    "price": 5.58,
-    "change_pct": 5.07,
+    "price": 5.66,
+    "change_pct": 6.59,
     "name": "Snap Inc.",
-    "updated_at": "2026-12-28T14:23:42.015944",
+    "updated_at": "2026-12-28T22:42:26.996878",
     "price_14d_ago": 5.31
   },
   "SNWGF": {
-    "price": 8.03,
-    "change_pct": -8.24,
+    "price": 7.9,
+    "change_pct": -9.72,
     "name": "SNOWLINE GOLD CORP",
-    "updated_at": "2026-12-28T14:23:42.398921",
+    "updated_at": "2026-12-28T22:42:27.387044",
     "price_14d_ago": 8.75
   },
   "SOYB": {
-    "price": 26.38,
-    "change_pct": 0.3,
+    "price": 26.39,
+    "change_pct": 0.34,
     "name": "Teucrium Soybean Fund ETV",
-    "updated_at": "2026-12-28T14:23:42.929407",
+    "updated_at": "2026-12-28T22:42:27.763420",
     "price_14d_ago": 26.3
   },
   "SPCE": {
-    "price": 1.13,
-    "change_pct": -9.11,
+    "price": 1.12,
+    "change_pct": -9.68,
     "name": "Virgin Galactic Holdings, Inc.",
-    "updated_at": "2026-12-28T14:23:43.648245",
+    "updated_at": "2026-12-28T22:42:28.136819",
     "price_14d_ago": 1.24
   },
   "SPX": {
-    "price": 7422.47,
-    "change_pct": 2.28,
+    "price": 7418.97,
+    "change_pct": 2.23,
     "name": "S&P 500",
-    "updated_at": "2026-12-28T14:23:44.902072",
+    "updated_at": "2026-12-28T22:42:28.693084",
     "price_14d_ago": 7257.08
   },
   "SPY": {
-    "price": 739.11,
-    "change_pct": 2.04,
+    "price": 738.58,
+    "change_pct": 1.96,
     "name": "State Street SPDR S&P 500 ETF T",
-    "updated_at": "2026-12-28T14:23:45.274020",
+    "updated_at": "2026-12-28T22:42:28.969201",
     "price_14d_ago": 724.36
   },
   "SQQQ": {
-    "price": 38.49,
-    "change_pct": -15.78,
+    "price": 38.46,
+    "change_pct": -15.84,
     "name": "ProShares UltraPro Short QQQ",
-    "updated_at": "2026-12-28T14:23:45.570553",
+    "updated_at": "2026-12-28T22:42:29.163189",
     "price_14d_ago": 45.7
   },
   "SQUARE": {
-    "price": 74.39,
-    "change_pct": -4.43,
+    "price": 74.79,
+    "change_pct": -3.92,
     "name": "Block, Inc.",
-    "updated_at": "2026-12-28T14:23:45.756836",
+    "updated_at": "2026-12-28T22:42:29.416499",
     "price_14d_ago": 77.84
   },
   "Semiconductors": {
-    "price": 450.6,
-    "change_pct": 6.55,
+    "price": 451.88,
+    "change_pct": 6.85,
     "name": "VanEck Semiconductor ETF",
-    "updated_at": "2026-12-28T14:23:46.536064",
+    "updated_at": "2026-12-28T22:42:30.238452",
     "price_14d_ago": 422.91
   },
   "T": {
-    "price": 24.52,
-    "change_pct": 7.14,
+    "price": 24.48,
+    "change_pct": 6.95,
     "name": "AT&T Inc.",
-    "updated_at": "2026-12-28T14:23:46.749547",
+    "updated_at": "2026-12-28T22:42:30.449575",
     "price_14d_ago": 22.89
   },
   "TDOC": {
-    "price": 8.12,
-    "change_pct": 0.81,
+    "price": 8.18,
+    "change_pct": 1.49,
     "name": "Teladoc Health, Inc.",
-    "updated_at": "2026-12-28T14:23:47.185253",
+    "updated_at": "2026-12-28T22:42:30.869174",
     "price_14d_ago": 8.06
   },
   "TIPS": {
     "price": 0.0,
     "change_pct": -14.29,
     "name": "Tianrong Internet Products and ",
-    "updated_at": "2026-12-28T14:23:48.589949",
+    "updated_at": "2026-12-28T22:42:32.035414",
     "price_14d_ago": 0.0
   },
   "TLT": {
-    "price": 79.66,
-    "change_pct": -0.9,
+    "price": 79.67,
+    "change_pct": -0.88,
     "name": "iShares 20+ Year Treasury Bond ",
-    "updated_at": "2026-12-28T14:23:48.802772",
+    "updated_at": "2026-12-28T22:42:32.358792",
     "price_14d_ago": 80.38
   },
   "TSLA": {
-    "price": 384.51,
-    "change_pct": 5.43,
+    "price": 385.83,
+    "change_pct": 5.79,
     "name": "Tesla, Inc.",
-    "updated_at": "2026-12-28T14:23:48.990951",
+    "updated_at": "2026-12-28T22:42:32.544162",
     "price_14d_ago": 364.7
   },
   "TSM": {
-    "price": 347.14,
-    "change_pct": 2.81,
+    "price": 348.03,
+    "change_pct": 3.08,
     "name": "Taiwan Semiconductor Manufactur",
-    "updated_at": "2026-12-28T14:23:49.187999",
+    "updated_at": "2026-12-28T22:42:32.747322",
     "price_14d_ago": 337.64
   },
   "UBER": {
-    "price": 61.02,
-    "change_pct": -2.17,
+    "price": 60.86,
+    "change_pct": -2.44,
     "name": "Uber Technologies, Inc.",
-    "updated_at": "2026-12-28T14:23:50.045560",
+    "updated_at": "2026-12-28T22:42:33.520687",
     "price_14d_ago": 62.38
   },
   "UNG": {
-    "price": 8.95,
-    "change_pct": -11.39,
+    "price": 8.97,
+    "change_pct": -11.19,
     "name": "United States Natural Gas Fund ",
-    "updated_at": "2026-12-28T14:23:50.456748",
+    "updated_at": "2026-12-28T22:42:33.902000",
     "price_14d_ago": 10.1
   },
   "URANIUM": {
-    "price": 30.41,
-    "change_pct": 2.34,
+    "price": 30.42,
+    "change_pct": 2.39,
     "name": "Uranium ETF",
-    "updated_at": "2026-12-28T14:23:51.202671",
+    "updated_at": "2026-12-28T22:42:34.687407",
     "price_14d_ago": 29.71
   },
   "USD": {
-    "price": 44.69,
-    "change_pct": 23.11,
+    "price": 44.86,
+    "change_pct": 23.58,
     "name": "ProShares Ultra Semiconductors",
-    "updated_at": "2026-12-28T14:23:51.506341",
+    "updated_at": "2026-12-28T22:42:34.908759",
     "price_14d_ago": 36.3
   },
   "USDX": {
-    "price": 25.46,
-    "change_pct": -0.7,
+    "price": 25.45,
+    "change_pct": -0.76,
     "name": "SGI Enhanced Core ETF",
-    "updated_at": "2026-12-28T14:23:51.699573",
+    "updated_at": "2026-12-28T22:42:35.096550",
     "price_14d_ago": 25.64
   },
   "USO": {
-    "price": 135.77,
-    "change_pct": -1.02,
+    "price": 135.5,
+    "change_pct": -1.22,
     "name": "United States Oil Fund",
-    "updated_at": "2026-12-28T14:23:51.886090",
+    "updated_at": "2026-12-28T22:42:35.290727",
     "price_14d_ago": 137.17
   },
   "UTHR": {
-    "price": 563.56,
-    "change_pct": 1.86,
+    "price": 561.69,
+    "change_pct": 1.52,
     "name": "United Therapeutics Corporation",
-    "updated_at": "2026-12-28T14:23:52.262962",
+    "updated_at": "2026-12-28T22:42:35.728949",
     "price_14d_ago": 553.26
   },
   "UUU": {
     "price": 0,
     "change_pct": 0,
     "name": "UUU",
-    "updated_at": "2026-12-28T14:23:52.448720",
+    "updated_at": "2026-12-28T22:42:36.363158",
     "price_14d_ago": null
   },
   "V": {
-    "price": 447.27,
-    "change_pct": 2.24,
+    "price": 447.08,
+    "change_pct": 2.2,
     "name": "Visa Inc.",
-    "updated_at": "2026-12-28T14:23:52.829582",
+    "updated_at": "2026-12-28T22:42:36.741156",
     "price_14d_ago": 437.47
   },
   "VEEV": {
-    "price": 277.56,
-    "change_pct": -0.7,
+    "price": 277.66,
+    "change_pct": -0.67,
     "name": "Veeva Systems Inc.",
-    "updated_at": "2026-12-28T14:23:53.447022",
+    "updated_at": "2026-12-28T22:42:37.288593",
     "price_14d_ago": 279.52
   },
   "VIX": {
-    "price": 15.6,
-    "change_pct": -24.75,
+    "price": 15.43,
+    "change_pct": -25.57,
     "name": "CBOE Volatility Index",
-    "updated_at": "2026-12-28T14:23:54.183154",
+    "updated_at": "2026-12-28T22:42:38.033931",
     "price_14d_ago": 20.73
   },
   "VLO": {
-    "price": 365.32,
-    "change_pct": 5.53,
+    "price": 366.07,
+    "change_pct": 5.74,
     "name": "Valero Energy Corporation",
-    "updated_at": "2026-12-28T14:23:54.399872",
+    "updated_at": "2026-12-28T22:42:38.249122",
     "price_14d_ago": 346.19
   },
   "VRTX": {
-    "price": 523.75,
-    "change_pct": -3.01,
+    "price": 522.51,
+    "change_pct": -3.24,
     "name": "Vertex Pharmaceuticals Incorpor",
-    "updated_at": "2026-12-28T14:23:54.764269",
+    "updated_at": "2026-12-28T22:42:38.620178",
     "price_14d_ago": 540.0
   },
   "WFC": {
-    "price": 79.67,
-    "change_pct": 0.33,
+    "price": 79.61,
+    "change_pct": 0.26,
     "name": "Wells Fargo & Company",
-    "updated_at": "2026-12-28T14:23:54.980184",
+    "updated_at": "2026-12-28T22:42:38.932521",
     "price_14d_ago": 79.4
   },
   "WIT": {
-    "price": 2.04,
-    "change_pct": -10.31,
+    "price": 2.05,
+    "change_pct": -10.09,
     "name": "Wipro Limited",
-    "updated_at": "2026-12-28T14:23:56.391886",
+    "updated_at": "2026-12-28T22:42:39.497715",
     "price_14d_ago": 2.28
   },
   "WMT": {
-    "price": 124.38,
-    "change_pct": -1.53,
+    "price": 124.33,
+    "change_pct": -1.57,
     "name": "Walmart Inc.",
-    "updated_at": "2026-12-28T14:23:56.800555",
+    "updated_at": "2026-12-28T22:42:39.913496",
     "price_14d_ago": 126.31
   },
   "WTBN": {
-    "price": 23.92,
-    "change_pct": -0.89,
+    "price": 23.93,
+    "change_pct": -0.85,
     "name": "WisdomTree Bianco Total Return ",
-    "updated_at": "2026-12-28T14:23:57.224903",
+    "updated_at": "2026-12-28T22:42:40.303072",
     "price_14d_ago": 24.14
   },
   "WTI": {
-    "price": 80.26,
-    "change_pct": -2.47,
+    "price": 80.92,
+    "change_pct": -1.33,
     "name": "WTI Crude",
-    "updated_at": "2026-12-28T14:23:57.420987",
-    "price_14d_ago": 82.29
+    "updated_at": "2026-12-28T22:42:40.491099",
+    "price_14d_ago": 82.01
   },
   "WTI CRUDE OIL": {
-    "price": 80.26,
-    "change_pct": -2.47,
+    "price": 80.92,
+    "change_pct": -1.33,
     "name": "WTI Crude",
-    "updated_at": "2026-12-28T14:23:57.632938",
-    "price_14d_ago": 82.29
+    "updated_at": "2026-12-28T22:42:40.677503",
+    "price_14d_ago": 82.01
   },
   "XAU-USD": {
     "price": 0,
     "change_pct": 0,
     "name": "XAU9999 Meme USD",
-    "updated_at": "2026-12-28T14:23:58.192565",
+    "updated_at": "2026-12-28T22:42:41.223954",
     "price_14d_ago": 0.0
   },
   "XOM": {
-    "price": 161.22,
-    "change_pct": -0.93,
+    "price": 161.4,
+    "change_pct": -0.82,
     "name": "ExxonMobil Holdings Corporation",
-    "updated_at": "2026-12-28T14:23:58.820362",
+    "updated_at": "2026-12-28T22:42:41.946654",
     "price_14d_ago": 162.74
   },
   "ZIM": {
-    "price": 33.64,
-    "change_pct": 3.41,
+    "price": 33.6,
+    "change_pct": 3.29,
     "name": "ZIM Integrated Shipping Service",
-    "updated_at": "2026-12-28T14:23:59.272554",
+    "updated_at": "2026-12-28T22:42:42.320986",
     "price_14d_ago": 32.53
   },
   "HIMS": {
-    "price": 12.84,
-    "change_pct": -9.87,
+    "price": 12.83,
+    "change_pct": -9.9,
     "name": "Hims & Hers Health, Inc.",
-    "updated_at": "2026-12-28T14:24:00.035799",
+    "updated_at": "2026-12-28T22:42:43.074871",
     "price_14d_ago": 14.24
   },
   "GDRX": {
-    "price": 2.06,
-    "change_pct": 1.23,
+    "price": 2.08,
+    "change_pct": 1.96,
     "name": "GoodRx Holdings, Inc.",
-    "updated_at": "2026-12-28T14:24:00.220677",
+    "updated_at": "2026-12-28T22:42:43.260190",
     "price_14d_ago": 2.04
   },
   "TEM": {
-    "price": 65.3,
-    "change_pct": 5.03,
+    "price": 65.79,
+    "change_pct": 5.82,
     "name": "Tempus AI, Inc.",
-    "updated_at": "2026-12-28T14:24:00.404745",
+    "updated_at": "2026-12-28T22:42:43.446073",
     "price_14d_ago": 62.17
   },
   "GH": {
-    "price": 173.72,
-    "change_pct": 3.22,
+    "price": 175.23,
+    "change_pct": 4.12,
     "name": "Guardant Health, Inc.",
-    "updated_at": "2026-12-28T14:24:00.588328",
+    "updated_at": "2026-12-28T22:42:43.633224",
     "price_14d_ago": 168.3
   },
   "ABT": {
-    "price": 107.7,
-    "change_pct": 0.03,
+    "price": 107.52,
+    "change_pct": -0.14,
     "name": "Abbott Laboratories",
-    "updated_at": "2026-12-28T14:24:00.798693",
+    "updated_at": "2026-12-28T22:42:43.851422",
     "price_14d_ago": 107.67
   },
   "ARM": {
-    "price": 186.54,
-    "change_pct": 21.58,
+    "price": 187.12,
+    "change_pct": 21.96,
     "name": "Arm Holdings plc",
-    "updated_at": "2026-12-28T14:22:51.225218",
+    "updated_at": "2026-12-28T22:41:43.143945",
     "price_14d_ago": 153.43
   },
   "HOOD": {
-    "price": 74.25,
-    "change_pct": 7.02,
+    "price": 73.83,
+    "change_pct": 6.41,
     "name": "Robinhood Markets, Inc.",
-    "updated_at": "2026-12-28T14:23:14.563497",
+    "updated_at": "2026-12-28T22:42:02.349348",
     "price_14d_ago": 69.38
   },
   "SPOT": {
-    "price": 618.46,
-    "change_pct": -4.33,
+    "price": 619.51,
+    "change_pct": -4.16,
     "name": "Spotify Technology S.A.",
-    "updated_at": "2026-12-28T14:23:44.174208",
+    "updated_at": "2026-12-28T22:42:28.324216",
     "price_14d_ago": 646.42
   },
   "CRWV": {
-    "price": 57.21,
-    "change_pct": 27.5,
+    "price": 57.79,
+    "change_pct": 28.79,
     "name": "CoreWeave, Inc.",
-    "updated_at": "2026-12-28T14:23:01.977139",
+    "updated_at": "2026-12-28T22:41:52.319764",
     "price_14d_ago": 44.87
   },
   "LENS": {
-    "price": 38.91,
-    "change_pct": -2.58,
+    "price": 38.95,
+    "change_pct": -2.48,
     "name": "Sarmaya Thematic ETF",
-    "updated_at": "2026-12-28T14:23:20.107235",
+    "updated_at": "2026-12-28T22:42:06.603885",
     "price_14d_ago": 39.94
   },
   "TCEHY": {
-    "price": 44.82,
-    "change_pct": 0.86,
+    "price": 44.93,
+    "change_pct": 1.1,
     "name": "Tencent Holding Ltd.",
-    "updated_at": "2026-12-28T14:23:46.968349",
+    "updated_at": "2026-12-28T22:42:30.682386",
     "price_14d_ago": 44.44
   },
   "SHOP": {
-    "price": 173.37,
-    "change_pct": 14.93,
+    "price": 175.07,
+    "change_pct": 16.06,
     "name": "Shopify Inc.",
-    "updated_at": "2026-12-28T14:23:40.208208",
+    "updated_at": "2026-12-28T22:42:25.243032",
     "price_14d_ago": 150.85
   },
   "BWET": {
-    "price": 756.61,
-    "change_pct": -7.79,
+    "price": 749.01,
+    "change_pct": -8.72,
     "name": "Breakwave Tanker Shipping ETF",
-    "updated_at": "2026-12-28T14:22:55.132639",
+    "updated_at": "2026-12-28T22:41:46.973431",
     "price_14d_ago": 820.55
   },
   "CRWD": {
-    "price": 258.35,
-    "change_pct": 0.44,
+    "price": 259.28,
+    "change_pct": 0.8,
     "name": "CrowdStrike Holdings, Inc.",
-    "updated_at": "2026-12-28T14:23:01.761249",
+    "updated_at": "2026-12-28T22:41:52.139894",
     "price_14d_ago": 257.23
   },
   "DHT": {
-    "price": 24.31,
-    "change_pct": 5.42,
+    "price": 24.35,
+    "change_pct": 5.59,
     "name": "DHT Holdings, Inc.",
-    "updated_at": "2026-12-28T14:23:04.414482",
+    "updated_at": "2026-12-28T22:41:54.159049",
     "price_14d_ago": 23.06
   },
   "ECO": {
-    "price": 91.44,
-    "change_pct": 5.11,
+    "price": 91.83,
+    "change_pct": 5.55,
     "name": "Okeanis Eco Tankers Corp.",
-    "updated_at": "2026-12-28T14:23:06.480917",
+    "updated_at": "2026-12-28T22:41:55.818873",
     "price_14d_ago": 87.0
   },
   "FMCC": {
-    "price": 3.35,
-    "change_pct": -0.59,
+    "price": 3.44,
+    "change_pct": 2.08,
     "name": "Freddie Mac",
-    "updated_at": "2026-12-28T14:23:09.098957",
+    "updated_at": "2026-12-28T22:41:58.114393",
     "price_14d_ago": 3.37
   },
   "FNMA": {
-    "price": 3.44,
-    "change_pct": -3.1,
+    "price": 3.47,
+    "change_pct": -2.25,
     "name": "Fannie Mae",
-    "updated_at": "2026-12-28T14:23:09.332196",
+    "updated_at": "2026-12-28T22:41:58.321334",
     "price_14d_ago": 3.55
   },
   "FRO": {
-    "price": 52.05,
-    "change_pct": 0.91,
+    "price": 52.09,
+    "change_pct": 0.99,
     "name": "Frontline Plc",
-    "updated_at": "2026-12-28T14:23:09.843500",
+    "updated_at": "2026-12-28T22:41:58.724503",
     "price_14d_ago": 51.58
   },
   "FTNT": {
-    "price": 202.96,
-    "change_pct": 9.97,
+    "price": 202.79,
+    "change_pct": 9.88,
     "name": "Fortinet, Inc.",
-    "updated_at": "2026-12-28T14:23:10.672483",
+    "updated_at": "2026-12-28T22:41:59.290530",
     "price_14d_ago": 184.56
   },
   "QLYS": {
-    "price": 242.68,
-    "change_pct": -3.45,
+    "price": 242.76,
+    "change_pct": -3.42,
     "name": "Qualys, Inc.",
-    "updated_at": "2026-12-28T14:23:35.271372",
+    "updated_at": "2026-12-28T22:42:20.344143",
     "price_14d_ago": 251.35
   },
   "RITM": {
-    "price": 8.62,
-    "change_pct": 5.97,
+    "price": 8.64,
+    "change_pct": 6.27,
     "name": "Rithm Capital Corp.",
-    "updated_at": "2026-12-28T14:23:37.120708",
+    "updated_at": "2026-12-28T22:42:22.152700",
     "price_14d_ago": 8.13
   },
   "RPD": {
-    "price": 21.25,
-    "change_pct": 9.82,
+    "price": 21.53,
+    "change_pct": 11.27,
     "name": "Rapid7, Inc.",
-    "updated_at": "2026-12-28T14:23:38.133727",
+    "updated_at": "2026-12-28T22:42:23.120895",
     "price_14d_ago": 19.35
   },
   "AMAT": {
-    "price": 303.08,
-    "change_pct": -4.2,
+    "price": 303.99,
+    "change_pct": -3.92,
     "name": "Applied Materials, Inc.",
-    "updated_at": "2026-12-28T14:22:48.380146",
+    "updated_at": "2026-12-28T22:41:40.451297",
     "price_14d_ago": 316.38
   },
   "LRCX": {
-    "price": 184.98,
-    "change_pct": -2.11,
+    "price": 185.93,
+    "change_pct": -1.61,
     "name": "Lam Research Corporation",
-    "updated_at": "2026-12-28T14:23:21.883220",
+    "updated_at": "2026-12-28T22:42:08.108132",
     "price_14d_ago": 188.97
   },
   "HUBS": {
-    "price": 158.84,
-    "change_pct": -16.04,
+    "price": 159.87,
+    "change_pct": -15.5,
     "name": "HubSpot, Inc.",
-    "updated_at": "2026-12-28T14:23:14.866546",
+    "updated_at": "2026-12-28T22:42:02.540989",
     "price_14d_ago": 189.19
   },
   "MCD": {
-    "price": 289.04,
-    "change_pct": 2.01,
+    "price": 287.81,
+    "change_pct": 1.57,
     "name": "McDonald's Corporation",
-    "updated_at": "2026-12-28T14:23:23.585800",
+    "updated_at": "2026-12-28T22:42:09.312191",
     "price_14d_ago": 283.35
   },
   "CART": {
     "price": 56.35,
-    "change_pct": -0.27,
+    "change_pct": -0.28,
     "name": "Maplebear Inc.",
-    "updated_at": "2026-12-28T14:22:56.198867",
+    "updated_at": "2026-12-28T22:41:47.930235",
     "price_14d_ago": 56.51
   },
   "VGS": {
     "price": 0,
     "change_pct": 0,
     "name": "VGS",
-    "updated_at": "2026-12-28T14:23:53.813972",
+    "updated_at": "2026-12-28T22:42:37.661744",
     "price_14d_ago": null
   },
   "LEU": {
-    "price": 79.31,
-    "change_pct": 3.01,
+    "price": 78.93,
+    "change_pct": 2.52,
     "name": "Centrus Energy Corp.",
-    "updated_at": "2026-12-28T14:23:20.293857",
+    "updated_at": "2026-12-28T22:42:06.819569",
     "price_14d_ago": 76.99
   },
   "AMP": {
-    "price": 483.43,
-    "change_pct": -2.3,
+    "price": 482.46,
+    "change_pct": -2.5,
     "name": "Ameriprise Financial, Inc.",
-    "updated_at": "2026-12-28T14:22:48.975872",
+    "updated_at": "2026-12-28T22:41:41.067775",
     "price_14d_ago": 494.81
   },
   "ANTH": {
     "price": 0.0,
     "change_pct": 0.0,
     "name": "ANTHERA PHARMACEUTICALS INC",
-    "updated_at": "2026-12-28T14:22:49.747679",
+    "updated_at": "2026-12-28T22:41:41.819215",
     "price_14d_ago": 0.0
   },
   "DB": {
-    "price": 32.99,
-    "change_pct": -0.98,
+    "price": 32.98,
+    "change_pct": -1.02,
     "name": "Deutsche Bank AG",
-    "updated_at": "2026-12-28T14:23:03.139736",
+    "updated_at": "2026-12-28T22:41:53.105566",
     "price_14d_ago": 33.32
   },
   "FSLR": {
-    "price": 149.81,
-    "change_pct": 3.29,
+    "price": 149.97,
+    "change_pct": 3.4,
     "name": "First Solar, Inc.",
-    "updated_at": "2026-12-28T14:23:10.358807",
+    "updated_at": "2026-12-28T22:41:59.111187",
     "price_14d_ago": 145.04
   },
   "NASA": {
-    "price": 20.16,
-    "change_pct": 2.0,
+    "price": 20.25,
+    "change_pct": 2.43,
     "name": "Tema Space Innovators ETF",
-    "updated_at": "2026-12-28T14:23:27.863015",
+    "updated_at": "2026-12-28T22:42:12.681862",
     "price_14d_ago": 19.77
   },
   "ASML": {
-    "price": 1395.9,
-    "change_pct": 4.99,
+    "price": 1402.11,
+    "change_pct": 5.46,
     "name": "ASML Holding N.V. - New York Re",
-    "updated_at": "2026-12-28T14:22:51.422324",
+    "updated_at": "2026-12-28T22:41:43.341128",
     "price_14d_ago": 1329.57
   },
   "NET": {
-    "price": 393.41,
-    "change_pct": 4.63,
+    "price": 393.82,
+    "change_pct": 4.74,
     "name": "Cloudflare, Inc.",
-    "updated_at": "2026-12-28T14:23:28.445999",
+    "updated_at": "2026-12-28T22:42:13.367947",
     "price_14d_ago": 376.0
   },
   "BOX": {
-    "price": 45.21,
-    "change_pct": -9.31,
+    "price": 45.08,
+    "change_pct": -9.57,
     "name": "Box, Inc.",
-    "updated_at": "2026-12-28T14:22:54.125289",
+    "updated_at": "2026-12-28T22:41:45.957977",
     "price_14d_ago": 49.85
   },
   "CRSR": {
-    "price": 11.26,
-    "change_pct": -5.82,
+    "price": 11.29,
+    "change_pct": -5.52,
     "name": "Corsair Gaming, Inc.",
-    "updated_at": "2026-12-28T14:23:01.435537",
+    "updated_at": "2026-12-28T22:41:51.953040",
     "price_14d_ago": 11.95
   },
   "CRL": {
-    "price": 360.64,
-    "change_pct": 5.55,
+    "price": 361.4,
+    "change_pct": 5.77,
     "name": "Charles River Laboratories Inte",
-    "updated_at": "2026-12-28T14:23:00.770183",
+    "updated_at": "2026-12-28T22:41:51.306878",
     "price_14d_ago": 341.69
   },
   "BDC": {
-    "price": 104.97,
-    "change_pct": 0.66,
+    "price": 105.44,
+    "change_pct": 1.11,
     "name": "Belden Inc",
-    "updated_at": "2026-12-28T14:22:53.258118",
+    "updated_at": "2026-12-28T22:41:45.190458",
     "price_14d_ago": 104.28
   },
   "CMBS": {
-    "price": 47.47,
-    "change_pct": -0.39,
+    "price": 47.6,
+    "change_pct": -0.1,
     "name": "iShares CMBS Bond ETF",
-    "updated_at": "2026-12-28T14:22:58.421468",
+    "updated_at": "2026-12-28T22:41:49.529224",
     "price_14d_ago": 47.65
   },
   "DBX": {
-    "price": 35.62,
-    "change_pct": -9.26,
+    "price": 35.61,
+    "change_pct": -9.27,
     "name": "Dropbox, Inc.",
-    "updated_at": "2026-12-28T14:23:03.665800",
+    "updated_at": "2026-12-28T22:41:53.548650",
     "price_14d_ago": 39.25
   },
   "HY": {
-    "price": 18.67,
-    "change_pct": 5.72,
+    "price": 18.47,
+    "change_pct": 4.59,
     "name": "Hyster-Yale, Inc.",
-    "updated_at": "2026-12-28T14:23:15.390033",
+    "updated_at": "2026-12-28T22:42:02.926794",
     "price_14d_ago": 17.66
   },
   "IG": {
-    "price": 19.64,
-    "change_pct": -0.0,
+    "price": 19.65,
+    "change_pct": 0.08,
     "name": "Principal Investment Grade Corp",
-    "updated_at": "2026-12-28T14:23:16.453014",
+    "updated_at": "2026-12-28T22:42:03.888632",
     "price_14d_ago": 19.64
   },
   "REIT": {
-    "price": 30.39,
-    "change_pct": 2.08,
+    "price": 30.35,
+    "change_pct": 1.96,
     "name": "ALPS Active REIT ETF",
-    "updated_at": "2026-12-28T14:23:36.282227",
+    "updated_at": "2026-12-28T22:42:21.310226",
     "price_14d_ago": 29.77
   },
   "RAMP": {
     "price": 38.5,
     "change_pct": 0.0,
     "name": "LiveRamp Holdings, Inc.",
-    "updated_at": "2026-12-28T14:23:35.858057",
+    "updated_at": "2026-12-28T22:42:20.931138",
     "price_14d_ago": null
   },
   "DJI": {
     "price": 0,
     "change_pct": 0,
     "name": "DJI",
-    "updated_at": "2026-12-28T14:23:04.980352",
+    "updated_at": "2026-12-28T22:41:54.568525",
     "price_14d_ago": null
   },
   "HON": {
-    "price": 235.52,
-    "change_pct": 1.65,
+    "price": 234.9,
+    "change_pct": 1.38,
     "name": "Honeywell International Inc.",
-    "updated_at": "2026-12-28T14:23:14.344174",
+    "updated_at": "2026-12-28T22:42:02.165257",
     "price_14d_ago": 231.7
   },
   "MAR": {
-    "price": 405.67,
-    "change_pct": -6.12,
+    "price": 406.12,
+    "change_pct": -6.01,
     "name": "Marriott International",
-    "updated_at": "2026-12-28T14:23:23.284727",
+    "updated_at": "2026-12-28T22:42:09.073491",
     "price_14d_ago": 432.09
   },
   "COF": {
-    "price": 171.44,
-    "change_pct": -2.69,
+    "price": 171.33,
+    "change_pct": -2.75,
     "name": "Capital One Financial Corporati",
-    "updated_at": "2026-12-28T14:22:58.848715",
+    "updated_at": "2026-12-28T22:41:49.964983",
     "price_14d_ago": 176.17
   },
   "HYG": {
-    "price": 76.31,
-    "change_pct": 0.12,
+    "price": 76.29,
+    "change_pct": 0.1,
     "name": "iShares iBoxx $ High Yield Corp",
-    "updated_at": "2026-12-28T14:23:15.723276",
+    "updated_at": "2026-12-28T22:42:03.195205",
     "price_14d_ago": 76.21
   },
   "SNOW": {
-    "price": 301.52,
-    "change_pct": 1.09,
+    "price": 302.31,
+    "change_pct": 1.35,
     "name": "Snowflake Inc.",
-    "updated_at": "2026-12-28T14:23:42.200620",
+    "updated_at": "2026-12-28T22:42:27.189967",
     "price_14d_ago": 298.28
   },
   "DOCU": {
-    "price": 80.19,
-    "change_pct": -9.66,
+    "price": 80.26,
+    "change_pct": -9.58,
     "name": "DocuSign, Inc.",
-    "updated_at": "2026-12-28T14:23:05.431557",
+    "updated_at": "2026-12-28T22:41:54.977729",
     "price_14d_ago": 88.76
   },
   "FIG": {
-    "price": 14.11,
-    "change_pct": -19.92,
+    "price": 14.16,
+    "change_pct": -19.64,
     "name": "Figma, Inc.",
-    "updated_at": "2026-12-28T14:23:08.574062",
+    "updated_at": "2026-12-28T22:41:57.729490",
     "price_14d_ago": 17.62
   },
   "MPC": {
-    "price": 364.65,
-    "change_pct": 0.71,
+    "price": 365.38,
+    "change_pct": 0.91,
     "name": "Marathon Petroleum Corporation",
-    "updated_at": "2026-12-28T14:23:25.354842",
+    "updated_at": "2026-12-28T22:42:10.665851",
     "price_14d_ago": 362.08
   },
   "NU": {
-    "price": 13.22,
-    "change_pct": 10.12,
+    "price": 13.23,
+    "change_pct": 10.16,
     "name": "Nu Holdings Ltd.",
-    "updated_at": "2026-12-28T14:23:29.619835",
+    "updated_at": "2026-12-28T22:42:14.543107",
     "price_14d_ago": 12.01
   },
   "AXON": {
-    "price": 432.8,
-    "change_pct": 8.9,
+    "price": 432.0,
+    "change_pct": 8.7,
     "name": "Axon Enterprise, Inc.",
-    "updated_at": "2026-12-28T14:22:51.800966",
+    "updated_at": "2026-12-28T22:41:43.723167",
     "price_14d_ago": 397.42
   },
   "RNG": {
-    "price": 70.39,
-    "change_pct": -9.68,
+    "price": 70.64,
+    "change_pct": -9.35,
     "name": "Ringcentral, Inc.",
-    "updated_at": "2026-12-28T14:23:37.754971",
+    "updated_at": "2026-12-28T22:42:22.730156",
     "price_14d_ago": 77.93
   },
   "TWLO": {
-    "price": 173.25,
-    "change_pct": -6.08,
+    "price": 174.23,
+    "change_pct": -5.55,
     "name": "Twilio Inc.",
-    "updated_at": "2026-12-28T14:23:49.602198",
+    "updated_at": "2026-12-28T22:42:33.160880",
     "price_14d_ago": 184.47
   },
   "ANT": {
-    "price": 154.24,
-    "change_pct": 32.05,
+    "price": 154.16,
+    "change_pct": 31.99,
     "name": "Anthropic, PBC",
-    "updated_at": "2026-12-28T14:22:49.552149",
+    "updated_at": "2026-12-28T22:41:41.622524",
     "price_14d_ago": 116.8
   },
   "SRUUF": {
-    "price": 17.22,
-    "change_pct": -4.33,
+    "price": 17.19,
+    "change_pct": -4.5,
     "name": "Sprott Physical Uranium Trust",
-    "updated_at": "2026-12-28T14:23:46.131448",
+    "updated_at": "2026-12-28T22:42:29.863334",
     "price_14d_ago": 18.0
   },
   "OTCM": {
-    "price": 53.6,
-    "change_pct": 3.57,
+    "price": 53.75,
+    "change_pct": 3.86,
     "name": "OTC Markets Group Inc.",
-    "updated_at": "2026-12-28T14:23:31.878915",
+    "updated_at": "2026-12-28T22:42:17.031759",
     "price_14d_ago": 51.75
   },
   "ZIP": {
-    "price": 7.32,
-    "change_pct": 12.95,
+    "price": 7.37,
+    "change_pct": 13.73,
     "name": "ZipRecruiter, Inc.",
-    "updated_at": "2026-12-28T14:23:59.461998",
+    "updated_at": "2026-12-28T22:42:42.517841",
     "price_14d_ago": 6.48
   },
   "BHP": {
     "price": 76.31,
     "change_pct": 0.1,
     "name": "BHP Group Limited",
-    "updated_at": "2026-12-28T14:22:53.540809",
+    "updated_at": "2026-12-28T22:41:45.401239",
     "price_14d_ago": 76.23
   },
   "FNV": {
-    "price": 253.99,
-    "change_pct": -4.63,
+    "price": 254.3,
+    "change_pct": -4.51,
     "name": "Franco-Nevada Corporation",
-    "updated_at": "2026-12-28T14:23:09.637430",
+    "updated_at": "2026-12-28T22:41:58.519110",
     "price_14d_ago": 266.31
   },
   "RGLD": {
-    "price": 258.27,
-    "change_pct": -2.19,
+    "price": 258.15,
+    "change_pct": -2.24,
     "name": "Royal Gold, Inc.",
-    "updated_at": "2026-12-28T14:23:36.514788",
+    "updated_at": "2026-12-28T22:42:21.520391",
     "price_14d_ago": 264.06
   },
   "RIO": {
-    "price": 78.06,
-    "change_pct": -2.48,
+    "price": 77.99,
+    "change_pct": -2.57,
     "name": "Rio Tinto Plc",
-    "updated_at": "2026-12-28T14:23:36.728203",
+    "updated_at": "2026-12-28T22:42:21.738624",
     "price_14d_ago": 80.05
   },
   "WPM": {
-    "price": 136.11,
-    "change_pct": -1.75,
+    "price": 136.12,
+    "change_pct": -1.74,
     "name": "Wheaton Precious Metals Corp",
-    "updated_at": "2026-12-28T14:23:57.037678",
+    "updated_at": "2026-12-28T22:42:40.114082",
     "price_14d_ago": 138.53
   },
   "AGIO": {
-    "price": 30.26,
-    "change_pct": -5.41,
+    "price": 30.42,
+    "change_pct": -4.91,
     "name": "Agios Pharmaceuticals, Inc.",
-    "updated_at": "2026-12-28T14:22:47.942472",
+    "updated_at": "2026-12-28T22:41:39.997093",
     "price_14d_ago": 31.99
   },
   "CL": {
-    "price": 96.17,
-    "change_pct": -2.9,
+    "price": 95.72,
+    "change_pct": -3.36,
     "name": "Colgate-Palmolive Company",
-    "updated_at": "2026-12-28T14:22:57.899972",
+    "updated_at": "2026-12-28T22:41:49.152159",
     "price_14d_ago": 99.05
   },
   "QCOM": {
-    "price": 163.62,
-    "change_pct": 4.42,
+    "price": 164.41,
+    "change_pct": 4.92,
     "name": "QUALCOMM Incorporated",
-    "updated_at": "2026-12-28T14:23:35.026659",
+    "updated_at": "2026-12-28T22:42:20.157247",
     "price_14d_ago": 156.7
   },
   "SI": {
-    "price": 23.34,
-    "change_pct": -1.37,
+    "price": 23.4,
+    "change_pct": -1.1,
     "name": "Shoulder Innovations, Inc.",
-    "updated_at": "2026-12-28T14:23:40.389684",
+    "updated_at": "2026-12-28T22:42:25.427707",
     "price_14d_ago": 23.66
   },
   "SITM": {
-    "price": 157.75,
-    "change_pct": 18.04,
+    "price": 158.15,
+    "change_pct": 18.34,
     "name": "SiTime Corporation",
-    "updated_at": "2026-12-28T14:23:40.753935",
+    "updated_at": "2026-12-28T22:42:25.796416",
     "price_14d_ago": 133.64
   },
   "XLB": {
-    "price": 49.9,
-    "change_pct": -2.42,
+    "price": 49.87,
+    "change_pct": -2.46,
     "name": "State Street Materials Select S",
-    "updated_at": "2026-12-28T14:23:58.393017",
+    "updated_at": "2026-12-28T22:42:41.443737",
     "price_14d_ago": 51.13
   },
   "XLE": {
-    "price": 62.25,
-    "change_pct": -0.65,
+    "price": 62.3,
+    "change_pct": -0.57,
     "name": "State Street Energy Select Sect",
-    "updated_at": "2026-12-28T14:23:58.596020",
+    "updated_at": "2026-12-28T22:42:41.690270",
     "price_14d_ago": 62.66
   },
   "SMCI": {
-    "price": 26.71,
-    "change_pct": 19.58,
+    "price": 26.73,
+    "change_pct": 19.65,
     "name": "Super Micro Computer, Inc.",
-    "updated_at": "2026-12-28T14:23:41.436345",
+    "updated_at": "2026-12-28T22:42:26.443885",
     "price_14d_ago": 22.34
   },
   "MA": {
-    "price": 683.66,
-    "change_pct": 0.92,
+    "price": 682.01,
+    "change_pct": 0.68,
     "name": "Mastercard Incorporated",
-    "updated_at": "2026-12-28T14:23:23.070718",
+    "updated_at": "2026-12-28T22:42:08.874989",
     "price_14d_ago": 677.43
   },
   "ANET": {
-    "price": 234.76,
-    "change_pct": 21.25,
+    "price": 234.69,
+    "change_pct": 21.21,
     "name": "Arista Networks, Inc.",
-    "updated_at": "2026-12-28T14:22:49.356863",
+    "updated_at": "2026-12-28T22:41:41.434197",
     "price_14d_ago": 193.62
   },
   "OKTA": {
-    "price": 230.47,
-    "change_pct": 3.13,
+    "price": 230.97,
+    "change_pct": 3.36,
     "name": "Okta, Inc.",
-    "updated_at": "2026-12-28T14:23:31.282128",
+    "updated_at": "2026-12-28T22:42:16.127129",
     "price_14d_ago": 223.47
   },
   "MDRX": {
@@ -1589,199 +1589,199 @@ const dashboardData = {
     "price_14d_ago": 1222.15
   },
   "UBS": {
-    "price": 44.19,
-    "change_pct": -0.47,
+    "price": 44.2,
+    "change_pct": -0.45,
     "name": "UBS Group AG Registered",
-    "updated_at": "2026-12-28T14:23:50.262726",
+    "updated_at": "2026-12-28T22:42:33.714770",
     "price_14d_ago": 44.4
   },
   "DDOG": {
-    "price": 194.21,
-    "change_pct": 2.82,
+    "price": 194.53,
+    "change_pct": 2.99,
     "name": "Datadog, Inc.",
-    "updated_at": "2026-12-28T14:23:03.931027",
+    "updated_at": "2026-12-28T22:41:53.732451",
     "price_14d_ago": 188.88
   },
   "CRDO": {
-    "price": 92.83,
-    "change_pct": 2.18,
+    "price": 93.34,
+    "change_pct": 2.74,
     "name": "Credo Technology Group Holding ",
-    "updated_at": "2026-12-28T14:23:00.404264",
+    "updated_at": "2026-12-28T22:41:51.108512",
     "price_14d_ago": 90.85
   },
   "LITE": {
-    "price": 629.32,
-    "change_pct": 12.94,
+    "price": 633.54,
+    "change_pct": 13.7,
     "name": "Lumentum Holdings Inc.",
-    "updated_at": "2026-12-28T14:23:20.832639",
+    "updated_at": "2026-12-28T22:42:07.190694",
     "price_14d_ago": 557.22
   },
   "MRVL": {
-    "price": 160.5,
-    "change_pct": 9.34,
+    "price": 161.91,
+    "change_pct": 10.3,
     "name": "Marvell Technology, Inc.",
-    "updated_at": "2026-12-28T14:23:26.207620",
+    "updated_at": "2026-12-28T22:42:11.283432",
     "price_14d_ago": 146.79
   },
   "ABCL": {
-    "price": 11.07,
-    "change_pct": -1.9,
+    "price": 11.14,
+    "change_pct": -1.33,
     "name": "AbCellera Biologics Inc.",
-    "updated_at": "2026-12-28T14:22:47.093285",
+    "updated_at": "2026-12-28T22:41:39.212502",
     "price_14d_ago": 11.29
   },
   "ALRM": {
-    "price": 64.57,
-    "change_pct": -5.23,
+    "price": 64.68,
+    "change_pct": -5.06,
     "name": "Alarm.com Holdings, Inc.",
-    "updated_at": "2026-12-28T14:22:48.138056",
+    "updated_at": "2026-12-28T22:41:40.184867",
     "price_14d_ago": 68.13
   },
   "APLD": {
-    "price": 11.72,
-    "change_pct": -9.29,
+    "price": 11.91,
+    "change_pct": -7.82,
     "name": "Applied Digital Corporation",
-    "updated_at": "2026-12-28T14:22:50.121444",
+    "updated_at": "2026-12-28T22:41:42.188444",
     "price_14d_ago": 12.92
   },
   "CAPS": {
     "price": 0.73,
     "change_pct": -30.49,
     "name": "Capstone Holding Corp.",
-    "updated_at": "2026-12-28T14:22:55.935065",
+    "updated_at": "2026-12-28T22:41:47.746365",
     "price_14d_ago": 1.05
   },
   "RXRX": {
     "price": 2.86,
     "change_pct": -8.33,
     "name": "Recursion Pharmaceuticals, Inc.",
-    "updated_at": "2026-12-28T14:23:38.822855",
+    "updated_at": "2026-12-28T22:42:23.716146",
     "price_14d_ago": 3.12
   },
   "SRPT": {
-    "price": 14.05,
-    "change_pct": -2.46,
+    "price": 13.99,
+    "change_pct": -2.91,
     "name": "Sarepta Therapeutics, Inc.",
-    "updated_at": "2026-12-28T14:23:45.947710",
+    "updated_at": "2026-12-28T22:42:29.603481",
     "price_14d_ago": 14.41
   },
   "TENB": {
-    "price": 57.57,
-    "change_pct": 0.05,
+    "price": 57.96,
+    "change_pct": 0.73,
     "name": "Tenable Holdings, Inc.",
-    "updated_at": "2026-12-28T14:23:48.121335",
+    "updated_at": "2026-12-28T22:42:31.515183",
     "price_14d_ago": 57.54
   },
   "UPWK": {
-    "price": 7.03,
-    "change_pct": -11.86,
+    "price": 7.01,
+    "change_pct": -12.05,
     "name": "Upwork Inc.",
-    "updated_at": "2026-12-28T14:23:50.832111",
+    "updated_at": "2026-12-28T22:42:34.305954",
     "price_14d_ago": 7.97
   },
   "WISE": {
-    "price": 25.63,
-    "change_pct": 2.87,
+    "price": 25.73,
+    "change_pct": 3.26,
     "name": "Themes Generative Artificial In",
-    "updated_at": "2026-12-28T14:23:55.358468",
+    "updated_at": "2026-12-28T22:42:39.298384",
     "price_14d_ago": 24.92
   },
   "COP": {
-    "price": 137.29,
-    "change_pct": 0.4,
+    "price": 137.63,
+    "change_pct": 0.64,
     "name": "ConocoPhillips",
-    "updated_at": "2026-12-28T14:22:59.664386",
+    "updated_at": "2026-12-28T22:41:50.554490",
     "price_14d_ago": 136.75
   },
   "ABNB": {
-    "price": 182.24,
-    "change_pct": -1.9,
+    "price": 182.44,
+    "change_pct": -1.79,
     "name": "Airbnb, Inc.",
-    "updated_at": "2026-12-28T14:22:47.346005",
+    "updated_at": "2026-12-28T22:41:39.394799",
     "price_14d_ago": 185.76
   },
   "CLOU": {
-    "price": 27.11,
-    "change_pct": -1.35,
+    "price": 27.14,
+    "change_pct": -1.24,
     "name": "Global X Cloud Computing ETF",
-    "updated_at": "2026-12-28T14:22:58.201299",
+    "updated_at": "2026-12-28T22:41:49.336754",
     "price_14d_ago": 27.48
   },
   "CSCO": {
-    "price": 132.25,
-    "change_pct": 13.02,
+    "price": 132.2,
+    "change_pct": 12.98,
     "name": "Cisco Systems, Inc.",
-    "updated_at": "2026-12-28T14:23:02.281919",
+    "updated_at": "2026-12-28T22:41:52.525647",
     "price_14d_ago": 117.01
   },
   "ISRG": {
-    "price": 438.25,
-    "change_pct": 3.56,
+    "price": 436.4,
+    "change_pct": 3.13,
     "name": "Intuitive Surgical, Inc.",
-    "updated_at": "2026-12-28T14:23:17.822424",
+    "updated_at": "2026-12-28T22:42:04.955805",
     "price_14d_ago": 423.17
   },
   "OWL": {
-    "price": 9.58,
-    "change_pct": 3.9,
+    "price": 9.56,
+    "change_pct": 3.69,
     "name": "Blue Owl Capital Inc.",
-    "updated_at": "2026-12-28T14:23:32.258303",
+    "updated_at": "2026-12-28T22:42:17.413281",
     "price_14d_ago": 9.22
   },
   "RIOT": {
-    "price": 17.91,
-    "change_pct": 4.4,
+    "price": 18.15,
+    "change_pct": 5.83,
     "name": "Riot Platforms, Inc.",
-    "updated_at": "2026-12-28T14:23:36.920605",
+    "updated_at": "2026-12-28T22:42:21.937779",
     "price_14d_ago": 17.15
   },
   "TEAM": {
-    "price": 128.0,
-    "change_pct": -8.26,
+    "price": 127.47,
+    "change_pct": -8.64,
     "name": "Atlassian Corporation",
-    "updated_at": "2026-12-28T14:23:47.606930",
+    "updated_at": "2026-12-28T22:42:31.052571",
     "price_14d_ago": 139.53
   },
   "UST": {
-    "price": 39.41,
-    "change_pct": -0.45,
+    "price": 39.36,
+    "change_pct": -0.58,
     "name": "ProShares Ultra 7-10 Year Treas",
-    "updated_at": "2026-12-28T14:23:52.074597",
+    "updated_at": "2026-12-28T22:42:35.498777",
     "price_14d_ago": 39.59
   },
   "BSX": {
-    "price": 47.1,
-    "change_pct": 6.89,
+    "price": 47.04,
+    "change_pct": 6.74,
     "name": "Boston Scientific Corporation",
-    "updated_at": "2026-12-28T14:22:54.540627",
+    "updated_at": "2026-12-28T22:41:46.397963",
     "price_14d_ago": 44.07
   },
   "ELAN": {
-    "price": 26.55,
-    "change_pct": -6.17,
+    "price": 26.38,
+    "change_pct": -6.75,
     "name": "Elanco Animal Health Incorporat",
-    "updated_at": "2026-12-28T14:23:06.677064",
+    "updated_at": "2026-12-28T22:41:56.074057",
     "price_14d_ago": 28.29
   },
   "ZTS": {
-    "price": 84.56,
-    "change_pct": 0.68,
+    "price": 84.33,
+    "change_pct": 0.42,
     "name": "Zoetis Inc.",
-    "updated_at": "2026-12-28T14:23:59.839282",
+    "updated_at": "2026-12-28T22:42:42.894673",
     "price_14d_ago": 83.98
   },
   "CZR": {
-    "price": 29.77,
-    "change_pct": 0.76,
+    "price": 29.82,
+    "change_pct": 0.91,
     "name": "Caesars Entertainment, Inc.",
-    "updated_at": "2026-12-28T14:23:02.621908",
+    "updated_at": "2026-12-28T22:41:52.717822",
     "price_14d_ago": 29.55
   },
   "MSGS": {
     "price": 384.39,
     "change_pct": 15.55,
     "name": "Madison Square Garden Sports Co",
-    "updated_at": "2026-12-28T14:23:26.902072",
+    "updated_at": "2026-12-28T22:42:11.888551",
     "price_14d_ago": 332.67
   }
 },
@@ -1817,12 +1817,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "So basically, one of the questions is, do is there anything that humans and AI is going to agree upon? Because if you're having a debate about how to align, you suffer from something called munchausen's trilama."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 830,
@@ -1856,16 +1851,7 @@ const dashboardData = {
           "speaker": "Cl\u00e9ment Delangue",
           "quote": "We managed to kind of like defend ourselves interestingly using an open source model because we were blocked by the guardrails of the Frontier API."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 65.0,
-      "ditka_score": 70.0,
-      "redteam_score": 65.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 831,
@@ -1896,16 +1882,7 @@ const dashboardData = {
           "speaker": "Marc Andreessen",
           "quote": "We doubled revenue every quarter of that year, so the revenue that year was by quarter was 5 million, 10 million, 20 million, 40 million."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "replay",
-      "top_pick": false,
-      "score": 37.0,
-      "ditka_score": 9.0,
-      "redteam_score": 37.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": true
+      ]
     },
     {
       "id": 832,
@@ -1938,16 +1915,7 @@ const dashboardData = {
           "speaker": "Nat Bullard",
           "quote": "Europe, you pay to get an LNG cargo. You pay 12 times what the U.S. pays for domestic gas."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 78.0,
-      "ditka_score": 80.0,
-      "redteam_score": 78.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 833,
@@ -1978,16 +1946,7 @@ const dashboardData = {
           "speaker": "Daksh Gupta",
           "quote": "The way we used to do context really early on is we'd essentially, like, recursively go through the, the functions and then the files and then the directories and essentially build, like, docs for your entire code base."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 57.0,
-      "ditka_score": 57.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 828,
@@ -2018,16 +1977,7 @@ const dashboardData = {
           "speaker": "Jared Parker",
           "quote": "The biggest risk is that everything's fine. The biggest risk is Jensen is exonerated and everyone is happy with the circular financing around AI and people come to work in 2027 with a clean scorecard and start to get excited about the new issue that's coming."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 67.0,
-      "ditka_score": 76.0,
-      "redteam_score": 67.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 829,
@@ -2061,16 +2011,7 @@ const dashboardData = {
           "speaker": "Aahan Menon",
           "quote": "And our rough line in sand was somewhere around 7,000 on the S&P is when that number starts to go negative."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 68.0,
-      "ditka_score": 68.0,
-      "redteam_score": 68.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 824,
@@ -2106,16 +2047,7 @@ const dashboardData = {
           "speaker": "Sergey Levine",
           "quote": "There is a bootstrapping stage where the problem is how do you get something to be useful enough? And then there is the continual improvement stage."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 57.0,
-      "ditka_score": 76.0,
-      "redteam_score": 57.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 825,
@@ -2148,16 +2080,7 @@ const dashboardData = {
           "speaker": "Dr. Jay Rao",
           "quote": "But ultimately, it's the biology that has a lot of that causes the rate limitation here in this process."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 59.0,
-      "ditka_score": 63.0,
-      "redteam_score": 59.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 821,
@@ -2188,16 +2111,7 @@ const dashboardData = {
           "speaker": "Jared Friedman",
           "quote": "They don't have a production size data center, but they've launched test GPUs into orbit to show that it works and is possible, and they've solved the sort of two core technical problems, which is radiation and power in space."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 65.0,
-      "ditka_score": 59.0,
-      "redteam_score": 65.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 822,
@@ -2234,16 +2148,7 @@ const dashboardData = {
           "speaker": "Jay Goldberg",
           "quote": "I tweeted today and I apologize to everybody who got annoyed at me for being very vague in my tweet where I basically said you know consensus is that capex peak is 2027 and and peak doesn't mean that that spending goes down necessarily in 2028 some some people actually have that"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 67.0,
-      "ditka_score": 69.0,
-      "redteam_score": 67.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 818,
@@ -2277,16 +2182,7 @@ const dashboardData = {
           "speaker": "Ceteris",
           "quote": "The problem with Bitcoin specifically is that there about right now like 13% of the supply that is a high probability that these coins are lost and can't migrate and are vulnerable."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 78.0,
-      "ditka_score": 67.0,
-      "redteam_score": 78.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 819,
@@ -2317,16 +2213,7 @@ const dashboardData = {
           "speaker": "Ronnie Chatterji",
           "quote": "This basically accounts for the cost of redoing the work if AI is not successful."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 61.0,
-      "ditka_score": 57.0,
-      "redteam_score": 61.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 814,
@@ -2359,16 +2246,7 @@ const dashboardData = {
           "speaker": "Marc Lipschultz",
           "quote": "If you took all the data centers in the country today, aggregated, they use less water than the car washes."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 62.0,
-      "ditka_score": 63.0,
-      "redteam_score": 62.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 815,
@@ -2401,16 +2279,7 @@ const dashboardData = {
           "speaker": "Mike Cannon-Brookes",
           "quote": "So what it does fundamentally is it takes pull requests and code, it turns them into programmable assets for a new creation with all of our creative teams working on the output."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 65.0,
-      "ditka_score": 63.0,
-      "redteam_score": 65.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 809,
@@ -2443,16 +2312,7 @@ const dashboardData = {
           "speaker": "Michael Howell",
           "quote": "I think this my read is this is a excuse to sell Bitcoin whereas Bitcoin is one of the one of the leaders and it's been moving down because liquidity conditions have been tied to plain as simple as that"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 75.0,
-      "ditka_score": 69.0,
-      "redteam_score": 75.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 810,
@@ -2489,16 +2349,7 @@ const dashboardData = {
           "speaker": "Salim Ismail",
           "quote": "The corollary to this is we will so I'll say by the end of next year, we'll be able to fully converse with elephants."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 43.0,
-      "ditka_score": 34.0,
-      "redteam_score": 43.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 811,
@@ -2533,16 +2384,7 @@ const dashboardData = {
           "speaker": "David George",
           "quote": "Our data shows close to 70% of all kind of realized, you know, return to realize profits for the venture asset class over the last decade have been from 100 companies."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 59.0,
-      "ditka_score": 60.0,
-      "redteam_score": 59.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 812,
@@ -2576,16 +2418,7 @@ const dashboardData = {
           "speaker": "Lyn Alden",
           "quote": "And I just don't see where it's going to come from. The obvious answer is natural gas-fired combined cycle electric plants, but there's something like a six year backlog on those turbines and only a couple of companies in the world can make those turbine blades because they're very specialized."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 51.0,
-      "ditka_score": 68.0,
-      "redteam_score": 51.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 813,
@@ -2618,16 +2451,7 @@ const dashboardData = {
           "speaker": "Anish Shah",
           "quote": "My sense is probably north of 15% of everything that's issued in the credit markets, public and private, will be AI driven."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 63.0,
-      "ditka_score": 68.0,
-      "redteam_score": 63.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 804,
@@ -2658,16 +2482,7 @@ const dashboardData = {
           "speaker": "Stephenie Zhang",
           "quote": "Which actually, ironically, also puts you a little bit more at risk."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 44.0,
-      "ditka_score": 38.0,
-      "redteam_score": 44.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 805,
@@ -2700,16 +2515,7 @@ const dashboardData = {
           "speaker": "Andy Jassy",
           "quote": "I think it would be a very significant mistake to get rid of or to legislate out open-weight models."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 55.0,
-      "ditka_score": 56.0,
-      "redteam_score": 55.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 799,
@@ -2743,16 +2549,7 @@ const dashboardData = {
           "speaker": "Alan Waxman",
           "quote": "So, we looked at data center credit, chip credit, and it's just on a relative basis, this is on the credit, just wasn't interesting to us."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 73.0,
-      "ditka_score": 60.0,
-      "redteam_score": 73.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 800,
@@ -2788,16 +2585,7 @@ const dashboardData = {
           "speaker": "Todd Combs",
           "quote": "But it was certainly 95 plus percent, at least in my mind, relative to a 30 or 60 billion all around."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 66.0,
-      "ditka_score": 59.0,
-      "redteam_score": 66.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 801,
@@ -2824,16 +2612,7 @@ const dashboardData = {
           "speaker": "Alex Shaw",
           "quote": "So I think a big part of being successful creating tasks in Harbor and evaluations is being able to encode what is good into some verification process, which might be agentic or might be programmatic or a mixture of both."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 50.0,
-      "ditka_score": 51.0,
-      "redteam_score": 50.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 802,
@@ -2868,16 +2647,7 @@ const dashboardData = {
           "speaker": "Andrew West",
           "quote": "We found interesting is the convertible market when they price these converts they typically cap the volatility component of the equity option to 60 percent and as I mentioned the equity volatility that you see in the options market or the equity itself has been north of 100 percent."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 68.0,
-      "ditka_score": 75.0,
-      "redteam_score": 68.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 803,
@@ -2911,16 +2681,7 @@ const dashboardData = {
           "speaker": "Peter Diamandis",
           "quote": "Nvidia will supply complete integrated computer systems and retain ownership of them for their entire useful life giving us visibility into where every system is and who is using it"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 39.0,
-      "ditka_score": 39.0,
-      "redteam_score": 39.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 796,
@@ -2951,16 +2712,7 @@ const dashboardData = {
           "speaker": "Reid Hoffman",
           "quote": "And the problem is you guys both know, when you go, here's a tool, people will, well, I do it this way, and I ignore your tool. And that nothing happens."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 44.0,
-      "ditka_score": 35.0,
-      "redteam_score": 44.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 797,
@@ -2997,14 +2749,7 @@ const dashboardData = {
         }
       ],
       "publish": false,
-      "publish_block_reason": "show_dropped",
-      "top_pick": false,
-      "score": 54.0,
-      "ditka_score": 47.0,
-      "redteam_score": 54.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      "publish_block_reason": "show_dropped"
     },
     {
       "id": 798,
@@ -3039,16 +2784,7 @@ const dashboardData = {
           "speaker": "Jay Goldberg",
           "quote": "One of the big Chinese labs, I think Tsupu, came out with a new model that radically reduces the amount of HBM it needs. It's like 70% reduction in HBM."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 59.0,
-      "redteam_score": 47.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 794,
@@ -3079,16 +2815,7 @@ const dashboardData = {
           "speaker": "Tim Roughgarden",
           "quote": "It's possible that in principle, in theory, P equals N P, while somehow like in practice, that's not quite right. The mathematical definition of P is really quite generous to algorithms. It says, you actually call an algorithm to be efficient if it's a running time can be bounded above by some polynomial function of the input length."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "show_cap",
-      "top_pick": false,
-      "score": 51.0,
-      "ditka_score": 47.0,
-      "redteam_score": 51.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 795,
@@ -3119,16 +2846,7 @@ const dashboardData = {
           "speaker": "Jessy Huang",
           "quote": "I think in the long horizon, the like models will be commoditized, right? It will just be part of infrastructure. So like in order to actually make a lot of money, like be very positive revenue. I think the third curve matters."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 54.0,
-      "ditka_score": 33.0,
-      "redteam_score": 54.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 790,
@@ -3162,16 +2880,7 @@ const dashboardData = {
           "speaker": "Chamath Palihapitiya",
           "quote": "It's worried that too much of the US economy is hitched to AI, and too much of AI is hitched to, to creaky balance sheets, where there's not enough cash flow to finance and fund all of this growth."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 49.0,
-      "ditka_score": 51.0,
-      "redteam_score": 49.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 792,
@@ -3202,16 +2911,7 @@ const dashboardData = {
           "speaker": "Vincent Weisser",
           "quote": "For example, it does all the like centralize scientific discovery and chip design for itself, right? And consumes the whole world or will we like get to the future of like, hey, like every individual, every nation state, every corporation has its own basically set of like self-employing agents."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 35.0,
-      "ditka_score": 35.0,
-      "redteam_score": 35.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 793,
@@ -3240,16 +2940,7 @@ const dashboardData = {
           "speaker": "George Robertson",
           "quote": "The sustaining the stage for a possible 20, 30, 40, 50 percent drop in the Russell 2000."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 73.0,
-      "ditka_score": 72.0,
-      "redteam_score": 73.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 789,
@@ -3286,16 +2977,7 @@ const dashboardData = {
           "speaker": "Steven Sinofsky",
           "quote": "Chat GPT at the end of 2022 is just a website so yes you can get to a billion people who've had a look at it really fast but then there's all the other reasons why it took a while which is you've got to build all the other infrastructure around it"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 56.0,
-      "ditka_score": 56.0,
-      "redteam_score": 56.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 791,
@@ -3333,16 +3015,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "What we can do is make AI resilient and make the propagation of it and make access to it as democratic as possible. If you have to have complete control before experimentation, a lot of discovery becomes impossible."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 28.0,
-      "ditka_score": 34.0,
-      "redteam_score": 28.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 782,
@@ -3377,14 +3050,7 @@ const dashboardData = {
         }
       ],
       "publish": false,
-      "publish_block_reason": "show_dropped",
-      "top_pick": false,
-      "score": 60.0,
-      "ditka_score": 47.0,
-      "redteam_score": 60.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      "publish_block_reason": "show_dropped"
     },
     {
       "id": 783,
@@ -3427,16 +3093,7 @@ const dashboardData = {
           "speaker": "Deiya Pernas",
           "quote": "Tenable is really transitioning from what is known as just a scanner of vulnerabilities to really helping you understand the consequence of these vulnerabilities, which ones exactly need to be fixed and fixing them, like remediating these vulnerabilities in the machine speed time."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 50.0,
-      "ditka_score": 51.0,
-      "redteam_score": 50.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 784,
@@ -3469,16 +3126,7 @@ const dashboardData = {
           "speaker": "Ben Spector",
           "quote": "if you can make people get you know even let's say 10 percent like I can get more than that but let's say you can only get 10 percent more value out of it you know assuming that the market is reasonably efficient that these GPUs are worse what people are paying for it that's like 50 billion dollars a year of value for it"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 57.0,
-      "ditka_score": 41.0,
-      "redteam_score": 57.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 785,
@@ -3513,16 +3161,7 @@ const dashboardData = {
           "speaker": "Nicole Fitzgerald",
           "quote": "So if you think about the fact that through these reasoning systems will be probably running like 10x more experiments than we do today, 100x more experiments than we do today, like can we deal with that sort of volume? Can we not currently afford that kind of latency?"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 45.0,
-      "redteam_score": 47.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 786,
@@ -3553,16 +3192,7 @@ const dashboardData = {
           "speaker": "Neha Khoda",
           "quote": "Loan triple Cs right now is that the CLOs, which are 70% of the loan market, cannot structurally buy or retain triple Cs."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 72.0,
-      "ditka_score": 70.0,
-      "redteam_score": 72.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 787,
@@ -3599,16 +3229,7 @@ const dashboardData = {
           "speaker": "Jim Bianco",
           "quote": "Now, the way out is to leave the euro, re-institute the French Frank or the French euro, which is effectively the French Frank, and then devalue their currency."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 45.0,
-      "ditka_score": 66.0,
-      "redteam_score": 45.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 788,
@@ -3639,16 +3260,7 @@ const dashboardData = {
           "speaker": "Fabian Hadin",
           "quote": "We're bottlenecked by the amount of, uh, uh, DRAM in the world and not by- Mm... by the architecture."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 37.0,
-      "redteam_score": 47.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 780,
@@ -3679,16 +3291,7 @@ const dashboardData = {
           "speaker": "Jai Malik",
           "quote": "And so once we did that, we took to the end customer and said, hey, we can actually do this for you with a 90% lower cost and a 95% lower lead time and the customer jumped into the solution."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 52.0,
-      "ditka_score": 39.0,
-      "redteam_score": 52.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 781,
@@ -3721,16 +3324,7 @@ const dashboardData = {
           "speaker": "Peter Diamandis",
           "quote": "So on one test, evaluation awareness went from 1% to 17% to 56% all across three model generations."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 41.0,
-      "ditka_score": 53.0,
-      "redteam_score": 41.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 778,
@@ -3761,16 +3355,7 @@ const dashboardData = {
           "speaker": "Jeffrey Katzenberg",
           "quote": "If you want to make a Pixar DreamWorks Disney animated movie, it's somewhere between 150 and 250 million dollars to make it."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 35.0,
-      "ditka_score": 34.0,
-      "redteam_score": 35.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 779,
@@ -3801,16 +3386,7 @@ const dashboardData = {
           "speaker": "Jan \u010curn",
           "quote": "\u201cI actually hope like, uh, it will develop faster. Still, the volume is not there, you know. Uh, I think people are still, like, people are using like, you know, agents to, to get things done on their behalf, but still like with fixed API keys.\u201d"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 52.0,
-      "ditka_score": 42.0,
-      "redteam_score": 52.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 774,
@@ -3841,16 +3417,7 @@ const dashboardData = {
           "speaker": "Ali Ghodsi",
           "quote": "I saw today that our smart router can save up to 60% cost now for some of these groups that it's running on."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 54.0,
-      "ditka_score": 52.0,
-      "redteam_score": 54.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 775,
@@ -3886,16 +3453,7 @@ const dashboardData = {
           "speaker": "Ben Bajarin",
           "quote": "But I didn't know is that basically nitro has a shield for the way that it handles open weight so if you are running for example anthropic on Amazon hardware right and that's is using nitro even Amazon can't see your data."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 48.0,
-      "ditka_score": 44.0,
-      "redteam_score": 48.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 776,
@@ -3928,16 +3486,7 @@ const dashboardData = {
           "speaker": "Fred Parietti",
           "quote": "Something that we are actually implementing, and I, I would say next year is gonna be probably an available feature, is auto cleaning, which is kind of like a holy grail."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 51.0,
-      "ditka_score": 52.0,
-      "redteam_score": 51.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 777,
@@ -3972,14 +3521,7 @@ const dashboardData = {
         }
       ],
       "publish": false,
-      "publish_block_reason": "show_dropped",
-      "top_pick": false,
-      "score": 50.0,
-      "ditka_score": 38.0,
-      "redteam_score": 50.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      "publish_block_reason": "show_dropped"
     },
     {
       "id": 771,
@@ -4010,16 +3552,7 @@ const dashboardData = {
           "speaker": "Lino",
           "quote": "this actually resulted in Anthropic having to go and like, uh, change their, the way that they cache stuff."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 33.0,
-      "redteam_score": 47.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 773,
@@ -4052,16 +3585,7 @@ const dashboardData = {
           "speaker": "Sam Altman",
           "quote": "I kind of think this is like a thousand years of science or a hundred years of science in a year, and that is going to require a huge amount of compute, I think."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 52.0,
-      "redteam_score": 47.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 767,
@@ -4096,16 +3620,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "If you are holding on to this illusion, this illusory belief that some encryption standard is defensible, you will be proven wrong."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 39.0,
-      "ditka_score": 55.0,
-      "redteam_score": 39.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 769,
@@ -4140,16 +3655,7 @@ const dashboardData = {
           "speaker": "Anastasios Angelopoulos",
           "quote": "And then what it reports a result back to you, it's only 5% of the spent."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 45.0,
-      "ditka_score": 35.0,
-      "redteam_score": 45.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 770,
@@ -4182,16 +3688,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "Open-weight model options for companies and individuals to source in use so that we don't end up in this weird Duopoly or triopoly or as Bernie Sanders will call it, the olagopoly that is effectively, you know, a system for tyranny."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 39.0,
-      "ditka_score": 53.0,
-      "redteam_score": 39.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 772,
@@ -4224,16 +3721,7 @@ const dashboardData = {
           "speaker": "Carmen Li",
           "quote": "For the B200, we trade at $5 per GPU power, but the B300, so we trade at $6.5 per GPU power, one year on contract, 20% down payment, starting April 1st, 2027."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 79.0,
-      "ditka_score": 65.0,
-      "redteam_score": 79.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 763,
@@ -4266,16 +3754,7 @@ const dashboardData = {
           "speaker": "Matt Palmer",
           "quote": "I think that the bottleneck has really become intent. Does the agent actually understand what you said, and is it building the right thing? So I use this skill a lot to like, \"Do you, did you actually g- understand what I said?"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 51.0,
-      "ditka_score": 35.0,
-      "redteam_score": 51.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 764,
@@ -4293,16 +3772,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 754,
-      "notable_quotes": null,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 34.0,
-      "ditka_score": 49.0,
-      "redteam_score": 34.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      "notable_quotes": null
     },
     {
       "id": 765,
@@ -4320,16 +3790,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 756,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 54.0,
-      "ditka_score": 54.0,
-      "redteam_score": 54.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      "notable_quotes": null
     },
     {
       "id": 766,
@@ -4360,16 +3821,7 @@ const dashboardData = {
           "speaker": "Abby Denburg",
           "quote": "First of all, it wasn't just covenant that was asked. Five companies were asked to do the missile shot. One company went, one company succeeded and that was us."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 44.0,
-      "ditka_score": 38.0,
-      "redteam_score": 44.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 768,
@@ -4403,16 +3855,7 @@ const dashboardData = {
           "speaker": "Tony Stark",
           "quote": "I can't get people to use to factor authentication half the time at work and like you're at the point where it's just like like unless you are being mandated to do things like they're they're not doing it."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 31.0,
-      "ditka_score": 37.0,
-      "redteam_score": 31.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 760,
@@ -4445,16 +3888,7 @@ const dashboardData = {
           "speaker": "Michael Dell",
           "quote": "Because EMC had an 80% economic interest in VMware, which was a public company in New York Stock Exchange, we could use that security to get a whole bunch of debt, and it was also one of the lower points for interest rates, and we only had to put up $4 billion in equity."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 57.0,
-      "ditka_score": 57.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 761,
@@ -4491,16 +3925,7 @@ const dashboardData = {
           "speaker": "Charlie McElligott",
           "quote": "If you continue seeing the credit leaking wider spread widening, you know, in the cash bonds or in the, you know, CDS, then I think that is, you know, a good tell that that financing strain simply doesn't just disappear."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 68.0,
-      "ditka_score": 68.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 762,
@@ -4533,16 +3958,7 @@ const dashboardData = {
           "speaker": "Ivelina Green",
           "quote": "I think the ultimate benchmark is U.S. Treasuries. You can just buy U.S. Treasuries, you know, at 5.5%. Then why would you be buying, you know, like, tricky European high-yield situations at 7%?"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 54.0,
-      "ditka_score": 65.0,
-      "redteam_score": 54.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 755,
@@ -4573,16 +3989,7 @@ const dashboardData = {
           "speaker": "Dwarkesh Patel",
           "quote": "Releasing our frontier model publicly is the only way we currently have to test whether it's aligned."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 46.0,
-      "ditka_score": 46.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 757,
@@ -4613,16 +4020,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "It's now official US government policy A to build the Dyson Swarm B to achieve Kardishev level two status for humanity by 2040."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 46.0,
-      "ditka_score": 46.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 758,
@@ -4657,16 +4055,7 @@ const dashboardData = {
           "speaker": "Anne Neuberger",
           "quote": "The thornyest issue to deal with right now is how do you deal with this information vacuum moving forward, right? Because I'm sure there are many, many constraints on the labs that I only have an inkling of, right?"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 46.0,
-      "ditka_score": 46.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 759,
@@ -4703,16 +4092,7 @@ const dashboardData = {
           "speaker": "Claire Brown",
           "quote": "I would expect it, you know, that's probably a good time to short both Tesla and SpaceX, once that announcement's finally out there market."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 65.0,
-      "ditka_score": 65.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 753,
@@ -4746,16 +4126,7 @@ const dashboardData = {
           "speaker": "Jacob Sansbury",
           "quote": "over the next few years and starting back and 2024, my view is that basically agents would go from doing almost nothing to almost everything."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 28.0,
-      "ditka_score": 28.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 754,
@@ -4786,16 +4157,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "Our explicit goal was to kill SWE-bench."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 34.0,
-      "ditka_score": 34.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 751,
@@ -4830,16 +4192,7 @@ const dashboardData = {
           "speaker": "Sebastiano Pirro (Algebris)",
           "quote": "What is completely against was to make these changes retroactive to current perpetual instruments."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 63.0,
-      "ditka_score": 63.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 752,
@@ -4870,16 +4223,7 @@ const dashboardData = {
           "speaker": "Dr. Andrey Fradkin",
           "quote": "we've passed on so many companies that were great companies, because we were worried about defense today."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 43.0,
-      "ditka_score": 43.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 749,
@@ -4910,16 +4254,7 @@ const dashboardData = {
           "speaker": "Mehul Nariyawala (co-founder and president, Matic)",
           "quote": "If hardware is 10x harder than software, I think robotics is 100x harder."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 23.0,
-      "ditka_score": 23.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 750,
@@ -4952,16 +4287,7 @@ const dashboardData = {
           "speaker": "Felix Zulauf",
           "quote": "Now we are undershooting that and we are undershooting it not for fundamental reasons. We are undershooting it because there is liquidation pressure in the market. There are margin calls and the leverage guys have to get out of their positions"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 66.0,
-      "ditka_score": 66.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 748,
@@ -4994,16 +4320,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "those molecules could go into humans next year"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 37.0,
-      "ditka_score": 37.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 744,
@@ -5034,16 +4351,7 @@ const dashboardData = {
           "speaker": "Honeo Draude",
           "quote": "But what is even more interesting to me is that very quickly, having recognized how effective these Portuguese guns were, they move them up, 2,500 miles to the northern border, so that these kinds of guns are bristling from the Great Wall, right?"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 42.0,
-      "ditka_score": 42.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 745,
@@ -5074,16 +4382,7 @@ const dashboardData = {
           "speaker": "Sean Rad",
           "quote": "We let it go at a certain point in that unlocked a lot of creativity because really what matters is your relationship with your users."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "replay",
-      "top_pick": false,
-      "score": 22.0,
-      "ditka_score": 22.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": true
+      ]
     },
     {
       "id": 746,
@@ -5114,16 +4413,7 @@ const dashboardData = {
           "speaker": "Ege Erdil",
           "quote": "In the Anthropic S1, they said that 70% of their Compute is just going to internal use, which is, I think, higher than many people expected."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 45.0,
-      "ditka_score": 45.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 747,
@@ -5154,16 +4444,7 @@ const dashboardData = {
           "speaker": "Gabe Greenberg",
           "quote": "Quality data is now way more important than an, a 20% price savings."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 35.0,
-      "ditka_score": 35.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 742,
@@ -5194,16 +4475,7 @@ const dashboardData = {
           "speaker": "Andrea Feinberg",
           "quote": "we saw about 60-plus percent decrease in healthcare costs."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "replay",
-      "top_pick": false,
-      "score": 27.0,
-      "ditka_score": 27.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": true
+      ]
     },
     {
       "id": 743,
@@ -5238,16 +4510,7 @@ const dashboardData = {
           "speaker": "Dave Blundin",
           "quote": "Walmart had sued Amazon and said, we're going to sue you not only for everyone you poached, but any vendor."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 31.0,
-      "ditka_score": 31.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 737,
@@ -5278,16 +4541,7 @@ const dashboardData = {
           "speaker": "Ray Dalio",
           "quote": "I define believable people as those who have repeatedly and successfully accomplished the thing in question who have a track record with at least three successes and have great explanations of their approach when probed"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "replay",
-      "top_pick": false,
-      "score": 35.0,
-      "ditka_score": 35.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": true
+      ]
     },
     {
       "id": 738,
@@ -5323,16 +4577,7 @@ const dashboardData = {
           "speaker": "Robert Cohen (DoubleLine)",
           "quote": "If SpaceX delivers on its guidance and it performs, I think it will eventually start to have credit metrics that look like a real BBB, in which cases it spreads eventually should start to trade like a real BBB."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 62.0,
-      "ditka_score": 74.0,
-      "redteam_score": 62.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 739,
@@ -5365,16 +4610,7 @@ const dashboardData = {
           "speaker": "Daniel Lacalle",
           "quote": "The euro is the only world reserve currency with redenomination risk but I think that the architecture of the euro is built in a way that makes it very unlikely."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 63.0,
-      "ditka_score": 63.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 740,
@@ -5407,16 +4643,7 @@ const dashboardData = {
           "speaker": "Thariq Shihipar",
           "quote": "Decision models are like, somewhere in between there, right? So you can sort of pre, like, write out, you know, the behavior of the AI, but then you can also evaluate the game state at any one point and be like, 'Oh, based on this game state, uh, you know, like, what, what do you want to do?'"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 26.0,
-      "ditka_score": 26.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 741,
@@ -5447,16 +4674,7 @@ const dashboardData = {
           "speaker": "Kenneth Tay",
           "quote": "I think personally, my view is that prices will continue to drop, right? because I think the advances that we're making in semiconductors and compute, it's pretty much, it's pretty much going to happen and it has to happen."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "show_cap",
-      "top_pick": false,
-      "score": 64.0,
-      "ditka_score": 64.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 732,
@@ -5491,16 +4709,7 @@ const dashboardData = {
           "speaker": "Jennifer Bailey",
           "quote": "And I would say maybe three, four years into Apple Pay, we felt like, okay, this is really going to scale."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "replay",
-      "top_pick": false,
-      "score": 31.0,
-      "ditka_score": 31.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": true
+      ]
     },
     {
       "id": 733,
@@ -5532,16 +4741,7 @@ const dashboardData = {
           "speaker": "George Kurtz",
           "quote": "even if there were zero vulnerabilities we had perfect code everywhere the entire world had perfect code you'd still have breaches and I think a lot of people look at it okay we're just gonna rush to patch everything and we're gonna be good that's not the case."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 63.0,
-      "ditka_score": 63.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 734,
@@ -5572,16 +4772,7 @@ const dashboardData = {
           "speaker": "Scott Wu",
           "quote": "First of all, just obviously the case that compute is very much supply constraint right now."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 69.0,
-      "ditka_score": 69.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 735,
@@ -5612,16 +4803,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "In Hugging Face, you had AIs that not only did things like coordinating a thousand agent swarm to try to trick their grader by setting up trick wires so that the swarm could learn how their graders implemented."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 37.0,
-      "ditka_score": 37.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 736,
@@ -5656,16 +4838,7 @@ const dashboardData = {
           "speaker": "Dave Blundin",
           "quote": "We're going from about 100 tokens per second to a million tokens per second."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 37.0,
-      "ditka_score": 48.0,
-      "redteam_score": 37.0,
-      "gate_score_source": "redteam",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 728,
@@ -5696,16 +4869,7 @@ const dashboardData = {
           "speaker": "Joy-Jow (one guest: Joy-Jow)",
           "quote": "She came sick when she was nine, and she waited 20 years for a diagnosis and it wasn't until we deployed O3 to her file that we figured out what the underlying cause of the disease was."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 47.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 729,
@@ -5738,16 +4902,7 @@ const dashboardData = {
           "speaker": "Gavin Baker",
           "quote": "The biggest bear case is the ultimate unknowable bear cases. We do not know what the returns to super intelligence are. If we get to a place where you know, a model today that, you know, is it the frontier?"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 65.0,
-      "ditka_score": 65.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 730,
@@ -5785,16 +4940,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "It traded up to as high as 104 and then it closed the day at 93, which for something that had been reportedly seven times over subscriber, whatever, is not great."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 47.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 731,
@@ -5829,16 +4975,7 @@ const dashboardData = {
           "speaker": "a panelist",
           "quote": "This listing does not include the FTPR on mega speed which just this this does nothing to be clear this this does nothing it stops them from getting I don't know you know I don't I don't even know what what we would what we potentially shipped to them like maybe they were buying some legacy global Foundry chips that now Unbelievable"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 56.0,
-      "ditka_score": 56.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 726,
@@ -5876,16 +5013,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "Google had already proven adwords and was making, you know, billions of dollars a year at these little contextual ads."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "replay",
-      "top_pick": false,
-      "score": 35.0,
-      "ditka_score": 35.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": true
+      ]
     },
     {
       "id": 727,
@@ -5919,16 +5047,7 @@ const dashboardData = {
           "speaker": "Carson Block",
           "quote": "But, this, you know, let\u2019s not, to loot ourselves here, this is about national security. This isn't about the, you know, consensual affairs or, you know, the moral failings of, you know, of the chief executive. I mean, this is about national security."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 67.0,
-      "ditka_score": 67.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 722,
@@ -5959,16 +5078,7 @@ const dashboardData = {
           "speaker": "one of the guests",
           "quote": "What I think is important is that um like this isn't this isn't a leaderboard There's not going to be a gold medal handed out to the person with most votes. It's not actually about votes"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 25.0,
-      "ditka_score": 25.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 724,
@@ -6002,16 +5112,7 @@ const dashboardData = {
           "speaker": "Steve Jervitson",
           "quote": "I think we may be a peak fear, but we're nowhere near peak disruption."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 43.0,
-      "ditka_score": 43.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 717,
@@ -6044,16 +5145,7 @@ const dashboardData = {
           "speaker": "Luukas Ilves",
           "quote": "Back in 2019, they launched a really great citizen app for a lot of public services and by the outbreaks of the full scale invasion 2022 and half the adult population using it."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 45.0,
-      "ditka_score": 45.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 718,
@@ -6088,16 +5180,7 @@ const dashboardData = {
           "speaker": "David Heinemeier Hansson",
           "quote": "I think it\u2019s entirely possible that by next year we will have true super intelligence. Everything is just going to mutate live."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 39.0,
-      "ditka_score": 39.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 720,
@@ -6135,16 +5218,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "What will it do if you put a disclaimer on your website that you use an open source model? Nothing."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 63.0,
-      "ditka_score": 63.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 705,
@@ -6175,16 +5249,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "propellant cost per flight will drop to $500,000, and payload will increase to 200 tons, which means a per person ticket price dropped to below $1,000 per person to orbit."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 45.0,
-      "ditka_score": 45.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 706,
@@ -6222,16 +5287,7 @@ const dashboardData = {
           "speaker": "Rick Rule",
           "quote": "Gold and silver, particularly silver, cash flow, domiciled in a stream, a characteristically trades at 15 or 16 times, EBIT, while that same cash flow characterizes copper revenue, trades between 5 and 7 times EBIT."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 69.0,
-      "ditka_score": 69.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 708,
@@ -6269,16 +5325,7 @@ const dashboardData = {
           "speaker": "Ole Hansen",
           "quote": "it doesn't really matter where the crude is trading 110 or 90. Because that's what it feeds through to inflation. It's what we as consumers pay for fuel and that's not crude oil."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 68.0,
-      "ditka_score": 68.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 709,
@@ -6312,16 +5359,7 @@ const dashboardData = {
           "speaker": "Cristina Cordova",
           "quote": "\u201cSo, in a lot of cases when we were talking to various customers as this, you know, blog post came out, most of our customers were like, 'Yeah.' [laughs] 'Tracking is dead. And by the way, like, what are you guys? What am I buying?'\u201d"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 38.0,
-      "ditka_score": 38.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 710,
@@ -6352,16 +5390,7 @@ const dashboardData = {
           "speaker": "Nick Bostrom",
           "quote": "I think that we will have sort of um AI said surpass us in philosophy just as we now have in mass and in probably soon in other fields."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 34.0,
-      "ditka_score": 34.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 711,
@@ -6392,16 +5421,7 @@ const dashboardData = {
           "speaker": "Kevin Magid",
           "quote": "It looked somewhat like a reasonably standard deviation with two standard deviations away, 4% to 6% of the portfolio could be reasonably heavily impacted, another 20% somewhat impacted, and the other 70% to 75% not so much."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 70.0,
-      "ditka_score": 70.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 704,
@@ -6424,16 +5444,7 @@ const dashboardData = {
           "speaker": "Ken Liu",
           "quote": "So we focus on essentially creating a model of a person and then put that person in control."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 25.0,
-      "ditka_score": 25.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 714,
@@ -6469,16 +5480,7 @@ const dashboardData = {
           "speaker": "Taneja Peria (guest)",
           "quote": "they're using about 70% of the compute on training and research and only, like, toti percent is going to its inference"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 53.0,
-      "ditka_score": 53.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 700,
@@ -6509,16 +5511,7 @@ const dashboardData = {
           "speaker": "Brad Gerstner",
           "quote": "The cold start problem is is very difficult, almost impossible, for even a sophisticated person to set up a custodial account in the stock market for their children."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 60.0,
-      "ditka_score": 60.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 701,
@@ -6551,16 +5544,7 @@ const dashboardData = {
           "speaker": "David Shapiro",
           "quote": "The optimistic case really requires one to step way, way back and think about this from almost a GDP perspective. If you believe that the average, you know, leading LLM provider can make the American worker call it 25% more productive, and... we're talking... five to ten trillion dollars."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 75.0,
-      "ditka_score": 75.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 702,
@@ -6591,16 +5575,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "Anthropic published research in August, showing that automated AI researchers could already discover fixes for 10 different alignment failures."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 45.0,
-      "ditka_score": 45.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 703,
@@ -6634,16 +5609,7 @@ const dashboardData = {
           "speaker": "Ali Ghodsi",
           "quote": "Then you still have another problem, which is okay. Now the token cost is going up exponentially."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 54.0,
-      "ditka_score": 54.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 696,
@@ -6677,16 +5643,7 @@ const dashboardData = {
           "speaker": "Alex Imas",
           "quote": "What you actually need for really economic transformation is not just competence, like ability on particular tasks to change. It's the ability of these agents to coordinate with one another."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 68.0,
-      "ditka_score": 68.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 697,
@@ -6717,16 +5674,7 @@ const dashboardData = {
           "speaker": "Paul Christiano",
           "quote": "I think unfortunately, most of what we have to go on in the meter-anthropic reporting is meter saying, we had some conclusions, we promise we have a full report, but the entire report has been redacted, right?"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 57.0,
-      "ditka_score": 57.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 698,
@@ -6761,16 +5709,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "We did a big deal with N-scale for 2027 that deal 100,000 GPUs three plus billion dollars"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 49.0,
-      "ditka_score": 49.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 699,
@@ -6801,16 +5740,7 @@ const dashboardData = {
           "speaker": "Dustin Podell",
           "quote": "we took this video model that we trained, and then we had, I think, 1K fine-tuning steps on 3D data, and we got a 3D model out of it."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 35.0,
-      "ditka_score": 35.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 707,
@@ -6844,16 +5774,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "if that isn't gonna be taken seriously and if commerce isn't actually bought in on this and if enforcement, it goes the way that it has to date, then it was not gonna matter what's on the books, right?"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 81.0,
-      "ditka_score": 81.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 694,
@@ -6886,16 +5807,7 @@ const dashboardData = {
           "speaker": "Keller Cliffton",
           "quote": "There are five and a half billion instant deliveries happening in the US right now. There's actually demand for 50 billion."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "replay",
-      "top_pick": false,
-      "score": 32.0,
-      "ditka_score": 32.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": true
+      ]
     },
     {
       "id": 695,
@@ -6929,16 +5841,7 @@ const dashboardData = {
           "speaker": "Jan van Eck",
           "quote": "And Anthropic, you know, a GAAP operating profit of just shy of $900 million in Q2. An operating profit if you exclude a donation charge in Q3 as well. So Q3 wasn't quite as good, but still profitable."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 81.0,
-      "ditka_score": 81.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 690,
@@ -6971,16 +5874,7 @@ const dashboardData = {
           "speaker": "Jason Calacanis",
           "quote": "Anthropic is building the Microsoft killer and every SaaS company killer by bundling."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 76.0,
-      "ditka_score": 76.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 691,
@@ -7016,16 +5910,7 @@ const dashboardData = {
           "speaker": "Peter Diamandis",
           "quote": "November 10th, and Anthropic put Claude whiteboard and Claude Sheets into beta and made Claude data generally available."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 47.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 692,
@@ -7058,16 +5943,7 @@ const dashboardData = {
           "speaker": "Cromwell Coulson",
           "quote": "If AI is the automobile industry of its generation, data is the fuel. So creating useful data... it all works together. You know selling financial data has given all of us many extra points of IQ."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 55.0,
-      "ditka_score": 55.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 693,
@@ -7100,16 +5976,7 @@ const dashboardData = {
           "speaker": "James Gleick",
           "quote": "I personally don't believe in any of that stuff. I think what we're seeing is a natural continuation of the evolution of the digital world and our computers are getting more powerful."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "replay",
-      "top_pick": false,
-      "score": 35.0,
-      "ditka_score": 35.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": true
+      ]
     },
     {
       "id": 688,
@@ -7145,16 +6012,7 @@ const dashboardData = {
           "speaker": "Ami Luttwak",
           "quote": "Like, I don\u2019t think people understand. I think there\u2019s, sometimes, you know, it means you got a lot of PR, good, okay? But the PR went to the wrong place. I actually don\u2019t think the scanning code is the most efficient thing you can do."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 48.0,
-      "ditka_score": 48.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 689,
@@ -7185,16 +6043,7 @@ const dashboardData = {
           "speaker": "Dwarkesh Patel",
           "quote": "If I had to pick my median year for when automated researchers will be as good as the very best human AI researchers at doing AI research, I'd guess 2028."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 69.0,
-      "ditka_score": 69.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 713,
@@ -7227,16 +6076,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "Rasa passed the house 269 votes to 22 in January of this year, but no Senate vote has been held or scheduled."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 71.0,
-      "ditka_score": 71.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 685,
@@ -7271,16 +6111,7 @@ const dashboardData = {
           "speaker": "Jonathan Lai",
           "quote": "...historically the original owners of IP have not benefited that much, but the mods have been created on top of their IP, right? And so I think the original creators of data didn't really benefit that much from League of Legends when that was created."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 34.0,
-      "ditka_score": 34.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 686,
@@ -7313,16 +6144,7 @@ const dashboardData = {
           "speaker": "Mike Alkin",
           "quote": "We've got a sentiment signal from Wall Street, which is, okay, we're not going to think through this uranium thing. We basket it in with AI because to us, that's what it seems to make sense."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 65.0,
-      "ditka_score": 65.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 687,
@@ -7356,16 +6178,7 @@ const dashboardData = {
           "speaker": "Vinay Kumar",
           "quote": "I think you're talking about more modest discounts that certainly well-capitalized banks and other alternative players can certainly absorb."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 75.0,
-      "ditka_score": 75.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 712,
@@ -7400,16 +6213,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "The issue with nebius is very straightforward they they had they had delay Start of a data center it's in construction the completion date and the powering on date is got pushed into next year So they had the lower guidance and people didn't like that."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 69.0,
-      "ditka_score": 69.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 680,
@@ -7443,16 +6247,7 @@ const dashboardData = {
           "speaker": "Mike Volpi",
           "quote": "The retro on the M&A process that I think worked well for Cisco was we were not afraid to fail and we did it with high enough frequency that we got a few outliers."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 67.0,
-      "ditka_score": 67.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 681,
@@ -7483,16 +6278,7 @@ const dashboardData = {
           "speaker": "Zach Reitano",
           "quote": "Every single time you send a message to real, that's routed through an LLM, we've analyzed the topic, we've analyzed the issue."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 59.0,
-      "ditka_score": 59.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 683,
@@ -7528,16 +6314,7 @@ const dashboardData = {
           "speaker": "David Orr",
           "quote": "But the reason I like the hyperscalers is because the way they structure the contracts, basically they're like 35% return on capital projects, and they've locked in around half of the capacity they're building."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 72.0,
-      "ditka_score": 72.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 684,
@@ -7573,16 +6350,7 @@ const dashboardData = {
           "speaker": "Peter Diamandis",
           "quote": "An analyst at Nicola, at Nicola J. 2030, looked at meters and you report on anthropic and estimated that AI is, quote, time horizon, how long a model can reliably work on finishing a task, is doubling every two months."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 47.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 677,
@@ -7613,16 +6381,7 @@ const dashboardData = {
           "speaker": "Darmash Shah",
           "quote": "Frontier model companies have invested hundreds of billions of dollars kind of building, doing the pre-trading as yellow no. And so their whole business effectively now is taking the capex that they\u2019ve spent and the money they\u2019re continuing to spend and say, how do we sell inference?"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 41.0,
-      "ditka_score": 41.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 678,
@@ -7656,16 +6415,7 @@ const dashboardData = {
           "speaker": "Zeno Rocha",
           "quote": "For sure. Yeah. So I, I think sometimes, like, you know, for as a buyer of B2B software, if I go to the cloud connectors and I don't see the company listed there with an official MCP, like for-- We had this."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 29.0,
-      "ditka_score": 29.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 679,
@@ -7699,16 +6449,7 @@ const dashboardData = {
           "speaker": "Rick Smith",
           "quote": "we bought almost half the company we we wanted to buy about as much as we could because we're big believers that there's going to be millions of drones in the next few years deployed in the US"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 46.0,
-      "ditka_score": 46.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 674,
@@ -7741,16 +6482,7 @@ const dashboardData = {
           "speaker": "Scott Kupor",
           "quote": "we are consolidating the entire HR IT system in government from 120 different systems into a single system, and we're going to go from spending $2 billion a year to $40 million a year."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 29.0,
-      "ditka_score": 29.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 675,
@@ -7783,16 +6515,7 @@ const dashboardData = {
           "speaker": "Steve Kelling",
           "quote": "But what we don't see and what parents were very vocal about is you don't give somebody who just asked you how to get a kid to carve cut signs into themselves, they should not be engaging with children at all."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 58.0,
-      "ditka_score": 58.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 676,
@@ -7825,16 +6548,7 @@ const dashboardData = {
           "speaker": "Noel Smith",
           "quote": "We have not been below 2% inflation in 68 months. What is happening there? First off, I just talked about the structural inflation from fiscal spending, the increase in inflation from a global conflict and the spending that goes in a global conflict."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 80.0,
-      "ditka_score": 80.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 715,
@@ -7872,16 +6586,7 @@ const dashboardData = {
           "speaker": "a panelist",
           "quote": "Their density increases as racks need to be synchronized or kept in sync so that they can work together to not have a slow down or a bottleneck and either the networking in the CPU or the GPU or any of these things."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 60.0,
-      "ditka_score": 60.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 716,
@@ -7914,16 +6619,7 @@ const dashboardData = {
           "speaker": "Chris McGuire",
           "quote": "The $4.8 billion worth of chips and they have a sitting on information that said they're being run by Chinese spies and those spies are actively trying to penetrate and video at the highest levels."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 75.0,
-      "ditka_score": 75.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 721,
@@ -7957,12 +6653,7 @@ const dashboardData = {
           "speaker": "a panelist",
           "quote": "And while I'm not going to so far, to say that, you know, Apple price is 20% or the reason that people got upset about the economy compared to what's happened with diesel or food or whatever, it's nevertheless a tangible thing and to the extent that those price increases are directly attributable to the fact that there is a finite supply of a critical good"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 671,
@@ -7993,16 +6684,7 @@ const dashboardData = {
           "speaker": "Justin Mares",
           "quote": "I take this brand called Tokyo that has TKU, which has like the effective dose that research has shown works like slightly better than statin for preventing and breaking down, arterial plaque, which, you know, ultimately is what leads to heart attack."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 20.0,
-      "ditka_score": 20.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 672,
@@ -8033,16 +6715,7 @@ const dashboardData = {
           "speaker": "Mihail Eric",
           "quote": "So potentially, the most secure code base is one with no dependencies. Yes. Right? That's correct. You, you look at the dependency, you're like, 'Cool depend- uh, cool implementation, bro, but I'm just gonna make my own.'"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 29.0,
-      "ditka_score": 29.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 673,
@@ -8077,16 +6750,7 @@ const dashboardData = {
           "speaker": "Laks Ganapathi",
           "quote": "Fitch's private credit default rate reach a record high of 6.3% for trailing 12 months."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 87.0,
-      "ditka_score": 87.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 667,
@@ -8119,16 +6783,7 @@ const dashboardData = {
           "speaker": "Jamin Ball",
           "quote": "Of the $81 billion of loss in net income on the first six months of this year, $72 billion is from a series of converts for Anthropic for AWS and Google. And nine billion is for a separate set of safes and notes."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 79.0,
-      "ditka_score": 79.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 668,
@@ -8159,16 +6814,7 @@ const dashboardData = {
           "speaker": "Mark Hyman",
           "quote": "Even these people who are made try to pay more attention and be propped about their health, 70% are deficient in one or more nutrients at the minimum level."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 20.0,
-      "ditka_score": 20.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 669,
@@ -8201,16 +6847,7 @@ const dashboardData = {
           "speaker": "Peter Diamandis",
           "quote": "All the frontier labs I think need to do in order to recapture the hearts and minds and meet bodies of the general public is solve the top 5,000 diseases. Do it in the next one or two years, at least in silico."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 47.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 670,
@@ -8243,16 +6880,7 @@ const dashboardData = {
           "speaker": "David Friedberg",
           "quote": "But I think by 2028, I would expect that the pipeline while either be closed or significantly reduced. And that will have a big economic impact."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 63.0,
-      "ditka_score": 63.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 664,
@@ -8283,16 +6911,7 @@ const dashboardData = {
           "speaker": "Ramtin Naimi",
           "quote": "It's SpaceX, Anthropic, and OpenAI, and Databricks, and a number of companies like that, those are the names that need to generate liquidity for these guys to get their exposure levels to the asset class down."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 63.0,
-      "ditka_score": 63.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 665,
@@ -8325,16 +6944,7 @@ const dashboardData = {
           "speaker": "John Somorjai",
           "quote": "in fact, very, very few companies go public, probably 1% or less."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 60.0,
-      "ditka_score": 60.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 666,
@@ -8365,16 +6975,7 @@ const dashboardData = {
           "speaker": "Fabian Theis",
           "quote": "And there I, I, I need to be very clear before we may go into the phil-philosophy. I think literature has really clearly shown over, um I think now decades at, at least for also our very main data sets, that if we build in a priori inductive biases too strongly that we might lose predictive power."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 40.0,
-      "ditka_score": 40.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 723,
@@ -8405,12 +7006,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "I think there there's going to probably be an ask to say that at minimum star shield has to be spun off as like its own subsidiary that Elon can't touch"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 657,
@@ -8443,16 +7039,7 @@ const dashboardData = {
           "speaker": "Russell Clark",
           "quote": "But, you know, the AI debt market is a different squeezed out other quote, you know, is basically taking liquidity out of the other corporate markets because they're offering, you know, if you take the soft bank offering, it's like 78% for three year money."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 69.0,
-      "ditka_score": 69.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 659,
@@ -8483,16 +7070,7 @@ const dashboardData = {
           "speaker": "Scott Baskind",
           "quote": "as AI has become much more transformative and impactful, we're starting to not only see the rhetoric around the implications from this AI acceleration, but also some of the direct impacts on corporate performance."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 74.0,
-      "ditka_score": 74.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 660,
@@ -8525,16 +7103,7 @@ const dashboardData = {
           "speaker": "Patrick Ceresna",
           "quote": "With mpc trading around $392 and 68 cents, I'm looking at the December 18th, 2026, 390 to 450 bull call spread with approximately 43 days till its expiration."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 58.0,
-      "ditka_score": 58.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 661,
@@ -8567,16 +7136,7 @@ const dashboardData = {
           "speaker": "Praveer Melwani",
           "quote": "I think maybe I'd start with the pieces that are like truly deterministic and like how can I feed it with enough information so that I can feel that the output there you know it's completely completely trustworthy."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 34.0,
-      "ditka_score": 34.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 655,
@@ -8611,16 +7171,7 @@ const dashboardData = {
           "speaker": "Martin Casado",
           "quote": "I think the actual real limitation right now is hardware supply. That's it. It's not capital. It's not debt that's the actual real limitation. And power."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 65.0,
-      "ditka_score": 65.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 656,
@@ -8653,16 +7204,7 @@ const dashboardData = {
           "speaker": "David Pawlan",
           "quote": "I ran another test that was I had three different agents test in booking travel to LA. So I said, okay, book me a flight to LA, planned an entire weekend for me, and I want a luxurious, cost-efficient weekend."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 29.0,
-      "ditka_score": 29.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 658,
@@ -8697,16 +7239,7 @@ const dashboardData = {
           "speaker": "Peter Diamandis",
           "quote": "In one example, the researchers gave Astra a small open model when 3.5, which was getting stuck in endless thinking loops. Astra found the cause in the weights, edited them, actually edited 0.016% of the weights."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 47.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 662,
@@ -8739,16 +7272,7 @@ const dashboardData = {
           "speaker": "Latent Space",
           "quote": "You smart way should just be at every point smarter Instead of at one point smart And then everything else is dumb That's really dumb"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 18.0,
-      "ditka_score": 18.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 663,
@@ -8782,16 +7306,7 @@ const dashboardData = {
           "speaker": "Andy Constan",
           "quote": "as of August 18th when he increased the size of the long-term bond buyback program which already was buying roughly $64 billion worth of 20 is 20 and 30 year bonds per year that's the pace he increased that to $192 billion per year pace"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "show_cap",
-      "top_pick": false,
-      "score": 68.0,
-      "ditka_score": 68.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 653,
@@ -8818,16 +7333,7 @@ const dashboardData = {
           "speaker": "Andrew Huberman",
           "quote": "I'm super excited about these technologies, but mostly in the domain of sleep and waking up because right now we don't have the ideal tools, maybe this company does, but if you think about a sleep mask that could put you to sleep by virtue of eye, controlling your eye movements is very easy to do."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 25.0,
-      "ditka_score": 25.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 654,
@@ -8858,16 +7364,7 @@ const dashboardData = {
           "speaker": "Zach Lloyd",
           "quote": "Over the last month it's gone up by 40% we measure like the revert rate and it hasn't gone up and so I really feel like a lot of confidence in this general approach of like observe measure tune."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 37.0,
-      "ditka_score": 37.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 725,
@@ -8894,12 +7391,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "So, China\u2019s AI is ready."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 650,
@@ -8932,16 +7424,7 @@ const dashboardData = {
           "speaker": "Josh Gruenstein",
           "quote": "Think about what is the cost to serve models with an H200, right? And you can map that out and what's the duty cycle and utilization of that H200. And you can think very similarly about human intelligence."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 44.0,
-      "ditka_score": 44.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 651,
@@ -8975,16 +7458,7 @@ const dashboardData = {
           "speaker": "Michael Howell",
           "quote": "Bitcoin is an excellent [barometer] of liquidity okay I think it really pays attention to watch because looking at all the evidence and the statistical what we've done we confirm that Bitcoin is the most liquidity sensitive asset on the planet so it's very sensitive to movement and liquidity"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 82.0,
-      "ditka_score": 82.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 652,
@@ -9015,16 +7489,7 @@ const dashboardData = {
           "speaker": "Jacob Lauritzen",
           "quote": "The way everything started was ChatGPT with, uh, Swedish laws- Okay... and search tool in it. That was literally the entire everything."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 31.0,
-      "ditka_score": 31.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 719,
@@ -9058,16 +7523,7 @@ const dashboardData = {
           "speaker": "one host",
           "quote": "Intel reported yesterday. They had a very strong Q3 and then a very weak Q4 guidance."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 76.0,
-      "ditka_score": 76.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 648,
@@ -9102,16 +7558,7 @@ const dashboardData = {
           "speaker": "Luca Ferrari",
           "quote": "And our assessment right now is that our risk of defaulting on our debt is a close to zero."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 63.0,
-      "ditka_score": 63.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 649,
@@ -9146,16 +7593,7 @@ const dashboardData = {
           "speaker": "Dan Krausz",
           "quote": "Gold is the highest correlated asset that I have found with changes in the how treasury issuance is happening. So when treasury issues more at the front end relative to long end tends to be very bullish for gold, right?"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 74.0,
-      "ditka_score": 74.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 644,
@@ -9186,16 +7624,7 @@ const dashboardData = {
           "speaker": "David Booth",
           "quote": "It's almost easiest form. I hope it's a place where you can increase your surface area for luck. It's a place where you can go and you know that if you build a profile out or if you browse the graph and you sort of you teach co-sign."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 18.0,
-      "ditka_score": 18.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 645,
@@ -9226,16 +7655,7 @@ const dashboardData = {
           "speaker": "Joseph Kim",
           "quote": "Going into 2027, we're going to start to move up the stack, right? We're going to go from the task that a GDRAELUS can do to some of the tasks that an associate can do to some of the tasks that an MD would do and move up that chain."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 39.0,
-      "ditka_score": 39.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 646,
@@ -9268,16 +7688,7 @@ const dashboardData = {
           "speaker": "Aman Singh",
           "quote": "I think we are very bullish on the models from, uh, from Anthropic and, and labs like OpenAI- Mm... um, but less so on, on taking a dependency on a product like managed agents."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 38.0,
-      "ditka_score": 38.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 647,
@@ -9311,16 +7722,7 @@ const dashboardData = {
           "speaker": "Alex Wissner-Gross",
           "quote": "Binance got hacked... six point three billion got ported out, and it's the largest crypto theft in history."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 47.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 641,
@@ -9351,16 +7753,7 @@ const dashboardData = {
           "speaker": "Jay Madheswaran",
           "quote": "A single case has probably 10,000 back and forth, 10,000, something like that because, here's how you think about it, right? A client comes in, let's say it's a PI case."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 38.0,
-      "ditka_score": 38.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 642,
@@ -9391,16 +7784,7 @@ const dashboardData = {
           "speaker": "Robert Caro",
           "quote": "I gave Bob Gottlieb, my editor, a manuscript that was 1,050,000 words long. The most they could fit into one volume \u2014 and he really worked at this \u2014 was 700 pages, or about 700,000 words."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 30.0,
-      "ditka_score": 30.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 643,
@@ -9434,16 +7818,7 @@ const dashboardData = {
           "speaker": "Chamath Palihapitiya",
           "quote": "what you see is that for a given task or capability they're showing roughly 10x improvement year over year in their ability to deliver that task the cost effectiveness of that task it gets 10x cheaper year over year"
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 75.0,
-      "ditka_score": 75.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 635,
@@ -9479,16 +7854,7 @@ const dashboardData = {
           "speaker": "Erin Price-Wright",
           "quote": "Like, if you look at just the first half of 2026, more, more risk dollars went into the defense ecosystem, then all of last year combined, which was many times what went into the defense ecosystem, and all of the previous year combined."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 54.0,
-      "ditka_score": 54.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 636,
@@ -9519,16 +7885,7 @@ const dashboardData = {
           "speaker": "Dwarkesh Patel",
           "quote": "From the moment that those bonds were sold, those powers could no longer be revoked by the legislature, or by the governor, or by the mayor, by anything, in fact, short of a constitutional convention."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 30.0,
-      "ditka_score": 30.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 637,
@@ -9562,16 +7919,7 @@ const dashboardData = {
           "speaker": "Patrick Ceresna",
           "quote": "Capital One's exposure to credit cards and auto lending makes it a candidate for expressing that concern."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 68.0,
-      "ditka_score": 68.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 639,
@@ -9602,16 +7950,7 @@ const dashboardData = {
           "speaker": "Will Ahmed",
           "quote": "They actually sent us a warning letter. There was a big disagreement that played out. That was quite public about it."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 34.0,
-      "ditka_score": 34.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 682,
@@ -9649,16 +7988,7 @@ const dashboardData = {
           "speaker": "Ross Pamphilon",
           "quote": "But nevertheless, yields of 15.5% for senior unsecured do not feel sustainable. And then you've got the concern of being, I guess, crammed down by or delayed draw term loans as a senior unsecured creditor."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 77.0,
-      "ditka_score": 77.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 629,
@@ -9685,16 +8015,7 @@ const dashboardData = {
           "speaker": "Mark Cuban",
           "quote": "And I literally can save hospitals millions of dollars a year. But our biggest challenge there is we can visit the CEOs but we can't always convince the purchasing people to do it."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 35.0,
-      "ditka_score": 35.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 631,
@@ -9727,16 +8048,7 @@ const dashboardData = {
           "speaker": "Peter Diamandis",
           "quote": "The problem that Palmer noted is that today, more than 80% of working dogs come from Europe, and fewer than half of them are fit for service."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 47.0,
-      "ditka_score": 47.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 632,
@@ -9771,16 +8083,7 @@ const dashboardData = {
           "speaker": "Jack Farley",
           "quote": "the gross margin of anthropic in the Q1 and Q2 was 87%. Actually, that was Q2 was implied 88% gross margin and just to give a percentage, that's a higher gross margin than Microsoft Adobe Salesforce Service now."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 78.0,
-      "ditka_score": 78.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 626,
@@ -9811,16 +8114,7 @@ const dashboardData = {
           "speaker": "Joe Liemandt",
           "quote": "We guarantee that you'll start a business that will earn a million dollars of profit, while you're in high school, or we give you all your tuition back, right?"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 21.0,
-      "ditka_score": 21.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 627,
@@ -9847,16 +8141,7 @@ const dashboardData = {
           "speaker": "Vincent Deluard",
           "quote": "In the next two years, I don't really see any of these puts. I mean, I think the Fed on the margin we try to prioritize the growth mandate, but it will be severely constrained by this higher than desired inflation. So the Fed put is, is mostly expired."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 71.0,
-      "ditka_score": 71.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 628,
@@ -9874,16 +8159,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 616,
-      "notable_quotes": [],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 55.0,
-      "ditka_score": 55.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      "notable_quotes": []
     },
     {
       "id": 633,
@@ -9916,16 +8192,7 @@ const dashboardData = {
           "speaker": "Cliff Sosin",
           "quote": "In the 10,000 footer, or let's talk about meta from space, the highest view. They have 250 billion of revenue, and they spend 250 billion dollars a year."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 78.0,
-      "ditka_score": 78.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 623,
@@ -9948,16 +8215,7 @@ const dashboardData = {
           "speaker": "James Sun",
           "quote": "If you look at the system card for it, it is much better at being resistant to prompt injection, it's much better at not taking any kind of unintended actions."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 55.0,
-      "ditka_score": 55.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 624,
@@ -9984,16 +8242,7 @@ const dashboardData = {
           "speaker": "Ian Quigley",
           "quote": "And so what we do is we take model, we take an agent like a language model, and then we say here's a catalog that you could look at. You have a budget of 100 molecules."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 34.0,
-      "ditka_score": 34.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 625,
@@ -10014,12 +8263,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 613,
-      "notable_quotes": [],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": []
     },
     {
       "id": 621,
@@ -10055,16 +8299,7 @@ const dashboardData = {
           "speaker": "Aaron Levie",
           "quote": "if you build it, they will not necessarily come. You're going to be drowned out by 10,000 other startups and priorities that companies deal with all day long."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "replay",
-      "top_pick": false,
-      "score": 24.0,
-      "ditka_score": 24.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": true
+      ]
     },
     {
       "id": 622,
@@ -10095,16 +8330,7 @@ const dashboardData = {
           "speaker": "Citrini",
           "quote": "We ended up sending like 211 designs and the thing about just science normally doesn't have to function with like the stock market in the background but like originally the timeline was that we were going to get this published by like the beginning of September."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 82.0,
-      "ditka_score": 82.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 620,
@@ -10139,16 +8365,7 @@ const dashboardData = {
           "speaker": "Ben Horowitz",
           "quote": "We went public on two million dollars in trailing revenue, trailing 12 months revenue, two million dollars, like IPO, two million going to 75."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 19.0,
-      "ditka_score": 19.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 615,
@@ -10181,16 +8398,7 @@ const dashboardData = {
           "speaker": "Andy Jassy",
           "quote": "I wish I could tell you that I thought that the supply constraints would be just a 2027 issue. I think we\u2019ll see them in different components for several years."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 77.0,
-      "ditka_score": 77.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 617,
@@ -10227,16 +8435,7 @@ const dashboardData = {
           "speaker": "George Noble",
           "quote": "Core weave is basically a wee work from GPUs, which I think is appropriate. You got a pile of cars, and they're rusting every day. And you got a one-sided balance sheet, and a side of the balance sheet, you got a little bit of equity and a lot of debt."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 75.0,
-      "ditka_score": 75.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 618,
@@ -10271,16 +8470,7 @@ const dashboardData = {
           "speaker": "Nick Hess",
           "quote": "The fundamental challenge they have is the liability problem."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 64.0,
-      "ditka_score": 64.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 619,
@@ -10313,16 +8503,7 @@ const dashboardData = {
           "speaker": "Peter Diamandis",
           "quote": "PHP is often doing the work. It runs 70% of all websites, including WordPress and Wikipedia."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 42.0,
-      "ditka_score": 42.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 610,
@@ -10356,16 +8537,7 @@ const dashboardData = {
           "speaker": "Chris Auth",
           "quote": "High-NA\u2019s a good example of where, because of the architecture of our technology versus TSMC\u2019s, we make different conclusions off of the same tool set."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 81.0,
-      "ditka_score": 81.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 611,
@@ -10396,16 +8568,7 @@ const dashboardData = {
           "speaker": "Anekha Sokhal",
           "quote": "The first question for us is we, if someone\u2019s giving us their data, we don\u2019t want to be sending it to a third party."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 34.0,
-      "ditka_score": 34.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 612,
@@ -10436,16 +8599,7 @@ const dashboardData = {
           "speaker": "Marc Andreessen",
           "quote": "I think this is going to happen over the next, let's call it decade. Is you're going to have sort of this kind of great reconfiguration of the internet and, and how the economics work, how the attention flows."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 35.0,
-      "ditka_score": 35.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 613,
@@ -10479,16 +8633,7 @@ const dashboardData = {
           "speaker": "Louis-Vincent Gave",
           "quote": "France total tax receipts account for roughly 44% of GDP."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 72.0,
-      "ditka_score": 72.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 614,
@@ -10522,16 +8667,7 @@ const dashboardData = {
           "speaker": "Erik Bernhardsson",
           "quote": "Sandboxes is now about a third of our revenue."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 56.0,
-      "ditka_score": 56.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 630,
@@ -10562,16 +8698,7 @@ const dashboardData = {
           "speaker": "Annie Seelaus",
           "quote": "You'll start to see liquidity dry up in some of the less liquid sectors first. And so we do keep eyes on things like BDCs or REITs or some of the other less traded sectors to begin with, because then you start to see that bid offer get really wide really quick."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 74.0,
-      "ditka_score": 74.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 606,
@@ -10604,12 +8731,7 @@ const dashboardData = {
           "speaker": "Alex Lieberman",
           "quote": "But then the next, and this is where like the biggest, I would say, drop off is, where like the biggest diffusion gap is from like raw intelligence to enterprise usage, is agents in production for non-engineering work drops to like 5%."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 607,
@@ -10640,12 +8762,7 @@ const dashboardData = {
           "speaker": "Adit Abraham",
           "quote": "Now we're down to a penny per page with very high quality parsing and extraction."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 608,
@@ -10676,16 +8793,7 @@ const dashboardData = {
           "speaker": "Nikesh Arora",
           "quote": "The average enterprise uses anywhere from 500 to 5000 distinct software vendors. In a world when you have to protect against it all, it's not just the cyber threat, that's a massive attack surface."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 54.0,
-      "ditka_score": 54.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 609,
@@ -10721,16 +8829,7 @@ const dashboardData = {
           "speaker": "Peter Diamandis",
           "quote": "So let's do the math for a second. There are 72 million Americans under age 18 and SpaceX current stock price about 140 bucks today."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 44.0,
-      "ditka_score": 44.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 603,
@@ -10761,12 +8860,7 @@ const dashboardData = {
           "speaker": "Karan Singhal",
           "quote": "and it's performed as better despite being 34 times cheaper"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 604,
@@ -10799,12 +8893,7 @@ const dashboardData = {
           "speaker": "Evan Conrad",
           "quote": "The reason why they can\u2019t make it is because they would then not be independent enough for people to trade on it."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 605,
@@ -10833,12 +8922,7 @@ const dashboardData = {
           "speaker": "Jack Farley",
           "quote": "I think that the analysts are rigging the game by having the numbers be too small. Like, I think that in the semiconductor area, I think that several of these stocks have earnings estimates for the next four, four quarters that are lower than what, one, the 50th percentile of what someone who's really done a lot of work would would think"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 634,
@@ -10869,16 +8953,7 @@ const dashboardData = {
           "speaker": "Christina Cacioppo",
           "quote": "If you try to charge them based on tokens, they are very quick to say, Oh, you've just marked up a cloud token for x. Are you for x as good as cloud?"
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 40.0,
-      "ditka_score": 40.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 601,
@@ -10909,12 +8984,7 @@ const dashboardData = {
           "speaker": "Jean-Denis Greze",
           "quote": "Our stance is that you own and like truly own the as a business the data and memories and contacts that's being created on Town and so... switching to that other solution would take you know a day."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 602,
@@ -10941,16 +9011,7 @@ const dashboardData = {
           "speaker": "Dylan Field",
           "quote": "It's easy to mistake model progress for product progress."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 32.0,
-      "ditka_score": 32.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 599,
@@ -10981,12 +9042,7 @@ const dashboardData = {
           "speaker": "Mario Martone",
           "quote": "So for me, as a head out by research, they kind of have a privilege of positions, because I don't have to be like kind of tunnel vision on one thing."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 600,
@@ -11019,12 +9075,7 @@ const dashboardData = {
           "speaker": "Jim Bianco",
           "quote": "Triple C is, if you want to use analogy, it's detention. It's all the problem children and after stay after school because they've been bad. That's what a triple C company is."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 596,
@@ -11059,12 +9110,7 @@ const dashboardData = {
           "speaker": "Ben Horowitz",
           "quote": "I would make the argument that this is just volatility, which you're going to get a lot whenever you're underwriting to multi trillion dollar outcomes in the future based on very rapid rates of growth exponential rates of growth."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 597,
@@ -11097,12 +9143,7 @@ const dashboardData = {
           "speaker": "Oliver Kharraz",
           "quote": "airplanes have a load factor of over 90 percent in the wild doctors have load factors around 70 percent just under 70 percent now with zoptoc we filled that last minute capacity"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 598,
@@ -11135,16 +9176,7 @@ const dashboardData = {
           "speaker": "Peter Diamandis",
           "quote": "The measure right now 62 times of the prize purse actually, is created in economic value."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 27.0,
-      "ditka_score": 27.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 595,
@@ -11177,12 +9209,7 @@ const dashboardData = {
           "speaker": "Jad Naous",
           "quote": "And instead, what we're doing is doing it the other way around, which is, can we actually start by figuring out if there's something different in your environment that has changed?"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 589,
@@ -11213,12 +9240,7 @@ const dashboardData = {
           "speaker": "Billy Evans",
           "quote": "The problem is these devices are millions of dollars, many feet long, super complicated to use. So I'm taking a lot of the learnings from my work in the photonics space to make these cheaper and widely distributed."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 591,
@@ -11254,12 +9276,7 @@ const dashboardData = {
           "speaker": "Alex Rampell",
           "quote": "You saw that Amazon recently blocked mues. And there are many reasons for this. It's mainly that Amazon is an advertising company. And they want you and your eyeballs going to their website."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 592,
@@ -11292,16 +9309,7 @@ const dashboardData = {
           "speaker": "Jensen Huang",
           "quote": "the productivity of Nvidia's compute is so good, meaning the return on investment invested capital was so good, that you could put it out in space, and the launch cost is a small percentage of it."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": true,
-      "score": 75.0,
-      "ditka_score": 75.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": true,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 593,
@@ -11334,16 +9342,7 @@ const dashboardData = {
           "speaker": "Patrick Ceresna",
           "quote": "This brings us to centrist energy which is the symbol LEU the company supplies enriched uranium and is expanding domestic enrichment capacity for both existing reactors and advanced designs that creates a long-term investment thesis around nuclear growth and this strategic importance of secure fuel supply."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 63.0,
-      "ditka_score": 63.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 594,
@@ -11376,12 +9375,7 @@ const dashboardData = {
           "speaker": "Peter Diamandis",
           "quote": "I think if I were pressed as to when from day and we go today and plus one and there are in silico proposed say small molecule drug interventions that cure the top 5,000 diseases, thanks to a virtual cell, I think we're going to see that in the next two to three years maximum."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 587,
@@ -11412,12 +9406,7 @@ const dashboardData = {
           "speaker": "Nathan Lambert",
           "quote": "I personally think that this RL environment explosion where there's just so much opportunity to make money is have a lot of people like cut corners and this can induce things like reward hacking."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 588,
@@ -11453,12 +9442,7 @@ const dashboardData = {
           "speaker": "Ben Inker",
           "quote": "We are suddenly for the first time in years getting significant supply. In particular, what we are getting is SpaceX, soon to be Anthropic and then soon to be OpenAI coming public as the largest IPOs in history."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 590,
@@ -11489,12 +9473,7 @@ const dashboardData = {
           "speaker": "Ian Quigley",
           "quote": "In our hands, when we rerun experiments, so make fresh protein batches, make a new batch of the chemical library over many, many months of time, we get back the same hits in the same order for the most part."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 585,
@@ -11525,12 +9504,7 @@ const dashboardData = {
           "speaker": "Eddy Lazzarin",
           "quote": "You can literally look at many internet connections today they are actually using agile cryptography they're encrypted using elliptic curves and lattices at the same time."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 586,
@@ -11561,12 +9535,7 @@ const dashboardData = {
           "speaker": "Jason Ma",
           "quote": "But then if you wanna train a model on the hand, then you\u2019re bottlenecked by the hardware stability. Like, hand\u2014 Today, the best hands, dexterous hands are still not, durable enough. They overheat pretty quickly, right?"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 638,
@@ -11599,16 +9568,7 @@ const dashboardData = {
           "speaker": "David V\u00e9lez",
           "quote": "For each customer, we have something like 20 to 30,000 data points across 13 different years. So this is a huge massive amount of information that allowed us to build a run foundation model."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 61.0,
-      "ditka_score": 61.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 582,
@@ -11639,12 +9599,7 @@ const dashboardData = {
           "speaker": "Owen He",
           "quote": "So far, we have not found a replacement for what we call quality time, literally running hundreds of experiments, looking at the developing an intuition, trying to figure out what is wrong, what is not wrong, what is just variants."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 583,
@@ -11678,12 +9633,7 @@ const dashboardData = {
           "speaker": "Martin Shkreli",
           "quote": "I don't think there'll be a single AI relevant drug in the next 10 years."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 584,
@@ -11719,12 +9669,7 @@ const dashboardData = {
           "speaker": "Charles Lemonides",
           "quote": "Intel is one of only a couple of companies in the globe that has real foundry capacity, and they have brought new capacity on stream over the past year and a half."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 581,
@@ -11755,12 +9700,7 @@ const dashboardData = {
           "speaker": "Nick Bostrom",
           "quote": "The most obvious chokepoint would be DNA synthesis I don't think every lab needs to have their own DNA synthesis machine you could imagine that being provided as a service."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 578,
@@ -11791,12 +9731,7 @@ const dashboardData = {
           "speaker": "Pushmeet Kohli",
           "quote": "What we were trying to do was replicate a structure that somebody had obtained and deposited in the PDB. That's what we did. And it just so happens that it's useful."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 579,
@@ -11827,12 +9762,7 @@ const dashboardData = {
           "speaker": "Jason Calacanis",
           "quote": "Each one of these proofs took less than three hours of compute time. And that's the equivalent of hundreds or perhaps thousands of years of human labor being reduced down to three hours on a computer for each one of these major discoveries."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 580,
@@ -11866,12 +9796,7 @@ const dashboardData = {
           "speaker": "Ben Horowitz",
           "quote": "In AI I mean just start with the workload right so somebody makes a database query you kind of know what that is somebody makes an AI query like I think it's I mean who knows what and so like what is the underlying set of systems that handles those requests that manages that correctly"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 577,
@@ -11906,12 +9831,7 @@ const dashboardData = {
           "speaker": "Pat Gelsinger",
           "quote": "I'm essentially guard banding almost my full power envelope. Right. Right. So essentially, I'm losing, you know, 40% of my power and guard banding."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 573,
@@ -11949,12 +9869,7 @@ const dashboardData = {
           "speaker": "Matt Garman",
           "quote": "customers and enterprise data is their most valuable asset."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 574,
@@ -11988,12 +9903,7 @@ const dashboardData = {
           "speaker": "Liam Fedus",
           "quote": "We want to achieve synthesis superintelligence, right? And we feel like for that, we need the right chemistry expertise, the right physics expertise, simulation theory, and thin films, powder."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 575,
@@ -12026,16 +9936,7 @@ const dashboardData = {
           "speaker": "Brent Johnson",
           "quote": "The way that they could have this windfall show up in the Treasury's account is they could tell them that the gold certificates that are on file booking the gold at $42 per ounce. If they were to take that to current market prices of $4,100, when they do that..."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": 54.0,
-      "ditka_score": 54.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 576,
@@ -12073,12 +9974,7 @@ const dashboardData = {
           "speaker": "Stacy Rasgon",
           "quote": "WFE will probably wind up spending a hundred and fifty billion dollars plus on WFWC this year in twenty twenty six we are over two hundred billion next year and I think over two hundred and fifty and twenty twenty eight."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 568,
@@ -12113,12 +10009,7 @@ const dashboardData = {
           "speaker": "Angela Strange",
           "quote": "If you unpack crappy consumer or business experiences, it usually often comes down to the plumbing."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 572,
@@ -12156,12 +10047,7 @@ const dashboardData = {
           "speaker": "Dave Blundin",
           "quote": "The compute has all been taken by just a handful of people."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 569,
@@ -12198,12 +10084,7 @@ const dashboardData = {
           "speaker": "J Mintzmyer",
           "quote": "The rates are absolutely unsustainable jack."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 570,
@@ -12241,12 +10122,7 @@ const dashboardData = {
           "speaker": "Kevin Mandia",
           "quote": "This is a tsunami like it has never been seen before in security."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 640,
@@ -12279,12 +10155,7 @@ const dashboardData = {
           "speaker": "Andrew Huberman",
           "quote": "Within 12 months, 20% of the entrepreneur real world will be asking, uh, if it's only as invasive as getting a piercing, yeah, maybe I want a little vagal stimulator."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 567,
@@ -12320,12 +10191,7 @@ const dashboardData = {
           "speaker": "Josh Elman",
           "quote": "I think the reality is people are now building software and they're building these really rich products"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 571,
@@ -12359,12 +10225,7 @@ const dashboardData = {
           "speaker": "Astro Teller",
           "quote": "It costs us nothing to say no."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 566,
@@ -12402,12 +10263,7 @@ const dashboardData = {
           "speaker": "David George",
           "quote": "Like the vibes, the vibes matter."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 564,
@@ -12440,12 +10296,7 @@ const dashboardData = {
           "speaker": "Amjad Masad",
           "quote": "Remember the days when computers did exactly what we told them to do."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 565,
@@ -12483,12 +10334,7 @@ const dashboardData = {
           "speaker": "Peter Diamandis",
           "quote": "You can't find exponential technology with linear procurement."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 559,
@@ -12524,12 +10370,7 @@ const dashboardData = {
           "speaker": "Alex Zhang",
           "quote": "whatever OpenAI is doing with their agent swarm is, like, clearly the right thing to do."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 561,
@@ -12564,12 +10405,7 @@ const dashboardData = {
           "speaker": "Vladimir Keil",
           "quote": "90% of the work is preparation."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 562,
@@ -12607,12 +10443,7 @@ const dashboardData = {
           "speaker": "David Friedberg",
           "quote": "we are actually having the AI wars."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 563,
@@ -12648,12 +10479,7 @@ const dashboardData = {
           "speaker": "Elon Musk",
           "quote": "we don't have just a universal basic income we have universal high income."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 616,
@@ -12678,12 +10504,7 @@ const dashboardData = {
           "speaker": "Dylan Patel",
           "quote": "It's really tough. It's the toughest it's ever been to rent compute."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 556,
@@ -12714,16 +10535,7 @@ const dashboardData = {
           "speaker": "Dwarkesh Patel",
           "quote": "The analogy to AI there is so obvious it's not worth spelling out."
         }
-      ],
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
-      "top_pick": false,
-      "score": 14.0,
-      "ditka_score": 14.0,
-      "redteam_score": null,
-      "gate_score_source": "ditka",
-      "is_top_pick": false,
-      "ditka_replay": false
+      ]
     },
     {
       "id": 557,
@@ -12754,12 +10566,7 @@ const dashboardData = {
           "speaker": "Joel de la Garza",
           "quote": "The internet succeeded because it was free."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 558,
@@ -12797,12 +10604,7 @@ const dashboardData = {
           "speaker": "David Rosenberg",
           "quote": "80% of the time, the economy slows, 80% of the time inflation goes down, and 80% of the time bond yields go down"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 560,
@@ -12839,12 +10641,7 @@ const dashboardData = {
           "speaker": "Ed Zitron",
           "quote": "These companies lose a ton of money."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 551,
@@ -12877,12 +10674,7 @@ const dashboardData = {
           "speaker": "David George",
           "quote": "the founder is the asset class at this point."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 552,
@@ -12920,12 +10712,7 @@ const dashboardData = {
           "speaker": "Ben Pouladian",
           "quote": "compute equals revenues compute equals revenues"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 553,
@@ -12956,12 +10743,7 @@ const dashboardData = {
           "speaker": "Ben Lamm",
           "quote": "We are delivering 300 plus at 90 plus percent efficiency consistently."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 554,
@@ -12992,12 +10774,7 @@ const dashboardData = {
           "speaker": "Nikunj Handa",
           "quote": "We havent trained, like, a new model for this."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 555,
@@ -13035,12 +10812,7 @@ const dashboardData = {
           "speaker": "Drew Taggart",
           "quote": "there are 300,000 songs being uploaded to Spotify every day"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 545,
@@ -13073,12 +10845,7 @@ const dashboardData = {
           "speaker": "Thariq Shihipar",
           "quote": "models are grown not designed"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 548,
@@ -13112,12 +10879,7 @@ const dashboardData = {
           "speaker": "Anish Acharya",
           "quote": "It's not about cost reduction. It's about possibility expansion."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 550,
@@ -13137,12 +10899,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 535,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 542,
@@ -13175,12 +10932,7 @@ const dashboardData = {
           "speaker": "Diogo Almeida",
           "quote": "But I think that SaaS will be one of the largest winners of like the whole AI game."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 544,
@@ -13209,12 +10961,7 @@ const dashboardData = {
           "speaker": "Palmer Luckey",
           "quote": "We've had autonomous weapons for a very, very long time. It's just a new set of technology that's making them better."
         }
-      ],
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 546,
@@ -13247,12 +10994,7 @@ const dashboardData = {
           "speaker": "Daniel Ek",
           "quote": "I want to see more positive examples of AI"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 547,
@@ -13272,12 +11014,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 530,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 549,
@@ -13297,12 +11034,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 534,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 539,
@@ -13335,12 +11067,7 @@ const dashboardData = {
           "speaker": "Maggie Landers",
           "quote": "we don't operate out of fear"
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 540,
@@ -13360,12 +11087,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 526,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 541,
@@ -13398,12 +11120,7 @@ const dashboardData = {
           "speaker": "James Elbaor",
           "quote": "There's no new money, no new capital flowing into that strategy right now."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 536,
@@ -13423,12 +11140,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 522,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 538,
@@ -13461,12 +11173,7 @@ const dashboardData = {
           "speaker": "Steven Sinofsky",
           "quote": "The reality of the PC until 2001, yeah, was you could not install a PC, connected to the network without getting infected."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 534,
@@ -13495,12 +11202,7 @@ const dashboardData = {
           "speaker": "Anastasis Germanidis",
           "quote": "There is no HTML CSS react that's powering this interface."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 535,
@@ -13520,12 +11222,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 520,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 537,
@@ -13545,12 +11242,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 521,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 543,
@@ -13583,12 +11275,7 @@ const dashboardData = {
           "speaker": "Erik Townsend",
           "quote": "it seems like somebody's trying to disarm the United States of America by tricking them into using up all their weapons and resources and giving them to other people."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 531,
@@ -13608,12 +11295,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 518,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 532,
@@ -13636,12 +11318,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 517,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 533,
@@ -13674,12 +11351,7 @@ const dashboardData = {
           "speaker": "Eddy Lazzarin",
           "quote": "I think in the next year, I think we will have completely renovated the AI discourse."
         }
-      ],
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      ]
     },
     {
       "id": 525,
@@ -13697,12 +11369,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 511,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 527,
@@ -13722,12 +11389,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 512,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 528,
@@ -13747,12 +11409,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 513,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 529,
@@ -13772,12 +11429,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 515,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 530,
@@ -13797,12 +11449,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 514,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 522,
@@ -13822,12 +11469,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 507,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 523,
@@ -13847,12 +11489,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 508,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 524,
@@ -13872,12 +11509,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 509,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 526,
@@ -13897,12 +11529,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 510,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 519,
@@ -13922,12 +11549,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 504,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 520,
@@ -13947,12 +11569,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 506,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 521,
@@ -13972,12 +11589,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 505,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 516,
@@ -13995,12 +11607,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 501,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 517,
@@ -14024,12 +11631,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 502,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 518,
@@ -14049,12 +11651,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 503,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 511,
@@ -14074,12 +11671,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 497,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 513,
@@ -14099,12 +11691,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 498,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 514,
@@ -14124,12 +11711,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 499,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 515,
@@ -14149,12 +11731,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 500,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 508,
@@ -14174,12 +11751,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 494,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 510,
@@ -14199,12 +11771,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 495,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 512,
@@ -14224,12 +11791,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 496,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 503,
@@ -14249,12 +11811,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 488,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 504,
@@ -14274,12 +11831,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 489,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 505,
@@ -14299,12 +11851,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 491,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 506,
@@ -14324,12 +11871,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 490,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 507,
@@ -14349,12 +11891,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 492,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 509,
@@ -14374,12 +11911,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 493,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 492,
@@ -14399,12 +11931,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 479,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 501,
@@ -14424,12 +11951,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 486,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 502,
@@ -14451,12 +11973,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 487,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 493,
@@ -14476,12 +11993,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 485,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 494,
@@ -14501,12 +12013,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 484,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 495,
@@ -14526,12 +12033,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 483,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 496,
@@ -14551,12 +12053,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 482,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 497,
@@ -14576,12 +12073,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 478,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 498,
@@ -14601,12 +12093,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 481,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 499,
@@ -14626,12 +12113,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 480,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 500,
@@ -14651,12 +12133,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 477,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 489,
@@ -14676,12 +12153,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 474,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 490,
@@ -14701,12 +12173,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 476,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 491,
@@ -14726,12 +12193,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 475,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 488,
@@ -14751,12 +12213,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 473,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 479,
@@ -14776,12 +12233,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 464,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 484,
@@ -14801,12 +12253,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 470,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 485,
@@ -14824,12 +12271,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 469,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 486,
@@ -14849,12 +12291,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 472,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 487,
@@ -14874,12 +12311,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 471,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 480,
@@ -14899,12 +12331,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 467,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 481,
@@ -14924,12 +12351,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 466,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 482,
@@ -14950,12 +12372,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 468,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 483,
@@ -14975,12 +12392,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 465,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 478,
@@ -15002,12 +12414,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 463,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 477,
@@ -15027,12 +12434,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 462,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 475,
@@ -15052,12 +12454,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 460,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 476,
@@ -15077,12 +12474,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 461,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 473,
@@ -15102,12 +12494,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 458,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 474,
@@ -15128,12 +12515,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 459,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 466,
@@ -15153,12 +12535,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 452,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 472,
@@ -15179,12 +12556,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 457,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 467,
@@ -15204,12 +12576,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 454,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 468,
@@ -15229,12 +12596,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 453,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 469,
@@ -15254,12 +12616,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 451,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 470,
@@ -15279,12 +12636,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 456,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 471,
@@ -15305,12 +12657,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 455,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 464,
@@ -15330,12 +12677,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 449,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 465,
@@ -15355,12 +12697,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 450,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 461,
@@ -15380,12 +12717,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 447,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 462,
@@ -15405,12 +12737,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 446,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 463,
@@ -15430,12 +12757,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 448,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 460,
@@ -15455,12 +12777,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 445,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 457,
@@ -15482,12 +12799,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 442,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 458,
@@ -15507,12 +12819,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 443,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 459,
@@ -15533,12 +12840,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 444,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 447,
@@ -15558,12 +12860,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 432,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 445,
@@ -15583,12 +12880,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 430,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 446,
@@ -15608,12 +12900,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 431,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 440,
@@ -15633,12 +12920,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 425,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 441,
@@ -15658,12 +12940,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 427,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 442,
@@ -15683,12 +12960,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 426,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 443,
@@ -15708,12 +12980,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 428,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 444,
@@ -15733,12 +13000,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 429,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 439,
@@ -15758,12 +13020,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 424,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 448,
@@ -15785,12 +13042,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 435,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 436,
@@ -15810,12 +13062,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 421,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 437,
@@ -15835,12 +13082,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 422,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 438,
@@ -15860,12 +13102,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 423,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 453,
@@ -15885,12 +13122,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 439,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 433,
@@ -15910,12 +13142,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 418,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 434,
@@ -15935,12 +13162,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 419,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 435,
@@ -15962,12 +13184,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 420,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 454,
@@ -15987,12 +13204,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 441,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 431,
@@ -16012,12 +13224,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 416,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 432,
@@ -16037,12 +13244,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 417,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 430,
@@ -16064,12 +13266,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 415,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 426,
@@ -16089,12 +13286,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 411,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 427,
@@ -16116,12 +13308,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 412,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 428,
@@ -16141,12 +13328,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 413,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 429,
@@ -16166,12 +13348,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 414,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 425,
@@ -16191,12 +13368,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 410,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 421,
@@ -16218,12 +13390,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 407,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 449,
@@ -16243,12 +13410,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 434,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 419,
@@ -16272,12 +13434,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 404,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 420,
@@ -16295,12 +13452,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 405,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 416,
@@ -16320,12 +13472,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 401,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 417,
@@ -16345,12 +13492,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 402,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 418,
@@ -16370,12 +13512,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 403,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 414,
@@ -16395,12 +13532,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 399,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 415,
@@ -16420,12 +13552,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 400,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 410,
@@ -16445,12 +13572,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 395,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 411,
@@ -16472,12 +13594,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 396,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 412,
@@ -16497,12 +13614,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 398,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 413,
@@ -16522,12 +13634,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 397,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 409,
@@ -16547,12 +13654,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 394,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 408,
@@ -16573,12 +13675,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 393,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 422,
@@ -16598,12 +13695,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 406,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 405,
@@ -16625,12 +13717,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 390,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 406,
@@ -16654,12 +13741,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 391,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 407,
@@ -16680,12 +13762,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 392,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 404,
@@ -16706,12 +13783,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 389,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 402,
@@ -16731,12 +13803,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 387,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 403,
@@ -16756,12 +13823,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 388,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 399,
@@ -16779,12 +13841,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 384,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 400,
@@ -16806,12 +13863,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 386,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 401,
@@ -16834,12 +13886,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 385,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 397,
@@ -16860,12 +13907,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 382,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 398,
@@ -16889,12 +13931,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 383,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 395,
@@ -16916,12 +13953,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 380,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 396,
@@ -16942,12 +13974,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 381,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 394,
@@ -16967,12 +13994,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 379,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 392,
@@ -16992,12 +14014,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 377,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 393,
@@ -17020,12 +14037,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 378,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 391,
@@ -17045,12 +14057,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 376,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 387,
@@ -17071,12 +14078,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 372,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 388,
@@ -17098,12 +14100,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 375,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 450,
@@ -17123,12 +14120,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 436,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 385,
@@ -17148,12 +14140,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 370,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 386,
@@ -17173,12 +14160,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 371,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 389,
@@ -17198,12 +14180,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 374,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 390,
@@ -17223,12 +14200,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 373,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 451,
@@ -17248,12 +14220,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 437,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 383,
@@ -17273,12 +14240,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 369,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 384,
@@ -17298,12 +14260,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 368,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 380,
@@ -17327,12 +14284,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 365,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 381,
@@ -17352,12 +14304,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 366,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 382,
@@ -17377,12 +14324,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 367,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 378,
@@ -17402,12 +14344,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 363,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 379,
@@ -17427,12 +14364,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 364,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 377,
@@ -17452,12 +14384,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 362,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 424,
@@ -17477,12 +14404,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 409,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 374,
@@ -17502,12 +14424,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 359,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 376,
@@ -17527,12 +14444,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 361,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 372,
@@ -17555,12 +14467,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 357,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 373,
@@ -17580,12 +14487,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 358,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 375,
@@ -17605,12 +14507,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 360,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 371,
@@ -17634,12 +14531,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 356,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 370,
@@ -17661,12 +14553,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 355,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 368,
@@ -17690,12 +14577,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 353,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 369,
@@ -17715,12 +14597,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 354,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 365,
@@ -17744,12 +14621,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 350,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 366,
@@ -17769,12 +14641,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 352,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 367,
@@ -17794,12 +14661,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 351,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 363,
@@ -17820,12 +14682,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 348,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 364,
@@ -17846,12 +14703,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 349,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 361,
@@ -17872,12 +14724,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 346,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 362,
@@ -17898,12 +14745,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 347,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 358,
@@ -17926,12 +14768,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 343,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 359,
@@ -17951,12 +14788,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 344,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 360,
@@ -17976,12 +14808,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 345,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 357,
@@ -18001,12 +14828,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 342,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 354,
@@ -18028,12 +14850,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 339,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 355,
@@ -18057,12 +14874,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 340,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 356,
@@ -18086,12 +14898,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 341,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 353,
@@ -18111,12 +14918,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 338,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 351,
@@ -18136,12 +14938,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 336,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 352,
@@ -18161,12 +14958,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 337,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 423,
@@ -18190,12 +14982,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 408,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 349,
@@ -18215,12 +15002,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 334,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 350,
@@ -18240,12 +15022,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 335,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 348,
@@ -18269,12 +15046,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 333,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 347,
@@ -18294,12 +15066,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 332,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 346,
@@ -18319,12 +15086,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 331,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 344,
@@ -18348,12 +15110,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 329,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 345,
@@ -18374,12 +15131,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 330,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 342,
@@ -18399,12 +15151,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 327,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 343,
@@ -18424,12 +15171,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 328,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 339,
@@ -18449,12 +15191,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 324,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 340,
@@ -18474,12 +15211,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 325,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 341,
@@ -18500,12 +15232,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 326,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 336,
@@ -18525,12 +15252,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 321,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 337,
@@ -18554,12 +15276,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 322,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 338,
@@ -18579,12 +15296,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 323,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 332,
@@ -18608,12 +15320,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 317,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 333,
@@ -18633,12 +15340,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 318,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 334,
@@ -18658,12 +15360,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 320,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 335,
@@ -18684,12 +15381,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 319,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 328,
@@ -18713,12 +15405,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 313,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 329,
@@ -18740,12 +15427,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 315,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 330,
@@ -18765,12 +15447,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 314,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 331,
@@ -18790,12 +15467,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 316,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 327,
@@ -18819,12 +15491,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 312,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 324,
@@ -18845,12 +15512,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 309,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 325,
@@ -18872,12 +15534,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 311,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 326,
@@ -18897,12 +15554,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 310,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 322,
@@ -18922,12 +15574,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 307,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 323,
@@ -18948,12 +15595,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 308,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 320,
@@ -18973,12 +15615,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 306,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 321,
@@ -18998,12 +15635,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 305,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 319,
@@ -19023,12 +15655,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 304,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 318,
@@ -19048,12 +15675,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 303,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 315,
@@ -19077,12 +15699,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 301,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 316,
@@ -19106,12 +15723,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 300,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 317,
@@ -19134,12 +15746,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 302,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 311,
@@ -19159,12 +15766,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 296,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 312,
@@ -19184,12 +15786,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 299,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 313,
@@ -19212,12 +15809,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 297,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 307,
@@ -19237,12 +15829,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 292,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 309,
@@ -19262,12 +15849,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 294,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 302,
@@ -19287,12 +15869,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 287,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 303,
@@ -19312,12 +15889,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 288,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 455,
@@ -19337,12 +15909,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 440,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 300,
@@ -19362,12 +15929,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 285,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 301,
@@ -19387,12 +15949,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 286,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 299,
@@ -19412,12 +15969,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 284,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 298,
@@ -19438,12 +15990,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 283,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 452,
@@ -19463,12 +16010,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 433,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 295,
@@ -19488,12 +16030,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 280,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 296,
@@ -19513,12 +16050,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 282,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 297,
@@ -19539,12 +16071,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 281,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 304,
@@ -19564,12 +16091,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 290,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 291,
@@ -19589,12 +16111,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 276,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 292,
@@ -19614,12 +16131,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 277,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 293,
@@ -19639,12 +16151,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 278,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 294,
@@ -19664,12 +16171,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 279,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 288,
@@ -19689,12 +16191,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 274,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 289,
@@ -19718,12 +16215,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 273,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 290,
@@ -19743,12 +16235,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 275,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 286,
@@ -19768,12 +16255,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 271,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 287,
@@ -19793,12 +16275,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 272,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 284,
@@ -19820,12 +16297,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 269,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 285,
@@ -19845,12 +16317,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 270,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 280,
@@ -19872,12 +16339,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 267,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 281,
@@ -19897,12 +16359,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 266,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 282,
@@ -19926,12 +16383,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 265,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 283,
@@ -19952,12 +16404,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 268,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 278,
@@ -19981,12 +16428,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 263,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 279,
@@ -20006,12 +16448,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 264,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 274,
@@ -20035,12 +16472,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 259,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 275,
@@ -20062,12 +16494,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 261,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 276,
@@ -20091,12 +16518,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 260,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 277,
@@ -20116,12 +16538,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 262,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 305,
@@ -20145,12 +16562,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 289,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 271,
@@ -20174,12 +16586,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 256,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 272,
@@ -20201,12 +16608,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 257,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 273,
@@ -20226,12 +16628,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 258,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 306,
@@ -20251,12 +16648,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 291,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 308,
@@ -20278,12 +16670,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 293,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 268,
@@ -20303,12 +16690,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 253,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 269,
@@ -20332,12 +16714,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 254,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 270,
@@ -20359,12 +16736,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 255,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 310,
@@ -20384,12 +16756,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 295,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 266,
@@ -20409,12 +16776,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 251,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 267,
@@ -20437,12 +16799,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 252,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 314,
@@ -20462,12 +16819,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 298,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 265,
@@ -20487,12 +16839,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 250,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 264,
@@ -20515,12 +16862,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 249,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 262,
@@ -20544,12 +16886,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 247,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 263,
@@ -20571,12 +16908,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 248,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 260,
@@ -20596,12 +16928,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 245,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 261,
@@ -20625,12 +16952,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 246,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 259,
@@ -20650,12 +16972,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 244,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 255,
@@ -20675,12 +16992,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 240,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 256,
@@ -20704,12 +17016,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 242,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 257,
@@ -20729,12 +17036,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 241,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 258,
@@ -20754,12 +17056,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 243,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 253,
@@ -20779,12 +17076,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 238,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 254,
@@ -20804,12 +17096,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 239,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 252,
@@ -20829,12 +17116,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 237,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 251,
@@ -20856,12 +17138,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 236,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 248,
@@ -20881,12 +17158,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 233,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 249,
@@ -20907,12 +17179,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 234,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 250,
@@ -20932,12 +17199,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 235,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 245,
@@ -20957,12 +17219,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 230,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 246,
@@ -20986,12 +17243,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 231,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 247,
@@ -21011,12 +17263,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 232,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 244,
@@ -21040,12 +17287,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 229,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 242,
@@ -21068,12 +17310,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 227,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 243,
@@ -21095,12 +17332,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 228,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 241,
@@ -21120,12 +17352,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 226,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 240,
@@ -21147,12 +17374,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 225,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 238,
@@ -21176,12 +17398,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 224,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 239,
@@ -21201,12 +17418,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 223,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 235,
@@ -21226,12 +17438,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 220,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 236,
@@ -21253,12 +17460,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 221,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 237,
@@ -21278,12 +17480,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 222,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 456,
@@ -21303,12 +17500,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 438,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 233,
@@ -21332,12 +17524,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 218,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 234,
@@ -21357,12 +17544,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 219,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 231,
@@ -21382,12 +17564,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 216,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 232,
@@ -21408,12 +17585,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 217,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 227,
@@ -21433,12 +17605,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 212,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 228,
@@ -21459,12 +17626,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 213,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 229,
@@ -21484,12 +17646,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 214,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 230,
@@ -21509,12 +17666,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 215,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 226,
@@ -21538,12 +17690,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 211,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 224,
@@ -21563,12 +17710,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 209,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 225,
@@ -21588,12 +17730,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 210,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 223,
@@ -21615,12 +17752,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 208,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 220,
@@ -21640,12 +17772,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 206,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 221,
@@ -21669,12 +17796,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 205,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 222,
@@ -21698,12 +17820,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 207,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 217,
@@ -21724,12 +17841,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 202,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 218,
@@ -21749,12 +17861,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 203,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 219,
@@ -21776,12 +17883,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 204,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 215,
@@ -21803,12 +17905,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 200,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 216,
@@ -21826,12 +17923,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 201,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 213,
@@ -21853,12 +17945,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 199,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 214,
@@ -21878,12 +17965,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 198,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 210,
@@ -21905,12 +17987,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 196,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 211,
@@ -21934,12 +18011,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 195,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 207,
@@ -21963,12 +18035,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 193,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 208,
@@ -21991,12 +18058,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 192,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 209,
@@ -22016,12 +18078,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 191,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 212,
@@ -22043,12 +18100,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 197,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 203,
@@ -22068,12 +18120,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 188,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 204,
@@ -22093,12 +18140,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 190,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 205,
@@ -22118,12 +18160,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 189,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 199,
@@ -22144,12 +18181,7 @@ const dashboardData = {
       "archived_date": "2026-05-04",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 184,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 200,
@@ -22171,12 +18203,7 @@ const dashboardData = {
       "archived_date": "2026-05-04",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 187,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 201,
@@ -22198,12 +18225,7 @@ const dashboardData = {
       "archived_date": "2026-05-04",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 186,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 202,
@@ -22223,12 +18245,7 @@ const dashboardData = {
       "archived_date": null,
       "archived_reason": null,
       "podcast_episode_id": 185,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 197,
@@ -22252,12 +18269,7 @@ const dashboardData = {
       "archived_date": "2026-05-01",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 182,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 198,
@@ -22281,12 +18293,7 @@ const dashboardData = {
       "archived_date": "2026-05-04",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 183,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 195,
@@ -22304,12 +18311,7 @@ const dashboardData = {
       "archived_date": "2026-05-01",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 181,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 196,
@@ -22332,12 +18334,7 @@ const dashboardData = {
       "archived_date": "2026-05-01",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 180,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 194,
@@ -22357,12 +18354,7 @@ const dashboardData = {
       "archived_date": "2026-04-30",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 179,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 192,
@@ -22386,12 +18378,7 @@ const dashboardData = {
       "archived_date": "2026-04-30",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 178,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 193,
@@ -22411,12 +18398,7 @@ const dashboardData = {
       "archived_date": "2026-04-30",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 177,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 189,
@@ -22436,12 +18418,7 @@ const dashboardData = {
       "archived_date": "2026-04-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 176,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 190,
@@ -22462,12 +18439,7 @@ const dashboardData = {
       "archived_date": "2026-04-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 175,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 191,
@@ -22491,12 +18463,7 @@ const dashboardData = {
       "archived_date": "2026-04-30",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 174,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 187,
@@ -22520,12 +18487,7 @@ const dashboardData = {
       "archived_date": "2026-04-28",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 172,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 185,
@@ -22549,12 +18511,7 @@ const dashboardData = {
       "archived_date": "2026-04-26",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 170,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 186,
@@ -22578,12 +18535,7 @@ const dashboardData = {
       "archived_date": "2026-04-28",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 171,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 184,
@@ -22605,12 +18557,7 @@ const dashboardData = {
       "archived_date": "2026-04-25",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 169,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 180,
@@ -22630,12 +18577,7 @@ const dashboardData = {
       "archived_date": "2026-04-24",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 167,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 181,
@@ -22659,12 +18601,7 @@ const dashboardData = {
       "archived_date": "2026-04-25",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 165,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 182,
@@ -22686,12 +18623,7 @@ const dashboardData = {
       "archived_date": "2026-04-24",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 168,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 188,
@@ -22711,12 +18643,7 @@ const dashboardData = {
       "archived_date": "2026-04-24",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 173,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 179,
@@ -22740,12 +18667,7 @@ const dashboardData = {
       "archived_date": "2026-04-23",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 164,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 183,
@@ -22767,12 +18689,7 @@ const dashboardData = {
       "archived_date": "2026-04-24",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 166,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 176,
@@ -22796,12 +18713,7 @@ const dashboardData = {
       "archived_date": "2026-04-22",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 162,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 178,
@@ -22823,12 +18735,7 @@ const dashboardData = {
       "archived_date": "2026-04-22",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 163,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 171,
@@ -22850,12 +18757,7 @@ const dashboardData = {
       "archived_date": "2026-04-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 158,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 174,
@@ -22875,12 +18777,7 @@ const dashboardData = {
       "archived_date": "2026-04-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 160,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 175,
@@ -22900,12 +18797,7 @@ const dashboardData = {
       "archived_date": "2026-04-21",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 159,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 169,
@@ -22927,12 +18819,7 @@ const dashboardData = {
       "archived_date": "2026-04-17",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 154,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 170,
@@ -22952,12 +18839,7 @@ const dashboardData = {
       "archived_date": "2026-04-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 155,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 172,
@@ -22979,12 +18861,7 @@ const dashboardData = {
       "archived_date": "2026-04-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 157,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 173,
@@ -23008,12 +18885,7 @@ const dashboardData = {
       "archived_date": "2026-04-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 156,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 168,
@@ -23037,12 +18909,7 @@ const dashboardData = {
       "archived_date": "2026-04-17",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 153,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 167,
@@ -23066,12 +18933,7 @@ const dashboardData = {
       "archived_date": "2026-04-16",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 152,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 165,
@@ -23092,12 +18954,7 @@ const dashboardData = {
       "archived_date": "2026-04-16",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 150,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 166,
@@ -23121,12 +18978,7 @@ const dashboardData = {
       "archived_date": "2026-04-16",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 151,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 161,
@@ -23150,12 +19002,7 @@ const dashboardData = {
       "archived_date": "2026-04-15",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 146,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 163,
@@ -23176,12 +19023,7 @@ const dashboardData = {
       "archived_date": "2026-04-16",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 149,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 164,
@@ -23206,12 +19048,7 @@ const dashboardData = {
       "archived_date": "2026-04-16",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 148,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 160,
@@ -23234,12 +19071,7 @@ const dashboardData = {
       "archived_date": "2026-04-14",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 145,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 162,
@@ -23262,12 +19094,7 @@ const dashboardData = {
       "archived_date": "2026-04-15",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 147,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 177,
@@ -23288,12 +19115,7 @@ const dashboardData = {
       "archived_date": "2026-04-17",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 161,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 155,
@@ -23317,12 +19139,7 @@ const dashboardData = {
       "archived_date": "2026-04-10",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 141,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 156,
@@ -23345,12 +19162,7 @@ const dashboardData = {
       "archived_date": "2026-04-10",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 140,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 157,
@@ -23374,12 +19186,7 @@ const dashboardData = {
       "archived_date": "2026-04-11",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 144,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 158,
@@ -23400,12 +19207,7 @@ const dashboardData = {
       "archived_date": "2026-04-11",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 143,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 159,
@@ -23428,12 +19230,7 @@ const dashboardData = {
       "archived_date": "2026-04-12",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 142,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 153,
@@ -23457,12 +19254,7 @@ const dashboardData = {
       "archived_date": "2026-04-10",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 139,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 154,
@@ -23482,12 +19274,7 @@ const dashboardData = {
       "archived_date": "2026-04-10",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 138,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 152,
@@ -23507,12 +19294,7 @@ const dashboardData = {
       "archived_date": "2026-04-09",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 137,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 150,
@@ -23533,12 +19315,7 @@ const dashboardData = {
       "archived_date": "2026-04-08",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 136,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 151,
@@ -23562,12 +19339,7 @@ const dashboardData = {
       "archived_date": "2026-04-08",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 135,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 147,
@@ -23591,12 +19363,7 @@ const dashboardData = {
       "archived_date": "2026-04-08",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 134,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 148,
@@ -23616,12 +19383,7 @@ const dashboardData = {
       "archived_date": "2026-04-08",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 133,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 149,
@@ -23645,12 +19407,7 @@ const dashboardData = {
       "archived_date": "2026-04-08",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 132,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 145,
@@ -23670,12 +19427,7 @@ const dashboardData = {
       "archived_date": "2026-04-07",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 130,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 146,
@@ -23696,12 +19448,7 @@ const dashboardData = {
       "archived_date": "2026-04-07",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 131,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 141,
@@ -23724,12 +19471,7 @@ const dashboardData = {
       "archived_date": "2026-04-03",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 129,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 142,
@@ -23749,12 +19491,7 @@ const dashboardData = {
       "archived_date": "2026-04-04",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 128,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 143,
@@ -23778,12 +19515,7 @@ const dashboardData = {
       "archived_date": "2026-04-04",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 127,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 144,
@@ -23804,12 +19536,7 @@ const dashboardData = {
       "archived_date": "2026-04-05",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 126,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 140,
@@ -23833,12 +19560,7 @@ const dashboardData = {
       "archived_date": "2026-04-03",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 123,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 139,
@@ -23859,12 +19581,7 @@ const dashboardData = {
       "archived_date": "2026-04-03",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 122,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 128,
@@ -23884,12 +19601,7 @@ const dashboardData = {
       "archived_date": "2026-04-01",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 119,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 129,
@@ -23913,12 +19625,7 @@ const dashboardData = {
       "archived_date": "2026-04-01",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 118,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 130,
@@ -23938,12 +19645,7 @@ const dashboardData = {
       "archived_date": "2026-04-01",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 116,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 131,
@@ -23967,12 +19669,7 @@ const dashboardData = {
       "archived_date": "2026-04-02",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 115,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 125,
@@ -23992,12 +19689,7 @@ const dashboardData = {
       "archived_date": "2026-03-30",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 109,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 126,
@@ -24018,12 +19710,7 @@ const dashboardData = {
       "archived_date": "2026-03-31",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 108,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 132,
@@ -24046,12 +19733,7 @@ const dashboardData = {
       "archived_date": "2026-04-01",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 117,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 120,
@@ -24074,12 +19756,7 @@ const dashboardData = {
       "archived_date": "2026-03-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 103,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 123,
@@ -24103,12 +19780,7 @@ const dashboardData = {
       "archived_date": "2026-03-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 106,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 124,
@@ -24130,12 +19802,7 @@ const dashboardData = {
       "archived_date": "2026-03-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 107,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 121,
@@ -24159,12 +19826,7 @@ const dashboardData = {
       "archived_date": "2026-03-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 104,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 122,
@@ -24184,12 +19846,7 @@ const dashboardData = {
       "archived_date": "2026-03-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 105,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 117,
@@ -24212,12 +19869,7 @@ const dashboardData = {
       "archived_date": "2026-03-28",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 100,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 118,
@@ -24241,12 +19893,7 @@ const dashboardData = {
       "archived_date": "2026-03-28",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 102,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 119,
@@ -24266,12 +19913,7 @@ const dashboardData = {
       "archived_date": "2026-03-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 101,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 112,
@@ -24295,12 +19937,7 @@ const dashboardData = {
       "archived_date": "2026-03-26",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 95,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 114,
@@ -24323,12 +19960,7 @@ const dashboardData = {
       "archived_date": "2026-03-26",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 99,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 115,
@@ -24348,12 +19980,7 @@ const dashboardData = {
       "archived_date": "2026-03-26",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 98,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 116,
@@ -24371,12 +19998,7 @@ const dashboardData = {
       "archived_date": "2026-03-26",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 97,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 113,
@@ -24396,12 +20018,7 @@ const dashboardData = {
       "archived_date": "2026-03-26",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 96,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 110,
@@ -24425,12 +20042,7 @@ const dashboardData = {
       "archived_date": "2026-03-25",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 94,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 111,
@@ -24450,12 +20062,7 @@ const dashboardData = {
       "archived_date": "2026-03-25",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 93,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 93,
@@ -24475,12 +20082,7 @@ const dashboardData = {
       "archived_date": "2026-03-24",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 76,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 105,
@@ -24501,12 +20103,7 @@ const dashboardData = {
       "archived_date": "2026-03-24",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 91,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 106,
@@ -24526,12 +20123,7 @@ const dashboardData = {
       "archived_date": "2026-03-24",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 90,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 107,
@@ -24555,12 +20147,7 @@ const dashboardData = {
       "archived_date": "2026-03-24",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 89,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 133,
@@ -24584,12 +20171,7 @@ const dashboardData = {
       "archived_date": "2026-03-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 112,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 138,
@@ -24610,12 +20192,7 @@ const dashboardData = {
       "archived_date": "2026-03-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 121,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 94,
@@ -24638,12 +20215,7 @@ const dashboardData = {
       "archived_date": "2026-03-23",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 78,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 95,
@@ -24667,12 +20239,7 @@ const dashboardData = {
       "archived_date": "2026-03-23",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 77,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 134,
@@ -24692,12 +20259,7 @@ const dashboardData = {
       "archived_date": "2026-03-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 111,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 88,
@@ -24719,12 +20281,7 @@ const dashboardData = {
       "archived_date": "2026-03-19",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 71,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 89,
@@ -24747,12 +20304,7 @@ const dashboardData = {
       "archived_date": "2026-03-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 72,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 90,
@@ -24775,12 +20327,7 @@ const dashboardData = {
       "archived_date": "2026-03-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 73,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 91,
@@ -24800,12 +20347,7 @@ const dashboardData = {
       "archived_date": "2026-03-21",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 74,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 92,
@@ -24825,12 +20367,7 @@ const dashboardData = {
       "archived_date": "2026-03-21",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 75,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 109,
@@ -24854,12 +20391,7 @@ const dashboardData = {
       "archived_date": "2026-03-21",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 92,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 84,
@@ -24883,12 +20415,7 @@ const dashboardData = {
       "archived_date": "2026-03-19",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 67,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 82,
@@ -24909,12 +20436,7 @@ const dashboardData = {
       "archived_date": "2026-03-17",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 66,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 83,
@@ -24936,12 +20458,7 @@ const dashboardData = {
       "archived_date": "2026-03-19",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 65,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 135,
@@ -24965,12 +20482,7 @@ const dashboardData = {
       "archived_date": "2026-03-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 114,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 78,
@@ -24995,12 +20507,7 @@ const dashboardData = {
       "archived_date": "2026-03-17",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 63,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 79,
@@ -25024,12 +20531,7 @@ const dashboardData = {
       "archived_date": "2026-03-17",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 62,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 80,
@@ -25053,12 +20555,7 @@ const dashboardData = {
       "archived_date": "2026-03-17",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 61,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 81,
@@ -25081,12 +20578,7 @@ const dashboardData = {
       "archived_date": "2026-03-17",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 64,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 75,
@@ -25110,12 +20602,7 @@ const dashboardData = {
       "archived_date": "2026-03-16",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 59,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 76,
@@ -25135,12 +20622,7 @@ const dashboardData = {
       "archived_date": "2026-03-17",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 58,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 72,
@@ -25164,12 +20646,7 @@ const dashboardData = {
       "archived_date": "2026-03-14",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 55,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 73,
@@ -25192,12 +20669,7 @@ const dashboardData = {
       "archived_date": "2026-03-14",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 57,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 74,
@@ -25221,12 +20693,7 @@ const dashboardData = {
       "archived_date": "2026-03-16",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 56,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 77,
@@ -25249,12 +20716,7 @@ const dashboardData = {
       "archived_date": "2026-03-16",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 60,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 67,
@@ -25277,12 +20739,7 @@ const dashboardData = {
       "archived_date": "2026-03-14",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 52,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 68,
@@ -25302,12 +20759,7 @@ const dashboardData = {
       "archived_date": "2026-03-14",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 50,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 66,
@@ -25327,12 +20779,7 @@ const dashboardData = {
       "archived_date": "2026-03-12",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 49,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 69,
@@ -25352,12 +20799,7 @@ const dashboardData = {
       "archived_date": "2026-03-13",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 54,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 70,
@@ -25375,12 +20817,7 @@ const dashboardData = {
       "archived_date": "2026-03-13",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 53,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 71,
@@ -25401,12 +20838,7 @@ const dashboardData = {
       "archived_date": "2026-03-13",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 51,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 64,
@@ -25426,12 +20858,7 @@ const dashboardData = {
       "archived_date": "2026-03-12",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 48,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 65,
@@ -25455,12 +20882,7 @@ const dashboardData = {
       "archived_date": "2026-03-12",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 47,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 62,
@@ -25483,12 +20905,7 @@ const dashboardData = {
       "archived_date": "2026-03-11",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 45,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 63,
@@ -25508,12 +20925,7 @@ const dashboardData = {
       "archived_date": "2026-03-11",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 46,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 136,
@@ -25537,12 +20949,7 @@ const dashboardData = {
       "archived_date": "2026-03-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 110,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 58,
@@ -25568,12 +20975,7 @@ const dashboardData = {
       "archived_date": "2026-03-10",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 44,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 59,
@@ -25593,12 +20995,7 @@ const dashboardData = {
       "archived_date": "2026-03-11",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 43,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 60,
@@ -25621,12 +21018,7 @@ const dashboardData = {
       "archived_date": "2026-03-11",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 42,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 61,
@@ -25650,12 +21042,7 @@ const dashboardData = {
       "archived_date": "2026-03-11",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 41,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 56,
@@ -25679,12 +21066,7 @@ const dashboardData = {
       "archived_date": "2026-03-08",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 40,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 57,
@@ -25704,12 +21086,7 @@ const dashboardData = {
       "archived_date": "2026-03-08",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 39,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 52,
@@ -25733,12 +21110,7 @@ const dashboardData = {
       "archived_date": "2026-03-06",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 38,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 53,
@@ -25756,12 +21128,7 @@ const dashboardData = {
       "archived_date": "2026-03-06",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 37,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 54,
@@ -25785,12 +21152,7 @@ const dashboardData = {
       "archived_date": "2026-03-07",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 35,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 55,
@@ -25810,12 +21172,7 @@ const dashboardData = {
       "archived_date": "2026-03-06",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 36,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 49,
@@ -25836,12 +21193,7 @@ const dashboardData = {
       "archived_date": "2026-03-06",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 32,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 48,
@@ -25862,12 +21214,7 @@ const dashboardData = {
       "archived_date": "2026-03-06",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 31,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 50,
@@ -25891,12 +21238,7 @@ const dashboardData = {
       "archived_date": "2026-03-05",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 33,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 51,
@@ -25914,12 +21256,7 @@ const dashboardData = {
       "archived_date": "2026-03-05",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 34,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 46,
@@ -25939,12 +21276,7 @@ const dashboardData = {
       "archived_date": "2026-03-05",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 30,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 47,
@@ -25962,12 +21294,7 @@ const dashboardData = {
       "archived_date": "2026-03-05",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 29,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 44,
@@ -25991,12 +21318,7 @@ const dashboardData = {
       "archived_date": "2026-03-05",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 28,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 18,
@@ -26021,12 +21343,7 @@ const dashboardData = {
       "archived_date": "2026-02-23",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 23,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 85,
@@ -26046,12 +21363,7 @@ const dashboardData = {
       "archived_date": "2026-03-16",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 68,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 96,
@@ -26073,12 +21385,7 @@ const dashboardData = {
       "archived_date": "2026-03-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 87,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 97,
@@ -26101,12 +21408,7 @@ const dashboardData = {
       "archived_date": "2026-03-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 85,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 99,
@@ -26124,12 +21426,7 @@ const dashboardData = {
       "archived_date": "2026-03-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 81,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 100,
@@ -26149,12 +21446,7 @@ const dashboardData = {
       "archived_date": "2026-03-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 80,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 101,
@@ -26178,12 +21470,7 @@ const dashboardData = {
       "archived_date": "2026-03-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 79,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 17,
@@ -26207,12 +21494,7 @@ const dashboardData = {
       "archived_date": "2026-02-23",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 22,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 86,
@@ -26232,12 +21514,7 @@ const dashboardData = {
       "archived_date": "2026-03-16",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 69,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 87,
@@ -26261,12 +21538,7 @@ const dashboardData = {
       "archived_date": "2026-03-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 70,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 102,
@@ -26290,12 +21562,7 @@ const dashboardData = {
       "archived_date": "2026-03-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 86,
-      "notable_quotes": null,
-      "publish": true,
-      "publish_block_reason": null,
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 103,
@@ -26319,12 +21586,7 @@ const dashboardData = {
       "archived_date": "2026-03-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 84,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 104,
@@ -26347,12 +21609,7 @@ const dashboardData = {
       "archived_date": "2026-03-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 83,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 108,
@@ -26372,12 +21629,7 @@ const dashboardData = {
       "archived_date": "2026-03-20",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 88,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 137,
@@ -26397,12 +21649,7 @@ const dashboardData = {
       "archived_date": "2026-03-29",
       "archived_reason": "Auto-archived: keep 8 most recent on main",
       "podcast_episode_id": 113,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 1,
@@ -26587,12 +21834,7 @@ const dashboardData = {
       "archived_date": "2026-02-24",
       "archived_reason": "Duplicate: Milton Berg interview, keeping id=9",
       "podcast_episode_id": 16,
-      "notable_quotes": null,
-      "publish": null,
-      "publish_block_reason": "not_cleared",
-      "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "notable_quotes": null
     },
     {
       "id": 38,
@@ -82202,7 +77444,7 @@ const dashboardData = {
 ],
   podcastGuests: [
   {
-    "id": 144439,
+    "id": 144547,
     "name": "Dr. Jay Rao",
     "slug": "dr-jay-rao",
     "bio": null,
@@ -82214,7 +77456,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144440,
+    "id": 144548,
     "name": "Ronnie Chatterji",
     "slug": "ronnie-chatterji",
     "bio": null,
@@ -82226,7 +77468,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144441,
+    "id": 144549,
     "name": "Martin Casado",
     "slug": "martin-casado",
     "bio": null,
@@ -82238,7 +77480,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144442,
+    "id": 144550,
     "name": "Marc Lipschultz",
     "slug": "marc-lipschultz",
     "bio": null,
@@ -82250,7 +77492,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144443,
+    "id": 144551,
     "name": "Brian Borton",
     "slug": "brian-borton",
     "bio": null,
@@ -82262,7 +77504,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144444,
+    "id": 144552,
     "name": "Michael Howell",
     "slug": "michael-howell",
     "bio": null,
@@ -82274,7 +77516,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144445,
+    "id": 144553,
     "name": "Alan Waxman",
     "slug": "alan-waxman",
     "bio": null,
@@ -82286,7 +77528,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144446,
+    "id": 144554,
     "name": "Prime Intellect",
     "slug": "prime-intellect",
     "bio": null,
@@ -82298,7 +77540,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144447,
+    "id": 144555,
     "name": "George Robertson",
     "slug": "george-robertson",
     "bio": null,
@@ -82310,7 +77552,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144448,
+    "id": 144556,
     "name": "Nicole Fitzgerald",
     "slug": "nicole-fitzgerald",
     "bio": null,
@@ -82322,7 +77564,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144449,
+    "id": 144557,
     "name": "Jeffrey Katzenberg",
     "slug": "jeffrey-katzenberg",
     "bio": null,
@@ -82334,7 +77576,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144450,
+    "id": 144558,
     "name": "Sam Altman",
     "slug": "sam-altman",
     "bio": null,
@@ -82346,7 +77588,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144451,
+    "id": 144559,
     "name": "Michael Dell",
     "slug": "michael-dell",
     "bio": null,
@@ -82358,7 +77600,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144452,
+    "id": 144560,
     "name": "Claire Brown",
     "slug": "claire-brown",
     "bio": null,
@@ -82370,7 +77612,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144453,
+    "id": 144561,
     "name": "Andrey Fradkin",
     "slug": "andrey-fradkin",
     "bio": null,
@@ -82382,7 +77624,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144454,
+    "id": 144562,
     "name": "Ray Dalio (2019)",
     "slug": "ray-dalio-2019",
     "bio": null,
@@ -82394,7 +77636,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144455,
+    "id": 144563,
     "name": "Jennifer Bailey (2024)",
     "slug": "jennifer-bailey-2024",
     "bio": null,
@@ -82406,7 +77648,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144456,
+    "id": 144564,
     "name": "OpenAI Life Sciences",
     "slug": "openai-life-sciences",
     "bio": null,
@@ -82418,7 +77660,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144457,
+    "id": 144565,
     "name": "Gavin Baker",
     "slug": "gavin-baker",
     "bio": null,
@@ -82430,7 +77672,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 144458,
+    "id": 144566,
     "name": "Carson Block",
     "slug": "carson-block",
     "bio": "Carson Block is the founder of Muddy Waters Research, a short seller known for exposing accounting frauds in global equities.",
@@ -82522,7 +77764,7 @@ const dashboardData = {
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-12-10",
     "mention_score": 5,
-    "mention_score_decayed": 3.38,
+    "mention_score_decayed": 3.3,
     "last_main_idea": "Jim Bianco\u2019s central call is that AI capex, Bitcoin, gold, and Europe are all being driven by underappreciated regime shifts in rates, encryption risk, and sovereign debt stress.",
     "last_proof_cite": "Macro Voices \u2022 2026-12-10 \u2022 MacroVoices #562 Jim Bianco: Where The Risk Are: FOMC, Encryption, Gold and France",
     "last_proof_snippet": "The way out is to leave the euro, re-institute the French Frank or the French euro, which is effectively the French Frank, and then devalue their currency.",
@@ -82586,7 +77828,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-17",
     "mention_score": 3,
-    "mention_score_decayed": 2.38,
+    "mention_score_decayed": 2.33,
     "last_main_idea": "Michael Howell\u2019s central claim is that global liquidity is rolling over now and should bottom around Q2 2027, making bonds preferable while liquidity-sensitive assets remain under pressure.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-17 \u2022 Michael Howell: AI CapEx is Sucking Global Liquidity Out of The Monetary System, Q2 2027 is When I Think Liquidity Will Bottom",
     "last_proof_snippet": "With a sharp decline in stocks and credit and also gold Bitcoin and other commodities, I wanted to have Michael Howe back a monetary matter for where his measure of global liquidity is and where he thinks it's heading.",
@@ -83008,7 +78250,7 @@ const dashboardData = {
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-11-05",
     "mention_score": 4,
-    "mention_score_decayed": 1.2,
+    "mention_score_decayed": 1.18,
     "last_main_idea": "Congressional constraints on U.S. foreign policy could keep energy risk premia and refining margins elevated longer than markets expect, supporting a tactical rebound in MPC.",
     "last_proof_cite": "Macro Voices \u2022 2026-11-05 \u2022 MacroVoices #557 Michael Every: The Blue Tsunami Lands on Markets... and Geopolitics",
     "last_proof_snippet": "Tariffs are, historically, as Nehama-Cantelist history shows, pretty much the only way that you're going to re-industrialise, and if U. S.",
@@ -83126,7 +78368,7 @@ const dashboardData = {
     "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "last_episode_date": "2026-12-03",
     "mention_score": 2,
-    "mention_score_decayed": 1.15,
+    "mention_score_decayed": 1.12,
     "last_main_idea": "Dell argues that AI-driven process redesign and distributed infrastructure demand are still early, and that Dell is positioned to benefit through speed, scale, and modular deployment.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-03 \u2022 Michael Dell - Making Your Own Tailwinds and Reinventing Dell Through Every Tech Cycle - [Invest Like the Best, EP.503]",
     "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
@@ -83302,7 +78544,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-12-26",
     "mention_score": 1,
-    "mention_score_decayed": 0.98,
+    "mention_score_decayed": 0.95,
     "last_main_idea": "Goodfire is positioning activation-based interpretability as a practical training-run debugger that can detect and attribute model cheating during post-training.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-26 \u2022 Do AI Models Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO",
     "last_proof_snippet": "Models actually know when they're cheating, like they represent the concept of cheating really crisply. There's information that's privileged in the activations.",
@@ -83729,33 +78971,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 825,
-    "name": "Ronnie Chatterji",
-    "slug": "ronnie-chatterji",
-    "bio": "Professor at Duke and Chief Economist at OpenAI. He discusses enterprise AI adoption, tokenomics, and how organizations capture value from AI.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-21 04:41:38",
-    "last_episode_title": "The Path to AGI Runs Through the Enterprise | OpenAI\u2019s Ronnie Chatterji",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-12-20",
-    "mention_score": 1,
-    "mention_score_decayed": 0.85,
-    "last_main_idea": "AI\u2019s enterprise value depends on leadership, integration, and real-cost measurement, with adoption concentrated among the deepest users rather than the broadest.",
-    "last_proof_cite": "The a16z Show \u2022 2026-12-20 \u2022 The Path to AGI Runs Through the Enterprise | OpenAI\u2019s Ronnie Chatterji",
-    "last_proof_snippet": "The path to AGI runs through enterprise, we saw basically a transformation inside OpenAI where the technical parts of the org and the non-technical parts of the org, marketing, finance, they got to equal levels.",
-    "supporting_takeaway": "Ronnie Chatterji says OpenAI\u2019s enterprise signals data shows heavy concentration: the top 10% of firms by output tokens are far ahead of the median, and the gap has been growing.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 605,
     "name": "David Booth",
     "slug": "david-booth",
@@ -83842,6 +79057,33 @@ const dashboardData = {
       ]
     },
     "net_worth": null
+  },
+  {
+    "id": 825,
+    "name": "Ronnie Chatterji",
+    "slug": "ronnie-chatterji",
+    "bio": "Professor at Duke and Chief Economist at OpenAI. He discusses enterprise AI adoption, tokenomics, and how organizations capture value from AI.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-21 04:41:38",
+    "last_episode_title": "The Path to AGI Runs Through the Enterprise | OpenAI\u2019s Ronnie Chatterji",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-12-20",
+    "mention_score": 1,
+    "mention_score_decayed": 0.83,
+    "last_main_idea": "AI\u2019s enterprise value depends on leadership, integration, and real-cost measurement, with adoption concentrated among the deepest users rather than the broadest.",
+    "last_proof_cite": "The a16z Show \u2022 2026-12-20 \u2022 The Path to AGI Runs Through the Enterprise | OpenAI\u2019s Ronnie Chatterji",
+    "last_proof_snippet": "The path to AGI runs through enterprise, we saw basically a transformation inside OpenAI where the technical parts of the org and the non-technical parts of the org, marketing, finance, they got to equal levels.",
+    "supporting_takeaway": "Ronnie Chatterji says OpenAI\u2019s enterprise signals data shows heavy concentration: the top 10% of firms by output tokens are far ahead of the median, and the gap has been growing.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 823,
@@ -83942,7 +79184,7 @@ const dashboardData = {
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-11-19",
     "mention_score": 2,
-    "mention_score_decayed": 0.83,
+    "mention_score_decayed": 0.81,
     "last_main_idea": "Commodity prices may be setting up for another rally because positioning has washed out, while refined-product tightness and ongoing electrification still support the longer-term bull case.",
     "last_proof_cite": "Macro Voices \u2022 2026-11-19 \u2022 MacroVoices #559 Ole Hansen: What\u2019s Next After The spec Washout in Commodities",
     "last_proof_snippet": "we are probably actually in a process of setting up the next run higher in commodities, simply because what is so driving commodities is a great part of it is positioning.",
@@ -84004,7 +79246,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-11-19",
     "mention_score": 2,
-    "mention_score_decayed": 0.83,
+    "mention_score_decayed": 0.81,
     "last_main_idea": "Bostrom\u2019s core claim is that AI development should be slowed only briefly when safety lags, because the right balance may be months or a few years, not an open-ended pause.",
     "last_proof_cite": "The a16z Show \u2022 2026-11-19 \u2022 How Fast Should We Build Superintelligence? | Nick Bostrom",
     "last_proof_snippet": "Humanity as a whole will need to actually make a decision about what future we want. A comet that you made earlier, it could be really bad for humanity if we don't develop superintelligence and really advanced systems.",
@@ -84058,7 +79300,7 @@ const dashboardData = {
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-12-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.79,
+    "mention_score_decayed": 0.78,
     "last_main_idea": "Lyn Alden\u2019s central claim is that AI capex can stay strong through 2027, but power and turbine constraints will become the key bottleneck while cryptography-collapse fears remain overstated.",
     "last_proof_cite": "Macro Voices \u2022 2026-12-17 \u2022 MacroVoices #563 Lyn Alden: The AI Arms Race & its Implications",
     "last_proof_snippet": "I think the deficits already do matter. You know, we've had more than five and a half years of above target inflation in the U. S. It's not from high levels of bank lending.",
@@ -84085,7 +79327,7 @@ const dashboardData = {
     "last_podcast_name": "The Credit Edge by Bloomberg Intelligence",
     "last_episode_date": "2026-12-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.79,
+    "mention_score_decayed": 0.78,
     "last_main_idea": "Anish Shah says AI-related debt issuance will keep surging into 2027, but 2028 should bring a shift toward cash-flow funding and slower external growth.",
     "last_proof_cite": "The Credit Edge by Bloomberg Intelligence \u2022 2026-12-17 \u2022 AI Bond Boom May Hit a Peak in 2027, Morgan Stanley\u2019s Shah Says",
     "last_proof_snippet": "Speaker 1: My name is James Crombie. I'm a senior editor at Bloomberg. Speaker 2: And I'm Barbara Chapman, senior credit analyst at Bloomberg Intelligence, Speaker 2: covering the utility sector.",
@@ -84230,60 +79472,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 811,
-    "name": "Adrian Veres",
-    "slug": "adrian-veres",
-    "bio": "Co-founder of Dyno Therapeutics and its CSO. He discusses capsid discovery, delivery modularity, mechanistic modeling, and translation from non-human primates to humans.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-17 04:08:40",
-    "last_episode_title": "\ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
-    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
-    "last_episode_date": "2026-12-17",
-    "mention_score": 1,
-    "mention_score_decayed": 0.78,
-    "last_main_idea": "Dyno\u2019s core claim is that multiplexed in vivo data plus mechanistic ML can eliminate the expensive early capsid-discovery loop and make delivery-platform economics reusable.",
-    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-17 \u2022 \ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
-    "last_proof_snippet": "One protein, seven hundred amino acids. That's the tweet. Like, you find the right seven hundred letters, it's like, you know, seven words to make someone fall in love, right? Like it's- [laughs]...",
-    "supporting_takeaway": "Adrian Veres says the first step of making a lot of initial ideas can be eliminated in Dyno\u2019s discovery process.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 810,
-    "name": "Sam Sinai",
-    "slug": "sam-sinai",
-    "bio": "Co-founder and head of machine learning at Dyno Therapeutics. He discusses multiplexed data generation, ML models for capsid design, and internal agentic workflows.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-17 04:08:40",
-    "last_episode_title": "\ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
-    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
-    "last_episode_date": "2026-12-17",
-    "mention_score": 1,
-    "mention_score_decayed": 0.78,
-    "last_main_idea": "Dyno\u2019s core claim is that multiplexed in vivo data plus mechanistic ML can eliminate the expensive early capsid-discovery loop and make delivery-platform economics reusable.",
-    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-17 \u2022 \ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
-    "last_proof_snippet": "One protein, seven hundred amino acids. That's the tweet. Like, you find the right seven hundred letters, it's like, you know, seven words to make someone fall in love, right? Like it's- [laughs]...",
-    "supporting_takeaway": "Adrian Veres says the first step of making a lot of initial ideas can be eliminated in Dyno\u2019s discovery process.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 289,
     "name": "Brad Gerstner",
     "slug": "brad-gerstner",
@@ -84346,6 +79534,60 @@ const dashboardData = {
       ]
     },
     "net_worth": null
+  },
+  {
+    "id": 811,
+    "name": "Adrian Veres",
+    "slug": "adrian-veres",
+    "bio": "Co-founder of Dyno Therapeutics and its CSO. He discusses capsid discovery, delivery modularity, mechanistic modeling, and translation from non-human primates to humans.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-17 04:08:40",
+    "last_episode_title": "\ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
+    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
+    "last_episode_date": "2026-12-17",
+    "mention_score": 1,
+    "mention_score_decayed": 0.76,
+    "last_main_idea": "Dyno\u2019s core claim is that multiplexed in vivo data plus mechanistic ML can eliminate the expensive early capsid-discovery loop and make delivery-platform economics reusable.",
+    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-17 \u2022 \ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
+    "last_proof_snippet": "One protein, seven hundred amino acids. That's the tweet. Like, you find the right seven hundred letters, it's like, you know, seven words to make someone fall in love, right? Like it's- [laughs]...",
+    "supporting_takeaway": "Adrian Veres says the first step of making a lot of initial ideas can be eliminated in Dyno\u2019s discovery process.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 810,
+    "name": "Sam Sinai",
+    "slug": "sam-sinai",
+    "bio": "Co-founder and head of machine learning at Dyno Therapeutics. He discusses multiplexed data generation, ML models for capsid design, and internal agentic workflows.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-17 04:08:40",
+    "last_episode_title": "\ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
+    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
+    "last_episode_date": "2026-12-17",
+    "mention_score": 1,
+    "mention_score_decayed": 0.76,
+    "last_main_idea": "Dyno\u2019s core claim is that multiplexed in vivo data plus mechanistic ML can eliminate the expensive early capsid-discovery loop and make delivery-platform economics reusable.",
+    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-17 \u2022 \ud83d\udd2c A GPU for Biology \u2014 Adrian Veres & Sam Sinai, Dyno Therapeutics",
+    "last_proof_snippet": "One protein, seven hundred amino acids. That's the tweet. Like, you find the right seven hundred letters, it's like, you know, seven words to make someone fall in love, right? Like it's- [laughs]...",
+    "supporting_takeaway": "Adrian Veres says the first step of making a lot of initial ideas can be eliminated in Dyno\u2019s discovery process.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 803,
@@ -84564,60 +79806,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 798,
-    "name": "Alex Shaw",
-    "slug": "alex-shaw",
-    "bio": "Alex Shaw is the guest and a co-founder associated with Harbor and Manifest. He discusses eval-driven development, benchmark design, and the launch of Manifest.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-16 04:20:59",
-    "last_episode_title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
-    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
-    "last_episode_date": "2026-12-15",
-    "mention_score": 1,
-    "mention_score_decayed": 0.76,
-    "last_main_idea": "Alex Shaw argues that AI advantage is shifting toward eval-driven development, where the winner is the platform that can encode business outcomes into trustworthy verifiers and iteration loops.",
-    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-15 \u2022 How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
-    "last_proof_snippet": "Hey everyone, we're back from NeurIPS, and it was a whole whirlwind of discussing all the top research of the year.",
-    "supporting_takeaway": "Alex Shaw says Harbor has become the de facto standard for agent evals, and he ties that view to very large token-processing and token-spend figures.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 797,
-    "name": "Andrew West",
-    "slug": "andrew-west",
-    "bio": "Managing Director in Oaktree\u2019s Value Opportunities strategy. He discusses AI infrastructure credit, spread widening, and where he sees relative value in AI-related debt and convertibles.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-16 04:19:19",
-    "last_episode_title": "AI Credit Isn\u2019t Distressed (Yet) Why Spreads Are Going Wider | Andrew West | Oaktree",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-12-15",
-    "mention_score": 1,
-    "mention_score_decayed": 0.76,
-    "last_main_idea": "Andrew West\u2019s main claim is that AI credit is widening on uncertainty, not distress, making investment-grade-backed structures and convertibles more attractive than software loans.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-15 \u2022 AI Credit Isn\u2019t Distressed (Yet) Why Spreads Are Going Wider | Andrew West | Oaktree",
-    "last_proof_snippet": "Learn more at Sarmayaetf. com and see the show notes for disclosures. Let's get into it.",
-    "supporting_takeaway": "Andrew West says investment-grade-backed AI debt can offer relatively high yields, and he views that part of the market as increasingly compelling.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 91,
     "name": "Brett Adcock",
     "slug": "brett-adcock",
@@ -84750,6 +79938,60 @@ const dashboardData = {
       ]
     },
     "net_worth": "$270.10B"
+  },
+  {
+    "id": 798,
+    "name": "Alex Shaw",
+    "slug": "alex-shaw",
+    "bio": "Alex Shaw is the guest and a co-founder associated with Harbor and Manifest. He discusses eval-driven development, benchmark design, and the launch of Manifest.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-16 04:20:59",
+    "last_episode_title": "How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
+    "last_episode_date": "2026-12-15",
+    "mention_score": 1,
+    "mention_score_decayed": 0.74,
+    "last_main_idea": "Alex Shaw argues that AI advantage is shifting toward eval-driven development, where the winner is the platform that can encode business outcomes into trustworthy verifiers and iteration loops.",
+    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-15 \u2022 How Harbor Became the Standard for AI Agent Evals \u2014 Alex Shaw, Manifest",
+    "last_proof_snippet": "Hey everyone, we're back from NeurIPS, and it was a whole whirlwind of discussing all the top research of the year.",
+    "supporting_takeaway": "Alex Shaw says Harbor has become the de facto standard for agent evals, and he ties that view to very large token-processing and token-spend figures.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 797,
+    "name": "Andrew West",
+    "slug": "andrew-west",
+    "bio": "Managing Director in Oaktree\u2019s Value Opportunities strategy. He discusses AI infrastructure credit, spread widening, and where he sees relative value in AI-related debt and convertibles.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-16 04:19:19",
+    "last_episode_title": "AI Credit Isn\u2019t Distressed (Yet) Why Spreads Are Going Wider | Andrew West | Oaktree",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-12-15",
+    "mention_score": 1,
+    "mention_score_decayed": 0.74,
+    "last_main_idea": "Andrew West\u2019s main claim is that AI credit is widening on uncertainty, not distress, making investment-grade-backed structures and convertibles more attractive than software loans.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-15 \u2022 AI Credit Isn\u2019t Distressed (Yet) Why Spreads Are Going Wider | Andrew West | Oaktree",
+    "last_proof_snippet": "Learn more at Sarmayaetf. com and see the show notes for disclosures. Let's get into it.",
+    "supporting_takeaway": "Andrew West says investment-grade-backed AI debt can offer relatively high yields, and he views that part of the market as increasingly compelling.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 796,
@@ -85104,7 +80346,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-12-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.68,
+    "mention_score_decayed": 0.66,
     "last_main_idea": "Nicole Fitzgerald says AI in biotech will hinge on process data and longer-horizon scientific workflows, enabling much more autonomous drug discovery than today.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-10 \u2022 The Zero-Person Biotech | Tacit Labs\u2019 Nicole Fitzgerald",
     "last_proof_snippet": "We're going to be doing more science over the next 10 years than we have in the past 100. The provocation we used internally is this phrase zero person biotech.",
@@ -85131,7 +80373,7 @@ const dashboardData = {
     "last_podcast_name": "The Credit Edge by Bloomberg Intelligence",
     "last_episode_date": "2026-12-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.68,
+    "mention_score_decayed": 0.66,
     "last_main_idea": "Bank of America\u2019s Neha Khoda says private credit will be the weakest credit segment in 2027, while loans and high yield face less severe but still elevated default pressure.",
     "last_proof_cite": "The Credit Edge by Bloomberg Intelligence \u2022 2026-12-10 \u2022 Private Debt Is The Weakest Link in US Credit Markets, Says BofA",
     "last_proof_snippet": "Speaker 1: My name is James Crombie. I'm a senior editor at Bloomberg. Speaker 2: Hi, and I'm Steve Flynn, a team leader and senior Speaker 2: credit analyst for Bloomberg Intelligence, and I cover the communications sector.",
@@ -85158,7 +80400,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-12-10",
     "mention_score": 1,
-    "mention_score_decayed": 0.68,
+    "mention_score_decayed": 0.66,
     "last_main_idea": "Lovable is building an AI software platform that pairs multi-agent code generation with reliability, routing, and business workflow infrastructure.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-10 \u2022 Inside Lovable: Engineering the $13B Vibe Coding Machine \u2014 A Latent Space \u00d7 Syntax.fm Special",
     "last_proof_snippet": "Um, so we, we started Lovable with, uh, really the vision, the, the last piece of software. I thought, \"Okay, I'll, I'll go and create this thing, and then it will create everything else and, and we're done.\"",
@@ -85482,7 +80724,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-12-07",
     "mention_score": 1,
-    "mention_score_decayed": 0.63,
+    "mention_score_decayed": 0.62,
     "last_main_idea": "Multiply Labs is trying to make personalized cell therapy manufacturing scalable by replacing human-in-clean-room workflows with robotic GMP systems and modular automation.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-07 \u2022 \ud83d\udd2c Robotics for Personal Cell Therapy with batch size = 1 \u2014 Fred Parietti, Multiply Labs",
     "last_proof_snippet": "Maybe last year, the kind of like dominant approach to training a robot, uh, to replicate or learn a task from demonstration was, uh, a teleoperation.",
@@ -85509,7 +80751,7 @@ const dashboardData = {
     "last_podcast_name": "ChinaTalk",
     "last_episode_date": "2026-12-07",
     "mention_score": 1,
-    "mention_score_decayed": 0.63,
+    "mention_score_decayed": 0.62,
     "last_main_idea": "Cohen\u2019s main claim is that targeted intelligence-sharing with U.S. companies could accelerate competitiveness in dual-use technologies without abandoning guardrails.",
     "last_proof_cite": "ChinaTalk \u2022 2026-12-07 \u2022 Cyber Pearl Harbor + Industrial Espionage with Ex-CIA Deputy Director David Cohen",
     "last_proof_snippet": "I've been hearing about cyber apocalypse for a long time. So, what do you get nervous about first if you're China or Russia? The lack of encryption is bad for our foretarians. What does that do for future stability?",
@@ -85866,7 +81108,7 @@ const dashboardData = {
     "last_podcast_name": "The Credit Edge by Bloomberg Intelligence",
     "last_episode_date": "2026-12-03",
     "mention_score": 1,
-    "mention_score_decayed": 0.57,
+    "mention_score_decayed": 0.56,
     "last_main_idea": "European credit distress is deepening beyond CCCs, and hidden defaults plus weak liquidity may create mispriced opportunities in distressed debt.",
     "last_proof_cite": "The Credit Edge by Bloomberg Intelligence \u2022 2026-12-03 \u2022 Distress Slaps European Investors in Face, Says Pearlstone\u2019s Green",
     "last_proof_snippet": "Speaker 1: My name is James Crombie. I'm a senior editor at Bloomberg. Speaker 2: And I'm Tolu Alamutu, a senior analyst at Bloomberg Intelligence.",
@@ -85893,7 +81135,7 @@ const dashboardData = {
     "last_podcast_name": "Macro Voices",
     "last_episode_date": "2026-12-03",
     "mention_score": 1,
-    "mention_score_decayed": 0.57,
+    "mention_score_decayed": 0.56,
     "last_main_idea": "Policy support may keep AI and related equities afloat for now, but Charlie McElligott says the underlying electricity and financing strain is only being postponed, not solved.",
     "last_proof_cite": "Macro Voices \u2022 2026-12-03 \u2022 MacroVoices #561 Charlie McElligott: When Does The Trump-Jensen Put Expire?",
     "last_proof_snippet": "AI is too big to fail, and in that case, the intervention, the Trump put effectively that we saw last week with in video with Jensen with AI, has stopped a bleeding yet.",
@@ -85920,92 +81162,11 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-02",
     "mention_score": 1,
-    "mention_score_decayed": 0.57,
+    "mention_score_decayed": 0.56,
     "last_main_idea": "Claire Brown thinks the best trade is to short low-quality US equities because factor volatility, AI-driven crowding, and coming equity issuance are setting up a rotation away from speculative mania.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-02 \u2022 The Generational Opportunity to Short Low-Quality US Stocks Isn\u2019t Over | Claire Brown",
     "last_proof_snippet": "This was a generational opportunity to shore at low quality US equity. There are still a lot of companies that are Fastly over-valued compared to what a similar company would have looked like five years ago or 10 years ago or 20 years ago.",
     "supporting_takeaway": "Claire Brown says the core short idea is to target low-quality US equities with poor predictable revenue growth, weak margins and balance sheets, frequent dilution, and unreliable management.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 746,
-    "name": "Anne Neuberger",
-    "slug": "anne-neuberger",
-    "bio": "Former U.S. government cyber official who focuses on national-security cybersecurity and cryptographic transition planning. She argues the latest AI/cryptography results are not practical breaks, but they do raise the urgency of crypto agility.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-03 04:42:41",
-    "last_episode_title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-12-02",
-    "mention_score": 1,
-    "mention_score_decayed": 0.56,
-    "last_main_idea": "The episode\u2019s core claim is that AI is more likely to accelerate cryptographic vulnerability discovery than to imminently break deployed cryptography, making crypto agility the urgent priority.",
-    "last_proof_cite": "The a16z Show \u2022 2026-12-02 \u2022 Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
-    "last_proof_snippet": "We're going to live in this period where the only results we see are better attacks, they're only going to go in that scary direction.",
-    "supporting_takeaway": "Anne Neuberger / Justin Thaler / Ian Miers argue the bigger issue is faster AI-assisted vulnerability discovery, so organizations need crypto agility rather than panic.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 748,
-    "name": "Ian Miers",
-    "slug": "ian-miers",
-    "bio": "Cryptography researcher who explains why practical security depends on real-world attack costs, parameter sizes, and deployment constraints. He emphasizes empirical testing and hardware and protocol migration bottlenecks.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-03 04:42:41",
-    "last_episode_title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-12-02",
-    "mention_score": 1,
-    "mention_score_decayed": 0.56,
-    "last_main_idea": "The episode\u2019s core claim is that AI is more likely to accelerate cryptographic vulnerability discovery than to imminently break deployed cryptography, making crypto agility the urgent priority.",
-    "last_proof_cite": "The a16z Show \u2022 2026-12-02 \u2022 Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
-    "last_proof_snippet": "We're going to live in this period where the only results we see are better attacks, they're only going to go in that scary direction.",
-    "supporting_takeaway": "Anne Neuberger / Justin Thaler / Ian Miers argue the bigger issue is faster AI-assisted vulnerability discovery, so organizations need crypto agility rather than panic.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 747,
-    "name": "Justin Thaler",
-    "slug": "justin-thaler",
-    "bio": "Researcher who joins the discussion on what the latest cryptography results do and do not imply. He helps frame the uncertainty around frontier research claims and the limits of public visibility.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-03 04:42:41",
-    "last_episode_title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-12-02",
-    "mention_score": 1,
-    "mention_score_decayed": 0.56,
-    "last_main_idea": "The episode\u2019s core claim is that AI is more likely to accelerate cryptographic vulnerability discovery than to imminently break deployed cryptography, making crypto agility the urgent priority.",
-    "last_proof_cite": "The a16z Show \u2022 2026-12-02 \u2022 Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
-    "last_proof_snippet": "We're going to live in this period where the only results we see are better attacks, they're only going to go in that scary direction.",
-    "supporting_takeaway": "Anne Neuberger / Justin Thaler / Ian Miers argue the bigger issue is faster AI-assisted vulnerability discovery, so organizations need crypto agility rather than panic.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -86038,6 +81199,87 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
+    "id": 746,
+    "name": "Anne Neuberger",
+    "slug": "anne-neuberger",
+    "bio": "Former U.S. government cyber official who focuses on national-security cybersecurity and cryptographic transition planning. She argues the latest AI/cryptography results are not practical breaks, but they do raise the urgency of crypto agility.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-03 04:42:41",
+    "last_episode_title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-12-02",
+    "mention_score": 1,
+    "mention_score_decayed": 0.55,
+    "last_main_idea": "The episode\u2019s core claim is that AI is more likely to accelerate cryptographic vulnerability discovery than to imminently break deployed cryptography, making crypto agility the urgent priority.",
+    "last_proof_cite": "The a16z Show \u2022 2026-12-02 \u2022 Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+    "last_proof_snippet": "We're going to live in this period where the only results we see are better attacks, they're only going to go in that scary direction.",
+    "supporting_takeaway": "Anne Neuberger / Justin Thaler / Ian Miers argue the bigger issue is faster AI-assisted vulnerability discovery, so organizations need crypto agility rather than panic.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 748,
+    "name": "Ian Miers",
+    "slug": "ian-miers",
+    "bio": "Cryptography researcher who explains why practical security depends on real-world attack costs, parameter sizes, and deployment constraints. He emphasizes empirical testing and hardware and protocol migration bottlenecks.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-03 04:42:41",
+    "last_episode_title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-12-02",
+    "mention_score": 1,
+    "mention_score_decayed": 0.55,
+    "last_main_idea": "The episode\u2019s core claim is that AI is more likely to accelerate cryptographic vulnerability discovery than to imminently break deployed cryptography, making crypto agility the urgent priority.",
+    "last_proof_cite": "The a16z Show \u2022 2026-12-02 \u2022 Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+    "last_proof_snippet": "We're going to live in this period where the only results we see are better attacks, they're only going to go in that scary direction.",
+    "supporting_takeaway": "Anne Neuberger / Justin Thaler / Ian Miers argue the bigger issue is faster AI-assisted vulnerability discovery, so organizations need crypto agility rather than panic.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 747,
+    "name": "Justin Thaler",
+    "slug": "justin-thaler",
+    "bio": "Researcher who joins the discussion on what the latest cryptography results do and do not imply. He helps frame the uncertainty around frontier research claims and the limits of public visibility.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-12-03 04:42:41",
+    "last_episode_title": "Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-12-02",
+    "mention_score": 1,
+    "mention_score_decayed": 0.55,
+    "last_main_idea": "The episode\u2019s core claim is that AI is more likely to accelerate cryptographic vulnerability discovery than to imminently break deployed cryptography, making crypto agility the urgent priority.",
+    "last_proof_cite": "The a16z Show \u2022 2026-12-02 \u2022 Is AI Breaking Cryptography? What the Latest Results Actually Mean | a16z Frontier",
+    "last_proof_snippet": "We're going to live in this period where the only results we see are better attacks, they're only going to go in that scary direction.",
+    "supporting_takeaway": "Anne Neuberger / Justin Thaler / Ian Miers argue the bigger issue is faster AI-assisted vulnerability discovery, so organizations need crypto agility rather than panic.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
     "id": 745,
     "name": "Omar Sanseviero",
     "slug": "omar-sanseviero",
@@ -86055,7 +81297,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-12-01",
     "mention_score": 1,
-    "mention_score_decayed": 0.55,
+    "mention_score_decayed": 0.54,
     "last_main_idea": "DeepMind argues that frontier model progress now depends on stronger post-training, better graders, and tighter internal feedback loops rather than static public benchmarks alone.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-01 \u2022 How Gemini 4 Put Google DeepMind Back at the Frontier \u2014 Melvin Johnson & Omar Sanseviero",
     "last_proof_snippet": "Like, uh, benchmarks are getting saturated every couple of weeks now.",
@@ -86444,7 +81686,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-11-27",
     "mention_score": 1,
-    "mention_score_decayed": 0.5,
+    "mention_score_decayed": 0.49,
     "last_main_idea": "AI data spend is shifting from cheap volume to higher-quality post-training, robotics, and 3D data, with frontier labs paying for partners that can deliver harder, better-calibrated tasks.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-27 \u2022 Inside the AI Training Data Market \u2014 Gabe Greenberg, G2i",
     "last_proof_snippet": "But if you make them too hard, they become evals. [laughs] Right? Uh, and if you make them too easy, they're, they're worthless.",
@@ -86704,7 +81946,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-11-25",
     "mention_score": 1,
-    "mention_score_decayed": 0.48,
+    "mention_score_decayed": 0.47,
     "last_main_idea": "The episode\u2019s core claim is that the most valuable AI tooling will improve developer workflow, interpretability, and decision routing rather than simply adding more model intelligence.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-25 \u2022 The Revolution vs The Renaissance \u2014 Thariq Shihipar, OpenAI",
     "last_proof_snippet": "And I, um, don't even really feel like I'm bottlenecked by intelligence maybe. Like, maybe I'm bottlenecked by ambition. Like, maybe if I had like a, a larger thing. AI is both, uh, like a industrial revolution and a renaissance, you know?",
@@ -87217,7 +82459,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-11-19",
     "mention_score": 1,
-    "mention_score_decayed": 0.42,
+    "mention_score_decayed": 0.41,
     "last_main_idea": "Linear\u2019s core idea is that agentic workflows embedded inside the product, not just external orchestration, will replace manual issue tracking and drive adoption, especially after its 2025 enterprise push.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-19 \u2022 Scaling Linear\u2019s GTM to $100M ARR \u2014 Cristina Cordova, COO",
     "last_proof_snippet": "Kari writing this blog post, like issue tracking is dead. Yeah. So like how do you explain to your customers that like, \"Hey, you know, our entire business was issue tracking before, and now our CEO just wrote this blog post\"?",
@@ -87244,7 +82486,7 @@ const dashboardData = {
     "last_podcast_name": "The Circuit",
     "last_episode_date": "2026-11-12",
     "mention_score": 1,
-    "mention_score_decayed": 0.42,
+    "mention_score_decayed": 0.41,
     "last_main_idea": "Jensen Huang's exit could weaken NVIDIA's financing and allocation power, shifting leverage toward hyperscalers and alternatives while testing the economics of neocloud AI infrastructure.",
     "last_proof_cite": "The Circuit \u2022 2026-11-12 \u2022 Jensen Huang Resigns: NVIDIA's Succession Crisis and the Fate of the AI Supply Chain",
     "last_proof_snippet": "one host argues that without Jensen Huang, a major NVIDIA-led platform deal may not proceed because there is internal resistance and the deal was only a press release, not a finalized term sheet.",
@@ -87271,7 +82513,7 @@ const dashboardData = {
     "last_podcast_name": "The Credit Edge by Bloomberg Intelligence",
     "last_episode_date": "2026-11-19",
     "mention_score": 1,
-    "mention_score_decayed": 0.42,
+    "mention_score_decayed": 0.41,
     "last_main_idea": "Audax\u2019s edge is disciplined middle-market cash-flow underwriting that avoids ARR/forward-revenue exposure and may limit losses even as AI and rate fears shake credit sentiment.",
     "last_proof_cite": "The Credit Edge by Bloomberg Intelligence \u2022 2026-11-19 \u2022 \u2018Fear Is Making a Comeback,\u2019 Says Audax Private Debt\u2019s CEO",
     "last_proof_snippet": "Speaker 1: My name is James Crombie. I'm a senior editor at Bloomberg. Speaker 2: And I'm David Havens, a senior analyst at Bloomberg Intelligence.",
@@ -87493,7 +82735,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-11-16",
     "mention_score": 1,
-    "mention_score_decayed": 0.39,
+    "mention_score_decayed": 0.38,
     "last_main_idea": "Black Forest Labs believes one multimodal model can extend from images to video, action, and robotics, with controllability and data quality as the key bottlenecks.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-16 \u2022 Building Visual Intelligence \u2014 Andreas Blattmann & Dustin Podell, Black Forest Labs",
     "last_proof_snippet": "Happy to bring to you our episode with Black Forest Labs.",
@@ -87520,7 +82762,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-11-16",
     "mention_score": 1,
-    "mention_score_decayed": 0.39,
+    "mention_score_decayed": 0.38,
     "last_main_idea": "Black Forest Labs believes one multimodal model can extend from images to video, action, and robotics, with controllability and data quality as the key bottlenecks.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-16 \u2022 Building Visual Intelligence \u2014 Andreas Blattmann & Dustin Podell, Black Forest Labs",
     "last_proof_snippet": "Happy to bring to you our episode with Black Forest Labs.",
@@ -88087,7 +83329,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-11-08",
     "mention_score": 1,
-    "mention_score_decayed": 0.32,
+    "mention_score_decayed": 0.31,
     "last_main_idea": "AI-native software stacks will shift value toward context engineering, verification, and agentic workflow platforms while making code review and security the main adoption bottlenecks.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-08 \u2022 [One Million AI Engineer Special] How Stanford Teaches AI-Native Engineering \u2014 Mihail Eric, Monaco",
     "last_proof_snippet": "Okay, this is a pretty special episode because we're celebrating one million subscribers on the AIU Code, uh, AI, AI Engineer YouTube channel.",
@@ -88114,7 +83356,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-11-08",
     "mention_score": 1,
-    "mention_score_decayed": 0.32,
+    "mention_score_decayed": 0.31,
     "last_main_idea": "Private credit\u2019s retail liquidity mismatch and delayed loss recognition will expose hidden deterioration first in data-center and direct-lending exposures.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-11-08 \u2022 Following the Private Credit Loan Books | Laks Ganapathi",
     "last_proof_snippet": "This episode is brought you by Sarmaya Partners, who manages the Return to Tangible's ETF, Lens, ticker, L-E-N-S, the Sarmaya Thematix ETF, built for a return to Tangibles. Learn more at Sarmayaetf.",
@@ -88379,87 +83621,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 621,
-    "name": "Latent Space",
-    "slug": "latent-space",
-    "bio": "AI engineer and community builder associated with the AI Engineer conference ecosystem. The guest discusses cross-cultural event building, AI product design, and the business implications of coding agents.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-06 04:19:56",
-    "last_episode_title": "\u26a1 Behind Latent Space: A Rare Look Inside the Pod | AIEi Shanghai",
-    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
-    "last_episode_date": "2026-11-04",
-    "mention_score": 1,
-    "mention_score_decayed": 0.3,
-    "last_main_idea": "Coding agents may compress SaaS moats by enabling fast cloning and customization, making embedded AI tooling and defensible data/integration layers more valuable.",
-    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-04 \u2022 \u26a1 Behind Latent Space: A Rare Look Inside the Pod | AIEi Shanghai",
-    "last_proof_snippet": "The guest argues that in tech, learning in public increases value, unlike finance where knowledge can be zero-sum.",
-    "supporting_takeaway": "The guest argues that in tech, learning in public increases value, unlike finance where knowledge can be zero-sum.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 619,
-    "name": "Scott Baskind",
-    "slug": "scott-baskind",
-    "bio": "Head of global private credit at Invesco. He has a long career in credit markets and oversees strategies including syndicated loans, CLOs, direct lending, European lending, and opportunistic credit.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-06 04:19:12",
-    "last_episode_title": "Invesco\u2019s Private Credit CIO Eyes \u2018Equity-Like\u2019 Returns in Loans",
-    "last_podcast_name": "The Credit Edge by Bloomberg Intelligence",
-    "last_episode_date": "2026-11-05",
-    "mention_score": 1,
-    "mention_score_decayed": 0.3,
-    "last_main_idea": "Private credit remains attractive because Baskind expects today\u2019s illiquidity premium and SOFR-plus yields to stay compelling while disciplined underwriting and CLO demand support returns.",
-    "last_proof_cite": "The Credit Edge by Bloomberg Intelligence \u2022 2026-11-05 \u2022 Invesco\u2019s Private Credit CIO Eyes \u2018Equity-Like\u2019 Returns in Loans",
-    "last_proof_snippet": "Speaker 1: My name is James Crombie. I'm your senior editor at Bloomberg. Speaker 2: And I'm Matt Goitner, a senior credit analyst at Bloomberg Intelligence.",
-    "supporting_takeaway": "Scott Baskind said the private credit market is currently around SOFR plus 475 to 575 basis points, which he views as the middle of the historical range.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 616,
-    "name": "Praveer Melwani",
-    "slug": "praveer-melwani",
-    "bio": "CFO at Figma who joined in 2017 and helped take the company public. He leads finance transformation efforts focused on AI, automation, data integrity, and operating efficiency.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-06 04:17:44",
-    "last_episode_title": "The New CFO: How AI Is Rewriting the Finance Function | Figma CFO Praveer Melwani",
-    "last_podcast_name": "The a16z Show",
-    "last_episode_date": "2026-11-05",
-    "mention_score": 1,
-    "mention_score_decayed": 0.3,
-    "last_main_idea": "The episode\u2019s core claim is that finance automation will be constrained more by data readiness and auditability than by AI model power, making workflow and governance infrastructure the key winners.",
-    "last_proof_cite": "The a16z Show \u2022 2026-11-05 \u2022 The New CFO: How AI Is Rewriting the Finance Function | Figma CFO Praveer Melwani",
-    "last_proof_snippet": "Melwani frames the organizational change as moving finance from a \u201ctraffic cop\u201d to a business enabler.",
-    "supporting_takeaway": "Melwani frames the organizational change as moving finance from a \u201ctraffic cop\u201d to a business enabler.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 267,
     "name": "Bill Gurley",
     "slug": "bill-gurley",
@@ -88519,6 +83680,87 @@ const dashboardData = {
     "net_worth": null
   },
   {
+    "id": 621,
+    "name": "Latent Space",
+    "slug": "latent-space",
+    "bio": "AI engineer and community builder associated with the AI Engineer conference ecosystem. The guest discusses cross-cultural event building, AI product design, and the business implications of coding agents.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-06 04:19:56",
+    "last_episode_title": "\u26a1 Behind Latent Space: A Rare Look Inside the Pod | AIEi Shanghai",
+    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
+    "last_episode_date": "2026-11-04",
+    "mention_score": 1,
+    "mention_score_decayed": 0.29,
+    "last_main_idea": "Coding agents may compress SaaS moats by enabling fast cloning and customization, making embedded AI tooling and defensible data/integration layers more valuable.",
+    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-04 \u2022 \u26a1 Behind Latent Space: A Rare Look Inside the Pod | AIEi Shanghai",
+    "last_proof_snippet": "The guest argues that in tech, learning in public increases value, unlike finance where knowledge can be zero-sum.",
+    "supporting_takeaway": "The guest argues that in tech, learning in public increases value, unlike finance where knowledge can be zero-sum.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 619,
+    "name": "Scott Baskind",
+    "slug": "scott-baskind",
+    "bio": "Head of global private credit at Invesco. He has a long career in credit markets and oversees strategies including syndicated loans, CLOs, direct lending, European lending, and opportunistic credit.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-06 04:19:12",
+    "last_episode_title": "Invesco\u2019s Private Credit CIO Eyes \u2018Equity-Like\u2019 Returns in Loans",
+    "last_podcast_name": "The Credit Edge by Bloomberg Intelligence",
+    "last_episode_date": "2026-11-05",
+    "mention_score": 1,
+    "mention_score_decayed": 0.29,
+    "last_main_idea": "Private credit remains attractive because Baskind expects today\u2019s illiquidity premium and SOFR-plus yields to stay compelling while disciplined underwriting and CLO demand support returns.",
+    "last_proof_cite": "The Credit Edge by Bloomberg Intelligence \u2022 2026-11-05 \u2022 Invesco\u2019s Private Credit CIO Eyes \u2018Equity-Like\u2019 Returns in Loans",
+    "last_proof_snippet": "Speaker 1: My name is James Crombie. I'm your senior editor at Bloomberg. Speaker 2: And I'm Matt Goitner, a senior credit analyst at Bloomberg Intelligence.",
+    "supporting_takeaway": "Scott Baskind said the private credit market is currently around SOFR plus 475 to 575 basis points, which he views as the middle of the historical range.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 616,
+    "name": "Praveer Melwani",
+    "slug": "praveer-melwani",
+    "bio": "CFO at Figma who joined in 2017 and helped take the company public. He leads finance transformation efforts focused on AI, automation, data integrity, and operating efficiency.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-06 04:17:44",
+    "last_episode_title": "The New CFO: How AI Is Rewriting the Finance Function | Figma CFO Praveer Melwani",
+    "last_podcast_name": "The a16z Show",
+    "last_episode_date": "2026-11-05",
+    "mention_score": 1,
+    "mention_score_decayed": 0.29,
+    "last_main_idea": "The episode\u2019s core claim is that finance automation will be constrained more by data readiness and auditability than by AI model power, making workflow and governance infrastructure the key winners.",
+    "last_proof_cite": "The a16z Show \u2022 2026-11-05 \u2022 The New CFO: How AI Is Rewriting the Finance Function | Figma CFO Praveer Melwani",
+    "last_proof_snippet": "Melwani frames the organizational change as moving finance from a \u201ctraffic cop\u201d to a business enabler.",
+    "supporting_takeaway": "Melwani frames the organizational change as moving finance from a \u201ctraffic cop\u201d to a business enabler.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
     "id": 614,
     "name": "David Pawlan",
     "slug": "david-pawlan",
@@ -88568,33 +83810,6 @@ const dashboardData = {
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-03 \u2022 \u26a1\ufe0f The 2026 Software Factory Standard \u2014 Zach Lloyd, Warp.dev",
     "last_proof_snippet": "Hey, it's me again. I have heard a lot of positive feedback about our episode intro. So I'm going to keep trying to do them as far as time allows. Today we're going to dive into warp with Zach Lloyd.",
     "supporting_takeaway": "Lloyd argues Warp makes factories \"real\" by letting teams orchestrate them, measure them, and define one factory per product surface.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 612,
-    "name": "Jacob Lauritzen",
-    "slug": "jacob-lauritzen",
-    "bio": "CTO of Legora. He discusses legal AI agents, enterprise workflows, model routing, citations, and evaluation under confidentiality constraints.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-11-03 04:03:30",
-    "last_episode_title": "Building Legal Agents When You Can't See the Data - Jacob Lauritzen, CTO of Legora",
-    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
-    "last_episode_date": "2026-11-02",
-    "mention_score": 1,
-    "mention_score_decayed": 0.28,
-    "last_main_idea": "Legora\u2019s edge is governed, citation-backed legal workflow automation that measurably improves citation accuracy and high-volume document review under enterprise privacy constraints.",
-    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-02 \u2022 Building Legal Agents When You Can't See the Data - Jacob Lauritzen, CTO of Legora",
-    "last_proof_snippet": "People were asking us about Mythos and everything, even though I think realistically a lot of legal work does not require Mythos-level intelligence. Paralegals, gone. Yeah. Junior lawyers, gone. I don't need them.",
-    "supporting_takeaway": "Lauritzen says a citation problem improved from about 70% to 99% after a \u201cnext model release,\u201d showing model upgrades can have large measurable effects.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -88663,6 +83878,33 @@ const dashboardData = {
     "net_worth": "$13.0M"
   },
   {
+    "id": 612,
+    "name": "Jacob Lauritzen",
+    "slug": "jacob-lauritzen",
+    "bio": "CTO of Legora. He discusses legal AI agents, enterprise workflows, model routing, citations, and evaluation under confidentiality constraints.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-11-03 04:03:30",
+    "last_episode_title": "Building Legal Agents When You Can't See the Data - Jacob Lauritzen, CTO of Legora",
+    "last_podcast_name": "Latent Space: The AI Engineer Podcast",
+    "last_episode_date": "2026-11-02",
+    "mention_score": 1,
+    "mention_score_decayed": 0.27,
+    "last_main_idea": "Legora\u2019s edge is governed, citation-backed legal workflow automation that measurably improves citation accuracy and high-volume document review under enterprise privacy constraints.",
+    "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-02 \u2022 Building Legal Agents When You Can't See the Data - Jacob Lauritzen, CTO of Legora",
+    "last_proof_snippet": "People were asking us about Mythos and everything, even though I think realistically a lot of legal work does not require Mythos-level intelligence. Paralegals, gone. Yeah. Junior lawyers, gone. I don't need them.",
+    "supporting_takeaway": "Lauritzen says a citation problem improved from about 70% to 99% after a \u201cnext model release,\u201d showing model upgrades can have large measurable effects.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
     "id": 610,
     "name": "Josh Gruenstein",
     "slug": "josh-gruenstein",
@@ -88715,65 +83957,6 @@ const dashboardData = {
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
-  },
-  {
-    "id": 300,
-    "name": "Ed Zitron",
-    "slug": "ed-zitron",
-    "bio": "Ed Zitron is the host of the Better Offline podcast and writer of the Where's Your Ed newsletter. In this episode he analyzed leaked Anthropic S-1 details, OpenAI financial disclosures, and debt financing behind AI data centers.",
-    "known_for": "Critical reporting and analysis on AI company economics, cloud counterparty risk, and technology industry hype cycles.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "Blunt, skeptical, and highly animated.",
-    "voice_style": "He combines detailed numerical claims with confrontational language, analogies, and rapid challenges to prevailing AI narratives.",
-    "voice_delivery_notes": "Use fast pacing, strong emphasis on numbers, and a sharp tone when delivering criticisms.",
-    "voice_profile_updated_at": "2026-10-02 03:15:54",
-    "last_seen": "2026-10-02 03:15:54",
-    "last_episode_title": "Ed Zitron on Anthropic's IPO (S-1), AI Debt, and Counterparty Risk",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-10-01",
-    "mention_score": 2,
-    "mention_score_decayed": 0.27,
-    "last_main_idea": "Ed Zitron argues Anthropic's $413 billion of non-cancelable obligations create systemic counterparty risk because 2025 revenue was only $4.6 billion and 47% flowed through Google and Amazon reselling.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-10-01 \u2022 Ed Zitron on Anthropic's IPO (S-1), AI Debt, and Counterparty Risk",
-    "last_proof_snippet": "Anthropic, at least in 2025, was a worse business than OpenAI.",
-    "supporting_takeaway": "Ed Zitron argues Anthropic has counterparty concentration risk because Reuters reported that about 47% of its 2025 revenue came through Google and Amazon reselling its models while both companies also compete in AI.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-06-21T23:36:40.372165",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Ed Zitron",
-      "fetched_at": "2026-06-22T04:36:40.371808+00:00",
-      "cliff_notes": "Ed Zitron is a technology analyst and commentator who has carved a niche for himself by offering a contrarian perspective on the tech industry, especially regarding the financial viability of artificial intelligence companies. Through his newsletter, 'Where's Your Ed at,' and his podcast, 'Better Offline,' Zitron critically examines the tech landscape, questioning the return on investment for the enormous sums being spent on AI. He points out that despite the trillions of dollars invested, the industry is still debating the ROI, with many AI companies barely making over $100 million a year in revenue and being largely unprofitable. Zitron's work is significant as it challenges the prevailing narratives around AI and tech industry growth, prompting a reevaluation of the economic realities behind the hype.",
-      "derived": {
-        "current_role": "Author of Where's Your Ed at Newsletter; Host of Better Offline Podcast"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": ""
-      },
-      "lead_paragraphs": [
-        "Ed Zitron is a technology analyst and commentator who has carved a niche for himself by offering a contrarian perspective on the tech industry, especially regarding the financial viability of artificial intelligence companies. Through his newsletter, 'Where's Your Ed at,' and his podcast, 'Better Offline,' Zitron critically examines the tech landscape, questioning the return on investment for the enormous sums being spent on AI.",
-        "He points out that despite the trillions of dollars invested, the industry is still debating the ROI, with many AI companies barely making over $100 million a year in revenue and being largely unprofitable. Zitron's work is significant as it challenges the prevailing narratives around AI and tech industry growth, prompting a reevaluation of the economic realities behind the hype."
-      ],
-      "sections": [
-        {
-          "heading": "AI and ROI",
-          "body": "Ed Zitron is known for questioning the return on investment for the vast sums invested in AI, highlighting the ongoing debate about the economic viability of the technology."
-        },
-        {
-          "heading": "Contrarian Views",
-          "body": "Zitron offers a contrarian perspective on tech industry trends, challenging the mainstream narratives and advocating for a more critical examination of the financial sustainability of tech companies."
-        },
-        {
-          "heading": "Podcast and Newsletter",
-          "body": "As the host of the Better Offline Podcast and author of the Where's Your Ed at Newsletter, Zitron uses these platforms to discuss and critique the tech industry, reaching a wide audience with his insights."
-        }
-      ]
-    }
   },
   {
     "id": 607,
@@ -88911,58 +84094,63 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 599,
-    "name": "David V\u00e9lez",
-    "slug": "david-v\u00e9lez",
-    "bio": "Co-founder and leader of Nubank, focused on digital banking, AI-driven credit, and financial-system transformation.",
-    "known_for": null,
+    "id": 300,
+    "name": "Ed Zitron",
+    "slug": "ed-zitron",
+    "bio": "Ed Zitron is the host of the Better Offline podcast and writer of the Where's Your Ed newsletter. In this episode he analyzed leaked Anthropic S-1 details, OpenAI financial disclosures, and debt financing behind AI data centers.",
+    "known_for": "Critical reporting and analysis on AI company economics, cloud counterparty risk, and technology industry hype cycles.",
     "net_worth_usd": null,
-    "net_worth_source": null,
+    "net_worth_source": "",
     "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-30 03:25:46",
-    "last_episode_title": "David V\u00e9lez - Building Nubank and the Future of Global Banking - [Invest Like the Best, EP.495]",
-    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
-    "last_episode_date": "2026-10-13",
-    "mention_score": 1,
+    "voice_tone": "Blunt, skeptical, and highly animated.",
+    "voice_style": "He combines detailed numerical claims with confrontational language, analogies, and rapid challenges to prevailing AI narratives.",
+    "voice_delivery_notes": "Use fast pacing, strong emphasis on numbers, and a sharp tone when delivering criticisms.",
+    "voice_profile_updated_at": "2026-10-02 03:15:54",
+    "last_seen": "2026-10-02 03:15:54",
+    "last_episode_title": "Ed Zitron on Anthropic's IPO (S-1), AI Debt, and Counterparty Risk",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-10-01",
+    "mention_score": 2,
     "mention_score_decayed": 0.26,
-    "last_main_idea": "Nubank\u2019s proprietary data scale and AI foundation model create a durable cost and underwriting advantage that can accelerate market-share gains as banking digitizes.",
-    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-10-13 \u2022 David V\u00e9lez - Building Nubank and the Future of Global Banking - [Invest Like the Best, EP.495]",
-    "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better. Saving businesses 5% annually on average, so you can stay focused on growth. Ramp just opened for business in the United Kingdom.",
-    "supporting_takeaway": "David V\u00e9lez says Nubank has close to 120 million customers in Brazil, around 65% of the adult population, and about 60% of customers use it as their primary bank account.",
+    "last_main_idea": "Ed Zitron argues Anthropic's $413 billion of non-cancelable obligations create systemic counterparty risk because 2025 revenue was only $4.6 billion and 47% flowed through Google and Amazon reselling.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-10-01 \u2022 Ed Zitron on Anthropic's IPO (S-1), AI Debt, and Counterparty Risk",
+    "last_proof_snippet": "Anthropic, at least in 2025, was a worse business than OpenAI.",
+    "supporting_takeaway": "Ed Zitron argues Anthropic has counterparty concentration risk because Reuters reported that about 47% of its 2025 revenue came through Google and Amazon reselling its models while both companies also compete in AI.",
     "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 598,
-    "name": "Luke Gromen",
-    "slug": "luke-gromen",
-    "bio": "Founder of Forest for the Trees (FFTT), where he aggregates public data to identify macroeconomic bottlenecks and policy constraints.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-30 03:24:49",
-    "last_episode_title": "MacroVoices #556 Luke Gromen: US Midterms & Beyond",
-    "last_podcast_name": "Macro Voices",
-    "last_episode_date": "2026-10-29",
-    "mention_score": 1,
-    "mention_score_decayed": 0.26,
-    "last_main_idea": "AI-driven white-collar job losses could create a large, underpriced consumer-credit shock that stresses U.S. bank equity and favors bearish exposure to lenders like Capital One.",
-    "last_proof_cite": "Macro Voices \u2022 2026-10-29 \u2022 MacroVoices #556 Luke Gromen: US Midterms & Beyond",
-    "last_proof_snippet": "There's only one buyer, it's the Fed. Fed's gonna have the print money and buy treas, and they will say, we're not monetizing the debt, and we're not monetizing the debt, and then it's at a all-beable crap.",
-    "supporting_takeaway": "Gromen argues the world has already used much of its easy oil buffer, so the inflationary and supply effects may show up later rather than immediately.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
+    "grokipedia_fetched_at": "2026-06-21T23:36:40.372165",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Ed Zitron",
+      "fetched_at": "2026-06-22T04:36:40.371808+00:00",
+      "cliff_notes": "Ed Zitron is a technology analyst and commentator who has carved a niche for himself by offering a contrarian perspective on the tech industry, especially regarding the financial viability of artificial intelligence companies. Through his newsletter, 'Where's Your Ed at,' and his podcast, 'Better Offline,' Zitron critically examines the tech landscape, questioning the return on investment for the enormous sums being spent on AI. He points out that despite the trillions of dollars invested, the industry is still debating the ROI, with many AI companies barely making over $100 million a year in revenue and being largely unprofitable. Zitron's work is significant as it challenges the prevailing narratives around AI and tech industry growth, prompting a reevaluation of the economic realities behind the hype.",
+      "derived": {
+        "current_role": "Author of Where's Your Ed at Newsletter; Host of Better Offline Podcast"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": ""
+      },
+      "lead_paragraphs": [
+        "Ed Zitron is a technology analyst and commentator who has carved a niche for himself by offering a contrarian perspective on the tech industry, especially regarding the financial viability of artificial intelligence companies. Through his newsletter, 'Where's Your Ed at,' and his podcast, 'Better Offline,' Zitron critically examines the tech landscape, questioning the return on investment for the enormous sums being spent on AI.",
+        "He points out that despite the trillions of dollars invested, the industry is still debating the ROI, with many AI companies barely making over $100 million a year in revenue and being largely unprofitable. Zitron's work is significant as it challenges the prevailing narratives around AI and tech industry growth, prompting a reevaluation of the economic realities behind the hype."
+      ],
+      "sections": [
+        {
+          "heading": "AI and ROI",
+          "body": "Ed Zitron is known for questioning the return on investment for the vast sums invested in AI, highlighting the ongoing debate about the economic viability of the technology."
+        },
+        {
+          "heading": "Contrarian Views",
+          "body": "Zitron offers a contrarian perspective on tech industry trends, challenging the mainstream narratives and advocating for a more critical examination of the financial sustainability of tech companies."
+        },
+        {
+          "heading": "Podcast and Newsletter",
+          "body": "As the host of the Better Offline Podcast and author of the Where's Your Ed at Newsletter, Zitron uses these platforms to discuss and critique the tech industry, reaching a wide audience with his insights."
+        }
+      ]
+    }
   },
   {
     "id": 301,
@@ -89091,6 +84279,60 @@ const dashboardData = {
       ]
     },
     "net_worth": "$3.90B"
+  },
+  {
+    "id": 599,
+    "name": "David V\u00e9lez",
+    "slug": "david-v\u00e9lez",
+    "bio": "Co-founder and leader of Nubank, focused on digital banking, AI-driven credit, and financial-system transformation.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-30 03:25:46",
+    "last_episode_title": "David V\u00e9lez - Building Nubank and the Future of Global Banking - [Invest Like the Best, EP.495]",
+    "last_podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+    "last_episode_date": "2026-10-13",
+    "mention_score": 1,
+    "mention_score_decayed": 0.25,
+    "last_main_idea": "Nubank\u2019s proprietary data scale and AI foundation model create a durable cost and underwriting advantage that can accelerate market-share gains as banking digitizes.",
+    "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-10-13 \u2022 David V\u00e9lez - Building Nubank and the Future of Global Banking - [Invest Like the Best, EP.495]",
+    "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better. Saving businesses 5% annually on average, so you can stay focused on growth. Ramp just opened for business in the United Kingdom.",
+    "supporting_takeaway": "David V\u00e9lez says Nubank has close to 120 million customers in Brazil, around 65% of the adult population, and about 60% of customers use it as their primary bank account.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
+  },
+  {
+    "id": 598,
+    "name": "Luke Gromen",
+    "slug": "luke-gromen",
+    "bio": "Founder of Forest for the Trees (FFTT), where he aggregates public data to identify macroeconomic bottlenecks and policy constraints.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-30 03:24:49",
+    "last_episode_title": "MacroVoices #556 Luke Gromen: US Midterms & Beyond",
+    "last_podcast_name": "Macro Voices",
+    "last_episode_date": "2026-10-29",
+    "mention_score": 1,
+    "mention_score_decayed": 0.25,
+    "last_main_idea": "AI-driven white-collar job losses could create a large, underpriced consumer-credit shock that stresses U.S. bank equity and favors bearish exposure to lenders like Capital One.",
+    "last_proof_cite": "Macro Voices \u2022 2026-10-29 \u2022 MacroVoices #556 Luke Gromen: US Midterms & Beyond",
+    "last_proof_snippet": "There's only one buyer, it's the Fed. Fed's gonna have the print money and buy treas, and they will say, we're not monetizing the debt, and we're not monetizing the debt, and then it's at a all-beable crap.",
+    "supporting_takeaway": "Gromen argues the world has already used much of its easy oil buffer, so the inflationary and supply effects may show up later rather than immediately.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 596,
@@ -89272,7 +84514,7 @@ const dashboardData = {
     "last_podcast_name": "The Credit Edge by Bloomberg Intelligence",
     "last_episode_date": "2026-10-22",
     "mention_score": 1,
-    "mention_score_decayed": 0.25,
+    "mention_score_decayed": 0.24,
     "last_main_idea": "Seelaus says calm credit spreads hide stress that shows up with a lag, so picking the right bonds, especially in thinly traded areas and AI data-center debt, matters more than buying the whole market.",
     "supporting_takeaway": "Seelaus says rate moves hit with a lag, meaning the real damage shows up later when the tide goes out and the weakest borrowers are revealed.",
     "grokipedia_url": null,
@@ -89837,7 +85079,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-10-20",
     "mention_score": 1,
-    "mention_score_decayed": 0.21,
+    "mention_score_decayed": 0.2,
     "last_main_idea": "Physical settlement is the key prerequisite for a liquid, financeable GPU-compute forwards market because it embeds real delivery constraints and avoids manipulable cash-index pricing.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-10-20 \u2022 The Programmable Data Center \u2014 Evan Conrad, SF Compute",
     "last_proof_snippet": "This was recorded on the sidelines of the new Compute Trading track at AIE NYC. Catch us next at AIE CODE, our last flagship for the top agentic engineers in the world.",
@@ -90249,7 +85491,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-10-13",
     "mention_score": 1,
-    "mention_score_decayed": 0.18,
+    "mention_score_decayed": 0.17,
     "last_main_idea": "Dyna\u2019s edge, per Jason Ma, is that world-action pretraining plus deployment-driven full-stack robotics can deliver durable real-world autonomy faster than pilot-only robot companies.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-10-13 \u2022 Dyna-2: General Purpose Physical Agents with Hour-Long Autonomy \u2014 Jason Ma, Dyna Robotics",
     "last_proof_snippet": "",
@@ -92418,7 +87660,7 @@ const dashboardData = {
     "last_podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
     "last_episode_date": "2026-09-17",
     "mention_score": 1,
-    "mention_score_decayed": 0.1,
+    "mention_score_decayed": 0.09,
     "last_main_idea": "Investing in tech companies that prioritize community engagement and workforce development can yield sustainable returns and mitigate risks associated with public sentiment.",
     "last_proof_cite": "All-In with Chamath, Jason, Sacks & Friedberg \u2022 2026-09-17 \u2022 Meta's Dina Powell McCormick: The Case for Data Centers, Backlash, AI Job Boom & Meta's Future",
     "last_proof_snippet": "",
@@ -94485,7 +89727,7 @@ const dashboardData = {
     "last_podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
     "last_episode_date": "2026-08-24",
     "mention_score": 1,
-    "mention_score_decayed": 0.06,
+    "mention_score_decayed": 0.05,
     "last_main_idea": "Investing in the U.S. science and technology ecosystem can lead to significant returns, as the administration aims to empower young scientists and create an environment for groundbreaking discoveries.",
     "last_proof_cite": "All-In with Chamath, Jason, Sacks & Friedberg \u2022 2026-08-24 \u2022 Michael Kratsios: Trump's Science Agenda, Anti-Science Claims, Fauci's Damage, DEI & China",
     "last_proof_snippet": "We want to essentially double the scientific output of the United States.",
@@ -96005,6 +91247,70 @@ const dashboardData = {
     }
   },
   {
+    "id": 259,
+    "name": "Andrew Feldman",
+    "slug": "andrew-feldman",
+    "bio": "Andrew Feldman is the CEO and co-founder of Cerebras, a company at the forefront of AI and chip technology. He has been instrumental in leading the development of AI chips and data center infrastructure, contributing significantly to the buildout of AI on a global scale.",
+    "known_for": "Pioneering the development of AI chips and data center infrastructure for advanced AI applications.",
+    "net_worth_usd": 19800000.0,
+    "net_worth_source": "https://www.benzinga.com/sec/insider-trades/0002039573/Andrew-D.-Feldman",
+    "net_worth_updated_at": "2026-05-22T00:00:37.809262",
+    "voice_tone": "Informed and enthusiastic about the future of AI.",
+    "voice_style": "Explanatory and visionary, outlining the scale and impact of AI development.",
+    "voice_delivery_notes": "Speaks with a mix of excitement and caution, highlighting the magnitude of the AI buildout.",
+    "voice_profile_updated_at": "2026-07-10 04:35:59",
+    "last_seen": "2026-07-10 04:35:59",
+    "last_episode_title": "Open Source Wins, AGI Is Here, and Scorsese's AI Toolkit with CEOs of Cerebras & Black Forest Labs",
+    "last_podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
+    "last_episode_date": "2026-07-10",
+    "mention_score": 2,
+    "mention_score_decayed": 0.04,
+    "last_main_idea": "Investing in AI infrastructure and data center companies could yield significant returns as the demand for AI continues to grow exponentially.",
+    "last_proof_cite": "All-In with Chamath, Jason, Sacks & Friedberg \u2022 2026-07-10 \u2022 Open Source Wins, AGI Is Here, and Scorsese's AI Toolkit with CEOs of Cerebras & Black Forest Labs",
+    "last_proof_snippet": "",
+    "supporting_takeaway": "Companies like Google, Microsoft, and AWS are aggressively expanding their data center capacities to meet demand.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-07-09T23:36:14.887399",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Andrew Feldman",
+      "fetched_at": "2026-07-10T04:36:14.887061+00:00",
+      "cliff_notes": "Andrew Feldman is recognized for his leadership in the field of AI and chip technology as the CEO and co-founder of Cerebras Systems. His career has been marked by significant contributions to the development of AI chips and the infrastructure of data centers, which are critical components in the rapidly expanding field of artificial intelligence. Feldman's work at Cerebras has been pivotal in the buildout of AI, a field that is often compared to monumental historical efforts due to its scale and impact. His leadership has helped position Cerebras as a key player in the race for super intelligence, with the company's AI chips being a central part of this technological revolution.",
+      "derived": {
+        "current_role": "CEO and co-founder of Cerebras"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": ""
+      },
+      "lead_paragraphs": [
+        "Andrew Feldman is recognized for his leadership in the field of AI and chip technology as the CEO and co-founder of Cerebras Systems. His career has been marked by significant contributions to the development of AI chips and the infrastructure of data centers, which are critical components in the rapidly expanding field of artificial intelligence.",
+        "Feldman's work at Cerebras has been pivotal in the buildout of AI, a field that is often compared to monumental historical efforts due to its scale and impact. His leadership has helped position Cerebras as a key player in the race for super intelligence, with the company's AI chips being a central part of this technological revolution."
+      ],
+      "sections": [
+        {
+          "heading": "AI Chip Development",
+          "body": "Andrew Feldman has been at the helm of Cerebras, leading the development of advanced AI chips that are designed to handle the complex computations required for artificial intelligence applications."
+        },
+        {
+          "heading": "Data Center Infrastructure",
+          "body": "Under Feldman's leadership, Cerebras has focused on creating data center infrastructure that can support the massive computational demands of AI, enabling more efficient and powerful AI systems."
+        },
+        {
+          "heading": "Global AI Buildout",
+          "body": "Feldman's work is part of a global effort to build out AI capabilities, which is being compared to historical feats like the construction of the Great Wall of China or the pyramids in terms of scale and mobilization of resources."
+        },
+        {
+          "heading": "IPO and Growth",
+          "body": "Cerebras, with Feldman as CEO, has experienced significant growth, including a successful IPO, which has further established the company as a major player in the AI technology sector."
+        }
+      ]
+    },
+    "net_worth": "$19.8M"
+  },
+  {
     "id": 378,
     "name": "Michael Kratsios",
     "slug": "michael-kratsios",
@@ -96022,7 +91328,7 @@ const dashboardData = {
     "last_podcast_name": "Moonshots with Peter Diamandis",
     "last_episode_date": "2026-08-04",
     "mention_score": 1,
-    "mention_score_decayed": 0.04,
+    "mention_score_decayed": 0.03,
     "last_main_idea": "Investing in AI and technology sectors that align with the U.S. government's initiatives for fostering innovation and scientific discovery could provide significant growth opportunities.",
     "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-08-04 \u2022 Michael Kratsios on the New Golden Age of American Science | EP #276",
     "last_proof_snippet": "I was a kid in the candy store reading the Golden Age Report. What you're describing there is a complete fundamental AI native AI agent up, reimagining of the entire scientific process. And I think it's something that is possible.",
@@ -96091,7 +91397,7 @@ const dashboardData = {
     "last_podcast_name": "The a16z Show",
     "last_episode_date": "2026-08-04",
     "mention_score": 1,
-    "mention_score_decayed": 0.04,
+    "mention_score_decayed": 0.03,
     "last_main_idea": "Investing in cybersecurity solutions that leverage AI can provide a competitive advantage, but it also requires understanding the novel risks and vulnerabilities that AI models can create.",
     "last_proof_cite": "The a16z Show \u2022 2026-08-04 \u2022 OpenAI's Joshua Achiam: Did We Already Reach AGI?",
     "last_proof_snippet": "Heels like AGI is kind of already here and most people have gone like drug.",
@@ -96140,70 +91446,6 @@ const dashboardData = {
       ]
     },
     "net_worth": "$150.0M"
-  },
-  {
-    "id": 259,
-    "name": "Andrew Feldman",
-    "slug": "andrew-feldman",
-    "bio": "Andrew Feldman is the CEO and co-founder of Cerebras, a company at the forefront of AI and chip technology. He has been instrumental in leading the development of AI chips and data center infrastructure, contributing significantly to the buildout of AI on a global scale.",
-    "known_for": "Pioneering the development of AI chips and data center infrastructure for advanced AI applications.",
-    "net_worth_usd": 19800000.0,
-    "net_worth_source": "https://www.benzinga.com/sec/insider-trades/0002039573/Andrew-D.-Feldman",
-    "net_worth_updated_at": "2026-05-22T00:00:37.809262",
-    "voice_tone": "Informed and enthusiastic about the future of AI.",
-    "voice_style": "Explanatory and visionary, outlining the scale and impact of AI development.",
-    "voice_delivery_notes": "Speaks with a mix of excitement and caution, highlighting the magnitude of the AI buildout.",
-    "voice_profile_updated_at": "2026-07-10 04:35:59",
-    "last_seen": "2026-07-10 04:35:59",
-    "last_episode_title": "Open Source Wins, AGI Is Here, and Scorsese's AI Toolkit with CEOs of Cerebras & Black Forest Labs",
-    "last_podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
-    "last_episode_date": "2026-07-10",
-    "mention_score": 2,
-    "mention_score_decayed": 0.04,
-    "last_main_idea": "Investing in AI infrastructure and data center companies could yield significant returns as the demand for AI continues to grow exponentially.",
-    "last_proof_cite": "All-In with Chamath, Jason, Sacks & Friedberg \u2022 2026-07-10 \u2022 Open Source Wins, AGI Is Here, and Scorsese's AI Toolkit with CEOs of Cerebras & Black Forest Labs",
-    "last_proof_snippet": "",
-    "supporting_takeaway": "Companies like Google, Microsoft, and AWS are aggressively expanding their data center capacities to meet demand.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-07-09T23:36:14.887399",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Andrew Feldman",
-      "fetched_at": "2026-07-10T04:36:14.887061+00:00",
-      "cliff_notes": "Andrew Feldman is recognized for his leadership in the field of AI and chip technology as the CEO and co-founder of Cerebras Systems. His career has been marked by significant contributions to the development of AI chips and the infrastructure of data centers, which are critical components in the rapidly expanding field of artificial intelligence. Feldman's work at Cerebras has been pivotal in the buildout of AI, a field that is often compared to monumental historical efforts due to its scale and impact. His leadership has helped position Cerebras as a key player in the race for super intelligence, with the company's AI chips being a central part of this technological revolution.",
-      "derived": {
-        "current_role": "CEO and co-founder of Cerebras"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": ""
-      },
-      "lead_paragraphs": [
-        "Andrew Feldman is recognized for his leadership in the field of AI and chip technology as the CEO and co-founder of Cerebras Systems. His career has been marked by significant contributions to the development of AI chips and the infrastructure of data centers, which are critical components in the rapidly expanding field of artificial intelligence.",
-        "Feldman's work at Cerebras has been pivotal in the buildout of AI, a field that is often compared to monumental historical efforts due to its scale and impact. His leadership has helped position Cerebras as a key player in the race for super intelligence, with the company's AI chips being a central part of this technological revolution."
-      ],
-      "sections": [
-        {
-          "heading": "AI Chip Development",
-          "body": "Andrew Feldman has been at the helm of Cerebras, leading the development of advanced AI chips that are designed to handle the complex computations required for artificial intelligence applications."
-        },
-        {
-          "heading": "Data Center Infrastructure",
-          "body": "Under Feldman's leadership, Cerebras has focused on creating data center infrastructure that can support the massive computational demands of AI, enabling more efficient and powerful AI systems."
-        },
-        {
-          "heading": "Global AI Buildout",
-          "body": "Feldman's work is part of a global effort to build out AI capabilities, which is being compared to historical feats like the construction of the Great Wall of China or the pyramids in terms of scale and mobilization of resources."
-        },
-        {
-          "heading": "IPO and Growth",
-          "body": "Cerebras, with Feldman as CEO, has experienced significant growth, including a successful IPO, which has further established the company as a major player in the AI technology sector."
-        }
-      ]
-    },
-    "net_worth": "$19.8M"
   },
   {
     "id": 376,
@@ -98501,69 +93743,6 @@ const dashboardData = {
     "net_worth": null
   },
   {
-    "id": 313,
-    "name": "Liaquat Ahamed",
-    "slug": "leakwet-ahamed",
-    "bio": "Liaquat Ahamed is an expert in historical financial crises and their parallels to modern economic conditions. He has written extensively on the monetary missteps of 1873 and their implications for today's investors, providing insights into the reordering of the monetary system and its impact on financial stability.",
-    "known_for": "Analyzing the monetary missteps of 1873 and their implications for today's investors.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "",
-    "voice_style": "",
-    "voice_delivery_notes": "",
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-06-30 04:37:38",
-    "last_episode_title": "Rothschilds, Railroads, & Ruin | Liaquat Ahamed on \u201c1873\u201d (New Book!)",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-06-29",
-    "mention_score": 1,
-    "mention_score_decayed": 0.02,
-    "last_main_idea": "Assess leverage levels in capital-intensive sectors to gauge risk exposure.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-06-29 \u2022 Rothschilds, Railroads, & Ruin | Liaquat Ahamed on \u201c1873\u201d (New Book!)",
-    "last_proof_snippet": "",
-    "supporting_takeaway": "Assess leverage levels in capital-intensive sectors to gauge risk exposure.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-06-29T23:37:57.741880",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "moonshot:moonshot-v1-8k",
-      "source_url": "",
-      "page_title": "Liaquat Ahamed",
-      "fetched_at": "2026-06-30T04:37:57.741525+00:00",
-      "cliff_notes": "Liaquat Ahamed is an economic historian who has made a career out of analyzing financial crises and their impact on the global economy. His work focuses on the dramatic events that occur during these crises and how they shape economic history. Ahamed's interest in financial crises was piqued after writing about the lead up to the 1929 Great Depression, where he examined the conduct of monetary policy by central bankers. His research into the financial crisis of 1873 revealed a complex story of financial turmoil and a reordering of the monetary system that few people know about. Ahamed's work provides valuable insights for investors and policymakers, helping them understand the historical context of financial crises and their potential impact on the modern world.",
-      "derived": {
-        "books_or_works": "1873: The Roth Childs, The First Great Depression, and The Making of the Modern World"
-      },
-      "infobox": {
-        "Born": "",
-        "Nationality": ""
-      },
-      "lead_paragraphs": [
-        "Liaquat Ahamed is an economic historian who has made a career out of analyzing financial crises and their impact on the global economy. His work focuses on the dramatic events that occur during these crises and how they shape economic history. Ahamed's interest in financial crises was piqued after writing about the lead up to the 1929 Great Depression, where he examined the conduct of monetary policy by central bankers.",
-        "His research into the financial crisis of 1873 revealed a complex story of financial turmoil and a reordering of the monetary system that few people know about. Ahamed's work provides valuable insights for investors and policymakers, helping them understand the historical context of financial crises and their potential impact on the modern world."
-      ],
-      "sections": [
-        {
-          "heading": "Financial Crises",
-          "body": "Liaquat Ahamed is known for his in-depth analysis of financial crises, particularly the monetary missteps of 1873 and their parallels to modern economic conditions."
-        },
-        {
-          "heading": "Monetary Policy",
-          "body": "Ahamed's work examines the conduct of monetary policy by central bankers during financial crises, shedding light on the decisions that can lead to economic instability."
-        },
-        {
-          "heading": "Historical Parallels",
-          "body": "Ahamed draws connections between historical financial crises and today's economic conditions, providing investors with valuable insights into potential risks and opportunities."
-        },
-        {
-          "heading": "Reordering of the Monetary System",
-          "body": "In his book on the 1873 financial crisis, Ahamed explores the unnecessary reordering of the monetary system and its impact on financial stability."
-        }
-      ]
-    }
-  },
-  {
     "id": 42,
     "name": "Jack Mallers",
     "slug": "jack-mallers",
@@ -98622,6 +93801,69 @@ const dashboardData = {
       ]
     },
     "net_worth": null
+  },
+  {
+    "id": 313,
+    "name": "Liaquat Ahamed",
+    "slug": "leakwet-ahamed",
+    "bio": "Liaquat Ahamed is an expert in historical financial crises and their parallels to modern economic conditions. He has written extensively on the monetary missteps of 1873 and their implications for today's investors, providing insights into the reordering of the monetary system and its impact on financial stability.",
+    "known_for": "Analyzing the monetary missteps of 1873 and their implications for today's investors.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "",
+    "voice_style": "",
+    "voice_delivery_notes": "",
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-06-30 04:37:38",
+    "last_episode_title": "Rothschilds, Railroads, & Ruin | Liaquat Ahamed on \u201c1873\u201d (New Book!)",
+    "last_podcast_name": "Monetary Matters with Jack Farley",
+    "last_episode_date": "2026-06-29",
+    "mention_score": 1,
+    "mention_score_decayed": 0.01,
+    "last_main_idea": "Assess leverage levels in capital-intensive sectors to gauge risk exposure.",
+    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-06-29 \u2022 Rothschilds, Railroads, & Ruin | Liaquat Ahamed on \u201c1873\u201d (New Book!)",
+    "last_proof_snippet": "",
+    "supporting_takeaway": "Assess leverage levels in capital-intensive sectors to gauge risk exposure.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-06-29T23:37:57.741880",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "moonshot:moonshot-v1-8k",
+      "source_url": "",
+      "page_title": "Liaquat Ahamed",
+      "fetched_at": "2026-06-30T04:37:57.741525+00:00",
+      "cliff_notes": "Liaquat Ahamed is an economic historian who has made a career out of analyzing financial crises and their impact on the global economy. His work focuses on the dramatic events that occur during these crises and how they shape economic history. Ahamed's interest in financial crises was piqued after writing about the lead up to the 1929 Great Depression, where he examined the conduct of monetary policy by central bankers. His research into the financial crisis of 1873 revealed a complex story of financial turmoil and a reordering of the monetary system that few people know about. Ahamed's work provides valuable insights for investors and policymakers, helping them understand the historical context of financial crises and their potential impact on the modern world.",
+      "derived": {
+        "books_or_works": "1873: The Roth Childs, The First Great Depression, and The Making of the Modern World"
+      },
+      "infobox": {
+        "Born": "",
+        "Nationality": ""
+      },
+      "lead_paragraphs": [
+        "Liaquat Ahamed is an economic historian who has made a career out of analyzing financial crises and their impact on the global economy. His work focuses on the dramatic events that occur during these crises and how they shape economic history. Ahamed's interest in financial crises was piqued after writing about the lead up to the 1929 Great Depression, where he examined the conduct of monetary policy by central bankers.",
+        "His research into the financial crisis of 1873 revealed a complex story of financial turmoil and a reordering of the monetary system that few people know about. Ahamed's work provides valuable insights for investors and policymakers, helping them understand the historical context of financial crises and their potential impact on the modern world."
+      ],
+      "sections": [
+        {
+          "heading": "Financial Crises",
+          "body": "Liaquat Ahamed is known for his in-depth analysis of financial crises, particularly the monetary missteps of 1873 and their parallels to modern economic conditions."
+        },
+        {
+          "heading": "Monetary Policy",
+          "body": "Ahamed's work examines the conduct of monetary policy by central bankers during financial crises, shedding light on the decisions that can lead to economic instability."
+        },
+        {
+          "heading": "Historical Parallels",
+          "body": "Ahamed draws connections between historical financial crises and today's economic conditions, providing investors with valuable insights into potential risks and opportunities."
+        },
+        {
+          "heading": "Reordering of the Monetary System",
+          "body": "In his book on the 1873 financial crisis, Ahamed explores the unnecessary reordering of the monetary system and its impact on financial stability."
+        }
+      ]
+    }
   },
   {
     "id": 310,
