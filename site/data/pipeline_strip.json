@@ -1,10 +1,10 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-28T22:44:08-06:00",
-  "as_of_date": "2026-12-28",
+  "generated_at": "2026-12-29T05:34:41-06:00",
+  "as_of_date": "2026-12-29",
   "window": {
-    "start": "2026-12-22",
-    "end": "2026-12-28",
+    "start": "2026-12-23",
+    "end": "2026-12-29",
     "days": 7
   },
   "counts": {
@@ -24,26 +24,26 @@
       "carried_forward": true
     },
     "summaries_week": {
-      "value": 8,
-      "as_of": "2026-12-28T22:43:49-06:00",
+      "value": 6,
+      "as_of": "2026-12-29T05:34:13-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
-        "2026-12-22",
-        "2026-12-28"
+        "2026-12-23",
+        "2026-12-29"
       ]
     },
     "summaries_library": {
       "value": 610,
-      "as_of": "2026-12-28T22:43:49-06:00",
+      "as_of": "2026-12-29T05:34:13-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 29,
-      "as_of": "2026-12-28T14:25:57-06:00",
+      "value": 30,
+      "as_of": "2026-12-28T22:45:39-06:00",
       "source": "git history of origin/main",
       "window": [
-        "2026-12-22",
-        "2026-12-28"
+        "2026-12-23",
+        "2026-12-29"
       ]
     }
   },
@@ -67,7 +67,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "1h ago",
+      "when": "Dec 28",
       "carried_forward": true
     },
     "ric": {
@@ -98,11 +98,11 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 7:05 AM CT",
+      "when": "Dec 28",
       "carried_forward": true
     },
     "redteam": {
-      "now": "scored 10 episodes. 9 matched Ditka.",
+      "now": "scored 6 episodes. 6 matched Ditka.",
       "now_as_of": "2026-12-24T12:54:04-06:00",
       "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
       "template": "primary",
@@ -112,14 +112,14 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1215.",
-      "now_as_of": "2026-12-28T22:00:10-06:00",
+      "now": "shipped #1217.",
+      "now_as_of": "2026-12-28T22:45:39-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "43m ago"
+      "when": "Dec 28"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -136,12 +136,12 @@
       "source": "site/data/podcast_summaries.json",
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
-      "value": 8,
-      "as_of": "2026-12-28T22:43:49-06:00",
+      "value": 6,
+      "as_of": "2026-12-29T05:34:13-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-22",
-        "2026-12-28"
+        "2026-12-23",
+        "2026-12-29"
       ]
     },
     "summaries_library": {
@@ -149,7 +149,7 @@
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
       "value": 610,
-      "as_of": "2026-12-28T22:43:49-06:00",
+      "as_of": "2026-12-29T05:34:13-06:00",
       "status": "fresh"
     },
     "scored_week": {
@@ -168,12 +168,12 @@
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 29,
-      "as_of": "2026-12-28T14:25:57-06:00",
+      "value": 30,
+      "as_of": "2026-12-28T22:45:39-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-22",
-        "2026-12-28"
+        "2026-12-23",
+        "2026-12-29"
       ]
     }
   },
