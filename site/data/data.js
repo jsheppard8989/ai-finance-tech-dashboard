@@ -1808,7 +1808,7 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "Moonshots with Peter Diamandis",
       "source_date": "2026-12-28",
-      "summary": "The episode centers on a wide-ranging holiday conversation with one host about humanity\u2019s future, including AI alignment, the limits of compute, cryonics, UAPs, and the legal status of non-human intelligences. The hosts repeatedly return to the idea that progress may be constrained less by raw compute than by memory bandwidth, architecture, and energy, with clock rates having plateaued around three or four gigahertz.\n\nOne host argues that alignment can be approached from first principles through what he calls consistent inference, and he ties that framework to existing generative AI methods such as DPO and RLHF. He says his work on this is being released immediately after recording, and he frames the core question as whether humans and AI can agree on anything at all when attempting alignment.\n\nA major thread is cryonics, where the speakers discuss reversible cryopreservation as a near-term possibility rather than a distant fantasy. One speaker says it is only a few years out and urges people who think they have one year left to live to get an Alcor cryopreservation membership. The discussion also notes the gap between roughly 170,000 daily deaths and the relatively low adoption of cryonics memberships.\n\nThe conversation then widens into speculation about extraterrestrial intelligence and UAPs, including a proposed UAPX-style prize to incentivize evidence. The hosts also discuss venture capital under faster obsolescence, with the view that shorter technology cycles may actually create more opportunities, and they mention government policy ideas around energy, baseline civic AI access, and national model infrastructure.\n\nSeveral moonshot prize concepts are floated, including habitable-world scanning, ocean mapping, earthquake and societal prediction, and uplift or uploads. Across the episode, the dominant argument is that AI progress, hardware constraints, and institutional redesign are converging into a single strategic question: how to build scalable intelligence systems, legal frameworks, and compute substrates before the next wave of change arrives.",
+      "summary": "The episode centers on a wide-ranging holiday conversation about humanity\u2019s future, including AI alignment, the limits of compute, cryonics, UAPs, and the legal status of non-human intelligences. The hosts repeatedly return to the idea that progress may be constrained less by raw compute than by memory bandwidth, architecture, and energy, with clock rates having plateaued around three or four gigahertz.\n\nEmad Mostaque argues that alignment can be approached from first principles through what he calls consistent inference, and he ties that framework to existing generative AI methods such as DPO and RLHF. He says his work on this is being released immediately after recording, and he frames the core question as whether humans and AI can agree on anything at all when attempting alignment.\n\nA major thread is cryonics, where the speakers discuss reversible cryopreservation as a near-term possibility rather than a distant fantasy. Alexander Wissner-Gross says it is only a few years out and urges people who think they have one year left to live to get an Alcor cryopreservation membership. The discussion also notes the gap between roughly 170,000 daily deaths and the relatively low adoption of cryonics memberships.\n\nThe conversation then widens into speculation about extraterrestrial intelligence and UAPs, including a proposed UAPX-style prize to incentivize evidence. The hosts also discuss venture capital under faster obsolescence, with the view that shorter technology cycles may actually create more opportunities, and they mention government policy ideas around energy, baseline civic AI access, and national model infrastructure.\n\nSeveral moonshot prize concepts are floated, including habitable-world scanning, ocean mapping, earthquake and societal prediction, and uplift or uploads. Across the episode, the dominant argument is that AI progress, hardware constraints, and institutional redesign are converging into a single strategic question: how to build scalable intelligence systems, legal frameworks, and compute substrates before the next wave of change arrives.",
       "key_takeaway": "AI progress is increasingly constrained by architecture, memory bandwidth, and governance design rather than raw compute alone.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
@@ -1820,16 +1820,16 @@ const dashboardData = {
       "podcast_episode_id": 828,
       "notable_quotes": [
         {
-          "speaker": "one host",
-          "quote": "I know a number of the folks at 21st century medicine at Alcor, by the way, free shout-out since Peter is asking me softball questions to Alcor, non-profit, and this certainly non-investment advice encourage everyone who's concerned about Peter's hopefully silly premise that if you do think that you have one year left to live, get yourself an Alcor cryopreservation membership, do the smart thing."
+          "speaker": "Alexander Wissner-Gross",
+          "quote": "I know a number of the folks at 21st century medicine at Alcor, by the way, free shout-out since Peter is asking me softball questions to Alcor, non-profit, and this is certainly not investment advice encourage everyone who's concerned about Peter's hopefully silly premise that if you do think that you have one year left to live, get yourself an Alcor cryopreservation membership, do the smart thing."
         },
         {
-          "speaker": "one host",
-          "quote": "The most conspicuous bottleneck is actually in our rearview mirror it was the end of dinner scaling in the early 2000s so we'll notice clock rates stopped increasing they plateaued out around three or four gigahertz that's a pretty conspicuous."
+          "speaker": "Alexander Wissner-Gross",
+          "quote": "The most conspicuous bottleneck is actually in our rear view mirror. It was the end of Dennard scaling in the early 2000s. So you'll notice clock rates stopped increasing. They plateaued out around three or four gigahertz. That's a pretty conspicuous end."
         },
         {
-          "speaker": "one host",
-          "quote": "So basically, one of the questions is, do is there anything that humans and AI is going to agree upon? Because if you're having a debate about how to align, you suffer from something called munchausen's trilama."
+          "speaker": "Emad Mostaque",
+          "quote": "So basically, one of the questions is, is there anything that humans and AIs can agree upon? Because if you're having a debate about how to align, you suffer from something called Munchausen's trilemma."
         }
       ]
     },
@@ -22132,7 +22132,7 @@ const dashboardData = {
     },
     {
       "id": 445,
-      "term": "slot drop",
+      "term": "slop drop",
       "description": "A phrase used for a convincing in-silico breakthrough that would supposedly cure many diseases without necessarily waiting for full clinical trial standards. It is presented as a dramatic scientific leap rather than a settled result.",
       "first_detected_date": "2026-12-17",
       "last_mentioned_date": "2026-12-28",
@@ -27889,7 +27889,7 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "Moonshots with Peter Diamandis",
       "source_date": "2026-12-28",
-      "summary": "The episode centers on a wide-ranging holiday conversation with one host about humanity\u2019s future, including AI alignment, the limits of compute, cryonics, UAPs, and the legal status of non-human intelligences. The hosts repeatedly return to the idea that progress may be constrained less by raw compute than by memory bandwidth, architecture, and energy, with clock rates having plateaued around three or four gigahertz.\n\nOne host argues that alignment can be approached from first principles through what he calls consistent inference, and he ties that framework to existing generative AI methods such as DPO and RLHF. He says his work on this is being released immediately after recording, and he frames the core question as whether humans and AI can agree on anything at all when attempting alignment.\n\nA major thread is cryonics, where the speakers discuss reversible cryopreservation as a near-term possibility rather than a distant fantasy. One speaker says it is only a few years out and urges people who think they have one year left to live to get an Alcor cryopreservation membership. The discussion also notes the gap between roughly 170,000 daily deaths and the relatively low adoption of cryonics memberships.\n\nThe conversation then widens into speculation about extraterrestrial intelligence and UAPs, including a proposed UAPX-style prize to incentivize evidence. The hosts also discuss venture capital under faster obsolescence, with the view that shorter technology cycles may actually create more opportunities, and they mention government policy ideas around energy, baseline civic AI access, and national model infrastructure.\n\nSeveral moonshot prize concepts are floated, including habitable-world scanning, ocean mapping, earthquake and societal prediction, and uplift or uploads. Across the episode, the dominant argument is that AI progress, hardware constraints, and institutional redesign are converging into a single strategic question: how to build scalable intelligence systems, legal frameworks, and compute substrates before the next wave of change arrives.",
+      "summary": "The episode centers on a wide-ranging holiday conversation about humanity\u2019s future, including AI alignment, the limits of compute, cryonics, UAPs, and the legal status of non-human intelligences. The hosts repeatedly return to the idea that progress may be constrained less by raw compute than by memory bandwidth, architecture, and energy, with clock rates having plateaued around three or four gigahertz.\n\nEmad Mostaque argues that alignment can be approached from first principles through what he calls consistent inference, and he ties that framework to existing generative AI methods such as DPO and RLHF. He says his work on this is being released immediately after recording, and he frames the core question as whether humans and AI can agree on anything at all when attempting alignment.\n\nA major thread is cryonics, where the speakers discuss reversible cryopreservation as a near-term possibility rather than a distant fantasy. Alexander Wissner-Gross says it is only a few years out and urges people who think they have one year left to live to get an Alcor cryopreservation membership. The discussion also notes the gap between roughly 170,000 daily deaths and the relatively low adoption of cryonics memberships.\n\nThe conversation then widens into speculation about extraterrestrial intelligence and UAPs, including a proposed UAPX-style prize to incentivize evidence. The hosts also discuss venture capital under faster obsolescence, with the view that shorter technology cycles may actually create more opportunities, and they mention government policy ideas around energy, baseline civic AI access, and national model infrastructure.\n\nSeveral moonshot prize concepts are floated, including habitable-world scanning, ocean mapping, earthquake and societal prediction, and uplift or uploads. Across the episode, the dominant argument is that AI progress, hardware constraints, and institutional redesign are converging into a single strategic question: how to build scalable intelligence systems, legal frameworks, and compute substrates before the next wave of change arrives.",
       "key_takeaway": "AI progress is increasingly constrained by architecture, memory bandwidth, and governance design rather than raw compute alone.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
@@ -27901,16 +27901,16 @@ const dashboardData = {
       "podcast_episode_id": 828,
       "notable_quotes": [
         {
-          "speaker": "one host",
-          "quote": "I know a number of the folks at 21st century medicine at Alcor, by the way, free shout-out since Peter is asking me softball questions to Alcor, non-profit, and this certainly non-investment advice encourage everyone who's concerned about Peter's hopefully silly premise that if you do think that you have one year left to live, get yourself an Alcor cryopreservation membership, do the smart thing."
+          "speaker": "Alexander Wissner-Gross",
+          "quote": "I know a number of the folks at 21st century medicine at Alcor, by the way, free shout-out since Peter is asking me softball questions to Alcor, non-profit, and this is certainly not investment advice encourage everyone who's concerned about Peter's hopefully silly premise that if you do think that you have one year left to live, get yourself an Alcor cryopreservation membership, do the smart thing."
         },
         {
-          "speaker": "one host",
-          "quote": "The most conspicuous bottleneck is actually in our rearview mirror it was the end of dinner scaling in the early 2000s so we'll notice clock rates stopped increasing they plateaued out around three or four gigahertz that's a pretty conspicuous."
+          "speaker": "Alexander Wissner-Gross",
+          "quote": "The most conspicuous bottleneck is actually in our rear view mirror. It was the end of Dennard scaling in the early 2000s. So you'll notice clock rates stopped increasing. They plateaued out around three or four gigahertz. That's a pretty conspicuous end."
         },
         {
-          "speaker": "one host",
-          "quote": "So basically, one of the questions is, do is there anything that humans and AI is going to agree upon? Because if you're having a debate about how to align, you suffer from something called munchausen's trilama."
+          "speaker": "Emad Mostaque",
+          "quote": "So basically, one of the questions is, is there anything that humans and AIs can agree upon? Because if you're having a debate about how to align, you suffer from something called Munchausen's trilemma."
         }
       ],
       "episode_release_date": "2026-12-28",
@@ -77475,7 +77475,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-28T14:22:45.650201",
     "updated_at": "2026-12-28 20:22:45",
-    "episode_evidence": "one host: \"I know a number of the folks at 21st century medicine at Alcor, by the way, free shout-out since Peter is asking me softball questions to Alcor, non-profit, and this certainly non-investment advice encourage everyone who's concerned about Peter's hopefully silly premise that if you do think that you have one year left to live, get yourself an Alcor cryopreservation membership, do the smart thing.\"\none host: \"The most conspicuous bottleneck is actually in our rearview mirror it was the end of dinner scaling in the early 2000s so we'll notice clock rates stopped increasing they plateaued out around three or four gigahertz that's a pretty conspicuous.\"\none host: \"So basically, one of the questions is, do is there anything that humans and AI is going to agree upon? Because if you're having a debate about how to align, you suffer from something called munchausen's trilama.\"\none host: \"I've been working on a bunch of fundamental theory around how to align artificial intelligence from first principles, subject to my upcoming book.\"\none host: \"Coordination and overhead management costs are 74% of the cost of the company. The cost of actually delivering the good or service that's at the core is only 26% of the cost of the company.\"",
+    "episode_evidence": "Alexander Wissner-Gross: \"I know a number of the folks at 21st century medicine at Alcor, by the way, free shout-out since Peter is asking me softball questions to Alcor, non-profit, and this is certainly not investment advice encourage everyone who's concerned about Peter's hopefully silly premise that if you do think that you have one year left to live, get yourself an Alcor cryopreservation membership, do the smart thing.\"\nAlexander Wissner-Gross: \"The most conspicuous bottleneck is actually in our rear view mirror. It was the end of Dennard scaling in the early 2000s. So you'll notice clock rates stopped increasing. They plateaued out around three or four gigahertz. That's a pretty conspicuous end.\"\nEmad Mostaque: \"So basically, one of the questions is, is there anything that humans and AIs can agree upon? Because if you're having a debate about how to align, you suffer from something called Munchausen's trilemma.\"\nEmad Mostaque: \"I've been working on a bunch of fundamental theory around how to align artificial intelligence from first principles, a subject of my upcoming book.\"\nSalim Ismail: \"Coordination and overhead management costs are 74% of the cost of the company. The cost of actually delivering the good or service that's at the core is only 26% of the cost of the company.\"",
     "falsification_tracks": [
       "By 2027-12-31, leading accelerator vendors must show a >50% performance efficiency loss attributable to memory bandwidth constraints in public benchmark or roadmap disclosures; source: NVIDIA/AMD/HBM roadmap materials and MLPerf reporting.",
       "By 2030-01-01, peer-reviewed or clinical-grade evidence must show meaningful functional reversal of vitrified human tissue with a predefined viability threshold of at least 70%; source: Nature, Cell, or a clinical trial registry-linked publication.",
@@ -78733,7 +78733,7 @@ const dashboardData = {
     "mention_score_decayed": 0.98,
     "last_main_idea": "Mellody Hobson argues that Ariel creates value by patiently buying mispriced businesses at a 40% discount to worth and waiting for normalized economics to show through.",
     "last_proof_cite": "The a16z Show \u2022 2026-12-28 \u2022 REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
-    "last_proof_snippet": "How do you find your way to investing and develop the judgment to stay there?",
+    "last_proof_snippet": "We want to buy companies when they're selling at a 40% discount to what they're worth.",
     "supporting_takeaway": "Mellody Hobson says Ariel wants to buy companies at a 40% discount to what they are worth, which she ties to intrinsic value discipline.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -78760,7 +78760,7 @@ const dashboardData = {
     "mention_score_decayed": 0.98,
     "last_main_idea": "The episode\u2019s core claim is that 2027 will favor underappreciated cyclical and operational bottlenecks, especially pet drugs, offshore drilling, and uranium, rather than a simple continuation of the AI trade.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-27 \u2022 16 Trades For 2027 Beyond AI (From Stockpicking Team up 109%) | Aurelion Research\u2019s L\u00e9o-Pierre Trudel",
-    "last_proof_snippet": "If the past few months have shown anything, it's that investors can't mindlessly rely on AI and tech hardware for easier performance.",
+    "last_proof_snippet": null,
     "supporting_takeaway": "L\u00e9o-Pierre Trudel says AI will not eliminate the need for drug testing, because you can test drugs directly on animals and regulators still require evidence.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
