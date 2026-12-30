@@ -204,7 +204,7 @@
         "UST"
       ],
       "sentiment": "bearish",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-23",
       "archived_date": null,
@@ -20226,7 +20226,7 @@
       "description": "Restrictions in frontier APIs or models that limit what users can do, especially for safety or policy reasons. Delangue argues they can also block legitimate defenders from using the same systems against attackers.",
       "first_detected_date": "2026-12-24",
       "last_mentioned_date": "2026-12-29",
-      "mention_count": 2,
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Security tooling that can operate across open and closed models may be better positioned if frontier restrictions become more common.",
@@ -20235,8 +20235,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 820,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 830,
-      "last_mentioned_speaker": "Max Levchin"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 442,
@@ -20244,7 +20244,7 @@
       "description": "The distinctive quality in writing that lets a reader identify the author quickly from a random page or paragraph. Stern treats it as a key defense against generic AI-generated prose.",
       "first_detected_date": "2026-12-22",
       "last_mentioned_date": "2026-12-29",
-      "mention_count": 4,
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Media brands that can preserve recognizable voice may retain trust and pricing power in an AI-heavy environment.",
@@ -20253,16 +20253,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 815,
       "first_detected_speaker": "Jeremy Stern",
-      "last_mentioned_episode_id": 830,
-      "last_mentioned_speaker": "Max Levchin"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 436,
       "term": "post-training",
       "description": "Work done after a base model is trained, including fine-tuning and other adaptation methods. Friedman says YC is pushing harder on open source models, post-training, fine-tuning, and running its own inference.",
       "first_detected_date": "2026-12-21",
-      "last_mentioned_date": "2026-12-26",
-      "mention_count": 5,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 6,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "A renewed post-training stack could create another wave of tooling and infrastructure companies around model customization.",
@@ -20271,8 +20271,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 811,
       "first_detected_speaker": "Jared Friedman",
-      "last_mentioned_episode_id": 825,
-      "last_mentioned_speaker": "Daniel Balsam"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 432,
@@ -20387,8 +20387,8 @@
       "term": "Skydive",
       "description": "OpenAI\u2019s real-time computer-control system that can see a screen, follow spoken or typed instructions, and navigate software across applications. It is presented as a new interface layer for general computer use.",
       "first_detected_date": "2026-12-15",
-      "last_mentioned_date": "2026-12-22",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If widely adopted, it could compress traditional software workflows and increase demand for AI-native application layers.",
@@ -20397,8 +20397,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 793,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 814,
-      "last_mentioned_speaker": "Sergey Levine"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 431,
@@ -20586,7 +20586,7 @@
       "description": "The enterprise-specific information an AI system needs in order to be useful, including meetings, data, permissions, and institutional knowledge. Ghodsi treats this as the real bottleneck in enterprise AI.",
       "first_detected_date": "2026-12-07",
       "last_mentioned_date": "2026-12-29",
-      "mention_count": 42,
+      "mention_count": 43,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on products that connect models to enterprise context, because better models alone may not translate into enterprise value without it.",
@@ -20595,8 +20595,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
-      "last_mentioned_episode_id": 830,
-      "last_mentioned_speaker": "Max Levchin"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 396,
@@ -20837,8 +20837,8 @@
       "term": "Frontier code",
       "description": "A coding evaluation and product approach intended to measure real-world usefulness, not just correctness. It adds rubrics like mergeability and other constraints that reflect how software is actually used.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-06",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If benchmark design shifts toward realistic agentic coding metrics, companies with stronger eval tooling and harnesses may gain an advantage.",
@@ -20847,8 +20847,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 744,
       "first_detected_speaker": "Omar Sanseviero",
-      "last_mentioned_episode_id": 762,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 438,
@@ -21035,8 +21035,8 @@
       "term": "decision model",
       "description": "A model architecture or workflow that separates routing/decision-making from unconstrained generation, aiming for more reliable and computable behavior.",
       "first_detected_date": "2026-11-25",
-      "last_mentioned_date": "2026-12-19",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Could benefit structured workflow automation, support triage, and other settings where correctness and calibration matter.",
@@ -21045,8 +21045,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 729,
       "first_detected_speaker": "Thariq Shihipar",
-      "last_mentioned_episode_id": 807,
-      "last_mentioned_speaker": "Martin Casado"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 384,
@@ -21101,6 +21101,24 @@
       "first_detected_speaker": "Daniel Lacalle",
       "last_mentioned_episode_id": 819,
       "last_mentioned_speaker": "Aahan Menon"
+    },
+    {
+      "id": 450,
+      "term": "system one model",
+      "description": "The term Shihipar says he prefers using instead of 'decision model.' It emphasizes fast, routing-style judgment rather than full deliberative generation.",
+      "first_detected_date": "2026-11-25",
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Frames a category of AI tools that may be easier to deploy in production than open-ended agents.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 729,
+      "first_detected_speaker": "Thariq Shihipar",
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 360,
@@ -21342,7 +21360,7 @@
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
       "last_mentioned_date": "2026-12-29",
-      "mention_count": 118,
+      "mention_count": 119,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -21351,8 +21369,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 831,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 342,
@@ -21881,8 +21899,8 @@
       "term": "AI engineer",
       "description": "A discipline focused on the practical implementation layer of AI: building, integrating, and operating systems rather than only training frontier models. The episode treats it as a durable profession whose subtopics evolve quickly.",
       "first_detected_date": "2026-11-04",
-      "last_mentioned_date": "2026-12-17",
-      "mention_count": 6,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 7,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Points to durable demand for applied AI tooling, infrastructure, and workflow products rather than only model labs.",
@@ -21891,8 +21909,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 651,
       "first_detected_speaker": "Latent Space",
-      "last_mentioned_episode_id": 797,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 338,
@@ -21911,6 +21929,24 @@
       "first_detected_speaker": "Peter Diamandis (host)",
       "last_mentioned_episode_id": 673,
       "last_mentioned_speaker": "Peter Diamandis (host)"
+    },
+    {
+      "id": 449,
+      "term": "Interaction models",
+      "description": "AI systems designed for richer, more natural back-and-forth behavior, including full-duplex and interruptible interactions. The guest frames this as an underappreciated frontier beyond standard chat interfaces.",
+      "first_detected_date": "2026-11-04",
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Could create product differentiation in voice, copilots, and agent UX layers.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 651,
+      "first_detected_speaker": "Latent Space",
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 330,
@@ -22111,12 +22147,30 @@
       "last_mentioned_speaker": "Charlie McElligott"
     },
     {
+      "id": 448,
+      "term": "WebMCP",
+      "description": "A proposed standard for enabling agent and human collaboration on websites without forcing every workflow into a separate API integration.",
+      "first_detected_date": "2026-10-26",
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If adopted, it could become an interoperability layer for agentic browsing and preserve site-level economics.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 612,
+      "first_detected_speaker": "James Sun, Ari (name not explicitly provided in transcript)",
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
+    },
+    {
       "id": 317,
       "term": "Sub-agents",
       "description": "Specialized agent components that each own a particular part of code or workflow, rather than relying on one universal agent. Levie frames this as a practical answer to the context problem.",
       "first_detected_date": "2026-10-25",
-      "last_mentioned_date": "2026-12-17",
-      "mention_count": 6,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 7,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Specialized architectures may outperform generalist systems in enterprise settings where reliability and context management matter.",
@@ -22125,8 +22179,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 610,
       "first_detected_speaker": "Aaron Levie",
-      "last_mentioned_episode_id": 797,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 331,
@@ -22493,8 +22547,8 @@
       "term": "Hermes",
       "description": "Leash Bio\u2019s internal model that uses two protein-ligand embeddings and cross-attention to predict binding-related behavior. The episode frames it as a fast-iteration system rather than a SOTA-chasing architecture.",
       "first_detected_date": "2026-10-14",
-      "last_mentioned_date": "2026-12-21",
-      "mention_count": 5,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 6,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If Hermes generalizes under hard splits and pocket mutations, it could be a scalable engine for prioritizing experiments.",
@@ -22503,8 +22557,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 579,
       "first_detected_speaker": "Ian Quigley",
-      "last_mentioned_episode_id": 811,
-      "last_mentioned_speaker": "Jared Friedman"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 308,
@@ -22673,8 +22727,8 @@
       "term": "Human in the Loop",
       "description": "A deployment model where humans review, guide, or approve agent actions before the system becomes more autonomous.",
       "first_detected_date": "2026-10-02",
-      "last_mentioned_date": "2026-12-22",
-      "mention_count": 23,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 24,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Human-in-the-loop systems create trust and training data that can move enterprise customers from pilot use to higher-value autonomous workflows.",
@@ -22683,8 +22737,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 546,
       "first_detected_speaker": "Seema Amble, Vlad Kyle",
-      "last_mentioned_episode_id": 814,
-      "last_mentioned_speaker": "Sergey Levine"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 390,
@@ -23087,8 +23141,8 @@
       "term": "Loops",
       "description": "An operational framework where AI systems handle repetitive tasks in cascading scopes, from individual personal workflows up to large parts of an entire company, freeing humans for strategic and intuitive work.",
       "first_detected_date": "2026-09-12",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 46,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 47,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Companies architected around loops may achieve superior capital efficiency and scalability by compressing operational overhead into automated cycles.",
@@ -23097,8 +23151,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 473,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 823,
-      "last_mentioned_speaker": "Daksh Gupta"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 284,
@@ -23177,8 +23231,8 @@
       "term": "Simulation",
       "description": "The use of models and computer programs to represent and analyze real or imagined systems or situations.",
       "first_detected_date": "2026-08-21",
-      "last_mentioned_date": "2026-12-22",
-      "mention_count": 68,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 69,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Simulation technology can provide significant insights for decision-making, making investments in this area potentially valuable.",
@@ -23187,8 +23241,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 420,
       "first_detected_speaker": "June",
-      "last_mentioned_episode_id": 814,
-      "last_mentioned_speaker": "Sergey Levine"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 272,
@@ -24185,8 +24239,8 @@
       "term": "AGI",
       "description": "AGI refers to Artificial General Intelligence, a type of AI that can understand, learn, and apply intelligence across a wide range of tasks, similar to human cognitive abilities.",
       "first_detected_date": "2026-05-07",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 158,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 159,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on companies developing AGI technologies as they are likely to drive significant industry transformations.",
@@ -24195,8 +24249,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 204,
       "first_detected_speaker": "Demis Hassabis",
-      "last_mentioned_episode_id": 823,
-      "last_mentioned_speaker": "Daksh Gupta"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 162,
@@ -25175,8 +25229,8 @@
       "term": "AI Race",
       "description": "The idea that countries and companies are competing to reach and control leading AI capability first. The panel contrasted this race framing with arguments that the technology is open-ended and may run for decades.",
       "first_detected_date": "2026-03-11",
-      "last_mentioned_date": "2026-12-19",
-      "mention_count": 54,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 55,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because race dynamics can accelerate chip demand, government spending, and regulatory intervention.",
@@ -25185,8 +25239,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 60,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 806,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 12,
