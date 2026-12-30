@@ -1,6 +1,89 @@
 {
   "insights": [
     {
+      "id": 841,
+      "title": "The AI Boom Will End in Tears (Just Not in 2027) | Luca Paolini | Pictet Asset Management",
+      "source_type": "podcast",
+      "source_name": "Monetary Matters with Jack Farley",
+      "source_date": "2026-12-29",
+      "summary": "Luca Paolini argues that 2027 is unusual because a broad set of asset classes is closer to fair value, so returns should be driven more by fundamentals than by extreme mispricing. He says the period is likely to reward earnings, inflation, and policy analysis, and he is constructive over a 12-month horizon even though he is tactically cautious in the near term.\n\nOn equities, Luca Paolini says 2026 was exceptional for earnings growth, close to 40%, with almost 50% of that described as paper gains tied to AI models and AI-related stories. He expects 2027 earnings growth of roughly 15%, and he says the AI trade remains important but more at risk of valuation de-rating and momentum deceleration than a catastrophic collapse. He frames the bigger AI correction risk as later, while still preferring US hyperscalers over cyclical memory and other higher-risk AI hardware exposure.\n\nIn fixed income, Luca Paolini says the starting point matters because US 10-year yields are around 5%, and he expects them to fall to 4.5% by the end of next year. He also warns that yields could first spike to another cyclical high above roughly 5.3% to 5.5%. He is more positive on public bonds and credit than on private credit, arguing that public-market yields already compensate investors enough without taking extra liquidity risk.\n\nAcross other assets, Luca Paolini favors copper on fundamentals but says gold has more upside because supply is constrained and demand from retail, investment, and central banks remains strong. He is moderately bearish on the dollar, but says there is no obvious winner in FX except that JPY has more upside because Japan\u2019s monetary policy is tight and the yen looks undervalued. He also expects oil to decline, which would support real incomes and consumer cyclicals.",
+      "key_takeaway": "Luca Paolini\u2019s core view is that 2027 favors fundamentals over hype, with US 10-year yields falling toward 4.5% and AI exposure becoming more selective.",
+      "tickers_mentioned": [
+        "USD",
+        "JPY"
+      ],
+      "sentiment": "bearish",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-29",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 831,
+      "notable_quotes": [
+        {
+          "speaker": "Luca Paolini",
+          "quote": "We are pretty much close to 90% this year."
+        },
+        {
+          "speaker": "Luca Paolini",
+          "quote": "We have a 4.5% target for the end of next year."
+        },
+        {
+          "speaker": "Luca Paolini",
+          "quote": "Supply is constrained. It takes 10 years to basically to to open a new mind."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": 64.0,
+      "ditka_score": 64.0,
+      "redteam_score": null,
+      "gate_score_source": "ditka",
+      "is_top_pick": false,
+      "ditka_replay": false
+    },
+    {
+      "id": 842,
+      "title": "The Future of Computing Is a Conversation \u2014 Kwindla Hultman Kramer, Deepgram",
+      "source_type": "podcast",
+      "source_name": "Latent Space: The AI Engineer Podcast",
+      "source_date": "2026-12-29",
+      "summary": "The episode argues that real-time AI is moving from long-horizon, reasoning-heavy usage toward low-latency conversation, especially through voice. Quinla Hultman Kramer says the core engineering problem is to never block the voice loop, and he frames the key product metric as time to first answer token P95 of 1,500 milliseconds.\n\nKramer says enterprise voice customer support is already one of the most commercially adopted real-time use cases, and he points to major customers using Daily for telehealth, podcasting, and video-call interviews. He also says Daily was early to the market, with growth not really accelerating until just before COVID, and that adoption for Pipecat went vertical about nine months ago.\n\nA major theme is that voice systems need modular, non-blocking architecture because no public benchmark fully captures the full stack. Kramer says general benchmarks can mislead teams, that simulated benchmarks often test the simulator, and that production teams should build task-specific evals tied to latency and interruption handling. He also says GPT-4.1 remains the most widely used production voice model because it was the last non-reasoning SOTA model with acceptable latency.\n\nKramer is bullish on speech-to-speech as a future direction, but says current end-to-end systems are still worse on instruction following, latency, cost, observability, and flexibility than modular pipelines. He says the Deepgram acquisition matters because Pipecat stays open source and vendor neutral, while Deepgram provides scale, commercialization resources, and an open-source core for the next era.",
+      "key_takeaway": "The episode\u2019s central claim is that low-latency, modular voice infrastructure will remain the best production path for real-time AI until end-to-end speech systems match it on speed and reliability.",
+      "tickers_mentioned": [],
+      "sentiment": "bullish",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-29",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 832,
+      "notable_quotes": [
+        {
+          "speaker": "Quinla Hultman Kramer",
+          "quote": "The core of it is that you never wanna block that voice loop."
+        },
+        {
+          "speaker": "Quinla Hultman Kramer",
+          "quote": "So the time to first answer token P95, we need that to be 1,500 milliseconds."
+        },
+        {
+          "speaker": "Quinla Hultman Kramer",
+          "quote": "GPT 41 is still the most widely used model in production voice because it was the last non-reasoning Soca model."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": 52.0,
+      "ditka_score": 52.0,
+      "redteam_score": null,
+      "gate_score_source": "ditka",
+      "is_top_pick": false,
+      "ditka_replay": false
+    },
+    {
       "id": 838,
       "title": "Holiday Special: Answering the Hardest Questions We've Ever Asked | EP #324",
       "source_type": "podcast",
@@ -33,8 +116,52 @@
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
-      "score": null,
-      "is_top_pick": false
+      "score": 23.0,
+      "ditka_score": 23.0,
+      "redteam_score": null,
+      "gate_score_source": "ditka",
+      "is_top_pick": false,
+      "ditka_replay": false
+    },
+    {
+      "id": 835,
+      "title": "Do AI Models Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO",
+      "source_type": "podcast",
+      "source_name": "Latent Space: The AI Engineer Podcast",
+      "source_date": "2026-12-26",
+      "summary": "Daniel Balsam argues that alignment should mean engineering-quality guarantees about a model\u2019s behaviors and misbehaviors, and that models can internally represent cheating even when they do not actually cheat in deployment. He says Goodfire\u2019s work on reward hacking showed that models actually know when they are cheating, and he frames interpretability as the way to detect that during training runs by looking at activations rather than transcripts or chain-of-thought.\n\nBalsam says Goodfire\u2019s training run assessment can find misbehavior in a totally unsupervised way and then attribute it back to root causes such as a specific environment, the harness, the grader, or another bug. He says the company can compress activations by more than 100x, which makes it feasible to store and query training-run activations, and he places this inside Goodfire\u2019s broader work with OpenAI on training run assessments.\n\nHe is bullish on the field\u2019s pace. Balsam says he thinks more progress on fundamental alignment will happen in the next year than in the past five years, and he predicts the first compelling full reverse engineering of a non-trivially sized language model, around 35B-ish, within about 12 months. He also argues interpretability-based techniques can rival or substantially augment chain-of-thought monitorability, while still preserving CoT monitorability as a floor.\n\nThe episode also discusses loop transformers as a tradeoff. Balsam says they may reduce redundancy and improve some safety properties, but they could also make it easier for models to strategically control or hide their chain-of-thought. The show notes reinforce the broader monitoring theme with examples from OpenAI, METR, Thinking Machines, and a replay study on Kimi K3 where flagged moments led to attempted hacks far more often than matched controls.",
+      "key_takeaway": "Goodfire is positioning activation-based interpretability as a practical training-run debugger that can detect and attribute model cheating during post-training.",
+      "tickers_mentioned": [],
+      "sentiment": "bullish",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-26",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 825,
+      "notable_quotes": [
+        {
+          "speaker": "Daniel Balsam",
+          "quote": "I think alignment is when, is when you can actually make real, um, sort of like engineering quality guarantees about the behaviors and misbehaviors of, of a model."
+        },
+        {
+          "speaker": "Daniel Balsam",
+          "quote": "We did our work on reward hacking, um, also showed that like models actually know when they're cheating."
+        },
+        {
+          "speaker": "Daniel Balsam",
+          "quote": "In a totally unsupervised way, we can find misbehavior, um, during training runs."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": 61.0,
+      "ditka_score": 61.0,
+      "redteam_score": null,
+      "gate_score_source": "ditka",
+      "is_top_pick": false,
+      "ditka_replay": false
     },
     {
       "id": 830,
@@ -182,8 +309,8 @@
           "quote": "The way we used to do context really early on is we'd essentially, like, recursively go through the, the functions and then the files and then the directories and essentially build, like, docs for your entire code base."
         }
       ],
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "show_cap",
       "top_pick": false,
       "score": 57.0,
       "ditka_score": 57.0,
@@ -202,7 +329,7 @@
       "key_takeaway": "Jared Parker says $1.7 trillion of debt matures over the next three years, and he calls that the biggest number Oaktree has seen in its firm\u2019s lifetime.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-23",
       "archived_date": null,
@@ -245,7 +372,7 @@
         "UST"
       ],
       "sentiment": "bearish",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-23",
       "archived_date": null,
@@ -24093,12 +24220,30 @@
   "definitions": [],
   "overton": [
     {
+      "id": 446,
+      "term": "Guardrails",
+      "description": "Restrictions in frontier APIs or models that limit what users can do, especially for safety or policy reasons. Delangue argues they can also block legitimate defenders from using the same systems against attackers.",
+      "first_detected_date": "2026-12-24",
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 3,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Security tooling that can operate across open and closed models may be better positioned if frontier restrictions become more common.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 820,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
+    },
+    {
       "id": 442,
       "term": "voice",
       "description": "The distinctive quality in writing that lets a reader identify the author quickly from a random page or paragraph. Stern treats it as a key defense against generic AI-generated prose.",
       "first_detected_date": "2026-12-22",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Media brands that can preserve recognizable voice may retain trust and pricing power in an AI-heavy environment.",
@@ -24107,16 +24252,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 815,
       "first_detected_speaker": "Jeremy Stern",
-      "last_mentioned_episode_id": 822,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 436,
       "term": "post-training",
       "description": "Work done after a base model is trained, including fine-tuning and other adaptation methods. Friedman says YC is pushing harder on open source models, post-training, fine-tuning, and running its own inference.",
       "first_detected_date": "2026-12-21",
-      "last_mentioned_date": "2026-12-26",
-      "mention_count": 5,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 6,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "A renewed post-training stack could create another wave of tooling and infrastructure companies around model customization.",
@@ -24125,8 +24270,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 811,
       "first_detected_speaker": "Jared Friedman",
-      "last_mentioned_episode_id": 825,
-      "last_mentioned_speaker": "Daniel Balsam"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 432,
@@ -24241,8 +24386,8 @@
       "term": "Skydive",
       "description": "OpenAI\u2019s real-time computer-control system that can see a screen, follow spoken or typed instructions, and navigate software across applications. It is presented as a new interface layer for general computer use.",
       "first_detected_date": "2026-12-15",
-      "last_mentioned_date": "2026-12-22",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If widely adopted, it could compress traditional software workflows and increase demand for AI-native application layers.",
@@ -24251,8 +24396,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 793,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 814,
-      "last_mentioned_speaker": "Sergey Levine"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 431,
@@ -24403,8 +24548,8 @@
       "term": "CAPS",
       "description": "Katzenberg describes CAPS as a computer animation process that his team built and that was starting to have real value within their own work. It is presented as an early example of technology becoming part of the creative pipeline.",
       "first_detected_date": "2026-12-08",
-      "last_mentioned_date": "2026-12-27",
-      "mention_count": 11,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 12,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shows how studio-owned tooling can become a bridge between creative labor and new technology, a useful model for AI workflow products.",
@@ -24413,7 +24558,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 768,
       "first_detected_speaker": "Jeffrey Katzenberg",
-      "last_mentioned_episode_id": 826,
+      "last_mentioned_episode_id": 831,
       "last_mentioned_speaker": null
     },
     {
@@ -24439,8 +24584,8 @@
       "term": "context",
       "description": "The enterprise-specific information an AI system needs in order to be useful, including meetings, data, permissions, and institutional knowledge. Ghodsi treats this as the real bottleneck in enterprise AI.",
       "first_detected_date": "2026-12-07",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 40,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 43,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on products that connect models to enterprise context, because better models alone may not translate into enterprise value without it.",
@@ -24449,8 +24594,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
-      "last_mentioned_episode_id": 828,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 396,
@@ -24655,8 +24800,8 @@
       "term": "Feedback loop",
       "description": "The time between making a change and seeing it inside the playable game. In this episode, it refers to collapsing the old build-test cycle into minutes.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 11,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 12,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Shorter feedback loops can improve creator retention, content quality, and product velocity.",
@@ -24665,16 +24810,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 828,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 830,
+      "last_mentioned_speaker": "Max Levchin"
     },
     {
       "id": 377,
       "term": "AI native",
       "description": "A workflow where core company functions are carried out by agents rather than humans, including support, operations, and scheduling.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 19,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 20,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If true at scale, it could lower operating costs and increase the leverage of a small team.",
@@ -24683,16 +24828,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 743,
       "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 828,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 830,
+      "last_mentioned_speaker": "Max Levchin"
     },
     {
       "id": 382,
       "term": "Frontier code",
       "description": "A coding evaluation and product approach intended to measure real-world usefulness, not just correctness. It adds rubrics like mergeability and other constraints that reflect how software is actually used.",
       "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-06",
-      "mention_count": 3,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 4,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If benchmark design shifts toward realistic agentic coding metrics, companies with stronger eval tooling and harnesses may gain an advantage.",
@@ -24701,8 +24846,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 744,
       "first_detected_speaker": "Omar Sanseviero",
-      "last_mentioned_episode_id": 762,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 438,
@@ -24889,8 +25034,8 @@
       "term": "decision model",
       "description": "A model architecture or workflow that separates routing/decision-making from unconstrained generation, aiming for more reliable and computable behavior.",
       "first_detected_date": "2026-11-25",
-      "last_mentioned_date": "2026-12-19",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Could benefit structured workflow automation, support triage, and other settings where correctness and calibration matter.",
@@ -24899,8 +25044,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 729,
       "first_detected_speaker": "Thariq Shihipar",
-      "last_mentioned_episode_id": 807,
-      "last_mentioned_speaker": "Martin Casado"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 384,
@@ -24955,6 +25100,24 @@
       "first_detected_speaker": "Daniel Lacalle",
       "last_mentioned_episode_id": 819,
       "last_mentioned_speaker": "Aahan Menon"
+    },
+    {
+      "id": 450,
+      "term": "system one model",
+      "description": "The term Shihipar says he prefers using instead of 'decision model.' It emphasizes fast, routing-style judgment rather than full deliberative generation.",
+      "first_detected_date": "2026-11-25",
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Frames a category of AI tools that may be easier to deploy in production than open-ended agents.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 729,
+      "first_detected_speaker": "Thariq Shihipar",
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 360,
@@ -25013,20 +25176,20 @@
     {
       "id": 365,
       "term": "Second derivative",
-      "description": "Baker uses this to describe the pace of change in AI capex returns and market expectations, rather than the absolute level of spending. He says semiconductor cycle turning points often happen when that second derivative peaks.",
+      "description": "In this context, the rate of change of growth or momentum slowing even if growth is still positive. Luca Paolini uses it to describe AI as decelerating from very strong gains rather than collapsing.",
       "first_detected_date": "2026-11-23",
-      "last_mentioned_date": "2026-11-29",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
-      "investment_implications": "If the second derivative is still improving, semis may have more room to run; if it peaks, the cycle may be nearing a valuation turn.",
+      "investment_implications": "A slowing second derivative can compress multiples even when earnings remain healthy.",
       "display_on_main": 0,
       "archived_date": null,
       "archived_reason": null,
       "first_detected_episode_id": 719,
       "first_detected_speaker": "Gavin Baker",
-      "last_mentioned_episode_id": 739,
-      "last_mentioned_speaker": "Felix Zulauf"
+      "last_mentioned_episode_id": 831,
+      "last_mentioned_speaker": "Luca Paolini"
     },
     {
       "id": 393,
@@ -25195,8 +25358,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 115,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 119,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -25205,16 +25368,16 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 828,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 342,
       "term": "perplexity",
       "description": "A metric for how surprised a language model is, on average, by the correct next words in pre-training. It is presented as a relatively clean metric for pre-training progress.",
       "first_detected_date": "2026-11-17",
-      "last_mentioned_date": "2026-12-26",
-      "mention_count": 18,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 19,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Perplexity matters because it is one of the clearer signals for whether pre-training is improving, even if it is less helpful for open-ended research tasks.",
@@ -25223,8 +25386,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 825,
-      "last_mentioned_speaker": "Daniel Balsam"
+      "last_mentioned_episode_id": 830,
+      "last_mentioned_speaker": "Max Levchin"
     },
     {
       "id": 343,
@@ -25333,6 +25496,24 @@
       "first_detected_speaker": null,
       "last_mentioned_episode_id": 804,
       "last_mentioned_speaker": "Marc Lipschultz"
+    },
+    {
+      "id": 447,
+      "term": "Visual intelligence",
+      "description": "Black Forest Labs' framing for models that learn from natural signals like images, video, audio, and actions rather than only generating pictures.",
+      "first_detected_date": "2026-11-16",
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "This suggests a broader platform strategy that could support multiple products and applications from one core model stack.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 688,
+      "first_detected_speaker": "Andreas Blattmann",
+      "last_mentioned_episode_id": 831,
+      "last_mentioned_speaker": "Andreas Blattmann"
     },
     {
       "id": 346,
@@ -25483,8 +25664,8 @@
       "term": "Dispersion",
       "description": "The degree to which individual stocks move differently from one another; high dispersion means low correlation and more idiosyncratic behavior.",
       "first_detected_date": "2026-11-09",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 12,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 13,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "High dispersion changes the payoff profile for structured products and can make index-level hedging less effective.",
@@ -25493,7 +25674,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 665,
       "first_detected_speaker": "Cem Karsan, Noel Smith",
-      "last_mentioned_episode_id": 828,
+      "last_mentioned_episode_id": 831,
       "last_mentioned_speaker": null
     },
     {
@@ -25717,8 +25898,8 @@
       "term": "AI engineer",
       "description": "A discipline focused on the practical implementation layer of AI: building, integrating, and operating systems rather than only training frontier models. The episode treats it as a durable profession whose subtopics evolve quickly.",
       "first_detected_date": "2026-11-04",
-      "last_mentioned_date": "2026-12-17",
-      "mention_count": 6,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 7,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Points to durable demand for applied AI tooling, infrastructure, and workflow products rather than only model labs.",
@@ -25727,8 +25908,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 651,
       "first_detected_speaker": "Latent Space",
-      "last_mentioned_episode_id": 797,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 338,
@@ -25747,6 +25928,24 @@
       "first_detected_speaker": "Peter Diamandis (host)",
       "last_mentioned_episode_id": 673,
       "last_mentioned_speaker": "Peter Diamandis (host)"
+    },
+    {
+      "id": 449,
+      "term": "Interaction models",
+      "description": "AI systems designed for richer, more natural back-and-forth behavior, including full-duplex and interruptible interactions. The guest frames this as an underappreciated frontier beyond standard chat interfaces.",
+      "first_detected_date": "2026-11-04",
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Could create product differentiation in voice, copilots, and agent UX layers.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 651,
+      "first_detected_speaker": "Latent Space",
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 330,
@@ -25947,12 +26146,30 @@
       "last_mentioned_speaker": "Charlie McElligott"
     },
     {
+      "id": 448,
+      "term": "WebMCP",
+      "description": "A proposed standard for enabling agent and human collaboration on websites without forcing every workflow into a separate API integration.",
+      "first_detected_date": "2026-10-26",
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If adopted, it could become an interoperability layer for agentic browsing and preserve site-level economics.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 612,
+      "first_detected_speaker": "James Sun, Ari (name not explicitly provided in transcript)",
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
+    },
+    {
       "id": 317,
       "term": "Sub-agents",
       "description": "Specialized agent components that each own a particular part of code or workflow, rather than relying on one universal agent. Levie frames this as a practical answer to the context problem.",
       "first_detected_date": "2026-10-25",
-      "last_mentioned_date": "2026-12-17",
-      "mention_count": 6,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 7,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Specialized architectures may outperform generalist systems in enterprise settings where reliability and context management matter.",
@@ -25961,8 +26178,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 610,
       "first_detected_speaker": "Aaron Levie",
-      "last_mentioned_episode_id": 797,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 331,
@@ -26203,8 +26420,8 @@
       "term": "Safety net",
       "description": "Singhal\u2019s phrase for AI acting as a background assistant for both patients and clinicians by catching issues, supporting decisions, and augmenting care rather than replacing it.",
       "first_detected_date": "2026-10-20",
-      "last_mentioned_date": "2026-11-11",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If adopted broadly, this could expand AI\u2019s role from information retrieval into workflow-critical healthcare infrastructure.",
@@ -26213,8 +26430,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 592,
       "first_detected_speaker": "Karan Singhal",
-      "last_mentioned_episode_id": 673,
-      "last_mentioned_speaker": "Peter Diamandis (host)"
+      "last_mentioned_episode_id": 830,
+      "last_mentioned_speaker": "Max Levchin"
     },
     {
       "id": 349,
@@ -26257,8 +26474,8 @@
       "term": "Context layer",
       "description": "The owned layer of user data, memories, and contacts that sits above raw model access and helps an agent stay useful over time. Town argues this should remain portable and customer-controlled.",
       "first_detected_date": "2026-10-19",
-      "last_mentioned_date": "2026-12-22",
-      "mention_count": 16,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 17,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Portability and ownership of context may determine switching costs, retention, and enterprise trust in agent software.",
@@ -26267,8 +26484,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 590,
       "first_detected_speaker": "Jean-Denis Greze",
-      "last_mentioned_episode_id": 815,
-      "last_mentioned_speaker": "Jeremy Stern"
+      "last_mentioned_episode_id": 830,
+      "last_mentioned_speaker": "Max Levchin"
     },
     {
       "id": 315,
@@ -26329,8 +26546,8 @@
       "term": "Hermes",
       "description": "Leash Bio\u2019s internal model that uses two protein-ligand embeddings and cross-attention to predict binding-related behavior. The episode frames it as a fast-iteration system rather than a SOTA-chasing architecture.",
       "first_detected_date": "2026-10-14",
-      "last_mentioned_date": "2026-12-21",
-      "mention_count": 5,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 6,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If Hermes generalizes under hard splits and pocket mutations, it could be a scalable engine for prioritizing experiments.",
@@ -26339,8 +26556,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 579,
       "first_detected_speaker": "Ian Quigley",
-      "last_mentioned_episode_id": 811,
-      "last_mentioned_speaker": "Jared Friedman"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 308,
@@ -26509,8 +26726,8 @@
       "term": "Human in the Loop",
       "description": "A deployment model where humans review, guide, or approve agent actions before the system becomes more autonomous.",
       "first_detected_date": "2026-10-02",
-      "last_mentioned_date": "2026-12-22",
-      "mention_count": 23,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 24,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Human-in-the-loop systems create trust and training data that can move enterprise customers from pilot use to higher-value autonomous workflows.",
@@ -26519,8 +26736,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 546,
       "first_detected_speaker": "Seema Amble, Vlad Kyle",
-      "last_mentioned_episode_id": 814,
-      "last_mentioned_speaker": "Sergey Levine"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 390,
@@ -26923,8 +27140,8 @@
       "term": "Loops",
       "description": "An operational framework where AI systems handle repetitive tasks in cascading scopes, from individual personal workflows up to large parts of an entire company, freeing humans for strategic and intuitive work.",
       "first_detected_date": "2026-09-12",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 46,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 47,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Companies architected around loops may achieve superior capital efficiency and scalability by compressing operational overhead into automated cycles.",
@@ -26933,8 +27150,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 473,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 823,
-      "last_mentioned_speaker": "Daksh Gupta"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 284,
@@ -27013,8 +27230,8 @@
       "term": "Simulation",
       "description": "The use of models and computer programs to represent and analyze real or imagined systems or situations.",
       "first_detected_date": "2026-08-21",
-      "last_mentioned_date": "2026-12-22",
-      "mention_count": 68,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 69,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Simulation technology can provide significant insights for decision-making, making investments in this area potentially valuable.",
@@ -27023,8 +27240,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 420,
       "first_detected_speaker": "June",
-      "last_mentioned_episode_id": 814,
-      "last_mentioned_speaker": "Sergey Levine"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 272,
@@ -27409,8 +27626,8 @@
       "term": "Hyperscalers",
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 104,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 105,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -27419,8 +27636,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 821,
-      "last_mentioned_speaker": "Nat Bullard"
+      "last_mentioned_episode_id": 831,
+      "last_mentioned_speaker": null
     },
     {
       "id": 256,
@@ -27445,8 +27662,8 @@
       "term": "Electrification",
       "description": "The process of converting systems or industries to use electricity as the primary power source.",
       "first_detected_date": "2026-06-18",
-      "last_mentioned_date": "2026-12-18",
-      "mention_count": 13,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 14,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on companies involved in the electrification of the grid and power generation, as demand for electricity is projected to increase.",
@@ -27455,8 +27672,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 297,
       "first_detected_speaker": "Chris Semenuk",
-      "last_mentioned_episode_id": 804,
-      "last_mentioned_speaker": "Marc Lipschultz"
+      "last_mentioned_episode_id": 831,
+      "last_mentioned_speaker": null
     },
     {
       "id": 258,
@@ -27895,8 +28112,8 @@
       "term": "Singularity",
       "description": "The episode frames biology as approaching a point where AI, compute, DNA synthesis, multiplex editing, and artificial gestation could allow CAD-like design of organisms. Lamm said this kind of design world is less than 10 years away.",
       "first_detected_date": "2026-05-15",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 116,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 117,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This matters for synthetic biology, lab automation, genomics data infrastructure, and companies building tools that turn biological design into an engineering workflow.",
@@ -27905,8 +28122,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 221,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 828,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 830,
+      "last_mentioned_speaker": "Max Levchin"
     },
     {
       "id": 97,
@@ -28021,8 +28238,8 @@
       "term": "AGI",
       "description": "AGI refers to Artificial General Intelligence, a type of AI that can understand, learn, and apply intelligence across a wide range of tasks, similar to human cognitive abilities.",
       "first_detected_date": "2026-05-07",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 158,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 159,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Investors should focus on companies developing AGI technologies as they are likely to drive significant industry transformations.",
@@ -28031,8 +28248,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 204,
       "first_detected_speaker": "Demis Hassabis",
-      "last_mentioned_episode_id": 823,
-      "last_mentioned_speaker": "Daksh Gupta"
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 162,
@@ -29011,8 +29228,8 @@
       "term": "AI Race",
       "description": "The idea that countries and companies are competing to reach and control leading AI capability first. The panel contrasted this race framing with arguments that the technology is open-ended and may run for decades.",
       "first_detected_date": "2026-03-11",
-      "last_mentioned_date": "2026-12-19",
-      "mention_count": 54,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 55,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because race dynamics can accelerate chip demand, government spending, and regulatory intervention.",
@@ -29021,8 +29238,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 60,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 806,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 832,
+      "last_mentioned_speaker": "Quinla Hultman Kramer"
     },
     {
       "id": 12,
@@ -29083,8 +29300,8 @@
       "term": "AI Agents",
       "description": "Software systems that write code, select infrastructure, create databases, and execute workflows with less direct human action. Garman described agents as changing cloud design because they need fast APIs, context layers, low tail latency, short-lived permissions, and disposable resources.",
       "first_detected_date": "2026-02-28",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 185,
+      "last_mentioned_date": "2026-12-29",
+      "mention_count": 186,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It shifts value toward cloud platforms and tools that can support agent-native security, permissions, latency, and resource creation.",
@@ -29093,8 +29310,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 31,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 828,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 830,
+      "last_mentioned_speaker": "Max Levchin"
     },
     {
       "id": 38,
