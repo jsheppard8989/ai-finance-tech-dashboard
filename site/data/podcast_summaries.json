@@ -288,6 +288,7 @@
   },
   {
     "id": 801,
+    "publish": true,
     "podcast_name": "Monetary Matters with Jack Farley",
     "episode_title": "Michael Howell: AI CapEx is Sucking Global Liquidity Out of The Monetary System, Q2 2027 is When I Think Liquidity Will Bottom",
     "episode_date": "2026-12-17",
@@ -658,6 +659,7 @@
   },
   {
     "id": 779,
+    "publish": true,
     "podcast_name": "The a16z Show",
     "episode_title": "The Missing Layer Between AI Models and Real Work | Benedict Evans & Steven Sinofsky",
     "episode_date": "2026-12-11",
@@ -1362,6 +1364,7 @@
   },
   {
     "id": 737,
+    "publish": true,
     "podcast_name": "Moonshots with Peter Diamandis",
     "episode_title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
     "episode_date": "2026-11-28",
@@ -1731,6 +1734,7 @@
   },
   {
     "id": 716,
+    "publish": true,
     "podcast_name": "Monetary Matters with Jack Farley",
     "episode_title": "Why Nvidia\u2019s China Problems May Go Beyond Jensen Huang | Carson Block",
     "episode_date": "2026-11-22",
@@ -2283,6 +2287,7 @@
   },
   {
     "id": 702,
+    "publish": true,
     "podcast_name": "ChinaTalk",
     "episode_title": "EMERGENCY POD: Jensen Out, MATCH Act In? With Dylan Patel",
     "episode_date": "2026-11-13",
@@ -2865,6 +2870,7 @@
   },
   {
     "id": 649,
+    "publish": true,
     "podcast_name": "Macro Voices",
     "episode_title": "MacroVoices #557 Michael Every: The Blue Tsunami Lands on Markets... and Geopolitics",
     "episode_date": "2026-11-05",
@@ -2988,6 +2994,7 @@
   },
   {
     "id": 645,
+    "publish": true,
     "podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
     "episode_title": "Martin Casado on Frontier Model Economics, AI's Slowdown, and the Cursor Deal - [Invest Like the Best, EP.498]",
     "episode_date": "2026-11-04",
