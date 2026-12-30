@@ -1,10 +1,10 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-29T22:37:07-06:00",
-  "as_of_date": "2026-12-29",
+  "generated_at": "2026-12-28T14:24:56-06:00",
+  "as_of_date": "2026-12-28",
   "window": {
-    "start": "2026-12-23",
-    "end": "2026-12-29",
+    "start": "2026-12-22",
+    "end": "2026-12-28",
     "days": 7
   },
   "counts": {
@@ -14,36 +14,36 @@
       "source": "podcast_feeds.txt"
     },
     "scored_week": {
-      "value": 16,
-      "as_of": "2026-12-29T21:29:58-06:00",
+      "value": 17,
+      "as_of": "2026-12-27T21:22:48-06:00",
       "source": "showrunner_scores.json (episode scoring ledger)",
       "window": [
-        "2026-12-23",
-        "2026-12-29"
+        "2026-12-21",
+        "2026-12-27"
       ],
       "carried_forward": true
     },
     "summaries_week": {
-      "value": 6,
-      "as_of": "2026-12-29T22:36:50-06:00",
+      "value": 8,
+      "as_of": "2026-12-28T14:24:46-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
-        "2026-12-23",
-        "2026-12-29"
+        "2026-12-22",
+        "2026-12-28"
       ]
     },
     "summaries_library": {
       "value": 610,
-      "as_of": "2026-12-29T22:36:50-06:00",
+      "as_of": "2026-12-28T14:24:46-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 34,
-      "as_of": "2026-12-29T14:17:25-06:00",
+      "value": 28,
+      "as_of": "2026-12-28T12:50:54-06:00",
       "source": "git history of origin/main",
       "window": [
-        "2026-12-23",
-        "2026-12-29"
+        "2026-12-22",
+        "2026-12-28"
       ]
     }
   },
@@ -60,14 +60,14 @@
       "carried_forward": true
     },
     "ditka": {
-      "now": "picked 8 episodes this week. Latent Space: The AI Engineer Podcast leads.",
-      "now_as_of": "2026-12-29T21:29:58-06:00",
+      "now": "picked 9 episodes this week. Latent Space: The AI Engineer Podcast leads.",
+      "now_as_of": "2026-12-27T21:22:48-06:00",
       "now_source": "showrunner_scores.json: episodes published in the 7-day window with publish=true",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "1h ago",
+      "when": "Dec 27",
       "carried_forward": true
     },
     "ric": {
@@ -92,17 +92,17 @@
     },
     "gandolf": {
       "now": "completed daily site sweep.",
-      "now_as_of": "2026-12-29T07:00:00-06:00",
+      "now_as_of": "2026-12-27T07:00:00-06:00",
       "now_source": "editor sweep log: latest daily sweep",
       "template": "second",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 7:00 AM CT",
+      "when": "Dec 27",
       "carried_forward": true
     },
     "redteam": {
-      "now": "scored 6 episodes. 6 matched Ditka.",
+      "now": "scored 10 episodes. 9 matched Ditka.",
       "now_as_of": "2026-12-24T12:54:04-06:00",
       "now_source": "showrunner_scores.json: episodes released in the 7-day window with both a Red Team and a Ditka score; matched = same side of the score >= 50 publish line; time = latest redteam_scored_at",
       "template": "primary",
@@ -112,14 +112,14 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1225.",
-      "now_as_of": "2026-12-29T21:58:32-06:00",
+      "now": "shipped #1211.",
+      "now_as_of": "2026-12-28T12:50:54-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "38m ago"
+      "when": "1h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -136,12 +136,12 @@
       "source": "site/data/podcast_summaries.json",
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
-      "value": 6,
-      "as_of": "2026-12-29T22:36:50-06:00",
+      "value": 8,
+      "as_of": "2026-12-28T14:24:46-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-23",
-        "2026-12-29"
+        "2026-12-22",
+        "2026-12-28"
       ]
     },
     "summaries_library": {
@@ -149,31 +149,31 @@
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
       "value": 610,
-      "as_of": "2026-12-29T22:36:50-06:00",
+      "as_of": "2026-12-28T14:24:46-06:00",
       "status": "fresh"
     },
     "scored_week": {
       "source": "showrunner_scores.json (episode scoring ledger)",
       "method": "scored episodes whose published_at (UTC date) falls in the trailing 7-day window",
       "label": "episodes scored (window)",
-      "value": 16,
-      "as_of": "2026-12-29T21:29:58-06:00",
+      "value": 17,
+      "as_of": "2026-12-27T21:22:48-06:00",
       "status": "carried_forward",
       "window": [
-        "2026-12-23",
-        "2026-12-29"
+        "2026-12-21",
+        "2026-12-27"
       ]
     },
     "publishes_week": {
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 34,
-      "as_of": "2026-12-29T14:17:25-06:00",
+      "value": 28,
+      "as_of": "2026-12-28T12:50:54-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-23",
-        "2026-12-29"
+        "2026-12-22",
+        "2026-12-28"
       ]
     }
   },
