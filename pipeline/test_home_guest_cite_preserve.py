@@ -235,3 +235,81 @@ def test_publish_guard_allows_preserved_cites_without_sidecar(tmp_path):
     }
     ok, reasons = g.run_publish_guard(site, pipe, tmp_path, baselines=baselines)
     assert ok is True, reasons
+
+
+def _summaries(n_true: int, n_false: int = 0, n_null: int = 0):
+    rows = []
+    i = 1
+    for _ in range(n_true):
+        rows.append({"id": i, "episode_title": f"T{i}", "publish": True}); i += 1
+    for _ in range(n_false):
+        rows.append({"id": i, "episode_title": f"F{i}", "publish": False}); i += 1
+    for _ in range(n_null):
+        rows.append({"id": i, "episode_title": f"N{i}"}); i += 1
+    return rows
+
+
+def _guard_site(tmp_path, summaries, baseline_summaries=None):
+    site = tmp_path / "site"
+    pipe = tmp_path / "pipeline"
+    (site / "data").mkdir(parents=True)
+    pipe.mkdir()
+    (pipe / "summary_overrides.json").write_text("{}")
+    (pipe / "guest_overrides.json").write_text("{}")
+    (pipe / "trap_home_override.json").write_text("{}")
+    (site / "data" / "podcast_summaries.json").write_text(json.dumps(summaries), encoding="utf-8")
+    (site / "data" / "data.js").write_text(
+        "const dashboardData = {\n  schemaVersion: 2,\n"
+        '  generatedAt: "2026-12-30T00:00:00",\n'
+        '  priceSnapshot: {"QQQ": {"price": 1}},\n'
+        "  tickerScores: [],\n  archive: {\"insights\": []}\n};\n",
+        encoding="utf-8",
+    )
+    (site / "trap-map.html").write_text(
+        '<details class="ev" id="tsla"></details>'
+        "<script>(function(){function o(){var h=decodeURIComponent((location.hash||'').slice(1));"
+        "if(!h)return;var e=document.getElementById(h);if(e&&e.tagName==='DETAILS'){e.open=true;"
+        "e.scrollIntoView();}}window.addEventListener('hashchange',o);o();})();</script>"
+    )
+    base_text = json.dumps(baseline_summaries if baseline_summaries is not None else summaries)
+    baselines = {
+        "HEAD": {
+            "trap-map.html": (site / "trap-map.html").read_text(encoding="utf-8"),
+            "data/data.js": (site / "data" / "data.js").read_text(encoding="utf-8"),
+            "data/podcast_summaries.json": base_text,
+        }
+    }
+    return site, pipe, baselines
+
+
+def test_publish_guard_blocks_publish_true_wiped_to_zero(tmp_path):
+    site, pipe, baselines = _guard_site(
+        tmp_path,
+        summaries=_summaries(0, n_false=3, n_null=100),
+        baseline_summaries=_summaries(178, n_false=82, n_null=350),
+    )
+    ok, reasons = g.run_publish_guard(site, pipe, tmp_path, baselines=baselines)
+    assert ok is False
+    assert any("publish: true" in r.lower() or "publish true" in r.lower() for r in reasons), reasons
+
+
+def test_publish_guard_blocks_publish_true_drop_over_20pct(tmp_path):
+    # baseline 100 true -> 20% floor is 80; 79 must block
+    site, pipe, baselines = _guard_site(
+        tmp_path,
+        summaries=_summaries(79, n_false=10, n_null=10),
+        baseline_summaries=_summaries(100, n_false=10, n_null=10),
+    )
+    ok, reasons = g.run_publish_guard(site, pipe, tmp_path, baselines=baselines)
+    assert ok is False
+    assert any("publish" in r.lower() and ("20" in r or "drop" in r.lower()) for r in reasons), reasons
+
+
+def test_publish_guard_allows_small_publish_true_drop(tmp_path):
+    site, pipe, baselines = _guard_site(
+        tmp_path,
+        summaries=_summaries(90, n_false=10, n_null=10),
+        baseline_summaries=_summaries(100, n_false=10, n_null=10),
+    )
+    ok, reasons = g.run_publish_guard(site, pipe, tmp_path, baselines=baselines)
+    assert ok is True, reasons
