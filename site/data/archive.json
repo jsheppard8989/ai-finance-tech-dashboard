@@ -176,7 +176,7 @@
         "AAPL"
       ],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-23",
       "archived_date": null,
@@ -24242,8 +24242,8 @@
       "term": "voice",
       "description": "The distinctive quality in writing that lets a reader identify the author quickly from a random page or paragraph. Stern treats it as a key defense against generic AI-generated prose.",
       "first_detected_date": "2026-12-22",
-      "last_mentioned_date": "2026-12-29",
-      "mention_count": 5,
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 6,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Media brands that can preserve recognizable voice may retain trust and pricing power in an AI-heavy environment.",
@@ -24252,8 +24252,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 815,
       "first_detected_speaker": "Jeremy Stern",
-      "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_episode_id": 833,
+      "last_mentioned_speaker": null
     },
     {
       "id": 436,
@@ -24566,8 +24566,8 @@
       "term": "Actors",
       "description": "Apify's term for the tools on its marketplace that agents and developers can use for web data and automation tasks. The term is central to the company's long-tail supply model.",
       "first_detected_date": "2026-12-08",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 13,
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 14,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If the actor marketplace keeps expanding, it supports Apify's distribution moat and usage-based revenue growth.",
@@ -24576,7 +24576,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 769,
       "first_detected_speaker": "Jan \u010curn",
-      "last_mentioned_episode_id": 828,
+      "last_mentioned_episode_id": 833,
       "last_mentioned_speaker": null
     },
     {
@@ -25358,8 +25358,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-29",
-      "mention_count": 119,
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 120,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -25368,8 +25368,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_episode_id": 833,
+      "last_mentioned_speaker": null
     },
     {
       "id": 342,
