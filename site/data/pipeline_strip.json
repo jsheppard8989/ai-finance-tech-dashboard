@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-30T05:27:44-06:00",
+  "generated_at": "2026-12-30T07:05:22-06:00",
   "as_of_date": "2026-12-30",
   "window": {
     "start": "2026-12-24",
@@ -24,7 +24,7 @@
     },
     "summaries_week": {
       "value": 7,
-      "as_of": "2026-12-30T05:27:15-06:00",
+      "as_of": "2026-12-30T07:05:03-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
         "2026-12-24",
@@ -33,12 +33,12 @@
     },
     "summaries_library": {
       "value": 613,
-      "as_of": "2026-12-30T05:27:15-06:00",
+      "as_of": "2026-12-30T07:05:03-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 32,
-      "as_of": "2026-12-29T22:38:37-06:00",
+      "value": 33,
+      "as_of": "2026-12-30T05:30:00-06:00",
       "source": "git history of origin/main",
       "window": [
         "2026-12-24",
@@ -59,14 +59,14 @@
       "carried_forward": true
     },
     "ditka": {
-      "now": "picked 6 episodes this week. Latent Space: The AI Engineer Podcast leads.",
-      "now_as_of": "2026-12-29T21:29:58-06:00",
-      "now_source": "showrunner_scores.json: episodes published in the 7-day window with publish=true",
-      "template": "second",
+      "now": "summarizing Latent Space: The AI Engineer Podcast: The Future of Computing Is a Conversation \u2014 Kwindla Hultman\u2026",
+      "now_as_of": "2026-12-30T05:29:42-06:00",
+      "now_source": "site/data/podcast_summaries.json: newest published summary (id 832); time = first commit on origin/main containing it",
+      "template": "primary",
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 29"
+      "when": "1h ago"
     },
     "ric": {
       "now": "recap for week of Dec 24 is out.",
@@ -110,14 +110,14 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1229.",
-      "now_as_of": "2026-12-30T05:14:54-06:00",
+      "now": "shipped #1230.",
+      "now_as_of": "2026-12-30T05:30:00-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "12m ago"
+      "when": "1h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -135,7 +135,7 @@
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
       "value": 7,
-      "as_of": "2026-12-30T05:27:15-06:00",
+      "as_of": "2026-12-30T07:05:03-06:00",
       "status": "fresh",
       "window": [
         "2026-12-24",
@@ -147,7 +147,7 @@
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
       "value": 613,
-      "as_of": "2026-12-30T05:27:15-06:00",
+      "as_of": "2026-12-30T07:05:03-06:00",
       "status": "fresh"
     },
     "scored_week": {
@@ -166,8 +166,8 @@
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 32,
-      "as_of": "2026-12-29T22:38:37-06:00",
+      "value": 33,
+      "as_of": "2026-12-30T05:30:00-06:00",
       "status": "fresh",
       "window": [
         "2026-12-24",
