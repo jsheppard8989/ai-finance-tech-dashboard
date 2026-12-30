@@ -48,7 +48,14 @@ origin/main, i.e. what is live):
      quotes and all other copy stay strict.
   5. data.js generatedAt present and non-empty.
   6. data.js priceSnapshot present and non-empty.
-  7. Staleness (check_staleness, Oct 15 2026; warn-only, prints
+  7. Homepage guest cites (Dec 30 2026): when pundit_appearances.json is
+     missing, home_data.js must not drop below the committed cited-card
+     count (and must not wipe to 0 while the baseline still had cites).
+  8. podcast_summaries.json publish:true count (Dec 30 2026): must not drop
+     to 0, or by more than PUBLISH_TRUE_DROP_MAX_FRAC (20%) versus the
+     committed baseline. Catches failed-closed Ditka/stale-scores exports
+     that strip publish flags (as #1217 / #1191 did).
+  9. Staleness (check_staleness, Oct 15 2026; warn-only, prints
      "WARN publish guard staleness: ..."):
        a. debate contract: friday_iso > 7 days old and NOT resolved. A
           resolved last contract (resolution_status yes/no/void/resolved, or
@@ -60,7 +67,7 @@ origin/main, i.e. what is live):
           ignored. Warn-only.
        c. signed % moves on live surfaces with no date/period nearby.
           Warn-only.
-  8. Red Team process fixes (process_checks.py, Oct 16 2026; prints
+  10. Red Team process fixes (process_checks.py, Oct 16 2026; prints
      "WARN publish guard process: ..." and logs JSON to
      $PUBLISH_GUARD_LOG_DIR or ~/.cache/publish_guard): wrong-if lint (a),
      derived-figure map site/data/derived_figures.json (b), ungraded items (c),
@@ -583,6 +590,124 @@ def check_data(site: Path) -> list[str]:
     return reasons
 
 
+def _count_cited_home_pundits(home: dict | None) -> int:
+    if not isinstance(home, dict):
+        return 0
+    n = 0
+    for p in home.get("pundits") or []:
+        if isinstance(p, dict) and str(p.get("last_main_idea") or "").strip():
+            n += 1
+    return n
+
+
+def _sidecar_present(site: Path) -> bool:
+    path = site / "data" / "pundit_appearances.json"
+    if not path.is_file():
+        return False
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    return isinstance(data, dict) and bool(data)
+
+
+def check_home_guest_cites(site: Path, baselines: dict[str, dict[str, str]]) -> list[str]:
+    """Block silent homepage guest-cite wipes when the appearances sidecar is absent.
+
+    pundit_appearances.json is gitignored and often missing on automated export hosts.
+    Without it, home_bundle would clear every card's last_main_idea. Refuse to publish
+    when the candidate home_data.js drops to 0 cites, or below the committed count,
+    while that sidecar is missing.
+    """
+    home_path = site / "data" / "home_data.js"
+    if not home_path.is_file():
+        return []
+    try:
+        home = parse_data_js(home_path.read_text(encoding="utf-8"))
+    except Exception as e:
+        return [f"home_data.js unreadable for guest-cite guard: {e}"]
+    cited = _count_cited_home_pundits(home)
+    if _sidecar_present(site):
+        return []
+
+    baseline_cited = 0
+    for files in (baselines or {}).values():
+        text = (files or {}).get("data/home_data.js")
+        if not text:
+            continue
+        try:
+            baseline_cited = max(baseline_cited, _count_cited_home_pundits(parse_data_js(text)))
+        except Exception:
+            continue
+
+    if cited == 0 and baseline_cited > 0:
+        return [
+            f"homepage guest cites wiped: home_data.js has 0 cited cards "
+            f"(baseline had {baseline_cited}) and pundit_appearances.json is missing"
+        ]
+    if baseline_cited > 0 and cited < baseline_cited:
+        return [
+            f"homepage guest cites dropped: home_data.js has {cited} cited cards "
+            f"(baseline had {baseline_cited}) and pundit_appearances.json is missing"
+        ]
+    return []
+
+
+# Max fractional drop of publish:true rows vs committed baseline before we refuse
+# to ship (Dec 30 2026; #1217 / #1191 stripped nearly all flags on a failed-closed export).
+PUBLISH_TRUE_DROP_MAX_FRAC = 0.20
+
+
+def _count_publish_true(rows) -> int:
+    if not isinstance(rows, list):
+        return 0
+    return sum(1 for s in rows if isinstance(s, dict) and s.get("publish") is True)
+
+
+def check_publish_flags(site: Path, baselines: dict[str, dict[str, str]]) -> list[str]:
+    """Block exports that wipe or massively drop podcast_summaries publish:true flags.
+
+    A stale/missing Ditka scores file fails the gate closed and has twice shipped
+    podcast_summaries.json with 0 publish:true (keeping a handful of false). Refuse
+    that shape versus the committed baseline.
+    """
+    path = site / "data" / "podcast_summaries.json"
+    if not path.is_file():
+        return []
+    try:
+        rows = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as e:
+        return [f"podcast_summaries.json unreadable for publish-flag guard: {e}"]
+    if not isinstance(rows, list):
+        return ["podcast_summaries.json is not a list"]
+    cur = _count_publish_true(rows)
+
+    baseline = 0
+    for files in (baselines or {}).values():
+        text = (files or {}).get("data/podcast_summaries.json")
+        if not text:
+            continue
+        try:
+            base_rows = json.loads(text)
+        except Exception:
+            continue
+        baseline = max(baseline, _count_publish_true(base_rows))
+
+    if cur == 0 and baseline > 0:
+        return [
+            f"publish: true wiped: podcast_summaries.json has 0 publish:true "
+            f"(baseline had {baseline})"
+        ]
+    if baseline > 0 and cur < baseline * (1.0 - PUBLISH_TRUE_DROP_MAX_FRAC):
+        pct = 100.0 * (1.0 - cur / baseline)
+        return [
+            f"publish: true dropped {pct:.0f}%: podcast_summaries.json has {cur} "
+            f"publish:true (baseline had {baseline}; max drop "
+            f"{PUBLISH_TRUE_DROP_MAX_FRAC:.0%})"
+        ]
+    return []
+
+
 def load_baselines(repo: Path, site_rel: str = "site", refs: Iterable[str] = BASELINE_REFS) -> dict[str, dict[str, str]]:
     out: dict[str, dict[str, str]] = {}
     for ref in refs:
@@ -592,7 +717,7 @@ def load_baselines(repo: Path, site_rel: str = "site", refs: Iterable[str] = BAS
         # Trap Map retired 2026-10-22: keep the baseline for other checks even without it.
         files = {"trap-map.html": page} if page is not None else {}
         for name in _git_ls(repo, ref, f"{site_rel}/data"):
-            if name == "data.js" or name.endswith(".json"):
+            if name in ("data.js", "home_data.js") or name.endswith(".json"):
                 t = _git_show(repo, ref, f"{site_rel}/data/{name}")
                 if t is not None:
                     files[f"data/{name}"] = t
@@ -630,6 +755,14 @@ def run_publish_guard(site: Path, pipeline: Path | None = None, repo: Path | Non
     for w in LAST_STYLE_WARNINGS:
         print(f"{WARN_STYLE}: {w} (podcast export, not blocking; "
               "no-'bet' rule still applies to original research)")
+    try:
+        reasons += check_home_guest_cites(site, baselines)
+    except Exception as e:
+        reasons.append(f"check_home_guest_cites crashed: {e}")
+    try:
+        reasons += check_publish_flags(site, baselines)
+    except Exception as e:
+        reasons.append(f"check_publish_flags crashed: {e}")
     try:
         stale_block, stale_warn = check_staleness(site, today)
         reasons += stale_block

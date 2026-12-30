@@ -29,6 +29,19 @@ HOME_CARDS = 12
 # Hard cap; test_home_bundle.py and publish_site.validate_site_bundle enforce it.
 MAX_HOME_BUNDLE_BYTES = 400_000
 
+# Homepage guest-card cite fields (must match guest_cite_publish_filter._CITE_FIELDS).
+# When pundit_appearances.json is missing, these are preserved from the prior home_data.js
+# so an automated export cannot silently wipe committed cites.
+HOME_GUEST_CITE_FIELDS = (
+    "last_episode_title",
+    "last_podcast_name",
+    "last_episode_date",
+    "last_proof_cite",
+    "last_proof_snippet",
+    "last_main_idea",
+    "supporting_takeaway",
+)
+
 KEY_ORDER = (
     "schemaVersion", "generatedAt", "chartsVersion", "homeBundle", "priceSnapshot", "tickerScores",
     "mainContent", "deepDives", "suggestedTerms", "podcastGuests", "pundits", "portfolio",
@@ -69,9 +82,62 @@ def _attach_appearance_episodes(pundits: list, appearance_by_id: dict | None) ->
     return out
 
 
+def sidecar_usable(appearance_by_id: dict | None) -> bool:
+    """True when pundit_appearances.json (or an in-memory stand-in) has rows to filter on."""
+    return isinstance(appearance_by_id, dict) and bool(appearance_by_id)
+
+
+def count_cited_home_pundits(pundits: list | None) -> int:
+    n = 0
+    for p in pundits or []:
+        if isinstance(p, dict) and str(p.get("last_main_idea") or "").strip():
+            n += 1
+    return n
+
+
+def _load_prior_home_pundits(path: Path | None) -> list | None:
+    if path is None or not path.is_file():
+        return None
+    try:
+        data = parse_dashboard_js(path.read_text(encoding="utf-8"))
+    except Exception:
+        return None
+    pundits = data.get("pundits")
+    return pundits if isinstance(pundits, list) else None
+
+
+def preserve_home_guest_cites(home_pundits: list, prior_pundits: list | None) -> list:
+    """Copy cite fields from a prior home_data.js slice onto the new card list by id.
+
+    Card list/order/scores stay on home_pundits; only HOME_GUEST_CITE_FIELDS are restored.
+    Cards with no prior row (new ids) keep whatever the filter produced.
+    """
+    if not prior_pundits:
+        return list(home_pundits)
+    prior_by_id: dict[str, dict] = {}
+    for p in prior_pundits:
+        if isinstance(p, dict) and p.get("id") is not None:
+            prior_by_id[str(p["id"])] = p
+    out = []
+    for p in home_pundits:
+        if not isinstance(p, dict):
+            out.append(p)
+            continue
+        row = dict(p)
+        prior = prior_by_id.get(str(row.get("id")))
+        if prior is not None:
+            for field in HOME_GUEST_CITE_FIELDS:
+                if field in prior:
+                    row[field] = prior.get(field)
+        out.append(row)
+    return out
+
+
 def build_home_bundle(data: dict, *, site_data_dir: Path | None = None,
                       summaries: list | None = None,
-                      appearance_by_id: dict | None = None) -> dict:
+                      appearance_by_id: dict | None = None,
+                      prior_home_pundits: list | None = None,
+                      warn: bool = True) -> dict:
     """Return the homepage subset of a full dashboardData dict.
 
     Homepage pundit cards cite only publish=true speaking appearances (see
@@ -79,6 +145,10 @@ def build_home_bundle(data: dict, *, site_data_dir: Path | None = None,
 
     When site_data_dir is set and appearance_by_id is omitted, loads
     pundit_appearances.json the same way write_home_bundle / real export does.
+
+    If that sidecar is missing/empty, cite fields are preserved from the prior
+    home_data.js (prior_home_pundits or site_data_dir/home_data.js) so an
+    automated export cannot silently clear committed guest cites.
     """
     data_dir = Path(site_data_dir) if site_data_dir is not None else None
     if summaries is None and data_dir is not None:
@@ -108,6 +178,20 @@ def build_home_bundle(data: dict, *, site_data_dir: Path | None = None,
             dashboard_data=data,
             site_data_dir=site_data_dir,
         )
+        if not sidecar_usable(appearance_by_id):
+            prior = prior_home_pundits
+            if prior is None and data_dir is not None:
+                prior = _load_prior_home_pundits(data_dir / "home_data.js")
+            prior_cited = count_cited_home_pundits(prior)
+            if warn:
+                print(
+                    "WARN home_bundle: pundit_appearances.json missing or empty; "
+                    "preserving guest cite fields from committed home_data.js "
+                    f"(prior cited cards: {prior_cited}). "
+                    "Re-run a full DB export so the sidecar can refresh cites."
+                )
+            if prior:
+                home_pundits = preserve_home_guest_cites(home_pundits, prior)
     return {
         "schemaVersion": data.get("schemaVersion", 2),
         "generatedAt": data.get("generatedAt") or "",
@@ -158,11 +242,16 @@ def write_home_bundle(data: dict, out_path: Path, *, site_data_dir: Path | None 
         summaries = _load_json_if_present(data_dir / "podcast_summaries.json")
     if appearance_by_id is None:
         appearance_by_id = _load_json_if_present(data_dir / "pundit_appearances.json")
+    # Load prior cites BEFORE overwriting out_path (same path on real export).
+    prior_home_pundits = _load_prior_home_pundits(out_path)
+    if prior_home_pundits is None and data_dir != out_path.parent:
+        prior_home_pundits = _load_prior_home_pundits(data_dir / "home_data.js")
     js = render_home_js(build_home_bundle(
         data,
         site_data_dir=data_dir,
         summaries=summaries if isinstance(summaries, list) else None,
         appearance_by_id=appearance_by_id if isinstance(appearance_by_id, dict) else None,
+        prior_home_pundits=prior_home_pundits,
     ))
     size = len(js.encode("utf-8"))
     if size > MAX_HOME_BUNDLE_BYTES:

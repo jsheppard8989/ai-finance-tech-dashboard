@@ -14,9 +14,9 @@
     "applies_to": "every show except Moonshots and any episode featuring Lyn Alden, which are never blocked (Jared, 2026-12-17 1:10 PM CT)",
     "score_source": "score, insight_marks, publish, publish_block_reason and top_pick use Red Team 2.0's score and marks when present, else Ditka's (gate_score_source). total_score and ditka_score are Ditka's score."
   },
-  "exported_at": "2026-12-25T21:22:26-06:00",
+  "exported_at": "2026-12-29T21:29:58-06:00",
   "source": "/workspace/cos/showrunner/ledger.db",
-  "episode_count": 236,
+  "episode_count": 244,
   "episodes": [
     {
       "guid": "017e25c6-d8aa-11f1-8784-4f489f5233d2",
@@ -910,6 +910,39 @@
       ]
     },
     {
+      "guid": "01a2998b-bd11-7040-aaf7-4217ccff715f",
+      "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2998b-bd11-710e-ab3f-383c11dfe75a/01a2b4b2-426a-711f-aabc-b571a667791d.mp3",
+      "feed_name": "Latent Space: The AI Engineer Podcast",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "published_at": "2026-12-26T23:44:20+00:00",
+      "total_score": 61.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-26_evening",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 2,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 61.0,
+      "redteam_score": null,
+      "redteam_insight_marks": null,
+      "redteam_scored_at": null,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 61.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ]
+    },
+    {
       "guid": "01a2a96e-0c78-73ba-b8ea-09837f002c14",
       "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89/01a2a96e-0e36-70dd-b626-8d8d70923380.mp3",
       "feed_name": "Latent Space: The AI Engineer Podcast",
@@ -925,8 +958,8 @@
         "practitioner_firsthand"
       ],
       "insight_mark_count": 2,
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "show_cap",
       "top_pick": false,
       "week_ct": "2026-12-21",
       "replay_status": "clear",
@@ -940,6 +973,41 @@
       "ditka_insight_marks": [
         "original_data",
         "practitioner_firsthand"
+      ]
+    },
+    {
+      "guid": "01a2c1c0-c9e7-7d68-8ce3-961d751cd86e",
+      "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c1c0-c9e7-7c18-9c91-2cc637efba91/01a2c3c7-787a-7707-9009-8a7db049e245.mp3",
+      "feed_name": "Latent Space: The AI Engineer Podcast",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "published_at": "2026-12-29T21:57:06+00:00",
+      "total_score": 52.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-29_evening",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "insight_mark_count": 3,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-28",
+      "replay_status": "clear",
+      "ditka_score": 52.0,
+      "redteam_score": null,
+      "redteam_insight_marks": null,
+      "redteam_scored_at": null,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 52.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
       ]
     },
     {
@@ -1192,6 +1260,41 @@
       "score": 24.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
+      ]
+    },
+    {
+      "guid": "0e21db18-0228-11f2-8b4c-1f628c4d330f",
+      "url": "https://traffic.megaphone.fm/EWWMN1993499878.mp3",
+      "feed_name": "Monetary Matters with Jack Farley",
+      "title": "The AI Boom Will End in Tears (Just Not in 2027) | Luca Paolini | Pictet Asset Management",
+      "published_at": "2026-12-29T14:00:00+00:00",
+      "total_score": 64.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-29_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "insight_mark_count": 3,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-28",
+      "replay_status": "clear",
+      "ditka_score": 64.0,
+      "redteam_score": null,
+      "redteam_insight_marks": null,
+      "redteam_scored_at": null,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 64.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
       ]
     },
     {
@@ -1621,6 +1724,37 @@
       "score_delta": null,
       "score": 46.0,
       "ditka_insight_marks": []
+    },
+    {
+      "guid": "221625aa-f7e9-11f1-b6a8-ef91c7655e98",
+      "url": "https://traffic.megaphone.fm/DVVTS6696386490.mp3",
+      "feed_name": "Moonshots with Peter Diamandis",
+      "title": "Holiday Special: Answering the Hardest Questions We've Ever Asked | EP #324",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "total_score": 23.0,
+      "decision": "SKIP",
+      "published_summary_id": null,
+      "run_date": "2026-12-28_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "dated_testable_claim"
+      ],
+      "insight_mark_count": 1,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "week_ct": "2026-12-28",
+      "replay_status": "clear",
+      "ditka_score": 23.0,
+      "redteam_score": null,
+      "redteam_insight_marks": null,
+      "redteam_scored_at": null,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 23.0,
+      "ditka_insight_marks": [
+        "dated_testable_claim"
+      ]
     },
     {
       "guid": "22b845c5-e5be-4dd1-b4dd-7f3843120d12",
@@ -2522,6 +2656,33 @@
       "gate_score_source": "redteam",
       "score_delta": 10.0,
       "score": 45.0,
+      "ditka_insight_marks": []
+    },
+    {
+      "guid": "494794a3-ab09-4894-850a-f7a611705be6",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/9604bbcf-7c71-4ab5-8e4a-ed92628d1101/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=9604bbcf-7c71-4ab5-8e4a-ed92628d1101&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
+      "published_at": "2026-12-28T11:00:00+00:00",
+      "total_score": 23.0,
+      "decision": "SKIP",
+      "published_summary_id": null,
+      "run_date": "2026-12-28_midday",
+      "is_replay": true,
+      "insight_marks": [],
+      "insight_mark_count": 0,
+      "publish": false,
+      "publish_block_reason": "replay",
+      "top_pick": false,
+      "week_ct": "2026-12-28",
+      "replay_status": "replay",
+      "ditka_score": 23.0,
+      "redteam_score": null,
+      "redteam_insight_marks": null,
+      "redteam_scored_at": null,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 23.0,
       "ditka_insight_marks": []
     },
     {
@@ -4193,6 +4354,39 @@
       ]
     },
     {
+      "guid": "87c2503a-0230-11f2-b3f9-7bf1cfb1de7e",
+      "url": "https://traffic.megaphone.fm/EWWMN7047694300.mp3",
+      "feed_name": "Monetary Matters with Jack Farley",
+      "title": "16 Trades For 2027 Beyond AI (From Stockpicking Team up 109%) | Aurelion Research’s Léo-Pierre Trudel",
+      "published_at": "2026-12-27T20:03:00+00:00",
+      "total_score": 45.0,
+      "decision": "DEFER",
+      "published_summary_id": null,
+      "run_date": "2026-12-27_evening",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "insight_mark_count": 2,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
+      "top_pick": false,
+      "week_ct": "2026-12-21",
+      "replay_status": "clear",
+      "ditka_score": 45.0,
+      "redteam_score": null,
+      "redteam_insight_marks": null,
+      "redteam_scored_at": null,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 45.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ]
+    },
+    {
       "guid": "87f8e24a-476f-4565-88fb-9e5ee7549ece",
       "url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/allinchamathjason/ALLIN-E298_Ch.mp3?dest-id=1928300",
       "feed_name": "All-In with Chamath, Jason, Sacks & Friedberg",
@@ -4863,6 +5057,39 @@
       "score_delta": 19.0,
       "score": 46.0,
       "ditka_insight_marks": []
+    },
+    {
+      "guid": "a440bd1c-0322-11f2-adeb-6f901846dd1b",
+      "url": "https://traffic.megaphone.fm/CLS5739266872.mp3",
+      "feed_name": "Invest Like the Best with Patrick O'Shaughnessy",
+      "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+      "published_at": "2026-12-29T13:00:00+00:00",
+      "total_score": 38.0,
+      "decision": "DEFER",
+      "published_summary_id": null,
+      "run_date": "2026-12-29_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "insight_mark_count": 2,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
+      "top_pick": false,
+      "week_ct": "2026-12-28",
+      "replay_status": "clear",
+      "ditka_score": 38.0,
+      "redteam_score": null,
+      "redteam_insight_marks": null,
+      "redteam_scored_at": null,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 38.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ]
     },
     {
       "guid": "a55f89dc-2c19-4c60-ba54-393cc737b568",
@@ -5707,6 +5934,33 @@
       "gate_score_source": "ditka",
       "score_delta": null,
       "score": 54.0,
+      "ditka_insight_marks": []
+    },
+    {
+      "guid": "d11eab0d-1d14-4dfa-9bbd-76e68e8d6741",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/517cea1e-8490-451b-b281-6a6e46982ecd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=517cea1e-8490-451b-b281-6a6e46982ecd&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "REPLAY: Designing a Culture of Reinvention [2020]",
+      "published_at": "2026-12-29T11:00:00+00:00",
+      "total_score": 14.0,
+      "decision": "SKIP",
+      "published_summary_id": null,
+      "run_date": "2026-12-29_midday",
+      "is_replay": true,
+      "insight_marks": [],
+      "insight_mark_count": 0,
+      "publish": false,
+      "publish_block_reason": "replay",
+      "top_pick": false,
+      "week_ct": "2026-12-28",
+      "replay_status": "replay",
+      "ditka_score": 14.0,
+      "redteam_score": null,
+      "redteam_insight_marks": null,
+      "redteam_scored_at": null,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 14.0,
       "ditka_insight_marks": []
     },
     {
