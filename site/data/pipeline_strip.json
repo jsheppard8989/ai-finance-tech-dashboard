@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-30T05:14:48-06:00",
+  "generated_at": "2026-12-30T05:27:44-06:00",
   "as_of_date": "2026-12-30",
   "window": {
     "start": "2026-12-24",
@@ -23,8 +23,8 @@
       ]
     },
     "summaries_week": {
-      "value": 4,
-      "as_of": "2026-12-28T14:24:46-06:00",
+      "value": 7,
+      "as_of": "2026-12-30T05:27:15-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
         "2026-12-24",
@@ -32,8 +32,8 @@
       ]
     },
     "summaries_library": {
-      "value": 610,
-      "as_of": "2026-12-28T14:24:46-06:00",
+      "value": 613,
+      "as_of": "2026-12-30T05:27:15-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
@@ -110,14 +110,14 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1228.",
-      "now_as_of": "2026-12-29T23:54:45-06:00",
+      "now": "shipped #1229.",
+      "now_as_of": "2026-12-30T05:14:54-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "5h ago"
+      "when": "12m ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -134,8 +134,8 @@
       "source": "site/data/podcast_summaries.json",
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
-      "value": 4,
-      "as_of": "2026-12-28T14:24:46-06:00",
+      "value": 7,
+      "as_of": "2026-12-30T05:27:15-06:00",
       "status": "fresh",
       "window": [
         "2026-12-24",
@@ -146,8 +146,8 @@
       "source": "site/data/podcast_summaries.json",
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
-      "value": 610,
-      "as_of": "2026-12-28T14:24:46-06:00",
+      "value": 613,
+      "as_of": "2026-12-30T05:27:15-06:00",
       "status": "fresh"
     },
     "scored_week": {
