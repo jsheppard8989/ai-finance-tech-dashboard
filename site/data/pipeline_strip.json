@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-30T15:10:40-06:00",
+  "generated_at": "2026-12-30T19:44:17-06:00",
   "as_of_date": "2026-12-30",
   "window": {
     "start": "2026-12-24",
@@ -110,14 +110,14 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1233.",
-      "now_as_of": "2026-12-30T14:00:55-06:00",
+      "now": "shipped #1234.",
+      "now_as_of": "2026-12-30T15:10:47-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "1h ago"
+      "when": "4h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
