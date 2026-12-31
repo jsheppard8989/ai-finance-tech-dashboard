@@ -892,6 +892,9 @@ def fail_closed(summaries=None, archive=None, main_content=None, deepdives=None,
     import dropped_shows
     dropped_shows.apply_dropped_shows(summaries=summaries, archive=archive,
                                       main_content=main_content, deepdives=deepdives, log=log)
+    import publish_pins
+    publish_pins.apply_publish_pins(summaries=summaries, archive=archive,
+                                    main_content=main_content, deepdives=deepdives, log=log)
 
     stats = {
         "fail_closed": True,
@@ -1005,6 +1008,13 @@ def apply_publish_gate(
         dropped_marked = dropped_shows.mark_verdicts(verdicts)
         dropped_shows.apply_dropped_shows(summaries=summaries, archive=archive,
                                           main_content=main_content, deepdives=deepdives, log=log)
+        # Publish pins (Dec 31 2026): restore exact recorded publish fields after
+        # scores + dropped-shows. Used for older ChinaTalk 720/731 so a scores
+        # refresh cannot newly clear it (without forcing show_dropped).
+        import publish_pins
+        pinned_marked = publish_pins.mark_verdicts(verdicts)
+        publish_pins.apply_publish_pins(summaries=summaries, archive=archive,
+                                        main_content=main_content, deepdives=deepdives, log=log)
 
         home = None
         if isinstance(main_content, dict) and isinstance(main_content.get("insights"), list):
@@ -1015,6 +1025,7 @@ def apply_publish_gate(
         stats["held_new_episode_ids"] = sorted(held)
         stats["never_block_episode_ids"] = sorted(eid for eid, v in verdicts.items() if v.never_block)
         stats["dropped_show_episode_ids"] = sorted(dropped_marked)
+        stats["publish_pin_episode_ids"] = sorted(pinned_marked)
         stats["archive_only_episode_ids"] = sorted(
             eid for eid, v in verdicts.items() if v.previously_published and not v.cleared)
         if home:

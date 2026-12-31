@@ -1133,6 +1133,9 @@ def export_website_data():
     # episodes at publish false in podcast_summaries.json and archive.json.
     import dropped_shows
     dropped_shows.apply_dropped_shows_to_files(site_dir)
+    # Publish pins: restore recorded publish fields after scores + dropped-shows.
+    import publish_pins
+    publish_pins.apply_publish_pins_to_files(site_dir)
 
     # Main-page section counts (same content that feeds the three dashboard sections)
     main_content = db.get_main_page_content()
@@ -2187,6 +2190,9 @@ def generate_website_js():
     import dropped_shows
     dropped_shows.apply_dropped_shows(archive=archive, main_content=main_content,
                                       deepdives=deepdives)
+    import publish_pins
+    publish_pins.apply_publish_pins(archive=archive, main_content=main_content,
+                                    deepdives=deepdives)
 
     _apply_term_overrides(suggested_terms, [r for r in _load_override_rules().get("terms", [])
                                             if r.get("scope", "suggested") == "suggested"])

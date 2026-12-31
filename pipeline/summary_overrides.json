@@ -12513,5 +12513,26 @@
       "old": "Exit the basket if HIMS Q3 subscribers come in below Q2's 2.891 million (Hims & Hers Q3 report, expected Nov 9) or the basket index closes below 90.",
       "new": "Hims & Hers Q3 report, Nov 9: 2.788M subscribers, below 2.891M; basket closed"
     }
+  ],
+  "publish_pins": [
+    {
+      "podcast_episode_id": 720,
+      "insight_id": 731,
+      "episode_title": "Emergency Pod: Jensen Back",
+      "source_name": "ChinaTalk",
+      "_note": "Dec 31 2026: Jared dropped ChinaTalk on Dec 17; on Dec 23 he said to leave older ChinaTalk episodes as they are. New Showrunner scores (2026-12-30) clear ChinaTalk 720 / archive insight 731 to publish=true (score 56). Pin restores today's committed archive.json shape (no publish-related fields) after the Ditka gate. Do NOT add to dropped_shows.json — that would force publish=false / show_dropped and rewrite anything already live. Matching is by podcast_episode_id + insight_id + title/source; podcast summaries match only by podcast_episode_id so unrelated a16z summary id 731 is untouched.",
+      "remove_keys": [
+        "publish",
+        "publish_block_reason",
+        "top_pick",
+        "score",
+        "ditka_score",
+        "redteam_score",
+        "gate_score_source",
+        "is_top_pick",
+        "ditka_replay"
+      ]
+    }
   ]
 }
+
