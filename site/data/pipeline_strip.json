@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-31T05:19:35-06:00",
+  "generated_at": "2026-12-31T07:00:18-06:00",
   "as_of_date": "2026-12-31",
   "window": {
     "start": "2026-12-25",
@@ -24,7 +24,7 @@
     },
     "summaries_week": {
       "value": 5,
-      "as_of": "2026-12-31T05:19:06-06:00",
+      "as_of": "2026-12-31T06:59:59-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
         "2026-12-25",
@@ -33,12 +33,12 @@
     },
     "summaries_library": {
       "value": 614,
-      "as_of": "2026-12-31T05:19:06-06:00",
+      "as_of": "2026-12-31T06:59:59-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 32,
-      "as_of": "2026-12-31T00:00:28-06:00",
+      "value": 33,
+      "as_of": "2026-12-31T05:21:46-06:00",
       "source": "git history of origin/main",
       "window": [
         "2026-12-25",
@@ -66,7 +66,7 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "5h ago"
+      "when": "today 12:00 AM CT"
     },
     "ric": {
       "now": "recap for week of Dec 24 is out.",
@@ -110,14 +110,14 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1240.",
-      "now_as_of": "2026-12-31T00:00:28-06:00",
+      "now": "shipped #1241.",
+      "now_as_of": "2026-12-31T05:21:46-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "5h ago"
+      "when": "1h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -135,7 +135,7 @@
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
       "value": 5,
-      "as_of": "2026-12-31T05:19:06-06:00",
+      "as_of": "2026-12-31T06:59:59-06:00",
       "status": "fresh",
       "window": [
         "2026-12-25",
@@ -147,7 +147,7 @@
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
       "value": 614,
-      "as_of": "2026-12-31T05:19:06-06:00",
+      "as_of": "2026-12-31T06:59:59-06:00",
       "status": "fresh"
     },
     "scored_week": {
@@ -166,8 +166,8 @@
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 32,
-      "as_of": "2026-12-31T00:00:28-06:00",
+      "value": 33,
+      "as_of": "2026-12-31T05:21:46-06:00",
       "status": "fresh",
       "window": [
         "2026-12-25",

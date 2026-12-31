@@ -1,6 +1,37 @@
 {
   "insights": [
     {
+      "id": 847,
+      "title": "REPLAY: Making Culture, Making Influence: Dapper Dan [2019]",
+      "source_type": "podcast",
+      "source_name": "The a16z Show",
+      "source_date": "2026-12-31",
+      "summary": "Daniel Day says his fashion approach came from studying and translating the culture around him, not from starting with abstract design. He describes reading customers, symbols, and textile-printing methods so he could turn luxury branding into something his Harlem market wanted, and he says that approach became \"Logo Mania.\" He frames that as an innovation later copied or absorbed by luxury houses.\n\nHe also describes rebuilding his business after major setbacks. Day says he had to start over after legal trouble, violence, and financial disruption, but he kept operating, scaling from street-level selling to a larger production footprint with workers, factories, and weekly payroll. He gives numbers like $12,000 a week and later $48,000 a month, and he says he still kept paying $50,000 during a period when he was laid up after being shot.\n\nDay argues that culture and commerce are inseparable, especially once hip-hop created a bigger platform. He says major brands and celebrities became part of the feedback loop, with Gucci eventually partnering with him and offering a broader arrangement, while he says Louis Vuitton and Supreme also reflected the influence of his earlier ideas. His broader point is that minority and indigenous participation is necessary for corporations that want to work inside cultural markets without losing legitimacy.\n\nThe episode is largely a memoir-style account, so many of the claims are Day's own retrospective narrative. The central disagreement is not between speakers but between Day's account of cultural origin and the implied mainstream fashion history he says followed after him.",
+      "key_takeaway": "Daniel Day argues that direct community-driven design and logo-led streetwear created a market luxury brands later had to follow.",
+      "tickers_mentioned": [],
+      "sentiment": "neutral",
+      "display_on_main": 0,
+      "display_order": 0,
+      "added_date": "2026-12-31",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 836,
+      "notable_quotes": [
+        {
+          "speaker": "Daniel Day",
+          "quote": "My approach to fashion is like you see designers, they come from their ideas. And that's good. They approach it like they're painting a canvas. And that's good, you know, because that doesn't input, but what I've always done was to embrace the culture and translate the culture."
+        },
+        {
+          "speaker": "Daniel Day",
+          "quote": "I used to study the symbols and stuff, and I figured out the science behind textile printing and all that, yeah, I say, if I could take them symbols and make them look like that bag, yeah, and have them walking around looking like luggage."
+        },
+        {
+          "speaker": "Daniel Day",
+          "quote": "So, what I did with the symbols is to create this new idea, which they named after me, which is called Logo Mania."
+        }
+      ]
+    },
+    {
       "id": 844,
       "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
       "source_type": "podcast",
@@ -24302,8 +24333,8 @@
       "term": "voice",
       "description": "The distinctive quality in writing that lets a reader identify the author quickly from a random page or paragraph. Stern treats it as a key defense against generic AI-generated prose.",
       "first_detected_date": "2026-12-22",
-      "last_mentioned_date": "2026-12-30",
-      "mention_count": 8,
+      "last_mentioned_date": "2026-12-31",
+      "mention_count": 10,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Media brands that can preserve recognizable voice may retain trust and pricing power in an AI-heavy environment.",
@@ -24312,8 +24343,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 815,
       "first_detected_speaker": "Jeremy Stern",
-      "last_mentioned_episode_id": 835,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 837,
+      "last_mentioned_speaker": "Vincent Deluard"
     },
     {
       "id": 436,
@@ -25076,8 +25107,8 @@
       "term": "air pocket",
       "description": "A period of weaker-than-expected demand growth. Tay uses it for the possibility that enterprise AI spend growth may fall short around 2027.",
       "first_detected_date": "2026-11-25",
-      "last_mentioned_date": "2026-12-15",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-31",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "A 2027 air pocket would mean current market expectations could still be too high, creating valuation risk for AI beneficiaries.",
@@ -25086,8 +25117,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 730,
       "first_detected_speaker": "Kenneth Tay",
-      "last_mentioned_episode_id": 790,
-      "last_mentioned_speaker": "Todd Combs"
+      "last_mentioned_episode_id": 837,
+      "last_mentioned_speaker": "Vincent Deluard"
     },
     {
       "id": 381,
@@ -25274,8 +25305,8 @@
       "term": "export controls",
       "description": "Government restrictions on the transfer of advanced technology, especially chips and related hardware, to China. Carson Block argues they are strategically important and should be enforced more aggressively.",
       "first_detected_date": "2026-11-22",
-      "last_mentioned_date": "2026-12-19",
-      "mention_count": 8,
+      "last_mentioned_date": "2026-12-31",
+      "mention_count": 9,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Tighter enforcement could limit China\u2019s access to advanced AI hardware and change supply-chain economics for chip companies.",
@@ -25284,8 +25315,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 716,
       "first_detected_speaker": "Carson Block",
-      "last_mentioned_episode_id": 806,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 837,
+      "last_mentioned_speaker": "Vincent Deluard"
     },
     {
       "id": 374,
@@ -25418,8 +25449,8 @@
       "term": "Second",
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
-      "last_mentioned_date": "2026-12-30",
-      "mention_count": 122,
+      "last_mentioned_date": "2026-12-31",
+      "mention_count": 124,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -25428,8 +25459,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 835,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 837,
+      "last_mentioned_speaker": "Vincent Deluard"
     },
     {
       "id": 342,
@@ -26190,20 +26221,38 @@
     {
       "id": 378,
       "term": "Fed put",
-      "description": "The market belief that the Federal Reserve will ease policy to support asset prices during stress. Deluard argues this protection is largely unavailable because inflation remains too sticky.",
+      "description": "The expectation that the Federal Reserve will step in to support markets when assets fall. Deluard says that backstop is absent this time.",
       "first_detected_date": "2026-10-27",
-      "last_mentioned_date": "2026-12-03",
-      "mention_count": 2,
+      "last_mentioned_date": "2026-12-31",
+      "mention_count": 3,
       "source_podcasts": null,
       "status": "active",
-      "investment_implications": "If the Fed cannot quickly ease, equities have less downside support and bonds may trade more on liquidity than policy rescue.",
+      "investment_implications": "Without a Fed put, equity downside and funding stress can persist longer, which supports defensive positioning.",
       "display_on_main": 0,
       "archived_date": null,
       "archived_reason": null,
       "first_detected_episode_id": 617,
       "first_detected_speaker": "Vincent Deluard",
-      "last_mentioned_episode_id": 750,
-      "last_mentioned_speaker": "Charlie McElligott"
+      "last_mentioned_episode_id": 837,
+      "last_mentioned_speaker": "Vincent Deluard"
+    },
+    {
+      "id": 452,
+      "term": "Fiscal put",
+      "description": "The idea that government fiscal stimulus will step in to stabilize growth, earnings, or markets. Deluard says this is fading as fiscal subsidies unwind and political constraints increase.",
+      "first_detected_date": "2026-10-27",
+      "last_mentioned_date": "2026-12-31",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Without fiscal backstop, earnings and equity valuations may face a harder macro landing.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 617,
+      "first_detected_speaker": "Vincent Deluard",
+      "last_mentioned_episode_id": 837,
+      "last_mentioned_speaker": "Vincent Deluard"
     },
     {
       "id": 448,
@@ -26912,8 +26961,8 @@
       "term": "Artifacts",
       "description": "Persistent data storage features in Claude Code that enhance collaboration among multiple agents.",
       "first_detected_date": "2026-09-29",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 16,
+      "last_mentioned_date": "2026-12-31",
+      "mention_count": 17,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Utilizing artifacts can streamline project workflows and improve team collaboration.",
@@ -26922,8 +26971,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 531,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 828,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 836,
+      "last_mentioned_speaker": "Daniel Day"
     },
     {
       "id": 299,
@@ -27650,8 +27699,8 @@
       "term": "AI Boom",
       "description": "A period characterized by rapid technological advancement, significant investment, and widespread adoption of artificial intelligence, leading to substantial economic growth and wealth creation.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-12-30",
-      "mention_count": 36,
+      "last_mentioned_date": "2026-12-31",
+      "mention_count": 37,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This era presents unparalleled opportunities for investors to back innovative startups and capitalize on transformative industry shifts.",
@@ -27660,8 +27709,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 320,
       "first_detected_speaker": "Liaquat Ahamed",
-      "last_mentioned_episode_id": 835,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 837,
+      "last_mentioned_speaker": "Vincent Deluard"
     },
     {
       "id": 279,
@@ -27686,8 +27735,8 @@
       "term": "Hyperscalers",
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
-      "last_mentioned_date": "2026-12-30",
-      "mention_count": 106,
+      "last_mentioned_date": "2026-12-31",
+      "mention_count": 107,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -27696,8 +27745,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 835,
-      "last_mentioned_speaker": null
+      "last_mentioned_episode_id": 837,
+      "last_mentioned_speaker": "Vincent Deluard"
     },
     {
       "id": 256,
@@ -27848,8 +27897,8 @@
       "term": "AI CapEx",
       "description": "This is the spending boom on AI-related infrastructure, especially chips, data centers, and power-related buildout. Alden thinks it can remain strong through 2027.",
       "first_detected_date": "2026-06-08",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 49,
+      "last_mentioned_date": "2026-12-31",
+      "mention_count": 50,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because continued capex supports semis and infrastructure names, but also creates rollover risk later.",
@@ -27858,8 +27907,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 271,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 821,
-      "last_mentioned_speaker": "Nat Bullard"
+      "last_mentioned_episode_id": 837,
+      "last_mentioned_speaker": "Vincent Deluard"
     },
     {
       "id": 234,
