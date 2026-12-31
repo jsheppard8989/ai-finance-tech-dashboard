@@ -1,5 +1,32 @@
 [
   {
+    "id": 834,
+    "podcast_name": "Latent Space: The AI Engineer Podcast",
+    "episode_title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+    "episode_date": "2026-12-30",
+    "summary": "Dhruv Parthasarathy says healthcare billing is an adversarial workflow in which insurers can underpay, deny, or restrict how providers communicate, including bans on bot calling. He argues the highest value is getting a claim right the first time, because once a claim moves into denials and follow-up, the expected value drops and collection gets harder.\n\nDhruv says Commure's AI agents now handle most billing work, including writing and sending about 70% of appeals and doing roughly 90% of the portal work used to determine claim status. He says insurers are also using agents, so the interaction is still an arms race, and practices without these tools may struggle to recover what they are owed. He also describes how some insurers can agree to pay one amount in writing, pay less in practice, and leave it to doctors to notice the gap.\n\nDhruv says Commure was incubated within General Catalyst and is built to serve large enterprises, while also working with systems like Summa Health on ambient documentation.\n\nDhruv argues that administrative burden is a major reason independent physician practices have declined and that healthcare buying cycles are shifting toward EHR, AI billing, and referral-management platforms. He says Epic is focused on academic medical centers and big hospitals, and that companies building on top of Epic will eventually have to compete with it. He also says forward deployed engineering is durable and that AI tools will increasingly move from efficiency toward business optimization.",
+    "key_takeaways": [
+      "Dhruv Parthasarathy says the core revenue-cycle problem is not just denial follow-up, but getting claims out cleanly from the beginning.",
+      "Dhruv Parthasarathy says Commure's agents write and send about 70% of appeals and do roughly 90% of the work involved in portal access to determine claim status.",
+      "Dhruv Parthasarathy says some insurers explicitly ban bots in contracts and can cancel a practice's contract if they detect automated calling.",
+      "Dhruv Parthasarathy says a claim loses value as it sits unpaid, so the best economic trade is to optimize first-pass claim correctness rather than the back-and-forth after denial.",
+      "Dhruv Parthasarathy says Commure was incubated within General Catalyst, and he says General Catalyst owns Summa Health, where Commure does ambient documentation.",
+      "Dhruv Parthasarathy says Epic focuses on academic medical centers and big hospitals, and he expects companies built on top of Epic to eventually face Epic as a competitor.",
+      "Dhruv Parthasarathy says forward deployed engineering is here to stay, and he expects AI tools to become more about business optimization than just business efficiency."
+    ],
+    "investment_thesis": "Commure is betting that AI agents win in healthcare by improving first-pass claim accuracy and automating revenue-cycle work inside a broader operating platform.",
+    "key_tickers": null,
+    "publish": true,
+    "publish_block_reason": null,
+    "top_pick": false,
+    "score": 61.0,
+    "ditka_score": 61.0,
+    "redteam_score": null,
+    "gate_score_source": "ditka",
+    "is_top_pick": false,
+    "ditka_replay": false
+  },
+  {
     "id": 832,
     "podcast_name": "Latent Space: The AI Engineer Podcast",
     "episode_title": "The Future of Computing Is a Conversation \u2014 Kwindla Hultman Kramer, Deepgram",
@@ -16,8 +43,8 @@
     ],
     "investment_thesis": "The episode\u2019s central claim is that low-latency, modular voice infrastructure will remain the best production path for real-time AI until end-to-end speech systems match it on speed and reliability.",
     "key_tickers": null,
-    "publish": true,
-    "publish_block_reason": null,
+    "publish": false,
+    "publish_block_reason": "show_cap",
     "top_pick": false,
     "score": 52.0,
     "ditka_score": 52.0,
