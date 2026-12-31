@@ -12520,18 +12520,37 @@
       "insight_id": 731,
       "episode_title": "Emergency Pod: Jensen Back",
       "source_name": "ChinaTalk",
-      "_note": "Dec 31 2026: Jared dropped ChinaTalk on Dec 17; on Dec 23 he said to leave older ChinaTalk episodes as they are. New Showrunner scores (2026-12-30) clear ChinaTalk 720 / archive insight 731 to publish=true (score 56). Pin restores today's committed archive.json shape (no publish-related fields) after the Ditka gate. Do NOT add to dropped_shows.json — that would force publish=false / show_dropped and rewrite anything already live. Matching is by podcast_episode_id + insight_id + title/source; podcast summaries match only by podcast_episode_id so unrelated a16z summary id 731 is untouched.",
-      "remove_keys": [
-        "publish",
-        "publish_block_reason",
-        "top_pick",
-        "score",
-        "ditka_score",
-        "redteam_score",
-        "gate_score_source",
-        "is_top_pick",
-        "ditka_replay"
-      ]
+      "keep_out_of_summaries": true,
+      "keep_off_homepage": true,
+      "_note": "Dec 31 2026: Jared dropped ChinaTalk on Dec 17; on Dec 23 he said to leave older ChinaTalk episodes as they are. New Showrunner scores (2026-12-30) clear ChinaTalk 720 / archive insight 731. Pin each surface to its committed state: archive.json has no gate fields; data.js archive keeps publish=true / score 56 / all 9 gate fields from main; stay out of podcast_summaries and off homepage. Do NOT use dropped_shows.json (would force show_dropped).",
+      "surfaces": {
+        "archive_json": {
+          "remove_keys": [
+            "publish",
+            "publish_block_reason",
+            "top_pick",
+            "score",
+            "ditka_score",
+            "redteam_score",
+            "gate_score_source",
+            "is_top_pick",
+            "ditka_replay"
+          ]
+        },
+        "data_js_archive": {
+          "set": {
+            "publish": true,
+            "publish_block_reason": null,
+            "top_pick": false,
+            "score": 56.0,
+            "ditka_score": 56.0,
+            "redteam_score": null,
+            "gate_score_source": "ditka",
+            "is_top_pick": false,
+            "ditka_replay": false
+          }
+        }
+      }
     }
   ]
 }

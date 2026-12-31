@@ -2170,6 +2170,7 @@ def generate_website_js():
             archive=archive, main_content=main_content, deepdives=deepdives,
             previously_published=_prev,
             current_summary_ids=getattr(ditka_publish_gate, "_EXPORT_CURRENT_IDS", None),
+            archive_surface="data_js_archive",
         )
     except Exception as e:
         # Fail closed: hold episodes that were not in the previous export and keep
@@ -2182,7 +2183,8 @@ def generate_website_js():
                 _dpg.fail_closed(archive=archive, main_content=main_content, deepdives=deepdives,
                                  previously_published=_prev,
                                  current_summary_ids=getattr(_dpg, "_EXPORT_CURRENT_IDS", None),
-                                 site_dir=site_dir, reason=f"gate unavailable: {e}")
+                                 site_dir=site_dir, reason=f"gate unavailable: {e}",
+                                 archive_surface="data_js_archive")
         except Exception as e2:
             print(f"  ✖ Ditka publish gate fail-closed fallback failed ({type(e2).__name__}: {e2})")
     # Dropped-show list (Jared, Dec 23, 2026): re-apply after the gate (including
@@ -2192,7 +2194,7 @@ def generate_website_js():
                                       deepdives=deepdives)
     import publish_pins
     publish_pins.apply_publish_pins(archive=archive, main_content=main_content,
-                                    deepdives=deepdives)
+                                    deepdives=deepdives, archive_surface="data_js_archive")
 
     _apply_term_overrides(suggested_terms, [r for r in _load_override_rules().get("terms", [])
                                             if r.get("scope", "suggested") == "suggested"])

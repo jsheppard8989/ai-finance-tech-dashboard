@@ -840,7 +840,8 @@ def _base_episodes(summaries, archive, main_content) -> list:
 
 def fail_closed(summaries=None, archive=None, main_content=None, deepdives=None, *,
                 previously_published=None, current_summary_ids=None,
-                site_dir: Optional[Path] = None, reason: str = "", log=print) -> dict:
+                site_dir: Optional[Path] = None, reason: str = "", log=print,
+                archive_surface: Optional[str] = None) -> dict:
     """Scores unusable: hold every new episode and keep the last good homepage."""
     base = _base_episodes(summaries, archive, main_content)
     ids = {_as_int(s.get("id")) for s in base} - {None}
@@ -894,7 +895,8 @@ def fail_closed(summaries=None, archive=None, main_content=None, deepdives=None,
                                       main_content=main_content, deepdives=deepdives, log=log)
     import publish_pins
     publish_pins.apply_publish_pins(summaries=summaries, archive=archive,
-                                    main_content=main_content, deepdives=deepdives, log=log)
+                                    main_content=main_content, deepdives=deepdives, log=log,
+                                    archive_surface=archive_surface)
 
     stats = {
         "fail_closed": True,
@@ -926,10 +928,12 @@ def apply_publish_gate(
     skips: Optional[set] = None,
     log=print,
     site_dir: Optional[Path] = None,
+    archive_surface: Optional[str] = None,
 ) -> Optional[dict]:
     """Apply Ditka's gate to exported podcast data in place. Never raises.
 
     Fails closed (see module docstring) when scores are missing, stale or invalid.
+    archive_surface selects publish_pins archive_json vs data_js_archive.
     """
     try:
         if not gate_enabled():
@@ -941,7 +945,8 @@ def apply_publish_gate(
             return fail_closed(summaries, archive, main_content, deepdives,
                                previously_published=previously_published,
                                current_summary_ids=current_summary_ids, site_dir=site_dir,
-                               reason=why + ": " + "; ".join(notes[-4:]), log=log)
+                               reason=why + ": " + "; ".join(notes[-4:]), log=log,
+                               archive_surface=archive_surface)
         for n in notes:
             if "derived" in n:
                 log(f"  ⚠ Ditka publish gate: {n}")
@@ -1014,7 +1019,8 @@ def apply_publish_gate(
         import publish_pins
         pinned_marked = publish_pins.mark_verdicts(verdicts)
         publish_pins.apply_publish_pins(summaries=summaries, archive=archive,
-                                        main_content=main_content, deepdives=deepdives, log=log)
+                                        main_content=main_content, deepdives=deepdives, log=log,
+                                        archive_surface=archive_surface)
 
         home = None
         if isinstance(main_content, dict) and isinstance(main_content.get("insights"), list):
@@ -1101,7 +1107,7 @@ def apply_publish_gate_to_files(site_dir: Path, previously_published: Optional[s
                                    archive=loaded.get("archive.json"),
                                    previously_published=previously_published,
                                    current_summary_ids=current_summary_ids, log=log,
-                                   site_dir=site_dir)
+                                   site_dir=site_dir, archive_surface="archive_json")
         if stats is None:
             return None
         for name, data in loaded.items():
