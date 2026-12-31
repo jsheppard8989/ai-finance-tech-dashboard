@@ -1,6 +1,48 @@
 {
   "insights": [
     {
+      "id": 844,
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "source_type": "podcast",
+      "source_name": "Latent Space: The AI Engineer Podcast",
+      "source_date": "2026-12-30",
+      "summary": "Dhruv Parthasarathy says healthcare billing is an adversarial workflow in which insurers can underpay, deny, or restrict how providers communicate, including bans on bot calling. He argues the highest value is getting a claim right the first time, because once a claim moves into denials and follow-up, the expected value drops and collection gets harder.\n\nDhruv says Commure's AI agents now handle most billing work, including writing and sending about 70% of appeals and doing roughly 90% of the portal work used to determine claim status. He says insurers are also using agents, so the interaction is still an arms race, and practices without these tools may struggle to recover what they are owed. He also describes how some insurers can agree to pay one amount in writing, pay less in practice, and leave it to doctors to notice the gap.\n\nDhruv says Commure was incubated within General Catalyst and is built to serve large enterprises, while also working with systems like Summa Health on ambient documentation.\n\nDhruv argues that administrative burden is a major reason independent physician practices have declined and that healthcare buying cycles are shifting toward EHR, AI billing, and referral-management platforms. He says Epic is focused on academic medical centers and big hospitals, and that companies building on top of Epic will eventually have to compete with it. He also says forward deployed engineering is durable and that AI tools will increasingly move from efficiency toward business optimization.",
+      "key_takeaway": "Commure is betting that AI agents win in healthcare by improving first-pass claim accuracy and automating revenue-cycle work inside a broader operating platform.",
+      "tickers_mentioned": [
+        "EPIC"
+      ],
+      "sentiment": "neutral",
+      "display_on_main": 1,
+      "display_order": 0,
+      "added_date": "2026-12-30",
+      "archived_date": null,
+      "archived_reason": null,
+      "podcast_episode_id": 834,
+      "notable_quotes": [
+        {
+          "speaker": "Dhruv Parthasarathy",
+          "quote": "For instance, seventy percent of appeals are written by an agent, uh, and sent by the agent."
+        },
+        {
+          "speaker": "Dhruv Parthasarathy",
+          "quote": "Phone calls even. Yeah. Phone calls, unless you're careful, they will shut down your phone call system because if they detect it's an agent, it's against their contract saying you cannot have bots calling."
+        },
+        {
+          "speaker": "Dhruv Parthasarathy",
+          "quote": "But yeah, all the stuff around how do you automate, how do you make your claims go out cleanly from the beginning, that's where all the money is, and that's where we spend most of our time."
+        }
+      ],
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": false,
+      "score": 61.0,
+      "ditka_score": 61.0,
+      "redteam_score": null,
+      "gate_score_source": "ditka",
+      "is_top_pick": false,
+      "ditka_replay": false
+    },
+    {
       "id": 841,
       "title": "The AI Boom Will End in Tears (Just Not in 2027) | Luca Paolini | Pictet Asset Management",
       "source_type": "podcast",
@@ -73,8 +115,8 @@
           "quote": "GPT-4.1 is still the most widely used model in production voice because it was the last non-reasoning SOTA model."
         }
       ],
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "show_cap",
       "top_pick": false,
       "score": 52.0,
       "ditka_score": 52.0,
@@ -289,7 +331,7 @@
       "key_takeaway": "Daksh Gupta says Greptile does about 2% of all pull requests on GitHub every day and serves 10,000 companies.",
       "tickers_mentioned": [],
       "sentiment": "neutral",
-      "display_on_main": 1,
+      "display_on_main": 0,
       "display_order": 0,
       "added_date": "2026-12-24",
       "archived_date": null,
@@ -24238,12 +24280,30 @@
       "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
+      "id": 451,
+      "term": "Open source AI",
+      "description": "AI models and tools whose weights, code, or other core components are available for others to inspect, reuse, and build on. Delangue contrasts it with frontier closed models and argues it is often cheaper and competitive on practical use cases.",
+      "first_detected_date": "2026-12-24",
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 2,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If open source continues gaining share, infrastructure, tooling, and deployment layers built around open models may see durable demand.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 820,
+      "first_detected_speaker": null,
+      "last_mentioned_episode_id": 835,
+      "last_mentioned_speaker": null
+    },
+    {
       "id": 442,
       "term": "voice",
       "description": "The distinctive quality in writing that lets a reader identify the author quickly from a random page or paragraph. Stern treats it as a key defense against generic AI-generated prose.",
       "first_detected_date": "2026-12-22",
       "last_mentioned_date": "2026-12-30",
-      "mention_count": 7,
+      "mention_count": 8,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Media brands that can preserve recognizable voice may retain trust and pricing power in an AI-heavy environment.",
@@ -24252,8 +24312,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 815,
       "first_detected_speaker": "Jeremy Stern",
-      "last_mentioned_episode_id": 834,
-      "last_mentioned_speaker": "Dhruv Parthasarathy"
+      "last_mentioned_episode_id": 835,
+      "last_mentioned_speaker": null
     },
     {
       "id": 436,
@@ -24386,8 +24446,8 @@
       "term": "Skydive",
       "description": "OpenAI\u2019s real-time computer-control system that can see a screen, follow spoken or typed instructions, and navigate software across applications. It is presented as a new interface layer for general computer use.",
       "first_detected_date": "2026-12-15",
-      "last_mentioned_date": "2026-12-29",
-      "mention_count": 4,
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 5,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If widely adopted, it could compress traditional software workflows and increase demand for AI-native application layers.",
@@ -24396,8 +24456,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 793,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Kwindla Hultman Kramer"
+      "last_mentioned_episode_id": 835,
+      "last_mentioned_speaker": null
     },
     {
       "id": 431,
@@ -24656,8 +24716,8 @@
       "term": "swarms",
       "description": "Large groups of agents, potentially thousands at once, coordinated to work on a problem. Altman describes this as a new scaling-law vector.",
       "first_detected_date": "2026-12-06",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 5,
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 6,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This points to opportunities in orchestration, agent coordination, and compute infrastructure.",
@@ -24666,7 +24726,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 763,
       "first_detected_speaker": "Sam Altman",
-      "last_mentioned_episode_id": 828,
+      "last_mentioned_episode_id": 835,
       "last_mentioned_speaker": null
     },
     {
@@ -25359,7 +25419,7 @@
       "description": "The personal AI layer from First Person Labs that models a person\u2019s context, preferences, and priorities, then makes that context portable across tools and agents. It is described as a context store, not an agent by itself.",
       "first_detected_date": "2026-11-18",
       "last_mentioned_date": "2026-12-30",
-      "mention_count": 121,
+      "mention_count": 122,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If this category works, it could become the infrastructure layer for agent interoperability, persistent personalization, and recurring enterprise or consumer AI workflows.",
@@ -25368,8 +25428,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 693,
       "first_detected_speaker": "Ken Liu",
-      "last_mentioned_episode_id": 834,
-      "last_mentioned_speaker": "Dhruv Parthasarathy"
+      "last_mentioned_episode_id": 835,
+      "last_mentioned_speaker": null
     },
     {
       "id": 342,
@@ -25394,8 +25454,8 @@
       "term": "RSI",
       "description": "Casado uses RSI to mean recursive self-improvement systems, where an AI system creates a copy of itself and improves itself. He is skeptical that the term is the right lens for thinking about AI progress and risk.",
       "first_detected_date": "2026-11-17",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 27,
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 28,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "If his critique is right, investors may need to focus more on cost, scaling laws, and governance than on runaway self-improvement narratives.",
@@ -25404,7 +25464,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 689,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 828,
+      "last_mentioned_episode_id": 835,
       "last_mentioned_speaker": null
     },
     {
@@ -26906,8 +26966,8 @@
       "term": "Superintelligence",
       "description": "The panel used the term to describe the next stage of AI capability, including federal policy, national security, science, and labor automation. It was treated as the organizing frame for the episode rather than a narrow technical label.",
       "first_detected_date": "2026-09-27",
-      "last_mentioned_date": "2026-12-28",
-      "mention_count": 40,
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 41,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "Matters because policy, compute procurement, and infrastructure funding are being reframed around superintelligence-scale capability.",
@@ -26916,7 +26976,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 526,
       "first_detected_speaker": "Peter Diamandis (hosts)",
-      "last_mentioned_episode_id": 828,
+      "last_mentioned_episode_id": 835,
       "last_mentioned_speaker": null
     },
     {
@@ -27590,8 +27650,8 @@
       "term": "AI Boom",
       "description": "A period characterized by rapid technological advancement, significant investment, and widespread adoption of artificial intelligence, leading to substantial economic growth and wealth creation.",
       "first_detected_date": "2026-06-29",
-      "last_mentioned_date": "2026-12-24",
-      "mention_count": 35,
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 36,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This era presents unparalleled opportunities for investors to back innovative startups and capitalize on transformative industry shifts.",
@@ -27600,8 +27660,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 320,
       "first_detected_speaker": "Liaquat Ahamed",
-      "last_mentioned_episode_id": 821,
-      "last_mentioned_speaker": "Nat Bullard"
+      "last_mentioned_episode_id": 835,
+      "last_mentioned_speaker": null
     },
     {
       "id": 279,
@@ -27626,8 +27686,8 @@
       "term": "Hyperscalers",
       "description": "Hyperscalers are the largest cloud infrastructure companies, including Amazon, Google, and Microsoft. Zitron argued they are both AI suppliers and counterparties because they resell models, provide compute, and book future revenue tied to AI labs.",
       "first_detected_date": "2026-06-19",
-      "last_mentioned_date": "2026-12-29",
-      "mention_count": 105,
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 106,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because AI lab defaults or delayed payments could force revisions to cloud revenue guidance and data center plans.",
@@ -27636,7 +27696,7 @@
       "archived_reason": null,
       "first_detected_episode_id": 302,
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
-      "last_mentioned_episode_id": 831,
+      "last_mentioned_episode_id": 835,
       "last_mentioned_speaker": null
     },
     {
@@ -27878,8 +27938,8 @@
       "term": "SaaS Apocalypse",
       "description": "West\u2019s shorthand for the pressure facing private equity software loans as AI disruption, covenant stress, and liability management make returns look less appealing. He treats it as a genuine risk in the software loan market.",
       "first_detected_date": "2026-06-03",
-      "last_mentioned_date": "2026-12-21",
-      "mention_count": 52,
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 53,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "It matters because it points to a credit area where spreads may not compensate for the structural disruption risk.",
@@ -27888,8 +27948,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 257,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 811,
-      "last_mentioned_speaker": "Jared Friedman"
+      "last_mentioned_episode_id": 835,
+      "last_mentioned_speaker": null
     },
     {
       "id": 275,
@@ -28112,8 +28172,8 @@
       "term": "Singularity",
       "description": "The episode frames biology as approaching a point where AI, compute, DNA synthesis, multiplex editing, and artificial gestation could allow CAD-like design of organisms. Lamm said this kind of design world is less than 10 years away.",
       "first_detected_date": "2026-05-15",
-      "last_mentioned_date": "2026-12-29",
-      "mention_count": 117,
+      "last_mentioned_date": "2026-12-30",
+      "mention_count": 118,
       "source_podcasts": null,
       "status": "active",
       "investment_implications": "This matters for synthetic biology, lab automation, genomics data infrastructure, and companies building tools that turn biological design into an engineering workflow.",
@@ -28122,8 +28182,8 @@
       "archived_reason": null,
       "first_detected_episode_id": 221,
       "first_detected_speaker": null,
-      "last_mentioned_episode_id": 830,
-      "last_mentioned_speaker": "Max Levchin"
+      "last_mentioned_episode_id": 835,
+      "last_mentioned_speaker": null
     },
     {
       "id": 97,
