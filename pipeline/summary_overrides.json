@@ -3937,6 +3937,43 @@
           "slop drop"
         ]
       ]
+    },
+    {
+      "insight_id": 842,
+      "episode_title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "_note": "Dec 30 2026 (G ask-k2wmrz): insight 842 / summary 832. Official Latent Space captions VTT at 25:57: 'GPT 41 is still the most widely used model in production voice because it was the last non-reasoning Soca model.' Same sentence at 06:55 is captioned 'GPT-4.1 ... last non-reasoning SOTA model'. Spelling fix only; do not append the 06:55 'where they publicly launched Claude Code' tail.",
+      "replacements": [
+        [
+          "GPT 41 is still the most widely used model in production voice because it was the last non-reasoning Soca model.",
+          "GPT-4.1 is still the most widely used model in production voice because it was the last non-reasoning SOTA model."
+        ]
+      ]
+    },
+    {
+      "insight_id": 841,
+      "episode_title": "The AI Boom Will End in Tears (Just Not in 2027) | Luca Paolini | Pictet Asset Management",
+      "_note": "Dec 30 2026 (G ask-k2wmrz): insight 841 copper quote. G: Monetary Matters audio near 46:00 says 'open a new mine, if not more.' Not re-heard from audio in the Dec 30 nightly batch; Scout source-check before merge.",
+      "replacements": [
+        [
+          "Supply is constrained. It takes 10 years to basically to to open a new mind.",
+          "Supply is constrained. It takes 10 years to basically open a new mine, if not more."
+        ]
+      ]
+    },
+    {
+      "insight_id": 835,
+      "episode_title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "_note": "Dec 30 2026 (G ask-k2wmrz): insight 835 filler cleanup. Official Latent Space captions VTT 08:00 and 14:13 match the stored filler wording. The third quote is NOT changed: VTT at 13:56 says 'in a not totally unsupervised way', while G says the audio has no 'not'. Leave that conflict for Scout.",
+      "replacements": [
+        [
+          "I think alignment is when, is when you can actually make real, um, sort of like engineering quality guarantees about the behaviors and misbehaviors of, of a model.",
+          "I think alignment is when you can actually make real engineering-quality guarantees about the behaviors and misbehaviors of a model."
+        ],
+        [
+          "We did our work on reward hacking, um, also showed that like models actually know when they're cheating.",
+          "…models actually know when they're cheating."
+        ]
+      ]
     }
   ],
   "terms": [
@@ -5597,7 +5634,8 @@
       "Hellmann & Friedman",
       "Hellman & Friedman"
     ],
-    ["Toby Hanna", "Tobyhanna"]
+    ["Toby Hanna", "Tobyhanna"],
+    ["Quinla Hultman Kramer", "Kwindla Hultman Kramer"]
   ],
   "name_replacements": [
     [
@@ -6451,6 +6489,11 @@
       "id": 159,
       "name": "Dr. Frenner",
       "_note": "Oct 31 2026 (G, sweep_1031) R40 unconfirmed name"
+    },
+    {
+      "id": 853,
+      "name": "Luca Welton",
+      "_note": "Dec 30 2026 (G ask-k2wmrz): phantom pundit. Bio says 'Luca Welton from Model Turn Matters', which G identifies as the host intro 'Luca, welcome to Monetary Matters.' Duplicate of Luca Paolini 852 on the same episode. Keep 852."
     }
   ],
   "pundit_overrides": [
@@ -12368,7 +12411,11 @@
     {"id": 842, "when": {"last_episode_title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]"}, "_note": "Dec 25 2026 (G ask-xs27k4): Replace a16z replay narrator cold-open with Mike Maples Jr.'s opening line (Floodgate transcript).", "set": {"last_proof_snippet": "So Marc, you've been involved with some pretty big wins. So why don't we just start out by asking you, what's your advice to people who want to build something great?"}},
     {"id": 845, "when": {"last_episode_title": "REPLAY: Inside Apple Software Design [2019]"}, "_note": "Dec 26 2026 (G ask-yaiti7): Replace a16z replay narrator cold-open ('glass-filled ordinary') with Ken Kocienda's verbatim line from the official a16z transcript (a16z.com/podcast/inside-apple-software-design/).", "set": {"last_proof_snippet": "And of course, with the touchscreen, it was just this sheet of glass. And so that's the challenge with the keyboard, is that you needed enough keys to have a typing experience, right? But in order to give the number of keys necessary, the keys needed to be smaller than your fingertips."}},
     {"id": 848, "when": {"last_episode_title": "16 Trades For 2027 Beyond AI (From Stockpicking Team up 109%) | Aurelion Research’s Léo-Pierre Trudel"}, "_note": "Dec 28 2026 (G ask-lem3eg): Pundit 848 Léo-Pierre Trudel last_proof_snippet is Jack Farley's host cold open (audio 0:00-0:07), not the guest. Set last_proof_snippet to null. Do not swap in a trade idea. Gated on episode title.", "set": {"last_proof_snippet": null}},
-    {"id": 849, "when": {"last_episode_title": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]"}, "_note": "Dec 28 2026 (G ask-lem3eg): Pundit 849 Mellody Hobson last_proof_snippet is the a16z replay narrator. Replace with Hobson's line (audio ~13:54; YouTube auto-transcript of the a16z podcast: \"we want to buy companies when they're selling at a 40% discount to what they're worth\"). Gated on episode title.", "set": {"last_proof_snippet": "We want to buy companies when they're selling at a 40% discount to what they're worth."}}
+    {"id": 849, "when": {"last_episode_title": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]"}, "_note": "Dec 28 2026 (G ask-lem3eg): Pundit 849 Mellody Hobson last_proof_snippet is the a16z replay narrator. Replace with Hobson's line (audio ~13:54; YouTube auto-transcript of the a16z podcast: \"we want to buy companies when they're selling at a 40% discount to what they're worth\"). Gated on episode title.", "set": {"last_proof_snippet": "We want to buy companies when they're selling at a 40% discount to what they're worth."}},
+    {"id": 854, "_note": "Dec 30 2026 (G ask-k2wmrz): slug quinla-hultman-kramer -> kwindla-hultman-kramer. global_name_replacements skips slugs. Episode title and Latent Space page use Kwindla.", "set": {"slug": "kwindla-hultman-kramer"}},
+    {"id": 851, "when": {"last_episode_title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]"}, "_note": "Dec 30 2026 (G ask-k2wmrz): pundit 851 Max Levchin last_proof_snippet is the Ramp sponsor read. Replace with guest line G cites at audio ~4:49-5:04. Not re-heard from audio in this batch; Scout source-check before merge. Gated on episode title.", "set": {"last_proof_snippet": "I think the reality of deeply technical work at a certain level becomes the matter of knowing what questions you want to ask."}},
+    {"id": 852, "when": {"last_episode_title": "The AI Boom Will End in Tears (Just Not in 2027) | Luca Paolini | Pictet Asset Management"}, "_note": "Dec 30 2026 (G ask-k2wmrz): pundit 852 Luca Paolini last_proof_snippet is the Sarmaya sponsor read. Replace with the corrected copper quote. Gated on episode title. Copper wording awaits Scout source-check.", "set": {"last_proof_snippet": "Supply is constrained. It takes 10 years to basically open a new mine, if not more."}},
+    {"id": 854, "when": {"last_episode_title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram"}, "_note": "Dec 30 2026 (G ask-k2wmrz): pundit 854 Kwindla Hultman Kramer last_proof_snippet is the Latent Space host intro. Replace with guest line. Official Latent Space captions VTT at 36:53: 'The core of it is that you never wanna block that voice loop.' Gated on episode title.", "set": {"last_proof_snippet": "The core of it is that you never wanna block that voice loop."}}
   ],
   "pundit_merges": [
     {
