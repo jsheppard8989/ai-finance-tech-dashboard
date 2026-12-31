@@ -1,6 +1,6 @@
 {
   "_comment": "First-class market data objects for the idea radar (Compute Forward spot and curve).",
-  "_updated": "2026-12-30",
+  "_updated": "2026-12-31",
   "_data_status": "live",
   "schema_version": 1,
   "data_fetch_status": {
@@ -12,7 +12,7 @@
     "_source_url": "https://gpu-index.semianalysis.com/",
     "_api_url": "https://gpu-index.semianalysis.com/api/public-data",
     "_data_type": "api_index",
-    "last_fetched": "2026-12-30T19:44:16.687615",
+    "last_fetched": "2026-12-31T15:16:51.426722",
     "h100": {
       "daily_date": "Dec 31, 2026",
       "daily_date_iso": "2026-12-31",
@@ -116,17 +116,17 @@
     "b200": {
       "daily_date": "Dec 31, 2026",
       "composite_index": {
-        "display": "$7.39",
+        "display": "$7.42",
         "type": "single",
-        "value": 7.39
+        "value": 7.42
       }
     },
     "a100": {
       "daily_date": "Dec 31, 2026",
       "composite_index": {
-        "display": "$1.68",
+        "display": "$1.69",
         "type": "single",
-        "value": 1.68
+        "value": 1.69
       }
     },
     "spot_history": {
@@ -507,7 +507,7 @@
         1.67,
         1.67,
         1.68,
-        1.68
+        1.69
       ],
       "h100": [
         3.09,
@@ -877,7 +877,7 @@
         7.02,
         6.98,
         7.31,
-        7.39
+        7.42
       ]
     },
     "history_summary": {
@@ -921,42 +921,29 @@
     "_api_url": "https://aicomputetracker.com/forward-curves.json",
     "_settles_on": "Ornn Compute Price Index (OCPI)",
     "_license": "AI Compute Tracker (aicomputetracker.com), CC BY 4.0; third-party terms apply to data from Kalshi (KalshiEX LLC)",
-    "as_of": "2026-11-30T18:38:04.263Z",
+    "as_of": "2026-12-07T18:37:43.368Z",
     "unit": "USD per GPU-hour",
     "methodology": "kalshi-ladder-median-50-v2+unsmoothed-v1",
-    "last_fetched": "2026-12-30T19:44:17.095984",
+    "last_fetched": "2026-12-31T15:16:51.820142",
     "b200": {
       "points": [
         {
-          "tenor_key": "2026-11",
-          "tenor": "Nov '26",
-          "price": 9.74,
-          "quality": "thin",
-          "identified": false
-        },
-        {
-          "tenor_key": "2026-12",
-          "tenor": "Dec '26",
-          "price": 9.67,
-          "quality": "quality-passed",
-          "identified": true
-        },
-        {
           "tenor_key": "2027-01",
           "tenor": "Jan '27",
-          "price": 9.28,
-          "quality": "quality-passed",
-          "identified": true
+          "price": 8.48,
+          "quality": "thin",
+          "identified": false
         },
         {
           "tenor_key": "2027-05",
           "tenor": "May '27",
-          "price": 5.19,
+          "price": 5.2,
           "quality": "thin",
           "identified": false
         }
       ],
       "placeholders_dropped": [
+        "2026-12",
         "2027-02",
         "2027-03",
         "2027-04",
@@ -966,45 +953,31 @@
       ],
       "card": [
         {
-          "tenor_key": "2026-11",
-          "tenor": "Nov '26",
-          "price": 9.74,
-          "quality": "thin",
-          "identified": false
-        },
-        {
           "tenor_key": "2027-01",
           "tenor": "Jan '27",
-          "price": 9.28,
-          "quality": "quality-passed",
-          "identified": true
+          "price": 8.48,
+          "quality": "thin",
+          "identified": false
         }
       ],
-      "two_sided_markets": 35,
-      "liquidity_usd": 14329,
+      "two_sided_markets": 29,
+      "liquidity_usd": 11852,
       "kalshi_series": "KXB200MS",
-      "last_trade_at": "2026-11-25T00:51:01.073Z"
+      "last_trade_at": "2026-12-07T16:20:36.641Z"
     },
     "h200": {
       "points": [
         {
-          "tenor_key": "2026-11",
-          "tenor": "Nov '26",
-          "price": 6.74,
-          "quality": "thin",
-          "identified": false
-        },
-        {
           "tenor_key": "2026-12",
           "tenor": "Dec '26",
-          "price": 7.23,
-          "quality": "thin",
-          "identified": false
+          "price": 6.15,
+          "quality": "quality-passed",
+          "identified": true
         },
         {
           "tenor_key": "2027-01",
           "tenor": "Jan '27",
-          "price": 7.77,
+          "price": 7.5,
           "quality": "thin",
           "identified": false
         }
@@ -1020,50 +993,30 @@
       ],
       "card": [
         {
-          "tenor_key": "2026-11",
-          "tenor": "Nov '26",
-          "price": 6.74,
-          "quality": "thin",
-          "identified": false
-        },
-        {
-          "tenor_key": "2027-01",
-          "tenor": "Jan '27",
-          "price": 7.77,
-          "quality": "thin",
-          "identified": false
+          "tenor_key": "2026-12",
+          "tenor": "Dec '26",
+          "price": 6.15,
+          "quality": "quality-passed",
+          "identified": true
         }
       ],
-      "two_sided_markets": 52,
-      "liquidity_usd": 9813,
+      "two_sided_markets": 40,
+      "liquidity_usd": 8134,
       "kalshi_series": "KXH200MS",
-      "last_trade_at": "2026-11-13T01:26:12.192Z"
+      "last_trade_at": "2026-12-07T16:24:55.141Z"
     },
     "h100": {
       "points": [
         {
-          "tenor_key": "2026-11",
-          "tenor": "Nov '26",
-          "price": 3.13,
-          "quality": "thin",
-          "identified": false
-        },
-        {
           "tenor_key": "2026-12",
           "tenor": "Dec '26",
-          "price": 3.37,
-          "quality": "quality-passed",
-          "identified": true
-        },
-        {
-          "tenor_key": "2027-01",
-          "tenor": "Jan '27",
-          "price": 3.28,
-          "quality": "quality-passed",
-          "identified": true
+          "price": 2.93,
+          "quality": "thin",
+          "identified": false
         }
       ],
       "placeholders_dropped": [
+        "2027-01",
         "2027-02",
         "2027-03",
         "2027-04",
@@ -1074,52 +1027,38 @@
       ],
       "card": [
         {
-          "tenor_key": "2026-11",
-          "tenor": "Nov '26",
-          "price": 3.13,
+          "tenor_key": "2026-12",
+          "tenor": "Dec '26",
+          "price": 2.93,
           "quality": "thin",
           "identified": false
-        },
-        {
-          "tenor_key": "2027-01",
-          "tenor": "Jan '27",
-          "price": 3.28,
-          "quality": "quality-passed",
-          "identified": true
         }
       ],
-      "two_sided_markets": 23,
-      "liquidity_usd": 6334,
+      "two_sided_markets": 29,
+      "liquidity_usd": 6426,
       "kalshi_series": "KXH100MS",
-      "last_trade_at": "2026-11-13T01:17:27.841Z"
+      "last_trade_at": "2026-11-30T23:35:01.565Z"
     },
     "a100": {
       "points": [
         {
-          "tenor_key": "2026-11",
-          "tenor": "Nov '26",
-          "price": 1.12,
-          "quality": "thin",
-          "identified": false
-        },
-        {
           "tenor_key": "2026-12",
           "tenor": "Dec '26",
-          "price": 1.06,
+          "price": 0.88,
           "quality": "thin",
           "identified": false
         },
         {
           "tenor_key": "2027-01",
           "tenor": "Jan '27",
-          "price": 1.04,
+          "price": 0.91,
           "quality": "thin",
           "identified": false
         },
         {
           "tenor_key": "2027-02",
           "tenor": "Feb '27",
-          "price": 1.33,
+          "price": 0.92,
           "quality": "thin",
           "identified": false
         },
@@ -1140,57 +1079,57 @@
       ],
       "card": [
         {
-          "tenor_key": "2026-11",
-          "tenor": "Nov '26",
-          "price": 1.12,
+          "tenor_key": "2026-12",
+          "tenor": "Dec '26",
+          "price": 0.88,
           "quality": "thin",
           "identified": false
         },
         {
-          "tenor_key": "2027-01",
-          "tenor": "Jan '27",
-          "price": 1.04,
+          "tenor_key": "2027-02",
+          "tenor": "Feb '27",
+          "price": 0.92,
           "quality": "thin",
           "identified": false
         }
       ],
-      "two_sided_markets": 5,
-      "liquidity_usd": 3218,
+      "two_sided_markets": 8,
+      "liquidity_usd": 2039,
       "kalshi_series": "KXA100MS",
-      "last_trade_at": "2026-11-13T00:53:09.876Z"
+      "last_trade_at": "2026-11-30T23:35:01.452Z"
     }
   },
   "compute_outlook": {
-    "line": "B200 rising, H100 steady, A100 dropping.",
-    "explanation": "demand strong for the newest chips, supply catching up on older ones.",
+    "line": "B200 rising, H100 rising, A100 dropping.",
+    "explanation": "demand strong for B200 and H100, supply catching up on older ones.",
     "chips": {
       "b200": {
-        "spot": 7.39,
-        "spot_30d_pct": 13.3,
-        "spot_90d_pct": 26.1,
-        "forward_vs_spot_pct": -2.1,
-        "score": 12.4,
+        "spot": 7.42,
+        "spot_30d_pct": 13.8,
+        "spot_90d_pct": 26.6,
+        "forward_vs_spot_pct": -7.8,
+        "score": 10.9,
         "trend": "rising"
       },
       "h100": {
         "spot": 3.71,
         "spot_30d_pct": 6.3,
         "spot_90d_pct": 12.8,
-        "forward_vs_spot_pct": -11.6,
-        "score": 2.5,
-        "trend": "steady"
+        "forward_vs_spot_pct": null,
+        "score": 9.6,
+        "trend": "rising"
       },
       "a100": {
-        "spot": 1.68,
-        "spot_30d_pct": -0.6,
-        "spot_90d_pct": -4.0,
-        "forward_vs_spot_pct": -30.0,
-        "score": -11.5,
+        "spot": 1.69,
+        "spot_30d_pct": 0.0,
+        "spot_90d_pct": -3.4,
+        "forward_vs_spot_pct": -41.0,
+        "score": -14.8,
         "trend": "dropping"
       }
     },
     "rule": "mean of spot 30d %, spot 90d % and forward avg vs today %; >+3% rising, <-3% dropping, else steady",
     "as_of": "2026-12-31",
-    "generated_at": "2026-12-30T19:44:17"
+    "generated_at": "2026-12-31T15:16:51"
   }
 }
