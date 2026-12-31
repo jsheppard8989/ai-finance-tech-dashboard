@@ -1832,7 +1832,7 @@ const dashboardData = {
         },
         {
           "speaker": "Luca Paolini",
-          "quote": "Supply is constrained. It takes 10 years to basically to to open a new mind."
+          "quote": "Supply is constrained. It takes 10 years to basically open a new mine, if not more."
         }
       ],
       "publish": true,
@@ -1851,7 +1851,7 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "Latent Space: The AI Engineer Podcast",
       "source_date": "2026-12-29",
-      "summary": "The episode argues that real-time AI is moving from long-horizon, reasoning-heavy usage toward low-latency conversation, especially through voice. Quinla Hultman Kramer says the core engineering problem is to never block the voice loop, and he frames the key product metric as time to first answer token P95 of 1,500 milliseconds.\n\nKramer says enterprise voice customer support is already one of the most commercially adopted real-time use cases, and he points to major customers using Daily for telehealth, podcasting, and video-call interviews. He also says Daily was early to the market, with growth not really accelerating until just before COVID, and that adoption for Pipecat went vertical about nine months ago.\n\nA major theme is that voice systems need modular, non-blocking architecture because no public benchmark fully captures the full stack. Kramer says general benchmarks can mislead teams, that simulated benchmarks often test the simulator, and that production teams should build task-specific evals tied to latency and interruption handling. He also says GPT-4.1 remains the most widely used production voice model because it was the last non-reasoning SOTA model with acceptable latency.\n\nKramer is bullish on speech-to-speech as a future direction, but says current end-to-end systems are still worse on instruction following, latency, cost, observability, and flexibility than modular pipelines. He says the Deepgram acquisition matters because Pipecat stays open source and vendor neutral, while Deepgram provides scale, commercialization resources, and an open-source core for the next era.",
+      "summary": "The episode argues that real-time AI is moving from long-horizon, reasoning-heavy usage toward low-latency conversation, especially through voice. Kwindla Hultman Kramer says the core engineering problem is to never block the voice loop, and he frames the key product metric as time to first answer token P95 of 1,500 milliseconds.\n\nKramer says enterprise voice customer support is already one of the most commercially adopted real-time use cases, and he points to major customers using Daily for telehealth, podcasting, and video-call interviews. He also says Daily was early to the market, with growth not really accelerating until just before COVID, and that adoption for Pipecat went vertical about nine months ago.\n\nA major theme is that voice systems need modular, non-blocking architecture because no public benchmark fully captures the full stack. Kramer says general benchmarks can mislead teams, that simulated benchmarks often test the simulator, and that production teams should build task-specific evals tied to latency and interruption handling. He also says GPT-4.1 remains the most widely used production voice model because it was the last non-reasoning SOTA model with acceptable latency.\n\nKramer is bullish on speech-to-speech as a future direction, but says current end-to-end systems are still worse on instruction following, latency, cost, observability, and flexibility than modular pipelines. He says the Deepgram acquisition matters because Pipecat stays open source and vendor neutral, while Deepgram provides scale, commercialization resources, and an open-source core for the next era.",
       "key_takeaway": "The episode\u2019s central claim is that low-latency, modular voice infrastructure will remain the best production path for real-time AI until end-to-end speech systems match it on speed and reliability.",
       "tickers_mentioned": [],
       "sentiment": "bullish",
@@ -1863,16 +1863,16 @@ const dashboardData = {
       "podcast_episode_id": 832,
       "notable_quotes": [
         {
-          "speaker": "Quinla Hultman Kramer",
+          "speaker": "Kwindla Hultman Kramer",
           "quote": "The core of it is that you never wanna block that voice loop."
         },
         {
-          "speaker": "Quinla Hultman Kramer",
+          "speaker": "Kwindla Hultman Kramer",
           "quote": "So the time to first answer token P95, we need that to be 1,500 milliseconds."
         },
         {
-          "speaker": "Quinla Hultman Kramer",
-          "quote": "GPT 41 is still the most widely used model in production voice because it was the last non-reasoning Soca model."
+          "speaker": "Kwindla Hultman Kramer",
+          "quote": "GPT-4.1 is still the most widely used model in production voice because it was the last non-reasoning SOTA model."
         }
       ],
       "publish": true,
@@ -1944,11 +1944,11 @@ const dashboardData = {
       "notable_quotes": [
         {
           "speaker": "Daniel Balsam",
-          "quote": "I think alignment is when, is when you can actually make real, um, sort of like engineering quality guarantees about the behaviors and misbehaviors of, of a model."
+          "quote": "I think alignment is when you can actually make real engineering-quality guarantees about the behaviors and misbehaviors of a model."
         },
         {
           "speaker": "Daniel Balsam",
-          "quote": "We did our work on reward hacking, um, also showed that like models actually know when they're cheating."
+          "quote": "…models actually know when they're cheating."
         },
         {
           "speaker": "Daniel Balsam",
@@ -26923,7 +26923,7 @@ const dashboardData = {
       "first_detected_episode_id": 820,
       "first_detected_speaker": null,
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 442,
@@ -26959,7 +26959,7 @@ const dashboardData = {
       "first_detected_episode_id": 811,
       "first_detected_speaker": "Jared Friedman",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 432,
@@ -27085,7 +27085,7 @@ const dashboardData = {
       "first_detected_episode_id": 793,
       "first_detected_speaker": null,
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 431,
@@ -27283,7 +27283,7 @@ const dashboardData = {
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 396,
@@ -27535,7 +27535,7 @@ const dashboardData = {
       "first_detected_episode_id": 744,
       "first_detected_speaker": "Omar Sanseviero",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 438,
@@ -27733,7 +27733,7 @@ const dashboardData = {
       "first_detected_episode_id": 729,
       "first_detected_speaker": "Thariq Shihipar",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 384,
@@ -27805,7 +27805,7 @@ const dashboardData = {
       "first_detected_episode_id": 729,
       "first_detected_speaker": "Thariq Shihipar",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 360,
@@ -28597,7 +28597,7 @@ const dashboardData = {
       "first_detected_episode_id": 651,
       "first_detected_speaker": "Latent Space",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 338,
@@ -28633,7 +28633,7 @@ const dashboardData = {
       "first_detected_episode_id": 651,
       "first_detected_speaker": "Latent Space",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 330,
@@ -28849,7 +28849,7 @@ const dashboardData = {
       "first_detected_episode_id": 612,
       "first_detected_speaker": "James Sun, Ari (name not explicitly provided in transcript)",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 317,
@@ -28867,7 +28867,7 @@ const dashboardData = {
       "first_detected_episode_id": 610,
       "first_detected_speaker": "Aaron Levie",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 331,
@@ -29245,7 +29245,7 @@ const dashboardData = {
       "first_detected_episode_id": 579,
       "first_detected_speaker": "Ian Quigley",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 308,
@@ -29425,7 +29425,7 @@ const dashboardData = {
       "first_detected_episode_id": 546,
       "first_detected_speaker": "Seema Amble, Vlad Kyle",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 390,
@@ -29839,7 +29839,7 @@ const dashboardData = {
       "first_detected_episode_id": 473,
       "first_detected_speaker": null,
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 284,
@@ -29929,7 +29929,7 @@ const dashboardData = {
       "first_detected_episode_id": 420,
       "first_detected_speaker": "June",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 272,
@@ -30937,7 +30937,7 @@ const dashboardData = {
       "first_detected_episode_id": 204,
       "first_detected_speaker": "Demis Hassabis",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 162,
@@ -31927,7 +31927,7 @@ const dashboardData = {
       "first_detected_episode_id": 60,
       "first_detected_speaker": null,
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 12,
@@ -32565,7 +32565,7 @@ const dashboardData = {
         },
         {
           "speaker": "Luca Paolini",
-          "quote": "Supply is constrained. It takes 10 years to basically to to open a new mind."
+          "quote": "Supply is constrained. It takes 10 years to basically open a new mine, if not more."
         }
       ],
       "episode_release_date": "2026-12-29",
@@ -32600,11 +32600,11 @@ const dashboardData = {
       "notable_quotes": [
         {
           "speaker": "Daniel Balsam",
-          "quote": "I think alignment is when, is when you can actually make real, um, sort of like engineering quality guarantees about the behaviors and misbehaviors of, of a model."
+          "quote": "I think alignment is when you can actually make real engineering-quality guarantees about the behaviors and misbehaviors of a model."
         },
         {
           "speaker": "Daniel Balsam",
-          "quote": "We did our work on reward hacking, um, also showed that like models actually know when they're cheating."
+          "quote": "…models actually know when they're cheating."
         },
         {
           "speaker": "Daniel Balsam",
@@ -32723,7 +32723,7 @@ const dashboardData = {
       "source_type": "podcast",
       "source_name": "Latent Space: The AI Engineer Podcast",
       "source_date": "2026-12-29",
-      "summary": "The episode argues that real-time AI is moving from long-horizon, reasoning-heavy usage toward low-latency conversation, especially through voice. Quinla Hultman Kramer says the core engineering problem is to never block the voice loop, and he frames the key product metric as time to first answer token P95 of 1,500 milliseconds.\n\nKramer says enterprise voice customer support is already one of the most commercially adopted real-time use cases, and he points to major customers using Daily for telehealth, podcasting, and video-call interviews. He also says Daily was early to the market, with growth not really accelerating until just before COVID, and that adoption for Pipecat went vertical about nine months ago.\n\nA major theme is that voice systems need modular, non-blocking architecture because no public benchmark fully captures the full stack. Kramer says general benchmarks can mislead teams, that simulated benchmarks often test the simulator, and that production teams should build task-specific evals tied to latency and interruption handling. He also says GPT-4.1 remains the most widely used production voice model because it was the last non-reasoning SOTA model with acceptable latency.\n\nKramer is bullish on speech-to-speech as a future direction, but says current end-to-end systems are still worse on instruction following, latency, cost, observability, and flexibility than modular pipelines. He says the Deepgram acquisition matters because Pipecat stays open source and vendor neutral, while Deepgram provides scale, commercialization resources, and an open-source core for the next era.",
+      "summary": "The episode argues that real-time AI is moving from long-horizon, reasoning-heavy usage toward low-latency conversation, especially through voice. Kwindla Hultman Kramer says the core engineering problem is to never block the voice loop, and he frames the key product metric as time to first answer token P95 of 1,500 milliseconds.\n\nKramer says enterprise voice customer support is already one of the most commercially adopted real-time use cases, and he points to major customers using Daily for telehealth, podcasting, and video-call interviews. He also says Daily was early to the market, with growth not really accelerating until just before COVID, and that adoption for Pipecat went vertical about nine months ago.\n\nA major theme is that voice systems need modular, non-blocking architecture because no public benchmark fully captures the full stack. Kramer says general benchmarks can mislead teams, that simulated benchmarks often test the simulator, and that production teams should build task-specific evals tied to latency and interruption handling. He also says GPT-4.1 remains the most widely used production voice model because it was the last non-reasoning SOTA model with acceptable latency.\n\nKramer is bullish on speech-to-speech as a future direction, but says current end-to-end systems are still worse on instruction following, latency, cost, observability, and flexibility than modular pipelines. He says the Deepgram acquisition matters because Pipecat stays open source and vendor neutral, while Deepgram provides scale, commercialization resources, and an open-source core for the next era.",
       "key_takeaway": "The episode\u2019s central claim is that low-latency, modular voice infrastructure will remain the best production path for real-time AI until end-to-end speech systems match it on speed and reliability.",
       "tickers_mentioned": [],
       "sentiment": "bullish",
@@ -32735,16 +32735,16 @@ const dashboardData = {
       "podcast_episode_id": 832,
       "notable_quotes": [
         {
-          "speaker": "Quinla Hultman Kramer",
+          "speaker": "Kwindla Hultman Kramer",
           "quote": "The core of it is that you never wanna block that voice loop."
         },
         {
-          "speaker": "Quinla Hultman Kramer",
+          "speaker": "Kwindla Hultman Kramer",
           "quote": "So the time to first answer token P95, we need that to be 1,500 milliseconds."
         },
         {
-          "speaker": "Quinla Hultman Kramer",
-          "quote": "GPT 41 is still the most widely used model in production voice because it was the last non-reasoning Soca model."
+          "speaker": "Kwindla Hultman Kramer",
+          "quote": "GPT-4.1 is still the most widely used model in production voice because it was the last non-reasoning SOTA model."
         }
       ],
       "episode_release_date": "2026-12-29",
@@ -33309,7 +33309,7 @@ const dashboardData = {
       "first_detected_episode_id": 204,
       "first_detected_speaker": "Demis Hassabis",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer",
+      "last_mentioned_speaker": "Kwindla Hultman Kramer",
       "novelty_score": 0.4239,
       "overton_score": 0.4239,
       "resonance_pct": 41,
@@ -33626,7 +33626,7 @@ const dashboardData = {
       "first_detected_episode_id": 793,
       "first_detected_speaker": "",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer",
+      "last_mentioned_speaker": "Kwindla Hultman Kramer",
       "novelty_score": 2.1624,
       "overton_score": 2.1624,
       "resonance_pct": 78,
@@ -82355,7 +82355,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-26T22:31:31.209980",
     "updated_at": "2026-12-27 04:31:31",
-    "episode_evidence": "Daniel Balsam: I think alignment is when, is when you can actually make real, um, sort of like engineering quality guarantees about the behaviors and misbehaviors of, of a model.\nDaniel Balsam: We did our work on reward hacking, um, also showed that like models actually know when they're cheating.\nDaniel Balsam: In a totally unsupervised way, we can find misbehavior, um, during training runs.\nDaniel Balsam: The key technological innovations here that, um, we figured out how-- we figured out a method and algorithm for compressing activations where we can compress them over 100X.\nDaniel Balsam: I think CoT monitorability is, is something that we should work very, very hard to preserve.",
+    "episode_evidence": "Daniel Balsam: I think alignment is when you can actually make real engineering-quality guarantees about the behaviors and misbehaviors of a model.\nDaniel Balsam: …models actually know when they're cheating.\nDaniel Balsam: In a totally unsupervised way, we can find misbehavior, um, during training runs.\nDaniel Balsam: The key technological innovations here that, um, we figured out how-- we figured out a method and algorithm for compressing activations where we can compress them over 100X.\nDaniel Balsam: I think CoT monitorability is, is something that we should work very, very hard to preserve.",
     "falsification_tracks": [
       "By 2027-12-31, a partner-lab safety evaluation report must show at least a 2x reduction in later-stage reward hacking after activation-based interventions versus matched baselines; if not, the core debugging thesis is weakened.",
       "By 2027-06-30, an internal technical benchmark or published appendix must confirm activation compression of at least 100x on frontier-scale runs with no more than a 10% drop in detection AUC; if either figure misses that threshold, the storage-and-query thesis fails.",
@@ -82514,7 +82514,7 @@ const dashboardData = {
     "transcript_excerpt": null,
     "created_at": "2026-12-29T22:34:48.482780",
     "updated_at": "2026-12-30 04:34:48",
-    "episode_evidence": "Quinla Hultman Kramer: \"The core of it is that you never wanna block that voice loop.\"\nQuinla Hultman Kramer: \"So the time to first answer token P95, we need that to be 1,500 milliseconds.\"\nQuinla Hultman Kramer: \"GPT 41 is still the most widely used model in production voice because it was the last non-reasoning Soca model.\"\nQuinla Hultman Kramer: \"So the single biggest thing for me was PipeCat stays open source and vendor neutral.\"\nQuinla Hultman Kramer: \"And then about nine months ago, adoption just went vertical.\"",
+    "episode_evidence": "Kwindla Hultman Kramer: \"The core of it is that you never wanna block that voice loop.\"\nKwindla Hultman Kramer: \"So the time to first answer token P95, we need that to be 1,500 milliseconds.\"\nKwindla Hultman Kramer: \"GPT-4.1 is still the most widely used model in production voice because it was the last non-reasoning SOTA model.\"\nKwindla Hultman Kramer: \"So the single biggest thing for me was PipeCat stays open source and vendor neutral.\"\nKwindla Hultman Kramer: \"And then about nine months ago, adoption just went vertical.\"",
     "falsification_tracks": [
       "By Q4 2027, voice-agent deployments built on reasoning-enabled frontier models must hit <=1,500 ms P95 time-to-first-answer token in a third-party benchmark tied to a named provider report; otherwise the latency thesis fails. Source: independent benchmark report.",
       "By 2027-12-31, Pipecat must remain open source with no material relicensing and at least 400 public contributors; if contributor count falls below 300 or licensing changes, the ecosystem-standard thesis weakens. Source: Pipecat GitHub.",
@@ -83753,8 +83753,8 @@ const dashboardData = {
   },
   {
     "id": 854,
-    "name": "Quinla Hultman Kramer",
-    "slug": "quinla-hultman-kramer",
+    "name": "Kwindla Hultman Kramer",
+    "slug": "kwindla-hultman-kramer",
     "bio": "CEO of Daily and Head of Open Source at Deepgram. He is closely associated with Pipecat, an open-source orchestration framework for real-time AI and voice agents.",
     "known_for": null,
     "net_worth_usd": null,
@@ -83772,8 +83772,8 @@ const dashboardData = {
     "mention_score_decayed": 1,
     "last_main_idea": "The episode\u2019s central claim is that low-latency, modular voice infrastructure will remain the best production path for real-time AI until end-to-end speech systems match it on speed and reliability.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-29 \u2022 The Future of Computing Is a Conversation \u2014 Kwindla Hultman Kramer, Deepgram",
-    "last_proof_snippet": "We are still continuing with our end-of-year AI coverage because AI doesn't stop even though humans do. And I can promise you that this episode, and just watching our channel in general, is better than watching the average Marvel movie.",
-    "supporting_takeaway": "Quinla Hultman Kramer says the benchmark target for the AI Engineer concierge is time to first answer token P95 of 1,500 milliseconds, and many models fail that requirement even when they score well elsewhere.",
+    "last_proof_snippet": "The core of it is that you never wanna block that voice loop.",
+    "supporting_takeaway": "Kwindla Hultman Kramer says the benchmark target for the AI Engineer concierge is time to first answer token P95 of 1,500 milliseconds, and many models fail that requirement even when they score well elsewhere.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
     "pundit_profile": null
@@ -83799,34 +83799,7 @@ const dashboardData = {
     "mention_score_decayed": 1,
     "last_main_idea": "Luca Paolini\u2019s core view is that 2027 favors fundamentals over hype, with US 10-year yields falling toward 4.5% and AI exposure becoming more selective.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-29 \u2022 The AI Boom Will End in Tears (Just Not in 2027) | Luca Paolini | Pictet Asset Management",
-    "last_proof_snippet": "This episode is brought you by Sarmaya Partners, who manages the Return to Tangible's ETF, lens, ticker, L-E-N-S, the Sarmaya-Thematic's ETF, built for a return to tangibles. Learn more at Sarmayaetf.",
-    "supporting_takeaway": "Luca Paolini says 2026 earnings growth was close to 40%, with almost 50% of that coming from paper gains tied to AI models and AI-related stories.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
-    "id": 853,
-    "name": "Luca Welton",
-    "slug": "luca-welton",
-    "bio": "Transcript indicates \u201cLuca Welton from Model Turn Matters\u201d but no additional bio is provided.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-12-29 20:12:52",
-    "last_episode_title": "The AI Boom Will End in Tears (Just Not in 2027) | Luca Paolini | Pictet Asset Management",
-    "last_podcast_name": "Monetary Matters with Jack Farley",
-    "last_episode_date": "2026-12-29",
-    "mention_score": 1,
-    "mention_score_decayed": 1,
-    "last_main_idea": "Luca Paolini\u2019s core view is that 2027 favors fundamentals over hype, with US 10-year yields falling toward 4.5% and AI exposure becoming more selective.",
-    "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-29 \u2022 The AI Boom Will End in Tears (Just Not in 2027) | Luca Paolini | Pictet Asset Management",
-    "last_proof_snippet": "This episode is brought you by Sarmaya Partners, who manages the Return to Tangible's ETF, lens, ticker, L-E-N-S, the Sarmaya-Thematic's ETF, built for a return to tangibles. Learn more at Sarmayaetf.",
+    "last_proof_snippet": "Supply is constrained. It takes 10 years to basically open a new mine, if not more.",
     "supporting_takeaway": "Luca Paolini says 2026 earnings growth was close to 40%, with almost 50% of that coming from paper gains tied to AI models and AI-related stories.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,
@@ -83853,7 +83826,7 @@ const dashboardData = {
     "mention_score_decayed": 0.98,
     "last_main_idea": "Levchin\u2019s core claim is that Affirm\u2019s no-late-fee, simple-interest model aligns lender and customer incentives better than traditional consumer credit.",
     "last_proof_cite": "Invest Like the Best with Patrick O'Shaughnessy \u2022 2026-12-29 \u2022 Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
-    "last_proof_snippet": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3. 2 times faster than the average American business.",
+    "last_proof_snippet": "I think the reality of deeply technical work at a certain level becomes the matter of knowing what questions you want to ask.",
     "supporting_takeaway": "Max Levchin says current frontier models are still only around 70 to 75 on his benchmark framing, and he thinks the models capture about 75% of the useful idea-to-output workflow today.",
     "grokipedia_url": null,
     "grokipedia_fetched_at": null,

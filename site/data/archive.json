@@ -30,7 +30,7 @@
         },
         {
           "speaker": "Luca Paolini",
-          "quote": "Supply is constrained. It takes 10 years to basically to to open a new mind."
+          "quote": "Supply is constrained. It takes 10 years to basically open a new mine, if not more."
         }
       ],
       "publish": true,
@@ -49,7 +49,7 @@
       "source_type": "podcast",
       "source_name": "Latent Space: The AI Engineer Podcast",
       "source_date": "2026-12-29",
-      "summary": "The episode argues that real-time AI is moving from long-horizon, reasoning-heavy usage toward low-latency conversation, especially through voice. Quinla Hultman Kramer says the core engineering problem is to never block the voice loop, and he frames the key product metric as time to first answer token P95 of 1,500 milliseconds.\n\nKramer says enterprise voice customer support is already one of the most commercially adopted real-time use cases, and he points to major customers using Daily for telehealth, podcasting, and video-call interviews. He also says Daily was early to the market, with growth not really accelerating until just before COVID, and that adoption for Pipecat went vertical about nine months ago.\n\nA major theme is that voice systems need modular, non-blocking architecture because no public benchmark fully captures the full stack. Kramer says general benchmarks can mislead teams, that simulated benchmarks often test the simulator, and that production teams should build task-specific evals tied to latency and interruption handling. He also says GPT-4.1 remains the most widely used production voice model because it was the last non-reasoning SOTA model with acceptable latency.\n\nKramer is bullish on speech-to-speech as a future direction, but says current end-to-end systems are still worse on instruction following, latency, cost, observability, and flexibility than modular pipelines. He says the Deepgram acquisition matters because Pipecat stays open source and vendor neutral, while Deepgram provides scale, commercialization resources, and an open-source core for the next era.",
+      "summary": "The episode argues that real-time AI is moving from long-horizon, reasoning-heavy usage toward low-latency conversation, especially through voice. Kwindla Hultman Kramer says the core engineering problem is to never block the voice loop, and he frames the key product metric as time to first answer token P95 of 1,500 milliseconds.\n\nKramer says enterprise voice customer support is already one of the most commercially adopted real-time use cases, and he points to major customers using Daily for telehealth, podcasting, and video-call interviews. He also says Daily was early to the market, with growth not really accelerating until just before COVID, and that adoption for Pipecat went vertical about nine months ago.\n\nA major theme is that voice systems need modular, non-blocking architecture because no public benchmark fully captures the full stack. Kramer says general benchmarks can mislead teams, that simulated benchmarks often test the simulator, and that production teams should build task-specific evals tied to latency and interruption handling. He also says GPT-4.1 remains the most widely used production voice model because it was the last non-reasoning SOTA model with acceptable latency.\n\nKramer is bullish on speech-to-speech as a future direction, but says current end-to-end systems are still worse on instruction following, latency, cost, observability, and flexibility than modular pipelines. He says the Deepgram acquisition matters because Pipecat stays open source and vendor neutral, while Deepgram provides scale, commercialization resources, and an open-source core for the next era.",
       "key_takeaway": "The episode\u2019s central claim is that low-latency, modular voice infrastructure will remain the best production path for real-time AI until end-to-end speech systems match it on speed and reliability.",
       "tickers_mentioned": [],
       "sentiment": "bullish",
@@ -61,16 +61,16 @@
       "podcast_episode_id": 832,
       "notable_quotes": [
         {
-          "speaker": "Quinla Hultman Kramer",
+          "speaker": "Kwindla Hultman Kramer",
           "quote": "The core of it is that you never wanna block that voice loop."
         },
         {
-          "speaker": "Quinla Hultman Kramer",
+          "speaker": "Kwindla Hultman Kramer",
           "quote": "So the time to first answer token P95, we need that to be 1,500 milliseconds."
         },
         {
-          "speaker": "Quinla Hultman Kramer",
-          "quote": "GPT 41 is still the most widely used model in production voice because it was the last non-reasoning Soca model."
+          "speaker": "Kwindla Hultman Kramer",
+          "quote": "GPT-4.1 is still the most widely used model in production voice because it was the last non-reasoning SOTA model."
         }
       ],
       "publish": true,
@@ -142,11 +142,11 @@
       "notable_quotes": [
         {
           "speaker": "Daniel Balsam",
-          "quote": "I think alignment is when, is when you can actually make real, um, sort of like engineering quality guarantees about the behaviors and misbehaviors of, of a model."
+          "quote": "I think alignment is when you can actually make real engineering-quality guarantees about the behaviors and misbehaviors of a model."
         },
         {
           "speaker": "Daniel Balsam",
-          "quote": "We did our work on reward hacking, um, also showed that like models actually know when they're cheating."
+          "quote": "…models actually know when they're cheating."
         },
         {
           "speaker": "Daniel Balsam",
@@ -24235,7 +24235,7 @@
       "first_detected_episode_id": 820,
       "first_detected_speaker": null,
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 442,
@@ -24271,7 +24271,7 @@
       "first_detected_episode_id": 811,
       "first_detected_speaker": "Jared Friedman",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 432,
@@ -24397,7 +24397,7 @@
       "first_detected_episode_id": 793,
       "first_detected_speaker": null,
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 431,
@@ -24595,7 +24595,7 @@
       "first_detected_episode_id": 764,
       "first_detected_speaker": "Ali Ghodsi",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 396,
@@ -24847,7 +24847,7 @@
       "first_detected_episode_id": 744,
       "first_detected_speaker": "Omar Sanseviero",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 438,
@@ -25045,7 +25045,7 @@
       "first_detected_episode_id": 729,
       "first_detected_speaker": "Thariq Shihipar",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 384,
@@ -25117,7 +25117,7 @@
       "first_detected_episode_id": 729,
       "first_detected_speaker": "Thariq Shihipar",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 360,
@@ -25909,7 +25909,7 @@
       "first_detected_episode_id": 651,
       "first_detected_speaker": "Latent Space",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 338,
@@ -25945,7 +25945,7 @@
       "first_detected_episode_id": 651,
       "first_detected_speaker": "Latent Space",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 330,
@@ -26161,7 +26161,7 @@
       "first_detected_episode_id": 612,
       "first_detected_speaker": "James Sun, Ari (name not explicitly provided in transcript)",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 317,
@@ -26179,7 +26179,7 @@
       "first_detected_episode_id": 610,
       "first_detected_speaker": "Aaron Levie",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 331,
@@ -26557,7 +26557,7 @@
       "first_detected_episode_id": 579,
       "first_detected_speaker": "Ian Quigley",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 308,
@@ -26737,7 +26737,7 @@
       "first_detected_episode_id": 546,
       "first_detected_speaker": "Seema Amble, Vlad Kyle",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 390,
@@ -27151,7 +27151,7 @@
       "first_detected_episode_id": 473,
       "first_detected_speaker": null,
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 284,
@@ -27241,7 +27241,7 @@
       "first_detected_episode_id": 420,
       "first_detected_speaker": "June",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 272,
@@ -28249,7 +28249,7 @@
       "first_detected_episode_id": 204,
       "first_detected_speaker": "Demis Hassabis",
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 162,
@@ -29239,7 +29239,7 @@
       "first_detected_episode_id": 60,
       "first_detected_speaker": null,
       "last_mentioned_episode_id": 832,
-      "last_mentioned_speaker": "Quinla Hultman Kramer"
+      "last_mentioned_speaker": "Kwindla Hultman Kramer"
     },
     {
       "id": 12,
