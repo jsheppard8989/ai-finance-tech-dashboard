@@ -4002,6 +4002,18 @@
           "and they're gonna"
         ]
       ]
+    },
+    {
+      "insight_id": 847,
+      "podcast_episode_id": 836,
+      "episode_title": "REPLAY: Making Culture, Making Influence: Dapper Dan [2019]",
+      "_note": "Jan 1 2027: Dapper Dan episode, insight 847 / summary 836. Fix notable quote 1 ASR garble 'because that doesn't input' -> 'because that's an input. But'. Scoped to this episode.",
+      "replacements": [
+        [
+          "My approach to fashion is like you see designers, they come from their ideas. And that's good. They approach it like they're painting a canvas. And that's good, you know, because that doesn't input, but what I've always done was to embrace the culture and translate the culture.",
+          "My approach to fashion is like you see designers, they come from their ideas. And that's good. They approach it like they're painting a canvas. And that's good, because that's an input. But what I've always done was to embrace the culture and translate the culture."
+        ]
+      ]
     }
   ],
   "terms": [
@@ -12444,7 +12456,8 @@
     {"id": 851, "when": {"last_episode_title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]"}, "_note": "Dec 30 2026 (G ask-k2wmrz): pundit 851 Max Levchin last_proof_snippet is the Ramp sponsor read. Replace with guest line G cites at audio ~4:49-5:04. Not re-heard from audio in this batch; Scout source-check before merge. Gated on episode title.", "set": {"last_proof_snippet": "I think the reality of deeply technical work at a certain level becomes the matter of knowing what questions you want to ask."}},
     {"id": 852, "when": {"last_episode_title": "The AI Boom Will End in Tears (Just Not in 2027) | Luca Paolini | Pictet Asset Management"}, "_note": "Dec 30 2026 (G ask-k2wmrz): pundit 852 Luca Paolini last_proof_snippet is the Sarmaya sponsor read. Replace with the corrected copper quote. Gated on episode title. Copper wording awaits Scout source-check.", "set": {"last_proof_snippet": "Supply is constrained. It takes 10 years to basically open a new mine, if not more."}},
     {"id": 854, "when": {"last_episode_title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram"}, "_note": "Dec 30 2026 (G ask-k2wmrz): pundit 854 Kwindla Hultman Kramer last_proof_snippet is the Latent Space host intro. Replace with guest line. Official Latent Space captions VTT at 36:53: 'The core of it is that you never wanna block that voice loop.' Gated on episode title.", "set": {"last_proof_snippet": "The core of it is that you never wanna block that voice loop."}},
-    {"id": 860, "when": {"last_episode_title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure"}, "_note": "Dec 31 2026 (G ask-b25gok): pundit 860 Dhruv Parthasarathy last_main_idea uses banned word betting. Replace with the scoped paraphrase. Gated on episode title.", "set": {"last_main_idea": "Commure expects AI agents to win in healthcare by improving first-pass claim accuracy and automating revenue-cycle work inside a broader operating platform."}}
+    {"id": 860, "when": {"last_episode_title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure"}, "_note": "Dec 31 2026 (G ask-b25gok): pundit 860 Dhruv Parthasarathy last_main_idea uses banned word betting. Replace with the scoped paraphrase. Gated on episode title.", "set": {"last_main_idea": "Commure expects AI agents to win in healthcare by improving first-pass claim accuracy and automating revenue-cycle work inside a broader operating platform."}},
+    {"id": 861, "when": {"last_episode_title": "REPLAY: Making Culture, Making Influence: Dapper Dan [2019]"}, "_note": "Jan 1 2027: pundit 861 Daniel Day last_proof_snippet is the a16z replay intro. Replace with guest Logomania line. Gated on episode title.", "set": {"last_proof_snippet": "So what I did with these symbols is to create this new idea, which they named after me, which is called Logomania."}}
   ],
   "pundit_merges": [
     {
