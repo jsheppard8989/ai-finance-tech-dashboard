@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2027-01-01T13:47:30-06:00",
+  "generated_at": "2027-01-01T15:39:23-06:00",
   "as_of_date": "2027-01-01",
   "window": {
     "start": "2026-12-26",
@@ -38,8 +38,8 @@
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 35,
-      "as_of": "2027-01-01T12:13:36-06:00",
+      "value": 36,
+      "as_of": "2027-01-01T13:48:58-06:00",
       "source": "git history of origin/main",
       "window": [
         "2026-12-26",
@@ -49,11 +49,11 @@
   },
   "bots": {
     "wendy": {
-      "now": "logged Jared's call to ship PR #1172 (homepage guest-card filter).",
+      "now": "Last: logged Jared's call to ship PR #1172 (homepage guest-card filter)",
       "now_as_of": "2026-12-25T14:40:00-06:00",
-      "now_source": "decisions log: latest public-safe decision heading",
-      "template": "second",
-      "show_now": true,
+      "now_source": "decisions log: latest public-safe decision heading (more than 7 days old)",
+      "template": "fallback",
+      "show_now": false,
       "show_stamp": true,
       "inline_when": false,
       "when": "Dec 25",
@@ -112,8 +112,8 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1255.",
-      "now_as_of": "2027-01-01T12:13:36-06:00",
+      "now": "shipped #1256.",
+      "now_as_of": "2027-01-01T13:48:58-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
@@ -168,8 +168,8 @@
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 35,
-      "as_of": "2027-01-01T12:13:36-06:00",
+      "value": 36,
+      "as_of": "2027-01-01T13:48:58-06:00",
       "status": "fresh",
       "window": [
         "2026-12-26",
