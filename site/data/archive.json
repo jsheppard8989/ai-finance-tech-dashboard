@@ -38,7 +38,7 @@
       "source_name": "Latent Space: The AI Engineer Podcast",
       "source_date": "2026-12-30",
       "summary": "Dhruv Parthasarathy says healthcare billing is an adversarial workflow in which insurers can underpay, deny, or restrict how providers communicate, including bans on bot calling. He argues the highest value is getting a claim right the first time, because once a claim moves into denials and follow-up, the expected value drops and collection gets harder.\n\nDhruv says Commure's AI agents now handle most billing work, including writing and sending about 70% of appeals and doing roughly 90% of the portal work used to determine claim status. He says insurers are also using agents, so the interaction is still an arms race, and practices without these tools may struggle to recover what they are owed. He also describes how some insurers can agree to pay one amount in writing, pay less in practice, and leave it to doctors to notice the gap.\n\nDhruv says Commure was incubated within General Catalyst and is built to serve large enterprises, while also working with systems like Summa Health on ambient documentation.\n\nDhruv argues that administrative burden is a major reason independent physician practices have declined and that healthcare buying cycles are shifting toward EHR, AI billing, and referral-management platforms. He says Epic is focused on academic medical centers and big hospitals, and that companies building on top of Epic will eventually have to compete with it. He also says forward deployed engineering is durable and that AI tools will increasingly move from efficiency toward business optimization.",
-      "key_takeaway": "Commure expects AI agents to win in healthcare by improving first-pass claim accuracy and automating revenue-cycle work inside a broader operating platform.",
+      "key_takeaway": "Commure is betting that AI agents win in healthcare by improving first-pass claim accuracy and automating revenue-cycle work inside a broader operating platform.",
       "tickers_mentioned": [
         "EPIC"
       ],
@@ -52,15 +52,15 @@
       "notable_quotes": [
         {
           "speaker": "Dhruv Parthasarathy",
-          "quote": "For instance, seventy percent of appeals are written by an agent and sent by the agent."
+          "quote": "For instance, seventy percent of appeals are written by an agent, uh, and sent by the agent."
         },
         {
           "speaker": "Dhruv Parthasarathy",
-          "quote": "Phone calls, unless you're careful, they will shut down your phone call system because if they detect it's an agent, it's against their contract saying you cannot have bots calling."
+          "quote": "Phone calls even. Yeah. Phone calls, unless you're careful, they will shut down your phone call system because if they detect it's an agent, it's against their contract saying you cannot have bots calling."
         },
         {
           "speaker": "Dhruv Parthasarathy",
-          "quote": "All the stuff around how do you automate, how do you make your claims go out cleanly from the beginning, that's where all the money is, and that's where we spend most of our time."
+          "quote": "But yeah, all the stuff around how do you automate, how do you make your claims go out cleanly from the beginning, that's where all the money is, and that's where we spend most of our time."
         }
       ],
       "publish": true,

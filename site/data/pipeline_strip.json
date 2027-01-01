@@ -1,10 +1,10 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2026-12-31T21:56:57-06:00",
-  "as_of_date": "2026-12-31",
+  "generated_at": "2027-01-01T06:51:16-06:00",
+  "as_of_date": "2027-01-01",
   "window": {
-    "start": "2026-12-25",
-    "end": "2026-12-31",
+    "start": "2026-12-26",
+    "end": "2027-01-01",
     "days": 7
   },
   "counts": {
@@ -20,29 +20,30 @@
       "window": [
         "2026-12-25",
         "2026-12-31"
-      ]
+      ],
+      "carried_forward": true
     },
     "summaries_week": {
       "value": 5,
-      "as_of": "2026-12-31T13:58:22-06:00",
+      "as_of": "2027-01-01T06:50:57-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
-        "2026-12-25",
-        "2026-12-31"
+        "2026-12-26",
+        "2027-01-01"
       ]
     },
     "summaries_library": {
       "value": 614,
-      "as_of": "2026-12-31T13:58:22-06:00",
+      "as_of": "2027-01-01T06:50:57-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
-      "value": 36,
-      "as_of": "2026-12-31T14:00:57-06:00",
+      "value": 33,
+      "as_of": "2027-01-01T05:17:12-06:00",
       "source": "git history of origin/main",
       "window": [
-        "2026-12-25",
-        "2026-12-31"
+        "2026-12-26",
+        "2027-01-01"
       ]
     }
   },
@@ -55,7 +56,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "Dec 25"
+      "when": "Dec 25",
+      "carried_forward": true
     },
     "ditka": {
       "now": "picked 5 episodes this week. Latent Space: The AI Engineer Podcast leads.",
@@ -65,7 +67,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "29m ago"
+      "when": "Dec 31",
+      "carried_forward": true
     },
     "ric": {
       "now": "Last: recap for week of Dec 24",
@@ -95,7 +98,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 7:00 AM CT"
+      "when": "Dec 31",
+      "carried_forward": true
     },
     "redteam": {
       "now": "Last: scored 74 episodes",
@@ -108,14 +112,14 @@
       "when": "Dec 24"
     },
     "tony": {
-      "now": "shipped #1246.",
-      "now_as_of": "2026-12-31T19:56:00-06:00",
+      "now": "shipped #1252.",
+      "now_as_of": "2027-01-01T05:49:49-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "2h ago"
+      "when": "1h ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -133,11 +137,11 @@
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
       "value": 5,
-      "as_of": "2026-12-31T13:58:22-06:00",
+      "as_of": "2027-01-01T06:50:57-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-25",
-        "2026-12-31"
+        "2026-12-26",
+        "2027-01-01"
       ]
     },
     "summaries_library": {
@@ -145,7 +149,7 @@
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
       "value": 614,
-      "as_of": "2026-12-31T13:58:22-06:00",
+      "as_of": "2027-01-01T06:50:57-06:00",
       "status": "fresh"
     },
     "scored_week": {
@@ -154,7 +158,7 @@
       "label": "episodes scored (window)",
       "value": 17,
       "as_of": "2026-12-31T21:27:38-06:00",
-      "status": "fresh",
+      "status": "carried_forward",
       "window": [
         "2026-12-25",
         "2026-12-31"
@@ -164,12 +168,12 @@
       "source": "git history of origin/main",
       "method": "merged publish/dashboard-export-* pull requests in the trailing 7-day window (CT dates)",
       "label": "site publishes (window)",
-      "value": 36,
-      "as_of": "2026-12-31T14:00:57-06:00",
+      "value": 33,
+      "as_of": "2027-01-01T05:17:12-06:00",
       "status": "fresh",
       "window": [
-        "2026-12-25",
-        "2026-12-31"
+        "2026-12-26",
+        "2027-01-01"
       ]
     }
   },
