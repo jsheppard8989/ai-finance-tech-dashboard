@@ -859,7 +859,7 @@
     "last_episode_date": "2026-12-30",
     "mention_score": 1,
     "mention_score_decayed": 1,
-    "last_main_idea": "Commure is betting that AI agents win in healthcare by improving first-pass claim accuracy and automating revenue-cycle work inside a broader operating platform.",
+    "last_main_idea": "Commure expects AI agents to win in healthcare by improving first-pass claim accuracy and automating revenue-cycle work inside a broader operating platform.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-12-30 \u2022 How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
     "last_proof_snippet": "They can tell you like, \"Hey, you know, in my contract, I'm gonna pay you twenty dollars for this service.\" And under the hood, they can just be paying you fifteen dollars, and you just have to find out on your own.",
     "supporting_takeaway": "Dhruv Parthasarathy says Commure's agents write and send about 70% of appeals and do roughly 90% of the work involved in portal access to determine claim status.",

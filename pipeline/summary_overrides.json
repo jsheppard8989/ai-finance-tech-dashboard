@@ -3974,6 +3974,34 @@
           "…models actually know when they're cheating."
         ]
       ]
+    },
+    {
+      "insight_id": 844,
+      "podcast_episode_id": 834,
+      "episode_title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "_note": "Dec 31 2026 (G ask-b25gok): Commure episode, insight 844 / summary 834. Banned-word rewrite of the paraphrase 'Commure is betting that...' and quote filler cleanup. Source for filler: https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/. Transcript keeps 'Phone calls even. Yeah.' and 'But, yeah, all this stuff' and 'you know'; these are G's requested filler removals, held for Scout source-check before merge. Scoped to this episode.",
+      "replacements": [
+        [
+          "Commure is betting that AI agents win in healthcare by improving first-pass claim accuracy and automating revenue-cycle work inside a broader operating platform.",
+          "Commure expects AI agents to win in healthcare by improving first-pass claim accuracy and automating revenue-cycle work inside a broader operating platform."
+        ],
+        [
+          ", uh, and sent",
+          " and sent"
+        ],
+        [
+          "Phone calls even. Yeah. Phone calls, unless you're careful",
+          "Phone calls, unless you're careful"
+        ],
+        [
+          "But yeah, all the stuff",
+          "All the stuff"
+        ],
+        [
+          "and, you know, they're gonna",
+          "and they're gonna"
+        ]
+      ]
     }
   ],
   "terms": [
@@ -12415,7 +12443,8 @@
     {"id": 854, "_note": "Dec 30 2026 (G ask-k2wmrz): slug quinla-hultman-kramer -> kwindla-hultman-kramer. global_name_replacements skips slugs. Episode title and Latent Space page use Kwindla.", "set": {"slug": "kwindla-hultman-kramer"}},
     {"id": 851, "when": {"last_episode_title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]"}, "_note": "Dec 30 2026 (G ask-k2wmrz): pundit 851 Max Levchin last_proof_snippet is the Ramp sponsor read. Replace with guest line G cites at audio ~4:49-5:04. Not re-heard from audio in this batch; Scout source-check before merge. Gated on episode title.", "set": {"last_proof_snippet": "I think the reality of deeply technical work at a certain level becomes the matter of knowing what questions you want to ask."}},
     {"id": 852, "when": {"last_episode_title": "The AI Boom Will End in Tears (Just Not in 2027) | Luca Paolini | Pictet Asset Management"}, "_note": "Dec 30 2026 (G ask-k2wmrz): pundit 852 Luca Paolini last_proof_snippet is the Sarmaya sponsor read. Replace with the corrected copper quote. Gated on episode title. Copper wording awaits Scout source-check.", "set": {"last_proof_snippet": "Supply is constrained. It takes 10 years to basically open a new mine, if not more."}},
-    {"id": 854, "when": {"last_episode_title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram"}, "_note": "Dec 30 2026 (G ask-k2wmrz): pundit 854 Kwindla Hultman Kramer last_proof_snippet is the Latent Space host intro. Replace with guest line. Official Latent Space captions VTT at 36:53: 'The core of it is that you never wanna block that voice loop.' Gated on episode title.", "set": {"last_proof_snippet": "The core of it is that you never wanna block that voice loop."}}
+    {"id": 854, "when": {"last_episode_title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram"}, "_note": "Dec 30 2026 (G ask-k2wmrz): pundit 854 Kwindla Hultman Kramer last_proof_snippet is the Latent Space host intro. Replace with guest line. Official Latent Space captions VTT at 36:53: 'The core of it is that you never wanna block that voice loop.' Gated on episode title.", "set": {"last_proof_snippet": "The core of it is that you never wanna block that voice loop."}},
+    {"id": 860, "when": {"last_episode_title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure"}, "_note": "Dec 31 2026 (G ask-b25gok): pundit 860 Dhruv Parthasarathy last_main_idea uses banned word betting. Replace with the scoped paraphrase. Gated on episode title.", "set": {"last_main_idea": "Commure expects AI agents to win in healthcare by improving first-pass claim accuracy and automating revenue-cycle work inside a broader operating platform."}}
   ],
   "pundit_merges": [
     {
