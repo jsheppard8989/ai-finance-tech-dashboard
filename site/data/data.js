@@ -3,1561 +3,1561 @@
 
 const dashboardData = {
   schemaVersion: 2,
-  generatedAt: "2026-12-31T23:55:16.650301",
-  chartsVersion: "2026-12-31T23:54:30.130236",
+  generatedAt: "2027-01-01T05:15:43.709095",
+  chartsVersion: "2027-01-01T05:14:43.552275",
   priceSnapshot: {
   "AAPL": {
     "price": 337.33,
     "change_pct": -0.39,
     "name": "Apple Inc.",
-    "updated_at": "2026-12-31T23:53:20.851629",
+    "updated_at": "2027-01-01T05:13:26.730165",
     "price_14d_ago": 338.65
   },
   "AEP": {
     "price": 123.77,
     "change_pct": 2.15,
     "name": "American Electric Power Company",
-    "updated_at": "2026-12-31T23:53:21.825227",
+    "updated_at": "2027-01-01T05:13:27.728272",
     "price_14d_ago": 121.17
   },
   "AMD": {
     "price": 466.37,
     "change_pct": 10.97,
     "name": "Advanced Micro Devices, Inc.",
-    "updated_at": "2026-12-31T23:53:22.743809",
+    "updated_at": "2027-01-01T05:13:28.722821",
     "price_14d_ago": 420.28
   },
   "AMGN": {
     "price": 470.33,
     "change_pct": -0.42,
     "name": "Amgen Inc.",
-    "updated_at": "2026-12-31T23:53:22.969607",
+    "updated_at": "2027-01-01T05:13:28.928924",
     "price_14d_ago": 472.32
   },
   "AMZN": {
     "price": 270.02,
     "change_pct": 6.99,
     "name": "Amazon.com, Inc.",
-    "updated_at": "2026-12-31T23:53:23.358625",
+    "updated_at": "2027-01-01T05:13:29.338536",
     "price_14d_ago": 252.39
   },
   "APO": {
     "price": 112.75,
     "change_pct": 1.71,
     "name": "Apollo Global Management, Inc. ",
-    "updated_at": "2026-12-31T23:53:24.488801",
+    "updated_at": "2027-01-01T05:13:30.496402",
     "price_14d_ago": 110.85
   },
   "APTV": {
     "price": 36.54,
     "change_pct": 0.55,
     "name": "Aptiv PLC",
-    "updated_at": "2026-12-31T23:53:24.671845",
+    "updated_at": "2027-01-01T05:13:30.698519",
     "price_14d_ago": 36.34
   },
   "AVGO": {
     "price": 386.85,
     "change_pct": 10.28,
     "name": "Broadcom Inc.",
-    "updated_at": "2026-12-31T23:53:25.642352",
+    "updated_at": "2027-01-01T05:13:31.749611",
     "price_14d_ago": 350.8
   },
   "BA": {
     "price": 158.98,
     "change_pct": -0.56,
     "name": "Boeing Company (The)",
-    "updated_at": "2026-12-31T23:53:26.221516",
+    "updated_at": "2027-01-01T05:13:32.378562",
     "price_14d_ago": 159.87
   },
   "BABA": {
     "price": 82.19,
     "change_pct": -5.77,
     "name": "Alibaba Group Holding Limited",
-    "updated_at": "2026-12-31T23:53:26.405163",
+    "updated_at": "2027-01-01T05:13:32.574402",
     "price_14d_ago": 87.22
   },
   "BAC": {
     "price": 46.49,
     "change_pct": 2.56,
     "name": "Bank of America Corporation",
-    "updated_at": "2026-12-31T23:53:26.613364",
+    "updated_at": "2027-01-01T05:13:32.846160",
     "price_14d_ago": 45.33
   },
   "BAM": {
     "price": 50.65,
     "change_pct": -1.09,
     "name": "Brookfield Asset Management Inc",
-    "updated_at": "2026-12-31T23:53:26.798132",
+    "updated_at": "2027-01-01T05:13:33.086326",
     "price_14d_ago": 51.21
   },
   "BIDU": {
     "price": 58.01,
     "change_pct": -11.89,
     "name": "Baidu, Inc.",
-    "updated_at": "2026-12-31T23:53:27.576616",
+    "updated_at": "2027-01-01T05:13:33.915725",
     "price_14d_ago": 65.84
   },
   "BP": {
     "price": 44.43,
     "change_pct": 6.34,
     "name": "BP p.l.c.",
-    "updated_at": "2026-12-31T23:53:28.162976",
+    "updated_at": "2027-01-01T05:13:34.524759",
     "price_14d_ago": 41.78
   },
   "BTC": {
-    "price": 49088.02,
-    "change_pct": 4.34,
+    "price": 49578.8,
+    "change_pct": 5.38,
     "name": "Bitcoin USD",
-    "updated_at": "2026-12-31T23:53:28.530186",
+    "updated_at": "2027-01-01T05:13:34.903193",
     "price_14d_ago": 47046.84
   },
   "BTC-USD": {
-    "price": 49096.39,
-    "change_pct": 4.36,
+    "price": 49578.8,
+    "change_pct": 5.38,
     "name": "Bitcoin USD",
-    "updated_at": "2026-12-31T23:53:28.711373",
+    "updated_at": "2027-01-01T05:13:35.143469",
     "price_14d_ago": 47046.84
   },
   "BX": {
     "price": 111.44,
     "change_pct": -1.6,
     "name": "Blackstone Inc.",
-    "updated_at": "2026-12-31T23:53:29.111243",
+    "updated_at": "2027-01-01T05:13:35.543296",
     "price_14d_ago": 113.25
   },
   "BYD": {
     "price": 76.12,
     "change_pct": -1.68,
     "name": "Boyd Gaming Corporation",
-    "updated_at": "2026-12-31T23:53:29.314286",
+    "updated_at": "2027-01-01T05:13:35.760852",
     "price_14d_ago": 77.42
   },
   "CAT": {
     "price": 567.74,
     "change_pct": 7.12,
     "name": "Caterpillar, Inc.",
-    "updated_at": "2026-12-31T23:53:30.083631",
+    "updated_at": "2027-01-01T05:13:36.544240",
     "price_14d_ago": 530.0
   },
   "CCJ": {
     "price": 65.91,
     "change_pct": 3.75,
     "name": "Cameco Corporation",
-    "updated_at": "2026-12-31T23:53:30.279864",
+    "updated_at": "2027-01-01T05:13:36.753395",
     "price_14d_ago": 63.53
   },
   "CEG": {
     "price": 267.2,
     "change_pct": 18.27,
     "name": "Constellation Energy Corporatio",
-    "updated_at": "2026-12-31T23:53:30.467744",
+    "updated_at": "2027-01-01T05:13:36.946272",
     "price_14d_ago": 225.93
   },
   "COIN": {
     "price": 94.46,
     "change_pct": -3.15,
     "name": "Coinbase Global, Inc.",
-    "updated_at": "2026-12-31T23:53:32.174269",
+    "updated_at": "2027-01-01T05:13:38.811673",
     "price_14d_ago": 97.53
   },
   "COPPER": {
     "price": 6.03,
     "change_pct": 11.82,
     "name": "Copper",
-    "updated_at": "2026-12-31T23:53:32.571660",
+    "updated_at": "2027-01-01T05:13:39.226717",
     "price_14d_ago": 5.39
   },
   "CORN": {
     "price": 16.9,
     "change_pct": 0.18,
     "name": "Teucrium Corn Fund ETV",
-    "updated_at": "2026-12-31T23:53:32.756257",
+    "updated_at": "2027-01-01T05:13:39.424057",
     "price_14d_ago": 16.87
   },
   "CRM": {
     "price": 152.53,
     "change_pct": -7.3,
     "name": "Salesforce, Inc.",
-    "updated_at": "2026-12-31T23:53:33.309185",
+    "updated_at": "2027-01-01T05:13:40.017936",
     "price_14d_ago": 164.55
   },
   "CROWD": {
     "price": 269.57,
     "change_pct": 16.5,
     "name": "CrowdStrike Holdings, Inc.",
-    "updated_at": "2026-12-31T23:53:33.492483",
+    "updated_at": "2027-01-01T05:13:40.210389",
     "price_14d_ago": 231.4
   },
   "DBC": {
     "price": 28.19,
     "change_pct": -1.88,
     "name": "Invesco DB Commodity Index Trac",
-    "updated_at": "2026-12-31T23:53:34.943663",
+    "updated_at": "2027-01-01T05:13:41.843694",
     "price_14d_ago": 28.73
   },
   "DELL": {
     "price": 357.6,
     "change_pct": 18.88,
     "name": "Dell Technologies Inc.",
-    "updated_at": "2026-12-31T23:53:35.509362",
+    "updated_at": "2027-01-01T05:13:42.463349",
     "price_14d_ago": 300.8
   },
   "DIS": {
     "price": 133.12,
     "change_pct": 1.08,
     "name": "Walt Disney Company (The)",
-    "updated_at": "2026-12-31T23:53:35.924630",
+    "updated_at": "2027-01-01T05:13:42.893213",
     "price_14d_ago": 131.7
   },
   "DOCS": {
     "price": 30.5,
     "change_pct": 0.43,
     "name": "Doximity, Inc.",
-    "updated_at": "2026-12-31T23:53:36.320077",
+    "updated_at": "2027-01-01T05:13:43.305455",
     "price_14d_ago": 30.37
   },
   "DVN": {
     "price": 44.02,
     "change_pct": 7.6,
     "name": "Devon Energy Corporation",
-    "updated_at": "2026-12-31T23:53:36.710660",
+    "updated_at": "2027-01-01T05:13:43.725540",
     "price_14d_ago": 40.91
   },
   "EBAY": {
     "price": 95.55,
     "change_pct": -9.53,
     "name": "eBay Inc.",
-    "updated_at": "2026-12-31T23:53:37.141607",
+    "updated_at": "2027-01-01T05:13:44.115496",
     "price_14d_ago": 105.62
   },
   "ETH-USD": {
-    "price": 1592.31,
-    "change_pct": 1.85,
+    "price": 1618.94,
+    "change_pct": 3.56,
     "name": "Ethereum USD",
-    "updated_at": "2026-12-31T23:53:37.879213",
+    "updated_at": "2027-01-01T05:13:44.906701",
     "price_14d_ago": 1563.36
   },
   "F": {
     "price": 12.39,
     "change_pct": 6.17,
     "name": "Ford Motor Company",
-    "updated_at": "2026-12-31T23:53:38.094188",
+    "updated_at": "2027-01-01T05:13:45.145390",
     "price_14d_ago": 11.67
   },
   "FB": {
     "price": 44.19,
     "change_pct": 1.73,
     "name": "ProShares S&P 500 Dynamic Buffe",
-    "updated_at": "2026-12-31T23:53:38.279713",
+    "updated_at": "2027-01-01T05:13:45.343011",
     "price_14d_ago": 43.44
   },
   "FCX": {
     "price": 56.3,
     "change_pct": 10.31,
     "name": "Freeport-McMoRan, Inc.",
-    "updated_at": "2026-12-31T23:53:38.481019",
+    "updated_at": "2027-01-01T05:13:45.558802",
     "price_14d_ago": 51.04
   },
   "FSK": {
     "price": 10.68,
     "change_pct": -1.29,
     "name": "FS KKR Capital Corp.",
-    "updated_at": "2026-12-31T23:53:40.021410",
+    "updated_at": "2027-01-01T05:13:47.186047",
     "price_14d_ago": 10.82
   },
   "GC": {
     "price": 0,
     "change_pct": 0,
     "name": "Gold",
-    "updated_at": "2026-12-31T23:53:40.579612",
+    "updated_at": "2027-01-01T05:13:47.824968",
     "price_14d_ago": null
   },
   "GD": {
     "price": 380.81,
     "change_pct": 2.3,
     "name": "General Dynamics Corporation",
-    "updated_at": "2026-12-31T23:53:40.821750",
+    "updated_at": "2027-01-01T05:13:48.074229",
     "price_14d_ago": 372.24
   },
   "GE": {
     "price": 340.96,
     "change_pct": -1.51,
     "name": "GE Aerospace",
-    "updated_at": "2026-12-31T23:53:41.060164",
+    "updated_at": "2027-01-01T05:13:48.320251",
     "price_14d_ago": 346.19
   },
   "GLD": {
     "price": 326.88,
     "change_pct": -4.08,
     "name": "SPDR Gold Shares",
-    "updated_at": "2026-12-31T23:53:41.300040",
+    "updated_at": "2027-01-01T05:13:48.521472",
     "price_14d_ago": 340.79
   },
   "GME": {
     "price": 20.88,
     "change_pct": 0.38,
     "name": "GameStop Corporation",
-    "updated_at": "2026-12-31T23:53:41.488443",
+    "updated_at": "2027-01-01T05:13:48.711650",
     "price_14d_ago": 20.8
   },
   "GOLD": {
     "price": 3588.9,
     "change_pct": -4.13,
     "name": "Gold",
-    "updated_at": "2026-12-31T23:53:41.677148",
+    "updated_at": "2027-01-01T05:13:48.923842",
     "price_14d_ago": 3743.7
   },
   "GOOG": {
     "price": 277.68,
     "change_pct": 4.86,
     "name": "Alphabet Inc.",
-    "updated_at": "2026-12-31T23:53:41.863809",
+    "updated_at": "2027-01-01T05:13:49.123780",
     "price_14d_ago": 264.8
   },
   "GOOGL": {
     "price": 281.25,
     "change_pct": 4.61,
     "name": "Alphabet Inc.",
-    "updated_at": "2026-12-31T23:53:42.053345",
+    "updated_at": "2027-01-01T05:13:49.325922",
     "price_14d_ago": 268.85
   },
   "GS": {
     "price": 797.02,
     "change_pct": 0.57,
     "name": "Goldman Sachs Group, Inc. (The)",
-    "updated_at": "2026-12-31T23:53:42.426022",
+    "updated_at": "2027-01-01T05:13:49.726104",
     "price_14d_ago": 792.53
   },
   "Gold": {
     "price": 34.54,
     "change_pct": -14.08,
     "name": "Gold.com, Inc.",
-    "updated_at": "2026-12-31T23:53:42.615695",
+    "updated_at": "2027-01-01T05:13:49.924518",
     "price_14d_ago": 40.2
   },
   "HFGM": {
     "price": 24.36,
     "change_pct": -7.59,
     "name": "Unlimited HFGM Global Macro ETF",
-    "updated_at": "2026-12-31T23:53:42.801851",
+    "updated_at": "2027-01-01T05:13:50.117481",
     "price_14d_ago": 26.36
   },
   "HG": {
     "price": 35.82,
     "change_pct": 1.53,
     "name": "Hamilton Insurance Group, Ltd.",
-    "updated_at": "2026-12-31T23:53:42.993339",
+    "updated_at": "2027-01-01T05:13:50.311332",
     "price_14d_ago": 35.28
   },
   "IBM": {
     "price": 279.22,
     "change_pct": 1.42,
     "name": "International Business Machines",
-    "updated_at": "2026-12-31T23:53:44.381777",
+    "updated_at": "2027-01-01T05:13:51.760747",
     "price_14d_ago": 275.3
   },
   "IEF": {
     "price": 89.62,
     "change_pct": -2.3,
     "name": "iShares 7-10 Year Treasury Bond",
-    "updated_at": "2026-12-31T23:53:44.594405",
+    "updated_at": "2027-01-01T05:13:51.984033",
     "price_14d_ago": 91.73
   },
   "INDA": {
     "price": 51.09,
     "change_pct": -4.16,
     "name": "Ishares MSCI India ETF",
-    "updated_at": "2026-12-31T23:53:44.969425",
+    "updated_at": "2027-01-01T05:13:52.398411",
     "price_14d_ago": 53.31
   },
   "INFY": {
     "price": 11.92,
     "change_pct": -7.45,
     "name": "Infosys Limited",
-    "updated_at": "2026-12-31T23:53:45.356003",
+    "updated_at": "2027-01-01T05:13:52.809649",
     "price_14d_ago": 12.88
   },
   "INTC": {
     "price": 55.52,
     "change_pct": 1.59,
     "name": "Intel Corporation",
-    "updated_at": "2026-12-31T23:53:45.554277",
+    "updated_at": "2027-01-01T05:13:53.027904",
     "price_14d_ago": 54.65
   },
   "IWD": {
     "price": 252.09,
     "change_pct": 1.41,
     "name": "iShares Russell 1000 Value Inde",
-    "updated_at": "2026-12-31T23:53:45.951692",
+    "updated_at": "2027-01-01T05:13:53.429929",
     "price_14d_ago": 248.58
   },
   "IWF": {
     "price": 110.72,
     "change_pct": 3.7,
     "name": "iShares Russell 1000 Growth Fun",
-    "updated_at": "2026-12-31T23:53:46.156760",
+    "updated_at": "2027-01-01T05:13:53.650627",
     "price_14d_ago": 106.77
   },
   "IWM": {
     "price": 259.94,
     "change_pct": -1.26,
     "name": "iShares Russell 2000 Index Fund",
-    "updated_at": "2026-12-31T23:53:46.365289",
+    "updated_at": "2027-01-01T05:13:53.862999",
     "price_14d_ago": 263.25
   },
   "JNJ": {
     "price": 257.09,
     "change_pct": -0.54,
     "name": "Johnson & Johnson",
-    "updated_at": "2026-12-31T23:53:46.588680",
+    "updated_at": "2027-01-01T05:13:54.089367",
     "price_14d_ago": 258.48
   },
   "JPM": {
     "price": 305.29,
     "change_pct": 0.79,
     "name": "JP Morgan Chase & Co.",
-    "updated_at": "2026-12-31T23:53:46.795437",
+    "updated_at": "2027-01-01T05:13:54.319943",
     "price_14d_ago": 302.9
   },
   "KKR": {
     "price": 90.0,
     "change_pct": -0.11,
     "name": "KKR & Co. Inc.",
-    "updated_at": "2026-12-31T23:53:47.353918",
+    "updated_at": "2027-01-01T05:13:54.934234",
     "price_14d_ago": 90.1
   },
   "LLY": {
     "price": 1326.73,
     "change_pct": -3.5,
     "name": "Eli Lilly and Company",
-    "updated_at": "2026-12-31T23:53:48.310413",
+    "updated_at": "2027-01-01T05:13:55.907198",
     "price_14d_ago": 1374.86
   },
   "LMT": {
     "price": 628.87,
     "change_pct": 3.04,
     "name": "Lockheed Martin Corporation",
-    "updated_at": "2026-12-31T23:53:48.540413",
+    "updated_at": "2027-01-01T05:13:56.125277",
     "price_14d_ago": 610.34
   },
   "LYFT": {
     "price": 15.51,
     "change_pct": 3.95,
     "name": "Lyft, Inc.",
-    "updated_at": "2026-12-31T23:53:49.473122",
+    "updated_at": "2027-01-01T05:13:57.072853",
     "price_14d_ago": 14.92
   },
   "META": {
     "price": 703.13,
     "change_pct": 2.3,
     "name": "Meta Platforms, Inc.",
-    "updated_at": "2026-12-31T23:53:50.547871",
+    "updated_at": "2027-01-01T05:13:58.148334",
     "price_14d_ago": 687.34
   },
   "MGM": {
     "price": 31.79,
     "change_pct": -4.42,
     "name": "MGM Resorts International",
-    "updated_at": "2026-12-31T23:53:50.922716",
+    "updated_at": "2027-01-01T05:13:58.562993",
     "price_14d_ago": 33.26
   },
   "MINE": {
     "price": 1.83,
     "change_pct": -4.69,
     "name": "Mayfair Gold Corp.",
-    "updated_at": "2026-12-31T23:53:51.102324",
+    "updated_at": "2027-01-01T05:13:58.771698",
     "price_14d_ago": 1.92
   },
   "MRK": {
     "price": 137.39,
     "change_pct": -1.28,
     "name": "Merck & Company, Inc.",
-    "updated_at": "2026-12-31T23:53:51.693049",
+    "updated_at": "2027-01-01T05:13:59.451991",
     "price_14d_ago": 139.17
   },
   "MRNA": {
     "price": 255.01,
     "change_pct": 8.46,
     "name": "Moderna, Inc.",
-    "updated_at": "2026-12-31T23:53:51.869464",
+    "updated_at": "2027-01-01T05:13:59.646224",
     "price_14d_ago": 235.11
   },
   "MS": {
     "price": 163.47,
     "change_pct": 0.81,
     "name": "Morgan Stanley",
-    "updated_at": "2026-12-31T23:53:52.255193",
+    "updated_at": "2027-01-01T05:14:00.101524",
     "price_14d_ago": 162.16
   },
   "MSFT": {
     "price": 457.31,
     "change_pct": 3.96,
     "name": "Microsoft Corporation",
-    "updated_at": "2026-12-31T23:53:52.445775",
+    "updated_at": "2027-01-01T05:14:00.328375",
     "price_14d_ago": 439.91
   },
   "MSTR": {
     "price": 64.1,
     "change_pct": 6.55,
     "name": "Strategy Inc",
-    "updated_at": "2026-12-31T23:53:52.819525",
+    "updated_at": "2027-01-01T05:14:00.740837",
     "price_14d_ago": 60.16
   },
   "MU": {
     "price": 680.03,
     "change_pct": -10.14,
     "name": "Micron Technology, Inc.",
-    "updated_at": "2026-12-31T23:53:53.023870",
+    "updated_at": "2027-01-01T05:14:00.970260",
     "price_14d_ago": 756.75
   },
   "NEE": {
     "price": 82.25,
     "change_pct": 2.76,
     "name": "NextEra Energy, Inc.",
-    "updated_at": "2026-12-31T23:53:53.786108",
+    "updated_at": "2027-01-01T05:14:01.815090",
     "price_14d_ago": 80.04
   },
   "NFLX": {
     "price": 62.34,
     "change_pct": 0.73,
     "name": "Netflix, Inc.",
-    "updated_at": "2026-12-31T23:53:54.157205",
+    "updated_at": "2027-01-01T05:14:02.206748",
     "price_14d_ago": 61.89
   },
   "NKE": {
     "price": 32.44,
     "change_pct": -5.04,
     "name": "Nike, Inc.",
-    "updated_at": "2026-12-31T23:53:54.732076",
+    "updated_at": "2027-01-01T05:14:02.897759",
     "price_14d_ago": 34.16
   },
   "NOC": {
     "price": 586.22,
     "change_pct": 3.12,
     "name": "Northrop Grumman Corporation",
-    "updated_at": "2026-12-31T23:53:54.951377",
+    "updated_at": "2027-01-01T05:14:03.124101",
     "price_14d_ago": 568.49
   },
   "NVDA": {
     "price": 134.85,
     "change_pct": 5.74,
     "name": "NVIDIA Corporation",
-    "updated_at": "2026-12-31T23:53:55.330919",
+    "updated_at": "2027-01-01T05:14:03.529073",
     "price_14d_ago": 127.53
   },
   "NVS": {
     "price": 149.72,
     "change_pct": -1.31,
     "name": "Novartis AG",
-    "updated_at": "2026-12-31T23:53:55.712320",
+    "updated_at": "2027-01-01T05:14:03.931913",
     "price_14d_ago": 151.71
   },
   "Nasdaq": {
     "price": 662.52,
     "change_pct": 3.43,
     "name": "Invesco QQQ Trust, Series 1",
-    "updated_at": "2026-12-31T23:53:55.910681",
+    "updated_at": "2027-01-01T05:14:04.136835",
     "price_14d_ago": 640.57
   },
   "OKLO": {
     "price": 19.24,
     "change_pct": 6.12,
     "name": "Oklo Inc.",
-    "updated_at": "2026-12-31T23:53:56.462843",
+    "updated_at": "2027-01-01T05:14:04.725405",
     "price_14d_ago": 18.13
   },
   "ORCL": {
     "price": 111.04,
     "change_pct": 14.26,
     "name": "Oracle Corporation",
-    "updated_at": "2026-12-31T23:53:57.013915",
+    "updated_at": "2027-01-01T05:14:05.332484",
     "price_14d_ago": 97.18
   },
   "PALL": {
     "price": 17.13,
     "change_pct": 3.88,
     "name": "abrdn Physical Palladium Shares",
-    "updated_at": "2026-12-31T23:53:57.756383",
+    "updated_at": "2027-01-01T05:14:06.140631",
     "price_14d_ago": 16.49
   },
   "PANW": {
     "price": 514.17,
     "change_pct": 16.9,
     "name": "Palo Alto Networks, Inc.",
-    "updated_at": "2026-12-31T23:53:57.938224",
+    "updated_at": "2027-01-01T05:14:06.347082",
     "price_14d_ago": 439.82
   },
   "PBR": {
     "price": 16.53,
     "change_pct": 6.23,
     "name": "Petroleo Brasileiro S.A. Petrob",
-    "updated_at": "2026-12-31T23:53:58.139932",
+    "updated_at": "2027-01-01T05:14:06.600619",
     "price_14d_ago": 15.56
   },
   "PFE": {
     "price": 26.41,
     "change_pct": -5.07,
     "name": "Pfizer, Inc.",
-    "updated_at": "2026-12-31T23:53:58.552513",
+    "updated_at": "2027-01-01T05:14:07.018423",
     "price_14d_ago": 27.82
   },
   "PLTM": {
     "price": 13.83,
     "change_pct": 11.35,
     "name": "GraniteShares Platinum Shares E",
-    "updated_at": "2026-12-31T23:53:58.917425",
+    "updated_at": "2027-01-01T05:14:07.429656",
     "price_14d_ago": 12.42
   },
   "PLTR": {
     "price": 210.54,
     "change_pct": 17.08,
     "name": "Palantir Technologies Inc.",
-    "updated_at": "2026-12-31T23:53:59.096541",
+    "updated_at": "2027-01-01T05:14:07.616065",
     "price_14d_ago": 179.83
   },
   "PQT": {
     "price": 0,
     "change_pct": 0,
     "name": "PQT",
-    "updated_at": "2026-12-31T23:53:59.456278",
+    "updated_at": "2027-01-01T05:14:07.992941",
     "price_14d_ago": null
   },
   "PQUS": {
     "price": 26.83,
     "change_pct": 1.69,
     "name": "Pictet AI Enhanced US Equity ET",
-    "updated_at": "2026-12-31T23:53:59.679870",
+    "updated_at": "2027-01-01T05:14:08.176948",
     "price_14d_ago": 26.38
   },
   "PSBD": {
     "price": 9.2,
     "change_pct": 2.34,
     "name": "Palmer Square Capital BDC Inc.",
-    "updated_at": "2026-12-31T23:53:59.932482",
+    "updated_at": "2027-01-01T05:14:08.370506",
     "price_14d_ago": 8.99
   },
   "PYPL": {
     "price": 54.48,
     "change_pct": -1.82,
     "name": "PayPal Holdings, Inc.",
-    "updated_at": "2026-12-31T23:54:00.120012",
+    "updated_at": "2027-01-01T05:14:08.564918",
     "price_14d_ago": 55.49
   },
   "QQQ": {
     "price": 662.52,
     "change_pct": 3.43,
     "name": "Invesco QQQ Trust, Series 1",
-    "updated_at": "2026-12-31T23:54:00.756807",
+    "updated_at": "2027-01-01T05:14:09.150965",
     "price_14d_ago": 640.57
   },
   "QTA": {
     "price": 0,
     "change_pct": 0,
     "name": "QTA",
-    "updated_at": "2026-12-31T23:54:00.942657",
+    "updated_at": "2027-01-01T05:14:09.355498",
     "price_14d_ago": null
   },
   "RBLX": {
     "price": 78.7,
     "change_pct": 9.95,
     "name": "Roblox Corporation",
-    "updated_at": "2026-12-31T23:54:01.316665",
+    "updated_at": "2027-01-01T05:14:09.728842",
     "price_14d_ago": 71.58
   },
   "RKLB": {
     "price": 51.95,
     "change_pct": -6.97,
     "name": "Rocket Lab Corporation",
-    "updated_at": "2026-12-31T23:54:02.498456",
+    "updated_at": "2027-01-01T05:14:10.904325",
     "price_14d_ago": 55.84
   },
   "Russell": {
     "price": 259.94,
     "change_pct": -1.26,
     "name": "iShares Russell 2000 Index Fund",
-    "updated_at": "2026-12-31T23:54:03.958419",
+    "updated_at": "2027-01-01T05:14:12.426723",
     "price_14d_ago": 263.25
   },
   "S&P": {
     "price": 7265.61,
     "change_pct": 2.82,
     "name": "S&P 500",
-    "updated_at": "2026-12-31T23:54:04.141219",
+    "updated_at": "2027-01-01T05:14:12.609816",
     "price_14d_ago": 7066.17
   },
   "S&P 500": {
     "price": 7265.61,
     "change_pct": 2.82,
     "name": "S&P 500",
-    "updated_at": "2026-12-31T23:54:04.328010",
+    "updated_at": "2027-01-01T05:14:12.804465",
     "price_14d_ago": 7066.17
   },
   "SAMSUNG ELECTRONICS": {
     "price": 176100.0,
     "change_pct": -5.78,
     "name": "SamsungElec",
-    "updated_at": "2026-12-31T23:54:04.545400",
+    "updated_at": "2027-01-01T05:14:13.011098",
     "price_14d_ago": 186900.0
   },
   "SAP": {
     "price": 205.24,
     "change_pct": 4.49,
     "name": "SAP  SE",
-    "updated_at": "2026-12-31T23:54:04.747815",
+    "updated_at": "2027-01-01T05:14:13.216560",
     "price_14d_ago": 196.43
   },
   "SF": {
     "price": 62.54,
     "change_pct": 0.05,
     "name": "Stifel Financial Corporation",
-    "updated_at": "2026-12-31T23:54:05.014844",
+    "updated_at": "2027-01-01T05:14:13.498443",
     "price_14d_ago": 62.51
   },
   "SK HYNIX": {
     "price": 1124000.0,
     "change_pct": -11.36,
     "name": "SK hynix",
-    "updated_at": "2026-12-31T23:54:05.950546",
+    "updated_at": "2027-01-01T05:14:14.474736",
     "price_14d_ago": 1268000.0
   },
   "SLB": {
     "price": 46.65,
     "change_pct": 5.76,
     "name": "SLB Limited",
-    "updated_at": "2026-12-31T23:54:06.166460",
+    "updated_at": "2027-01-01T05:14:14.686170",
     "price_14d_ago": 44.11
   },
   "SMH": {
     "price": 431.04,
     "change_pct": 0.94,
     "name": "VanEck Semiconductor ETF",
-    "updated_at": "2026-12-31T23:54:06.583240",
+    "updated_at": "2027-01-01T05:14:15.096527",
     "price_14d_ago": 427.03
   },
   "SMR": {
     "price": 2.86,
     "change_pct": 4.38,
     "name": "NuScale Power Corporation",
-    "updated_at": "2026-12-31T23:54:06.770641",
+    "updated_at": "2027-01-01T05:14:15.288930",
     "price_14d_ago": 2.74
   },
   "SNAP": {
     "price": 5.66,
     "change_pct": 4.62,
     "name": "Snap Inc.",
-    "updated_at": "2026-12-31T23:54:06.957315",
+    "updated_at": "2027-01-01T05:14:15.480367",
     "price_14d_ago": 5.41
   },
   "SNWGF": {
     "price": 7.68,
     "change_pct": -6.68,
     "name": "SNOWLINE GOLD CORP",
-    "updated_at": "2026-12-31T23:54:07.329140",
+    "updated_at": "2027-01-01T05:14:15.876708",
     "price_14d_ago": 8.23
   },
   "SOYB": {
     "price": 26.56,
     "change_pct": 0.87,
     "name": "Teucrium Soybean Fund ETV",
-    "updated_at": "2026-12-31T23:54:07.747001",
+    "updated_at": "2027-01-01T05:14:16.251889",
     "price_14d_ago": 26.33
   },
   "SPCE": {
     "price": 1.09,
     "change_pct": -6.03,
     "name": "Virgin Galactic Holdings, Inc.",
-    "updated_at": "2026-12-31T23:54:08.103582",
+    "updated_at": "2027-01-01T05:14:16.620165",
     "price_14d_ago": 1.16
   },
   "SPX": {
     "price": 7265.61,
     "change_pct": 2.82,
     "name": "S&P 500",
-    "updated_at": "2026-12-31T23:54:08.632473",
+    "updated_at": "2027-01-01T05:14:17.190532",
     "price_14d_ago": 7066.17
   },
   "SPY": {
     "price": 723.41,
     "change_pct": 2.57,
     "name": "State Street SPDR S&P 500 ETF T",
-    "updated_at": "2026-12-31T23:54:08.836885",
+    "updated_at": "2027-01-01T05:14:17.408158",
     "price_14d_ago": 705.29
   },
   "SQQQ": {
     "price": 41.38,
     "change_pct": -12.81,
     "name": "ProShares UltraPro Short QQQ",
-    "updated_at": "2026-12-31T23:54:09.025454",
+    "updated_at": "2027-01-01T05:14:17.627974",
     "price_14d_ago": 47.46
   },
   "SQUARE": {
     "price": 71.68,
     "change_pct": -3.95,
     "name": "Block, Inc.",
-    "updated_at": "2026-12-31T23:54:09.274188",
+    "updated_at": "2027-01-01T05:14:17.812683",
     "price_14d_ago": 74.63
   },
   "Semiconductors": {
     "price": 431.04,
     "change_pct": 0.94,
     "name": "VanEck Semiconductor ETF",
-    "updated_at": "2026-12-31T23:54:10.017923",
+    "updated_at": "2027-01-01T05:14:18.596335",
     "price_14d_ago": 427.03
   },
   "T": {
     "price": 24.27,
     "change_pct": 7.72,
     "name": "AT&T Inc.",
-    "updated_at": "2026-12-31T23:54:10.310600",
+    "updated_at": "2027-01-01T05:14:18.816086",
     "price_14d_ago": 22.53
   },
   "TDOC": {
     "price": 7.72,
     "change_pct": 1.31,
     "name": "Teladoc Health, Inc.",
-    "updated_at": "2026-12-31T23:54:10.712237",
+    "updated_at": "2027-01-01T05:14:19.224277",
     "price_14d_ago": 7.62
   },
   "TIPS": {
     "price": 0.0,
     "change_pct": 0.0,
     "name": "Tianrong Internet Products and ",
-    "updated_at": "2026-12-31T23:54:11.632502",
+    "updated_at": "2027-01-01T05:14:20.186185",
     "price_14d_ago": 0.0
   },
   "TLT": {
     "price": 77.79,
     "change_pct": -4.88,
     "name": "iShares 20+ Year Treasury Bond ",
-    "updated_at": "2026-12-31T23:54:11.834606",
+    "updated_at": "2027-01-01T05:14:20.393793",
     "price_14d_ago": 81.78
   },
   "TSLA": {
     "price": 389.99,
     "change_pct": 11.69,
     "name": "Tesla, Inc.",
-    "updated_at": "2026-12-31T23:54:12.015087",
+    "updated_at": "2027-01-01T05:14:20.588747",
     "price_14d_ago": 349.17
   },
   "TSM": {
     "price": 339.09,
     "change_pct": 2.45,
     "name": "Taiwan Semiconductor Manufactur",
-    "updated_at": "2026-12-31T23:54:12.223719",
+    "updated_at": "2027-01-01T05:14:20.793991",
     "price_14d_ago": 330.97
   },
   "UBER": {
     "price": 58.37,
     "change_pct": -3.31,
     "name": "Uber Technologies, Inc.",
-    "updated_at": "2026-12-31T23:54:12.958148",
+    "updated_at": "2027-01-01T05:14:21.563877",
     "price_14d_ago": 60.37
   },
   "UNG": {
     "price": 8.76,
     "change_pct": -22.2,
     "name": "United States Natural Gas Fund ",
-    "updated_at": "2026-12-31T23:54:13.344171",
+    "updated_at": "2027-01-01T05:14:21.964893",
     "price_14d_ago": 11.26
   },
   "URANIUM": {
     "price": 29.76,
     "change_pct": 3.8,
     "name": "Uranium ETF",
-    "updated_at": "2026-12-31T23:54:14.079388",
+    "updated_at": "2027-01-01T05:14:22.740216",
     "price_14d_ago": 28.67
   },
   "USD": {
     "price": 40.37,
     "change_pct": 5.79,
     "name": "ProShares Ultra Semiconductors",
-    "updated_at": "2026-12-31T23:54:14.292291",
+    "updated_at": "2027-01-01T05:14:22.968007",
     "price_14d_ago": 38.16
   },
   "USDX": {
     "price": 25.45,
     "change_pct": -0.78,
     "name": "SGI Enhanced Core ETF",
-    "updated_at": "2026-12-31T23:54:14.475347",
+    "updated_at": "2027-01-01T05:14:23.231150",
     "price_14d_ago": 25.65
   },
   "USO": {
     "price": 136.25,
     "change_pct": 5.73,
     "name": "United States Oil Fund",
-    "updated_at": "2026-12-31T23:54:14.657171",
+    "updated_at": "2027-01-01T05:14:23.428227",
     "price_14d_ago": 128.87
   },
   "UTHR": {
     "price": 552.56,
     "change_pct": 2.33,
     "name": "United Therapeutics Corporation",
-    "updated_at": "2026-12-31T23:54:15.033259",
+    "updated_at": "2027-01-01T05:14:23.826741",
     "price_14d_ago": 539.97
   },
   "UUU": {
     "price": 0,
     "change_pct": 0,
     "name": "UUU",
-    "updated_at": "2026-12-31T23:54:15.223137",
+    "updated_at": "2027-01-01T05:14:24.016069",
     "price_14d_ago": null
   },
   "V": {
     "price": 434.24,
     "change_pct": 1.13,
     "name": "Visa Inc.",
-    "updated_at": "2026-12-31T23:54:15.605517",
+    "updated_at": "2027-01-01T05:14:24.411199",
     "price_14d_ago": 429.4
   },
   "VEEV": {
     "price": 277.59,
     "change_pct": 4.9,
     "name": "Veeva Systems Inc.",
-    "updated_at": "2026-12-31T23:54:16.155633",
+    "updated_at": "2027-01-01T05:14:24.974878",
     "price_14d_ago": 264.62
   },
   "VIX": {
     "price": 17.69,
-    "change_pct": -28.12,
+    "change_pct": -30.35,
     "name": "CBOE Volatility Index",
-    "updated_at": "2026-12-31T23:54:16.897367",
-    "price_14d_ago": 24.61
+    "updated_at": "2027-01-01T05:14:25.740848",
+    "price_14d_ago": 25.4
   },
   "VLO": {
     "price": 378.55,
     "change_pct": 13.86,
     "name": "Valero Energy Corporation",
-    "updated_at": "2026-12-31T23:54:17.110254",
+    "updated_at": "2027-01-01T05:14:25.956405",
     "price_14d_ago": 332.46
   },
   "VRTX": {
     "price": 512.51,
     "change_pct": -1.7,
     "name": "Vertex Pharmaceuticals Incorpor",
-    "updated_at": "2026-12-31T23:54:17.489389",
+    "updated_at": "2027-01-01T05:14:26.323018",
     "price_14d_ago": 521.38
   },
   "WFC": {
     "price": 78.06,
     "change_pct": 3.24,
     "name": "Wells Fargo & Company",
-    "updated_at": "2026-12-31T23:54:17.721129",
+    "updated_at": "2027-01-01T05:14:26.549433",
     "price_14d_ago": 75.61
   },
   "WIT": {
     "price": 2.04,
     "change_pct": -6.85,
     "name": "Wipro Limited",
-    "updated_at": "2026-12-31T23:54:18.285535",
+    "updated_at": "2027-01-01T05:14:27.130242",
     "price_14d_ago": 2.19
   },
   "WMT": {
     "price": 123.21,
     "change_pct": -0.77,
     "name": "Walmart Inc.",
-    "updated_at": "2026-12-31T23:54:18.701582",
+    "updated_at": "2027-01-01T05:14:27.541843",
     "price_14d_ago": 124.17
   },
   "WTBN": {
     "price": 23.71,
     "change_pct": -2.45,
     "name": "WisdomTree Bianco Total Return ",
-    "updated_at": "2026-12-31T23:54:19.087501",
+    "updated_at": "2027-01-01T05:14:27.927665",
     "price_14d_ago": 24.31
   },
   "WTI": {
     "price": 80.64,
     "change_pct": 4.46,
     "name": "WTI Crude",
-    "updated_at": "2026-12-31T23:54:19.268874",
+    "updated_at": "2027-01-01T05:14:28.113487",
     "price_14d_ago": 77.2
   },
   "WTI CRUDE OIL": {
     "price": 80.64,
     "change_pct": 4.46,
     "name": "WTI Crude",
-    "updated_at": "2026-12-31T23:54:19.455630",
+    "updated_at": "2027-01-01T05:14:28.371578",
     "price_14d_ago": 77.2
   },
   "XAU-USD": {
     "price": 0,
     "change_pct": 0,
     "name": "XAU9999 Meme USD",
-    "updated_at": "2026-12-31T23:54:20.004223",
+    "updated_at": "2027-01-01T05:14:28.945347",
     "price_14d_ago": 0.0
   },
   "XOM": {
     "price": 163.73,
     "change_pct": 7.34,
     "name": "ExxonMobil Holdings Corporation",
-    "updated_at": "2026-12-31T23:54:20.632613",
+    "updated_at": "2027-01-01T05:14:29.590802",
     "price_14d_ago": 152.54
   },
   "ZIM": {
     "price": 34.23,
     "change_pct": 6.97,
     "name": "ZIM Integrated Shipping Service",
-    "updated_at": "2026-12-31T23:54:21.010240",
+    "updated_at": "2027-01-01T05:14:29.975588",
     "price_14d_ago": 32.0
   },
   "HIMS": {
     "price": 12.0,
     "change_pct": -7.05,
     "name": "Hims & Hers Health, Inc.",
-    "updated_at": "2026-12-31T23:54:21.747422",
+    "updated_at": "2027-01-01T05:14:30.726359",
     "price_14d_ago": 12.91
   },
   "GDRX": {
     "price": 2.03,
     "change_pct": 2.53,
     "name": "GoodRx Holdings, Inc.",
-    "updated_at": "2026-12-31T23:54:21.932621",
+    "updated_at": "2027-01-01T05:14:30.932409",
     "price_14d_ago": 1.98
   },
   "TEM": {
     "price": 64.15,
     "change_pct": 16.53,
     "name": "Tempus AI, Inc.",
-    "updated_at": "2026-12-31T23:54:22.113918",
+    "updated_at": "2027-01-01T05:14:31.125389",
     "price_14d_ago": 55.05
   },
   "GH": {
     "price": 174.37,
     "change_pct": 7.62,
     "name": "Guardant Health, Inc.",
-    "updated_at": "2026-12-31T23:54:22.378231",
+    "updated_at": "2027-01-01T05:14:31.332953",
     "price_14d_ago": 162.03
   },
   "ABT": {
     "price": 110.01,
     "change_pct": 5.68,
     "name": "Abbott Laboratories",
-    "updated_at": "2026-12-31T23:54:22.576369",
+    "updated_at": "2027-01-01T05:14:31.548694",
     "price_14d_ago": 104.1
   },
   "ARM": {
     "price": 171.56,
     "change_pct": 9.31,
     "name": "Arm Holdings plc",
-    "updated_at": "2026-12-31T23:53:25.246801",
+    "updated_at": "2027-01-01T05:13:31.321876",
     "price_14d_ago": 156.95
   },
   "HOOD": {
     "price": 69.96,
     "change_pct": 4.22,
     "name": "Robinhood Markets, Inc.",
-    "updated_at": "2026-12-31T23:53:43.401155",
+    "updated_at": "2027-01-01T05:13:50.729809",
     "price_14d_ago": 67.13
   },
   "SPOT": {
     "price": 624.02,
     "change_pct": -1.57,
     "name": "Spotify Technology S.A.",
-    "updated_at": "2026-12-31T23:54:08.274558",
+    "updated_at": "2027-01-01T05:14:16.809837",
     "price_14d_ago": 633.95
   },
   "CRWV": {
     "price": 51.57,
     "change_pct": 26.55,
     "name": "CoreWeave, Inc.",
-    "updated_at": "2026-12-31T23:53:34.023744",
+    "updated_at": "2027-01-01T05:13:40.805797",
     "price_14d_ago": 40.75
   },
   "LENS": {
     "price": 38.33,
     "change_pct": 0.17,
     "name": "Sarmaya Thematic ETF",
-    "updated_at": "2026-12-31T23:53:47.538953",
+    "updated_at": "2027-01-01T05:13:55.123703",
     "price_14d_ago": 38.27
   },
   "TCEHY": {
     "price": 44.55,
     "change_pct": -0.49,
     "name": "Tencent Holding Ltd.",
-    "updated_at": "2026-12-31T23:54:10.522684",
+    "updated_at": "2027-01-01T05:14:19.026490",
     "price_14d_ago": 44.77
   },
   "SHOP": {
     "price": 172.11,
     "change_pct": 6.72,
     "name": "Shopify Inc.",
-    "updated_at": "2026-12-31T23:54:05.194160",
+    "updated_at": "2027-01-01T05:14:13.689012",
     "price_14d_ago": 161.28
   },
   "BWET": {
     "price": 854.42,
     "change_pct": 23.01,
     "name": "Breakwave Tanker Shipping ETF",
-    "updated_at": "2026-12-31T23:53:28.902834",
+    "updated_at": "2027-01-01T05:13:35.333771",
     "price_14d_ago": 694.62
   },
   "CRWD": {
     "price": 269.57,
     "change_pct": 16.5,
     "name": "CrowdStrike Holdings, Inc.",
-    "updated_at": "2026-12-31T23:53:33.848470",
+    "updated_at": "2027-01-01T05:13:40.600677",
     "price_14d_ago": 231.4
   },
   "DHT": {
     "price": 25.51,
     "change_pct": 18.43,
     "name": "DHT Holdings, Inc.",
-    "updated_at": "2026-12-31T23:53:35.701153",
+    "updated_at": "2027-01-01T05:13:42.664349",
     "price_14d_ago": 21.54
   },
   "ECO": {
     "price": 96.16,
     "change_pct": 21.03,
     "name": "Okeanis Eco Tankers Corp.",
-    "updated_at": "2026-12-31T23:53:37.324623",
+    "updated_at": "2027-01-01T05:13:44.314139",
     "price_14d_ago": 79.45
   },
   "FMCC": {
     "price": 3.14,
     "change_pct": -7.92,
     "name": "Freddie Mac",
-    "updated_at": "2026-12-31T23:53:39.235910",
+    "updated_at": "2027-01-01T05:13:46.346901",
     "price_14d_ago": 3.41
   },
   "FNMA": {
     "price": 3.26,
     "change_pct": -10.44,
     "name": "Fannie Mae",
-    "updated_at": "2026-12-31T23:53:39.423429",
+    "updated_at": "2027-01-01T05:13:46.554212",
     "price_14d_ago": 3.64
   },
   "FRO": {
     "price": 54.87,
     "change_pct": 22.64,
     "name": "Frontline Plc",
-    "updated_at": "2026-12-31T23:53:39.828640",
+    "updated_at": "2027-01-01T05:13:46.987812",
     "price_14d_ago": 44.74
   },
   "FTNT": {
     "price": 213.67,
     "change_pct": 23.43,
     "name": "Fortinet, Inc.",
-    "updated_at": "2026-12-31T23:53:40.399732",
+    "updated_at": "2027-01-01T05:13:47.614536",
     "price_14d_ago": 173.11
   },
   "QLYS": {
     "price": 250.96,
     "change_pct": 7.97,
     "name": "Qualys, Inc.",
-    "updated_at": "2026-12-31T23:54:00.559339",
+    "updated_at": "2027-01-01T05:14:08.950887",
     "price_14d_ago": 232.44
   },
   "RITM": {
     "price": 8.28,
     "change_pct": -0.48,
     "name": "Rithm Capital Corp.",
-    "updated_at": "2026-12-31T23:54:02.314155",
+    "updated_at": "2027-01-01T05:14:10.715978",
     "price_14d_ago": 8.32
   },
   "RPD": {
     "price": 23.23,
     "change_pct": 35.06,
     "name": "Rapid7, Inc.",
-    "updated_at": "2026-12-31T23:54:03.226229",
+    "updated_at": "2027-01-01T05:14:11.643179",
     "price_14d_ago": 17.2
   },
   "AMAT": {
     "price": 286.24,
     "change_pct": -7.63,
     "name": "Applied Materials, Inc.",
-    "updated_at": "2026-12-31T23:53:22.570008",
+    "updated_at": "2027-01-01T05:13:28.524089",
     "price_14d_ago": 309.87
   },
   "LRCX": {
     "price": 172.29,
     "change_pct": -5.41,
     "name": "Lam Research Corporation",
-    "updated_at": "2026-12-31T23:53:48.917237",
+    "updated_at": "2027-01-01T05:13:56.505408",
     "price_14d_ago": 182.15
   },
   "HUBS": {
     "price": 159.32,
     "change_pct": -4.76,
     "name": "HubSpot, Inc.",
-    "updated_at": "2026-12-31T23:53:43.585280",
+    "updated_at": "2027-01-01T05:13:50.927072",
     "price_14d_ago": 167.28
   },
   "MCD": {
     "price": 288.55,
     "change_pct": 1.68,
     "name": "McDonald's Corporation",
-    "updated_at": "2026-12-31T23:53:50.184688",
+    "updated_at": "2027-01-01T05:13:57.745227",
     "price_14d_ago": 283.78
   },
   "CART": {
     "price": 55.8,
     "change_pct": -1.42,
     "name": "Maplebear Inc.",
-    "updated_at": "2026-12-31T23:53:29.865001",
+    "updated_at": "2027-01-01T05:13:36.320931",
     "price_14d_ago": 56.6
   },
   "VGS": {
     "price": 0,
     "change_pct": 0,
     "name": "VGS",
-    "updated_at": "2026-12-31T23:54:16.526135",
+    "updated_at": "2027-01-01T05:14:25.364491",
     "price_14d_ago": null
   },
   "LEU": {
     "price": 75.8,
     "change_pct": 6.85,
     "name": "Centrus Energy Corp.",
-    "updated_at": "2026-12-31T23:53:47.727484",
+    "updated_at": "2027-01-01T05:13:55.319626",
     "price_14d_ago": 70.94
   },
   "AMP": {
     "price": 470.55,
     "change_pct": 0.79,
     "name": "Ameriprise Financial, Inc.",
-    "updated_at": "2026-12-31T23:53:23.176300",
+    "updated_at": "2027-01-01T05:13:29.141056",
     "price_14d_ago": 466.84
   },
   "ANTH": {
     "price": 0.0,
     "change_pct": 0.0,
     "name": "ANTHERA PHARMACEUTICALS INC",
-    "updated_at": "2026-12-31T23:53:23.925021",
+    "updated_at": "2027-01-01T05:13:29.914062",
     "price_14d_ago": 0.0
   },
   "DB": {
     "price": 32.27,
     "change_pct": 1.99,
     "name": "Deutsche Bank AG",
-    "updated_at": "2026-12-31T23:53:34.752497",
+    "updated_at": "2027-01-01T05:13:41.640797",
     "price_14d_ago": 31.64
   },
   "FSLR": {
     "price": 147.05,
     "change_pct": 1.72,
     "name": "First Solar, Inc.",
-    "updated_at": "2026-12-31T23:53:40.205824",
+    "updated_at": "2027-01-01T05:13:47.379909",
     "price_14d_ago": 144.56
   },
   "NASA": {
     "price": 19.77,
     "change_pct": 0.97,
     "name": "Tema Space Innovators ETF",
-    "updated_at": "2026-12-31T23:53:53.389102",
+    "updated_at": "2027-01-01T05:14:01.380029",
     "price_14d_ago": 19.58
   },
   "ASML": {
     "price": 1354.29,
     "change_pct": 3.14,
     "name": "ASML Holding N.V. - New York Re",
-    "updated_at": "2026-12-31T23:53:25.443684",
+    "updated_at": "2027-01-01T05:13:31.530957",
     "price_14d_ago": 1313.11
   },
   "NET": {
     "price": 410.41,
     "change_pct": 32.63,
     "name": "Cloudflare, Inc.",
-    "updated_at": "2026-12-31T23:53:53.973450",
+    "updated_at": "2027-01-01T05:14:02.011645",
     "price_14d_ago": 309.43
   },
   "BOX": {
     "price": 46.59,
     "change_pct": 1.48,
     "name": "Box, Inc.",
-    "updated_at": "2026-12-31T23:53:27.944579",
+    "updated_at": "2027-01-01T05:13:34.290712",
     "price_14d_ago": 45.91
   },
   "CRSR": {
     "price": 10.88,
     "change_pct": -1.98,
     "name": "Corsair Gaming, Inc.",
-    "updated_at": "2026-12-31T23:53:33.669914",
+    "updated_at": "2027-01-01T05:13:40.409002",
     "price_14d_ago": 11.1
   },
   "CRL": {
     "price": 358.59,
     "change_pct": 9.76,
     "name": "Charles River Laboratories Inte",
-    "updated_at": "2026-12-31T23:53:33.122023",
+    "updated_at": "2027-01-01T05:13:39.814332",
     "price_14d_ago": 326.71
   },
   "BDC": {
     "price": 100.28,
     "change_pct": -1.09,
     "name": "Belden Inc",
-    "updated_at": "2026-12-31T23:53:27.173185",
+    "updated_at": "2027-01-01T05:13:33.498823",
     "price_14d_ago": 101.38
   },
   "CMBS": {
     "price": 47.34,
     "change_pct": -1.13,
     "name": "iShares CMBS Bond ETF",
-    "updated_at": "2026-12-31T23:53:31.430194",
+    "updated_at": "2027-01-01T05:13:37.993667",
     "price_14d_ago": 47.88
   },
   "DBX": {
     "price": 35.57,
     "change_pct": -2.71,
     "name": "Dropbox, Inc.",
-    "updated_at": "2026-12-31T23:53:35.131530",
+    "updated_at": "2027-01-01T05:13:42.057784",
     "price_14d_ago": 36.56
   },
   "HY": {
     "price": 17.7,
     "change_pct": -2.1,
     "name": "Hyster-Yale, Inc.",
-    "updated_at": "2026-12-31T23:53:43.964310",
+    "updated_at": "2027-01-01T05:13:51.320159",
     "price_14d_ago": 18.08
   },
   "IG": {
     "price": 19.34,
     "change_pct": -1.88,
     "name": "Principal Investment Grade Corp",
-    "updated_at": "2026-12-31T23:53:44.781007",
+    "updated_at": "2027-01-01T05:13:52.190939",
     "price_14d_ago": 19.72
   },
   "REIT": {
     "price": 29.31,
     "change_pct": -0.35,
     "name": "ALPS Active REIT ETF",
-    "updated_at": "2026-12-31T23:54:01.513830",
+    "updated_at": "2027-01-01T05:14:09.917321",
     "price_14d_ago": 29.41
   },
   "RAMP": {
     "price": 38.5,
     "change_pct": 0.0,
     "name": "LiveRamp Holdings, Inc.",
-    "updated_at": "2026-12-31T23:54:01.134991",
+    "updated_at": "2027-01-01T05:14:09.544403",
     "price_14d_ago": null
   },
   "DJI": {
     "price": 0,
     "change_pct": 0,
     "name": "DJI",
-    "updated_at": "2026-12-31T23:53:36.114363",
+    "updated_at": "2027-01-01T05:13:43.094898",
     "price_14d_ago": null
   },
   "HON": {
     "price": 227.27,
     "change_pct": -0.22,
     "name": "Honeywell International Inc.",
-    "updated_at": "2026-12-31T23:53:43.216661",
+    "updated_at": "2027-01-01T05:13:50.548230",
     "price_14d_ago": 227.76
   },
   "MAR": {
     "price": 399.81,
     "change_pct": -4.31,
     "name": "Marriott International",
-    "updated_at": "2026-12-31T23:53:49.951477",
+    "updated_at": "2027-01-01T05:13:57.496673",
     "price_14d_ago": 417.82
   },
   "COF": {
     "price": 166.28,
     "change_pct": -2.0,
     "name": "Capital One Financial Corporati",
-    "updated_at": "2026-12-31T23:53:31.816401",
+    "updated_at": "2027-01-01T05:13:38.419262",
     "price_14d_ago": 169.67
   },
   "HYG": {
     "price": 75.58,
     "change_pct": -0.71,
     "name": "iShares iBoxx $ High Yield Corp",
-    "updated_at": "2026-12-31T23:53:44.164272",
+    "updated_at": "2027-01-01T05:13:51.527758",
     "price_14d_ago": 76.12
   },
   "SNOW": {
     "price": 312.8,
     "change_pct": 18.04,
     "name": "Snowflake Inc.",
-    "updated_at": "2026-12-31T23:54:07.138068",
+    "updated_at": "2027-01-01T05:14:15.674428",
     "price_14d_ago": 265.0
   },
   "DOCU": {
     "price": 82.63,
     "change_pct": 0.84,
     "name": "DocuSign, Inc.",
-    "updated_at": "2026-12-31T23:53:36.507122",
+    "updated_at": "2027-01-01T05:13:43.506430",
     "price_14d_ago": 81.94
   },
   "FIG": {
     "price": 13.69,
     "change_pct": -12.13,
     "name": "Figma, Inc.",
-    "updated_at": "2026-12-31T23:53:38.856747",
+    "updated_at": "2027-01-01T05:13:45.951963",
     "price_14d_ago": 15.58
   },
   "MPC": {
     "price": 379.12,
     "change_pct": 9.03,
     "name": "Marathon Petroleum Corporation",
-    "updated_at": "2026-12-31T23:53:51.474199",
+    "updated_at": "2027-01-01T05:13:59.187092",
     "price_14d_ago": 347.71
   },
   "NU": {
     "price": 12.73,
     "change_pct": 0.87,
     "name": "Nu Holdings Ltd.",
-    "updated_at": "2026-12-31T23:53:55.135826",
+    "updated_at": "2027-01-01T05:14:03.319418",
     "price_14d_ago": 12.62
   },
   "AXON": {
     "price": 423.08,
     "change_pct": 7.36,
     "name": "Axon Enterprise, Inc.",
-    "updated_at": "2026-12-31T23:53:25.826111",
+    "updated_at": "2027-01-01T05:13:31.944672",
     "price_14d_ago": 394.08
   },
   "RNG": {
     "price": 71.6,
     "change_pct": 5.51,
     "name": "Ringcentral, Inc.",
-    "updated_at": "2026-12-31T23:54:02.864737",
+    "updated_at": "2027-01-01T05:14:11.275164",
     "price_14d_ago": 67.86
   },
   "TWLO": {
     "price": 174.38,
     "change_pct": 5.37,
     "name": "Twilio Inc.",
-    "updated_at": "2026-12-31T23:54:12.588565",
+    "updated_at": "2027-01-01T05:14:21.186550",
     "price_14d_ago": 165.49
   },
   "ANT": {
     "price": 144.7,
     "change_pct": 18.96,
     "name": "Anthropic, PBC",
-    "updated_at": "2026-12-31T23:53:23.734563",
+    "updated_at": "2027-01-01T05:13:29.733448",
     "price_14d_ago": 121.64
   },
   "SRUUF": {
     "price": 17.02,
     "change_pct": -2.96,
     "name": "Sprott Physical Uranium Trust",
-    "updated_at": "2026-12-31T23:54:09.640834",
+    "updated_at": "2027-01-01T05:14:18.194171",
     "price_14d_ago": 17.54
   },
   "OTCM": {
     "price": 53.9,
     "change_pct": 4.46,
     "name": "OTC Markets Group Inc.",
-    "updated_at": "2026-12-31T23:53:57.206997",
+    "updated_at": "2027-01-01T05:14:05.554726",
     "price_14d_ago": 51.6
   },
   "ZIP": {
     "price": 7.76,
     "change_pct": 13.95,
     "name": "ZipRecruiter, Inc.",
-    "updated_at": "2026-12-31T23:54:21.192130",
+    "updated_at": "2027-01-01T05:14:30.163505",
     "price_14d_ago": 6.81
   },
   "BHP": {
     "price": 75.66,
     "change_pct": 2.34,
     "name": "BHP Group Limited",
-    "updated_at": "2026-12-31T23:53:27.391300",
+    "updated_at": "2027-01-01T05:13:33.722717",
     "price_14d_ago": 73.93
   },
   "FNV": {
     "price": 252.06,
     "change_pct": 0.61,
     "name": "Franco-Nevada Corporation",
-    "updated_at": "2026-12-31T23:53:39.623200",
+    "updated_at": "2027-01-01T05:13:46.757755",
     "price_14d_ago": 250.54
   },
   "RGLD": {
     "price": 253.47,
     "change_pct": -2.8,
     "name": "Royal Gold, Inc.",
-    "updated_at": "2026-12-31T23:54:01.718169",
+    "updated_at": "2027-01-01T05:14:10.116874",
     "price_14d_ago": 260.77
   },
   "RIO": {
     "price": 77.71,
     "change_pct": -1.71,
     "name": "Rio Tinto Plc",
-    "updated_at": "2026-12-31T23:54:01.933074",
+    "updated_at": "2027-01-01T05:14:10.325223",
     "price_14d_ago": 79.06
   },
   "WPM": {
     "price": 134.44,
     "change_pct": 0.73,
     "name": "Wheaton Precious Metals Corp",
-    "updated_at": "2026-12-31T23:54:18.895288",
+    "updated_at": "2027-01-01T05:14:27.736332",
     "price_14d_ago": 133.46
   },
   "AGIO": {
     "price": 30.57,
     "change_pct": -9.77,
     "name": "Agios Pharmaceuticals, Inc.",
-    "updated_at": "2026-12-31T23:53:22.192454",
+    "updated_at": "2027-01-01T05:13:28.111830",
     "price_14d_ago": 33.88
   },
   "CL": {
     "price": 94.06,
     "change_pct": -2.68,
     "name": "Colgate-Palmolive Company",
-    "updated_at": "2026-12-31T23:53:31.055783",
+    "updated_at": "2027-01-01T05:13:37.563088",
     "price_14d_ago": 96.65
   },
   "QCOM": {
     "price": 158.28,
     "change_pct": 1.69,
     "name": "QUALCOMM Incorporated",
-    "updated_at": "2026-12-31T23:54:00.322908",
+    "updated_at": "2027-01-01T05:14:08.763725",
     "price_14d_ago": 155.65
   },
   "SI": {
     "price": 22.62,
     "change_pct": -6.02,
     "name": "Shoulder Innovations, Inc.",
-    "updated_at": "2026-12-31T23:54:05.377847",
+    "updated_at": "2027-01-01T05:14:13.885437",
     "price_14d_ago": 24.07
   },
   "SITM": {
     "price": 147.95,
     "change_pct": 0.16,
     "name": "SiTime Corporation",
-    "updated_at": "2026-12-31T23:54:05.744953",
+    "updated_at": "2027-01-01T05:14:14.260023",
     "price_14d_ago": 147.71
   },
   "XLB": {
     "price": 48.92,
     "change_pct": -1.89,
     "name": "State Street Materials Select S",
-    "updated_at": "2026-12-31T23:54:20.204197",
+    "updated_at": "2027-01-01T05:14:29.156239",
     "price_14d_ago": 49.86
   },
   "XLE": {
     "price": 62.74,
     "change_pct": 6.66,
     "name": "State Street Energy Select Sect",
-    "updated_at": "2026-12-31T23:54:20.407852",
+    "updated_at": "2027-01-01T05:14:29.353680",
     "price_14d_ago": 58.82
   },
   "SMCI": {
     "price": 25.65,
     "change_pct": 18.86,
     "name": "Super Micro Computer, Inc.",
-    "updated_at": "2026-12-31T23:54:06.349992",
+    "updated_at": "2027-01-01T05:14:14.887322",
     "price_14d_ago": 21.58
   },
   "MA": {
     "price": 663.6,
     "change_pct": 0.34,
     "name": "Mastercard Incorporated",
-    "updated_at": "2026-12-31T23:53:49.745319",
+    "updated_at": "2027-01-01T05:13:57.276538",
     "price_14d_ago": 661.33
   },
   "ANET": {
     "price": 228.02,
     "change_pct": 20.29,
     "name": "Arista Networks, Inc.",
-    "updated_at": "2026-12-31T23:53:23.548012",
+    "updated_at": "2027-01-01T05:13:29.532549",
     "price_14d_ago": 189.56
   },
   "OKTA": {
     "price": 248.97,
     "change_pct": 27.35,
     "name": "Okta, Inc.",
-    "updated_at": "2026-12-31T23:53:56.640885",
+    "updated_at": "2027-01-01T05:14:04.920755",
     "price_14d_ago": 195.5
   },
   "MDRX": {
@@ -1592,210 +1592,210 @@ const dashboardData = {
     "price": 43.48,
     "change_pct": 1.28,
     "name": "UBS Group AG Registered",
-    "updated_at": "2026-12-31T23:54:13.158423",
+    "updated_at": "2027-01-01T05:14:21.770607",
     "price_14d_ago": 42.93
   },
   "DDOG": {
     "price": 200.73,
     "change_pct": 21.4,
     "name": "Datadog, Inc.",
-    "updated_at": "2026-12-31T23:53:35.329228",
+    "updated_at": "2027-01-01T05:13:42.259451",
     "price_14d_ago": 165.35
   },
   "CRDO": {
     "price": 87.68,
     "change_pct": -0.8,
     "name": "Credo Technology Group Holding ",
-    "updated_at": "2026-12-31T23:53:32.938264",
+    "updated_at": "2027-01-01T05:13:39.619881",
     "price_14d_ago": 88.39
   },
   "LITE": {
     "price": 605.44,
     "change_pct": 5.33,
     "name": "Lumentum Holdings Inc.",
-    "updated_at": "2026-12-31T23:53:48.094025",
+    "updated_at": "2027-01-01T05:13:55.692070",
     "price_14d_ago": 574.78
   },
   "MRVL": {
     "price": 155.54,
     "change_pct": 4.49,
     "name": "Marvell Technology, Inc.",
-    "updated_at": "2026-12-31T23:53:52.061573",
+    "updated_at": "2027-01-01T05:13:59.864582",
     "price_14d_ago": 148.86
   },
   "ABCL": {
     "price": 10.82,
     "change_pct": 2.85,
     "name": "AbCellera Biologics Inc.",
-    "updated_at": "2026-12-31T23:53:21.226536",
+    "updated_at": "2027-01-01T05:13:27.109157",
     "price_14d_ago": 10.52
   },
   "ALRM": {
     "price": 64.59,
     "change_pct": -4.34,
     "name": "Alarm.com Holdings, Inc.",
-    "updated_at": "2026-12-31T23:53:22.374859",
+    "updated_at": "2027-01-01T05:13:28.303418",
     "price_14d_ago": 67.52
   },
   "APLD": {
     "price": 10.71,
     "change_pct": 0.42,
     "name": "Applied Digital Corporation",
-    "updated_at": "2026-12-31T23:53:24.294540",
+    "updated_at": "2027-01-01T05:13:30.293129",
     "price_14d_ago": 10.66
   },
   "CAPS": {
     "price": 0.67,
     "change_pct": -24.27,
     "name": "Capstone Holding Corp.",
-    "updated_at": "2026-12-31T23:53:29.678895",
+    "updated_at": "2027-01-01T05:13:36.130457",
     "price_14d_ago": 0.89
   },
   "RXRX": {
     "price": 2.88,
     "change_pct": 3.05,
     "name": "Recursion Pharmaceuticals, Inc.",
-    "updated_at": "2026-12-31T23:54:03.763005",
+    "updated_at": "2027-01-01T05:14:12.225997",
     "price_14d_ago": 2.79
   },
   "SRPT": {
     "price": 13.59,
     "change_pct": -3.07,
     "name": "Sarepta Therapeutics, Inc.",
-    "updated_at": "2026-12-31T23:54:09.459571",
+    "updated_at": "2027-01-01T05:14:17.998600",
     "price_14d_ago": 14.02
   },
   "TENB": {
     "price": 61.83,
     "change_pct": 17.04,
     "name": "Tenable Holdings, Inc.",
-    "updated_at": "2026-12-31T23:54:11.268063",
+    "updated_at": "2027-01-01T05:14:19.802372",
     "price_14d_ago": 52.83
   },
   "UPWK": {
     "price": 6.7,
     "change_pct": -11.26,
     "name": "Upwork Inc.",
-    "updated_at": "2026-12-31T23:54:13.707306",
+    "updated_at": "2027-01-01T05:14:22.351258",
     "price_14d_ago": 7.55
   },
   "WISE": {
     "price": 25.0,
     "change_pct": 5.03,
     "name": "Themes Generative Artificial In",
-    "updated_at": "2026-12-31T23:54:18.086850",
+    "updated_at": "2027-01-01T05:14:26.920912",
     "price_14d_ago": 23.8
   },
   "COP": {
     "price": 139.42,
     "change_pct": 8.61,
     "name": "ConocoPhillips",
-    "updated_at": "2026-12-31T23:53:32.387798",
+    "updated_at": "2027-01-01T05:13:39.031698",
     "price_14d_ago": 128.37
   },
   "ABNB": {
     "price": 178.1,
     "change_pct": -6.07,
     "name": "Airbnb, Inc.",
-    "updated_at": "2026-12-31T23:53:21.414156",
+    "updated_at": "2027-01-01T05:13:27.299645",
     "price_14d_ago": 189.61
   },
   "CLOU": {
     "price": 27.29,
     "change_pct": 7.23,
     "name": "Global X Cloud Computing ETF",
-    "updated_at": "2026-12-31T23:53:31.243833",
+    "updated_at": "2027-01-01T05:13:37.772411",
     "price_14d_ago": 25.45
   },
   "CSCO": {
     "price": 134.31,
     "change_pct": 14.23,
     "name": "Cisco Systems, Inc.",
-    "updated_at": "2026-12-31T23:53:34.209458",
+    "updated_at": "2027-01-01T05:13:41.028837",
     "price_14d_ago": 117.58
   },
   "ISRG": {
     "price": 430.44,
     "change_pct": 6.9,
     "name": "Intuitive Surgical, Inc.",
-    "updated_at": "2026-12-31T23:53:45.740857",
+    "updated_at": "2027-01-01T05:13:53.214632",
     "price_14d_ago": 402.67
   },
   "OWL": {
     "price": 9.14,
     "change_pct": 2.47,
     "name": "Blue Owl Capital Inc.",
-    "updated_at": "2026-12-31T23:53:57.575335",
+    "updated_at": "2027-01-01T05:14:05.948210",
     "price_14d_ago": 8.92
   },
   "RIOT": {
     "price": 17.0,
     "change_pct": 3.22,
     "name": "Riot Platforms, Inc.",
-    "updated_at": "2026-12-31T23:54:02.117388",
+    "updated_at": "2027-01-01T05:14:10.518159",
     "price_14d_ago": 16.47
   },
   "TEAM": {
     "price": 127.77,
     "change_pct": 4.53,
     "name": "Atlassian Corporation",
-    "updated_at": "2026-12-31T23:54:10.893368",
+    "updated_at": "2027-01-01T05:14:19.422149",
     "price_14d_ago": 122.23
   },
   "UST": {
     "price": 38.49,
     "change_pct": -4.47,
     "name": "ProShares Ultra 7-10 Year Treas",
-    "updated_at": "2026-12-31T23:54:14.854370",
+    "updated_at": "2027-01-01T05:14:23.624705",
     "price_14d_ago": 40.29
   },
   "BSX": {
     "price": 45.9,
     "change_pct": 4.41,
     "name": "Boston Scientific Corporation",
-    "updated_at": "2026-12-31T23:53:28.343588",
+    "updated_at": "2027-01-01T05:13:34.710161",
     "price_14d_ago": 43.96
   },
   "ELAN": {
     "price": 25.6,
     "change_pct": -8.93,
     "name": "Elanco Animal Health Incorporat",
-    "updated_at": "2026-12-31T23:53:37.511870",
+    "updated_at": "2027-01-01T05:13:44.498022",
     "price_14d_ago": 28.11
   },
   "ZTS": {
     "price": 82.14,
     "change_pct": 0.91,
     "name": "Zoetis Inc.",
-    "updated_at": "2026-12-31T23:54:21.563852",
+    "updated_at": "2027-01-01T05:14:30.540504",
     "price_14d_ago": 81.4
   },
   "CZR": {
     "price": 29.76,
     "change_pct": 1.33,
     "name": "Caesars Entertainment, Inc.",
-    "updated_at": "2026-12-31T23:53:34.388514",
+    "updated_at": "2027-01-01T05:13:41.228719",
     "price_14d_ago": 29.37
   },
   "MSGS": {
     "price": 384.39,
     "change_pct": 14.85,
     "name": "Madison Square Garden Sports Co",
-    "updated_at": "2026-12-31T23:53:52.626773",
+    "updated_at": "2027-01-01T05:14:00.532681",
     "price_14d_ago": 334.7
   },
   "AFRM": {
     "price": 65.32,
     "change_pct": -1.28,
     "name": "Affirm Holdings, Inc.",
-    "updated_at": "2026-12-31T23:53:22.007284",
+    "updated_at": "2027-01-01T05:13:27.918544",
     "price_14d_ago": 66.17
   },
   "JPY": {
     "price": 36.2,
     "change_pct": 1.69,
     "name": "Lazard Japanese Equity ETF",
-    "updated_at": "2026-12-31T23:53:46.979572",
+    "updated_at": "2027-01-01T05:13:54.532682",
     "price_14d_ago": 35.6
   }
 },
@@ -33059,8 +33059,8 @@ const dashboardData = {
       "first_detected_speaker": "",
       "last_mentioned_episode_id": 824,
       "last_mentioned_speaker": "Ken Kocienda",
-      "novelty_score": 1.76,
-      "overton_score": 1.76,
+      "novelty_score": 1.7425,
+      "overton_score": 1.7425,
       "resonance_pct": 73,
       "is_established": false,
       "first_detected_podcast": "The a16z Show",
@@ -33087,9 +33087,9 @@ const dashboardData = {
       "first_detected_speaker": "",
       "last_mentioned_episode_id": 778,
       "last_mentioned_speaker": "Nicole Fitzgerald",
-      "novelty_score": 1.5184,
-      "overton_score": 1.5184,
-      "resonance_pct": 70,
+      "novelty_score": 1.504,
+      "overton_score": 1.504,
+      "resonance_pct": 69,
       "is_established": false,
       "first_detected_podcast": "The a16z Show",
       "first_detected_episode_title": "Why Medical AI Needs a Referee | Protege's Engy Ziedan",
@@ -33115,8 +33115,8 @@ const dashboardData = {
       "first_detected_speaker": "Chamath Palihapitiya, Jason Calacanis (hosts)",
       "last_mentioned_episode_id": 837,
       "last_mentioned_speaker": "Vincent Deluard",
-      "novelty_score": 1.4285,
-      "overton_score": 1.4285,
+      "novelty_score": 1.413,
+      "overton_score": 1.413,
       "resonance_pct": 68,
       "is_established": false,
       "first_detected_podcast": "All-In with Chamath, Jason, Sacks & Friedberg",
@@ -33143,8 +33143,8 @@ const dashboardData = {
       "first_detected_speaker": "Victor Haghani",
       "last_mentioned_episode_id": 834,
       "last_mentioned_speaker": "Dhruv Parthasarathy",
-      "novelty_score": 1.1839,
-      "overton_score": 1.1839,
+      "novelty_score": 1.1703,
+      "overton_score": 1.1703,
       "resonance_pct": 64,
       "is_established": false,
       "first_detected_podcast": "Monetary Matters with Jack Farley",
@@ -33171,9 +33171,9 @@ const dashboardData = {
       "first_detected_speaker": "",
       "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": "",
-      "novelty_score": 1.1229,
-      "overton_score": 1.1229,
-      "resonance_pct": 63,
+      "novelty_score": 1.111,
+      "overton_score": 1.111,
+      "resonance_pct": 62,
       "is_established": false,
       "first_detected_podcast": "Moonshots with Peter Diamandis",
       "first_detected_episode_title": "Urgent Update- AI Sputnik Moment: Kimi K3 Released w/ Emad Mostaque | Ep. 272",
@@ -33199,8 +33199,8 @@ const dashboardData = {
       "first_detected_speaker": "",
       "last_mentioned_episode_id": 696,
       "last_mentioned_speaker": "",
-      "novelty_score": 1.1126,
-      "overton_score": 1.1126,
+      "novelty_score": 1.1024,
+      "overton_score": 1.1024,
       "resonance_pct": 62,
       "is_established": false,
       "first_detected_podcast": "Dwarkesh Podcast",
@@ -33227,8 +33227,8 @@ const dashboardData = {
       "first_detected_speaker": "Marc Andreessen, Chris Dixon",
       "last_mentioned_episode_id": 646,
       "last_mentioned_speaker": "Peter Diamandis (host)",
-      "novelty_score": 1.0366,
-      "overton_score": 1.0366,
+      "novelty_score": 1.0274,
+      "overton_score": 1.0274,
       "resonance_pct": 61,
       "is_established": false,
       "first_detected_podcast": "The a16z Show",
@@ -33255,9 +33255,9 @@ const dashboardData = {
       "first_detected_speaker": "Chris Semenuk",
       "last_mentioned_episode_id": 831,
       "last_mentioned_speaker": "",
-      "novelty_score": 1.0273,
-      "overton_score": 1.0273,
-      "resonance_pct": 61,
+      "novelty_score": 1.0151,
+      "overton_score": 1.0151,
+      "resonance_pct": 60,
       "is_established": false,
       "first_detected_podcast": "Monetary Matters with Jack Farley",
       "first_detected_episode_title": "The US Manufacturing and Electrification Megatrends Are Here and They\u2019re Way More Than AI | Chris Semenuk",
@@ -33283,8 +33283,8 @@ const dashboardData = {
       "first_detected_speaker": "Peter Diamandis",
       "last_mentioned_episode_id": 781,
       "last_mentioned_speaker": "",
-      "novelty_score": 0.9982,
-      "overton_score": 0.9982,
+      "novelty_score": 0.9876,
+      "overton_score": 0.9876,
       "resonance_pct": 60,
       "is_established": false,
       "first_detected_podcast": "Moonshots with Peter Diamandis",
@@ -33311,8 +33311,8 @@ const dashboardData = {
       "first_detected_speaker": "Ramin Hasani",
       "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": "",
-      "novelty_score": 0.9925,
-      "overton_score": 0.9925,
+      "novelty_score": 0.9816,
+      "overton_score": 0.9816,
       "resonance_pct": 60,
       "is_established": false,
       "first_detected_podcast": "Moonshots with Peter Diamandis",
@@ -33339,8 +33339,8 @@ const dashboardData = {
       "first_detected_speaker": "Mark Zuckerberg, Priscilla Chan",
       "last_mentioned_episode_id": 800,
       "last_mentioned_speaker": "",
-      "novelty_score": 0.9728,
-      "overton_score": 0.9728,
+      "novelty_score": 0.962,
+      "overton_score": 0.962,
       "resonance_pct": 59,
       "is_established": false,
       "first_detected_podcast": "The a16z Show",
@@ -33367,8 +33367,8 @@ const dashboardData = {
       "first_detected_speaker": "",
       "last_mentioned_episode_id": 754,
       "last_mentioned_speaker": "",
-      "novelty_score": 0.9699,
-      "overton_score": 0.9699,
+      "novelty_score": 0.96,
+      "overton_score": 0.96,
       "resonance_pct": 59,
       "is_established": false,
       "first_detected_podcast": "The a16z Show",
@@ -33395,8 +33395,8 @@ const dashboardData = {
       "first_detected_speaker": "",
       "last_mentioned_episode_id": 771,
       "last_mentioned_speaker": "",
-      "novelty_score": 0.9487,
-      "overton_score": 0.9487,
+      "novelty_score": 0.9387,
+      "overton_score": 0.9387,
       "resonance_pct": 59,
       "is_established": false,
       "first_detected_podcast": "Moonshots with Peter Diamandis",
@@ -33425,8 +33425,8 @@ const dashboardData = {
       "first_detected_speaker": "Demis Hassabis",
       "last_mentioned_episode_id": 832,
       "last_mentioned_speaker": "Kwindla Hultman Kramer",
-      "novelty_score": 0.4162,
-      "overton_score": 0.4162,
+      "novelty_score": 0.4087,
+      "overton_score": 0.4087,
       "resonance_pct": 41,
       "is_established": true,
       "first_detected_podcast": "Moonshots with Peter Diamandis",
@@ -33453,9 +33453,9 @@ const dashboardData = {
       "first_detected_speaker": "Travis Kalanick, Ben Horowitz",
       "last_mentioned_episode_id": 807,
       "last_mentioned_speaker": "Martin Casado",
-      "novelty_score": 0.4266,
-      "overton_score": 0.4266,
-      "resonance_pct": 42,
+      "novelty_score": 0.4199,
+      "overton_score": 0.4199,
+      "resonance_pct": 41,
       "is_established": true,
       "first_detected_podcast": "The a16z Show",
       "first_detected_episode_title": "Travis Kalanick Is Back | Building the Future of Industrial AI",
@@ -33481,9 +33481,9 @@ const dashboardData = {
       "first_detected_speaker": "Liaquat Ahamed",
       "last_mentioned_episode_id": 837,
       "last_mentioned_speaker": "Vincent Deluard",
-      "novelty_score": 0.4501,
-      "overton_score": 0.4501,
-      "resonance_pct": 43,
+      "novelty_score": 0.4421,
+      "overton_score": 0.4421,
+      "resonance_pct": 42,
       "is_established": true,
       "first_detected_podcast": "Monetary Matters with Jack Farley",
       "first_detected_episode_title": "Rothschilds, Railroads, & Ruin | Liaquat Ahamed on \u201c1873\u201d (New Book!)",
@@ -33509,8 +33509,8 @@ const dashboardData = {
       "first_detected_speaker": "",
       "last_mentioned_episode_id": 623,
       "last_mentioned_speaker": "Christina Cacioppo",
-      "novelty_score": 0.1624,
-      "overton_score": 0.1624,
+      "novelty_score": 0.1602,
+      "overton_score": 0.1602,
       "resonance_pct": 24,
       "is_established": true,
       "first_detected_podcast": "The a16z Show",
@@ -33522,35 +33522,6 @@ const dashboardData = {
     }
   ],
   "overton_recent": [
-    {
-      "id": 377,
-      "term": "AI native",
-      "description": "A workflow where core company functions are carried out by agents rather than humans, including support, operations, and scheduling.",
-      "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-30",
-      "mention_count": 21,
-      "source_podcasts": null,
-      "status": "active",
-      "investment_implications": "If true at scale, it could lower operating costs and increase the leverage of a small team.",
-      "display_on_main": 0,
-      "archived_date": null,
-      "archived_reason": null,
-      "first_detected_episode_id": 743,
-      "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 834,
-      "last_mentioned_speaker": "Dhruv Parthasarathy",
-      "novelty_score": 3.2178,
-      "overton_score": 3.2178,
-      "resonance_pct": 88,
-      "is_established": false,
-      "first_detected_podcast": "The a16z Show",
-      "first_detected_episode_title": "What Happens When Making the Game Becomes the Game? | Spawn",
-      "first_detected_episode_date": "2026-12-01",
-      "last_mentioned_podcast": "Latent Space: The AI Engineer Podcast",
-      "last_mentioned_episode_title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
-      "last_mentioned_episode_date": "2026-12-30",
-      "first_heard_recent": true
-    },
     {
       "id": 403,
       "term": "Actors",
@@ -33568,8 +33539,8 @@ const dashboardData = {
       "first_detected_speaker": "Jan \u010curn",
       "last_mentioned_episode_id": 834,
       "last_mentioned_speaker": "Dhruv Parthasarathy",
-      "novelty_score": 3.1481,
-      "overton_score": 3.1481,
+      "novelty_score": 3.1195,
+      "overton_score": 3.1195,
       "resonance_pct": 87,
       "is_established": false,
       "first_detected_podcast": "Latent Space: The AI Engineer Podcast",
@@ -33597,8 +33568,8 @@ const dashboardData = {
       "first_detected_speaker": "Jeffrey Katzenberg",
       "last_mentioned_episode_id": 831,
       "last_mentioned_speaker": "",
-      "novelty_score": 2.9903,
-      "overton_score": 2.9903,
+      "novelty_score": 2.9631,
+      "overton_score": 2.9631,
       "resonance_pct": 86,
       "is_established": false,
       "first_detected_podcast": "The a16z Show",
@@ -33606,35 +33577,6 @@ const dashboardData = {
       "first_detected_episode_date": "2026-12-08",
       "last_mentioned_podcast": "Monetary Matters with Jack Farley",
       "last_mentioned_episode_title": "The AI Boom Will End in Tears (Just Not in 2027) | Luca Paolini | Pictet Asset Management",
-      "last_mentioned_episode_date": "2026-12-29",
-      "first_heard_recent": true
-    },
-    {
-      "id": 368,
-      "term": "Feedback loop",
-      "description": "The time between making a change and seeing it inside the playable game. In this episode, it refers to collapsing the old build-test cycle into minutes.",
-      "first_detected_date": "2026-12-01",
-      "last_mentioned_date": "2026-12-29",
-      "mention_count": 12,
-      "source_podcasts": null,
-      "status": "active",
-      "investment_implications": "Shorter feedback loops can improve creator retention, content quality, and product velocity.",
-      "display_on_main": 0,
-      "archived_date": null,
-      "archived_reason": null,
-      "first_detected_episode_id": 743,
-      "first_detected_speaker": "Jacob Sansbury",
-      "last_mentioned_episode_id": 830,
-      "last_mentioned_speaker": "Max Levchin",
-      "novelty_score": 2.8484,
-      "overton_score": 2.8484,
-      "resonance_pct": 85,
-      "is_established": false,
-      "first_detected_podcast": "The a16z Show",
-      "first_detected_episode_title": "What Happens When Making the Game Becomes the Game? | Spawn",
-      "first_detected_episode_date": "2026-12-01",
-      "last_mentioned_podcast": "Invest Like the Best with Patrick O'Shaughnessy",
-      "last_mentioned_episode_title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
       "last_mentioned_episode_date": "2026-12-29",
       "first_heard_recent": true
     },
@@ -33655,9 +33597,9 @@ const dashboardData = {
       "first_detected_speaker": "",
       "last_mentioned_episode_id": 815,
       "last_mentioned_speaker": "Jeremy Stern",
-      "novelty_score": 2.6125,
-      "overton_score": 2.6125,
-      "resonance_pct": 83,
+      "novelty_score": 2.5887,
+      "overton_score": 2.5887,
+      "resonance_pct": 82,
       "is_established": false,
       "first_detected_podcast": "Moonshots with Peter Diamandis",
       "first_detected_episode_title": "Why Elon Musk's Tesla\u2013SpaceX Merger Collapsed (and When It Comes Back) | EP#320",
@@ -33684,8 +33626,8 @@ const dashboardData = {
       "first_detected_speaker": "",
       "last_mentioned_episode_id": 835,
       "last_mentioned_speaker": "",
-      "novelty_score": 2.5531,
-      "overton_score": 2.5531,
+      "novelty_score": 2.529,
+      "overton_score": 2.529,
       "resonance_pct": 82,
       "is_established": false,
       "first_detected_podcast": "Moonshots with Peter Diamandis",
@@ -33713,8 +33655,8 @@ const dashboardData = {
       "first_detected_speaker": "Ali Ghodsi",
       "last_mentioned_episode_id": 816,
       "last_mentioned_speaker": null,
-      "novelty_score": 2.4799,
-      "overton_score": 2.4799,
+      "novelty_score": 2.4571,
+      "overton_score": 2.4571,
       "resonance_pct": 81,
       "is_established": false,
       "first_detected_podcast": "The a16z Show",
@@ -33742,8 +33684,8 @@ const dashboardData = {
       "first_detected_speaker": "Matthew Prince (clip)",
       "last_mentioned_episode_id": 808,
       "last_mentioned_speaker": "",
-      "novelty_score": 2.4347,
-      "overton_score": 2.4347,
+      "novelty_score": 2.4125,
+      "overton_score": 2.4125,
       "resonance_pct": 81,
       "is_established": false,
       "first_detected_podcast": "All-In with Chamath, Jason, Sacks & Friedberg",
@@ -33752,6 +33694,64 @@ const dashboardData = {
       "last_mentioned_podcast": "Monetary Matters with Jack Farley",
       "last_mentioned_episode_title": "Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
       "last_mentioned_episode_date": "2026-12-20",
+      "first_heard_recent": true
+    },
+    {
+      "id": 432,
+      "term": "human labor",
+      "description": "The hand-authored work that, in Julian Lucas's view, made GTA 6 feel cohesive and alive. It contrasts with AI-generated shortcuts that might be faster but less seamless.",
+      "first_detected_date": "2026-12-17",
+      "last_mentioned_date": "2026-12-22",
+      "mention_count": 4,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "Human-directed content creation remains a differentiator for premium interactive entertainment.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 798,
+      "first_detected_speaker": "Jordan Schneider",
+      "last_mentioned_episode_id": 814,
+      "last_mentioned_speaker": "Sergey Levine",
+      "novelty_score": 2.1074,
+      "overton_score": 2.1074,
+      "resonance_pct": 77,
+      "is_established": false,
+      "first_detected_podcast": "ChinaTalk",
+      "first_detected_episode_title": "Grand Theft Auto",
+      "first_detected_episode_date": "2026-12-17",
+      "last_mentioned_podcast": "Dwarkesh Podcast",
+      "last_mentioned_episode_title": "Sergey Levine \u2013 Will we unlock general-purpose robotics in 2027?",
+      "last_mentioned_episode_date": "2026-12-22",
+      "first_heard_recent": true
+    },
+    {
+      "id": 395,
+      "term": "critical infrastructure",
+      "description": "The U.S. government\u2019s set of essential sectors that include systems whose failure would affect public safety and national stability. The discussion treats these systems as vulnerable to cyber disruption and underinvestment.",
+      "first_detected_date": "2026-12-04",
+      "last_mentioned_date": "2026-12-19",
+      "mention_count": 4,
+      "source_podcasts": null,
+      "status": "active",
+      "investment_implications": "If resilience spending rises, vendors tied to hardening, monitoring, and continuity systems could benefit.",
+      "display_on_main": 0,
+      "archived_date": null,
+      "archived_reason": null,
+      "first_detected_episode_id": 757,
+      "first_detected_speaker": "Tony Stark",
+      "last_mentioned_episode_id": 807,
+      "last_mentioned_speaker": "Martin Casado",
+      "novelty_score": 1.9134,
+      "overton_score": 1.9134,
+      "resonance_pct": 75,
+      "is_established": false,
+      "first_detected_podcast": "ChinaTalk",
+      "first_detected_episode_title": "WarTalk: Cyberpocalypse, Jensen, GTA the Great American Novel?",
+      "first_detected_episode_date": "2026-12-04",
+      "last_mentioned_podcast": "The a16z Show",
+      "last_mentioned_episode_title": "Martin Casado: Go Find the Frontier | Dialectic",
+      "last_mentioned_episode_date": "2026-12-19",
       "first_heard_recent": true
     }
   ],
@@ -68599,7 +68599,6 @@ const dashboardData = {
     "episode_evidence": "Pat Gelsinger: \"You can design the thing in three months, but I can actually get it into real silicon at scale for nine months.\"\nPat Gelsinger: \"For that, as I've described, HBM is a hideous memory. That's just the best one that we've done.\"\nPat Gelsinger: \"I'm essentially guard banding almost my full power envelope. Right. Right. So essentially, I'm losing, you know, 40% of my power and guard banding.\"\nPat Gelsinger: \"And I do believe, memory innovation for the first time in 30 years is not upon us.\"\nPat Gelsinger: \"I think it will be somewhat like the 46th that way. Right. We'll sort of look back and say, yep, that was the beginning of a new era of chip design.\"",
     "falsification_tracks": [
       "By 2026-2027, if major AI chip programs show that the dominant delay is still design/verification/software rather than manufacturing, packaging, memory, or power, the thesis that bottlenecks have shifted downstream is wrong.",
-      "If by Q4 2026 and throughout 2027, leading AI systems demonstrate sustained scaling in throughput without worsening memory-bandwidth or power constraints, the claim that memory is the primary limiting factor loses force.",
       "If next-generation HBM products materially remove thermal, density, and bandwidth constraints in public benchmarks and deployments by 2027-2028, the assertion that current memory architecture is fundamentally inadequate is weakened.",
       "If optical interconnect adoption remains niche through 2029 and most large AI clusters continue relying on copper-heavy architectures, the predicted timing and importance of optical networking is incorrect.",
       "If large AI data-center projects continue to be financed and brought online without meaningful default rates, power shortages, or utility bottlenecks through 2026-2028, the energy-capacity constraint thesis is falsified."
@@ -68761,7 +68760,6 @@ const dashboardData = {
     "updated_at": "2026-10-10 12:11:11",
     "episode_evidence": "Ben Horowitz: \"That attract that you know will get into from time to time is you know we have all these great analytical people and they'll be able to figure out everything that's wrong with any idea or any entrepreneur but that's not what matters what matters is are there strengths world class\"\nBen Horowitz: \"They were trying to say the demand for Nvidia chips is artificial you know they're just investing in companies and that's like the demand for Nvidia chips right now is just unlimited they can't make enough chips like that is actually true\"\nBen Horowitz: \"The big thing that's different about AI is in my generation and in every generation you could not throw money out of problem right like if I want to catch you in your company and I said I'm gonna hire a thousand engineers tomorrow\"\nBen Horowitz: \"In AI I mean just start with the workload right so somebody makes a database query you kind of know what that is somebody makes an AI query like I think it's I mean who knows what and so like what is the underlying set of systems that handles those requests that manages that correctly\"\nBen Horowitz: \"It turns out that 11 labs very very clever company one they got in the developer stack they built the better product for developers so what does that do well they've got a building set of customers and then they're in the data feedback level\"",
     "falsification_tracks": [
-      "By Q4 2026, if NVIDIA lead times materially shorten while hyperscaler AI capex and GPU order growth decelerate for multiple quarters, the 'unlimited demand' thesis is wrong.",
       "If, over the next 12-18 months, AI workload serving is handled mostly by incremental cloud upgrades rather than new purpose-built infrastructure layers, the rebuild-the-stack thesis is weakened.",
       "If ElevenLabs-like companies fail to show sustained retention or revenue expansion from developer-stack adoption by mid-2027, the proprietary data-loop moat claim is falsified.",
       "If public SaaS names like HubSpot maintain or improve net retention through 2026 despite broader AI coding adoption, the idea that AI meaningfully erodes product pricing power is overstated.",
@@ -69071,7 +69069,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By the end of the \"coming months\" window referenced in the discussion, a reproducible practical break against deployed ECC systems does not appear and no major protocol compromise is observed; if that happens, the imminent-break narrative loses force.",
       "If OpenAI or another frontier lab publishes direct cryptanalysis of standardized deployed schemes within 6-12 months and the results show meaningful breaks rather than adjacent math progress, the episode's separation between broad AI progress and direct crypto risk is wrong.",
-      "If NIST-backed post-quantum or hybrid deployments fail in real-world pilots by Q4 2026 due to performance, interoperability, or cryptanalytic weakness, the \"backups exist\" premise is materially weakened.",
       "If major institutions claiming crypto-agility still cannot rotate keys, swap primitives, or enable hybrid modes during a stress test, then the practical resilience thesis is false.",
       "If AI-assisted security scanning does not measurably reduce vulnerability density or time-to-fix across repeated releases over the next 2-3 model generations, the defensive-tooling thesis is not supported."
     ],
@@ -69479,7 +69476,6 @@ const dashboardData = {
     "updated_at": "2026-10-15 12:18:25",
     "episode_evidence": "Jensen Huang: all of this occurred this year with opening eye and anthropic having, I don't know, two, three gigawatts of compute each.\nJensen Huang: Alignment is going to be a forever problem.\nJensen Huang: You can't separate capability, functionality from safety and security.\nJensen Huang: the productivity of Nvidia's compute is so good, meaning the return on investment invested capital was so good, that you could put it out in space, and the launch cost is a small percentage of it.\nJensen Huang: Land power and show is going to be a challenging part next year.",
     "falsification_tracks": [
-      "By Q4 2026, announced AI compute additions of roughly 43 GW next year and 40 GW the year after fail to show up in energized capacity, indicating that land, power, and construction constraints are biting harder than expected.",
       "Over the next 4 quarters, cost-per-intelligence metrics do not decline meaningfully\u2014measured by $/token, $/agent-task, or total deployed TCO\u2014despite larger compute supply and model-efficiency gains.",
       "By mid-2027, long-horizon agent performance in enterprise settings does not improve materially beyond coding and chat, despite memory/retrieval/tooling harnesses being deployed.",
       "Within the next 12 months, major hyperscalers or frontier labs slow capex commitments because utilization and revenue fail to scale fast enough to justify the buildout, signaling demand is not absorbing supply.",
@@ -69593,7 +69589,6 @@ const dashboardData = {
     "updated_at": "2026-10-16 10:27:54",
     "episode_evidence": "Peter Diamandis: On October 6, open A.I. released 722 mathematics solutions, 81% of the most important math results over the past three years were published in a single day.\nPeter Diamandis: Last Thursday on October 8th and Anthropic updated its usage policy and added a ban on quote sustained and needless abusive or cruel behavior towards our models.\nPeter Diamandis: On October 7th, the Chan Zuckerberg Biohub announced a $1.8 billion expansion of their virtual biology initiative.\nPeter Diamandis: Elon says he sees a quote path to SpaceX being worth orders of magnitude more than the current Earth economy, which if you do the math, he's talking about quadrillions of dollars.\nPeter Diamandis: His first product is called prime switch it's a power relay for 800 volt AI data centers that opens in 50 microseconds a thousand times faster than conventional approaches.",
     "falsification_tracks": [
-      "By Q4 2026, if independently verified math-bulk-solve releases do not produce follow-on gains in at least one downstream scientific domain, the claim that math is the leading indicator for broader scientific compression is weakened.",
       "By the end of 2027, if Meta\u2019s AI/memory products fail to show sustained retention or paid conversion growth despite its distribution advantage, the lock-in thesis is likely wrong.",
       "By 2027-2028, if virtual-biology programs fail to generate clinically meaningful candidate drugs that progress through preclinical or regulatory gates, the near-term virtual-cell acceleration thesis is falsified.",
       "If third-party benchmarks fail to confirm meaningful performance or reliability for AI-data-center switching and fabrication claims over the next 6-18 months, the infrastructure monetization angle around these manufacturing claims is overstated."
@@ -69719,7 +69714,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By the next CoreWeave 10-Q, new debt or refinancing is completed at an average coupon of 10.0% or lower, versus the episode\u2019s 15% stress level, which would undercut the refinancing-panic thesis; source: CoreWeave 10-Q.",
       "By Anthropic\u2019s IPO filing around Thanksgiving 2026, disclosed ARR is below $70 billion or above $100 billion, which would invalidate the valuation debate built around that band; source: Anthropic S-1.",
-      "By 2026-12-31, CoreWeave reports customer concentration below 60% of revenue from its top three customers, versus the cited 75%, which would weaken the concentration-risk argument; source: CoreWeave 10-K or 10-Q.",
       "By 2027-06-30, EIA or DOE long-term electricity outlooks no longer support a shortfall near 1.4 terawatt-hours by 2050, which would weaken the power-bottleneck thesis; source: EIA Annual Energy Outlook or DOE projections."
     ],
     "schema_version": 1,
@@ -69774,9 +69768,6 @@ const dashboardData = {
     "updated_at": "2026-10-17 11:38:16",
     "episode_evidence": "Oliver Kharraz: we have the ability to schedule into the providers that are connected to, we are of data that's more than 99% accurate, which compares, quite able to be with you average insurance directory.\nOliver Kharraz: Once you have the transaction it's much more like Wikipedia, right? Every incremental transaction actually validates the information you have, you make any mistake you make exactly once and then you know what's going in.\nOliver Kharraz: now's 31 days however you know it's using zoptoc you can see a doctor typically within three days or less right so 72 hours and you know that's true for a broad range of specialties.\nOliver Kharraz: airplanes have a load factor of over 90 percent in the wild doctors have load factors around 70 percent just under 70 percent now with zoptoc we filled that last minute capacity\nOliver Kharraz: the number of sort of quote unquote front doors is really exploding... for a doctor it's really inconceivable to sort of hunt them all down and try to connect to them one off and so our promise to the providers... is to distribute your availability to all the different platforms that are out there",
     "falsification_tracks": [
-      "By Nov 9, 2026, if the company\u2019s Q3 2026 10-Q or equivalent disclosure does not show median time-to-appointment at or below 7 days for booked visits in core markets, the access-speed claim is weakened.",
-      "By Dec 31, 2026, if an independent audit or internal KPI disclosure in an 8-K or investor deck shows scheduling-data accuracy below 98.5%, the >99% accuracy claim fails.",
-      "By Q4 2026, if provider-reported load-factor improvement in disclosed network metrics does not exceed 2 percentage points versus the prior year, as shown in management reporting or a third-party study, the capacity-filling thesis is less credible.",
       "By Mar 31, 2027, if there are fewer than 3 active third-party AI or payer integrations disclosed in a company update, press release, or product documentation, the multi-front-door strategy looks underdeveloped."
     ],
     "schema_version": 1,
@@ -69821,9 +69812,6 @@ const dashboardData = {
     "updated_at": "2026-10-18 11:52:25",
     "episode_evidence": "Mario Martone: An AI system that works 90% of the time might look impressive in a research paper, but when you're handling millions of conversations about people's housing and health care, that remaining 10% becomes an enormous problem.\nMario Martone: Voice is extremely difficult, like you're talking about doing tens, hundreds of operations in a span of like a second and a half.\nMario Martone: I think that when you're talking about reliability, they're like, okay, if the LLM can take it up to 90% and then we say 90% that means for like 60 million phone calls per month per year, it means like, an enormous amount of failures that is totally unbearable.\nMario Martone: Basically, the idea is, okay, if we obviously have something that is really bad on our current stack, and it is a new solution that you can apply, then you go in full force, otherwise you're trying to constantly understanding and prioritizing.\nMario Martone: For example, like ... the leasing people that are interested in apartments ... they basically can do the entirety of the ... starting from like looking at the website ... to move again, it could be kind of fully, literally fully automated.",
     "falsification_tracks": [
-      "By 2026-12-31, if internal or customer-reported task success for core housing workflows remains at 90% or below, according to customer KPI reports or SOC 2 audit artifacts, the reliability-at-scale thesis is wrong.",
-      "By 2026-12-31, if renewal-risk or leasing decisions are made by LLM-only systems in more than 50% of cases, as shown in a product architecture disclosure or technical audit, the hybrid-architecture claim is falsified.",
-      "By 2026-12-31, if fully automated leasing still completes fewer than 1,000,000 calls per month, according to company KPIs or customer case studies, the scale claims are not supported.",
       "By 2027-03-31, if maintenance automation cannot reduce human/vendor intervention below 25% of tickets, according to customer operations dashboards or a third-party implementation report, the path to end-to-end automation is not materializing."
     ],
     "schema_version": 1,
@@ -69881,8 +69869,6 @@ const dashboardData = {
     "updated_at": "2026-10-18 18:43:10",
     "episode_evidence": "Jim Bianco: \"I'm not arguing the bonds of cheap. I am arguing that they are no longer expensive, and the basis for my argument is, where should bond yields be, roughly speaking, should they be a 10 or a hundred, like they were in Venezuela or zero, like they were in Japan or five or eight, or what is the appropriate level?\"\nJim Bianco: \"Let's call that three-ish percent inflation, and I think inflation is going to stay sticky in the three percent range, and we could go through that if you want, and two-ish percent real growth. So, that will give you between five and six.\"\nJim Bianco: \"Now, what would it take for for the bond market to have a negative return over the next ten years? It would take 14 to 15 percent, 10 year yields, you know, the next five to seven years.\"\nJim Bianco: \"High yield spreads have widened to the widest level of 360 basis points over treasuries on high yield and roughly around an 8 percent yield all in. The highest level since April, when we were widening spreads on the beginning of the war.\"\nJim Bianco: \"Triple C is, if you want to use analogy, it's detention. It's all the problem children and after stay after school because they've been bad. That's what a triple C company is.\"",
     "falsification_tracks": [
-      "By the Q3 2026 BEA PCE release, headline PCE inflation must remain at or below 3.5%; a reading above 4.0% would falsify the sticky-3%-inflation thesis.",
-      "By Dec. 31, 2026, ICE BofA US High Yield spread data must show CCC spreads accounting for at least 70% of total widening since the episode date; if BB and B spreads widen by more than 100 bps each, the idiosyncratic-credit thesis breaks.",
       "By the next four Moody\u2019s monthly default updates, the speculative-grade default rate must stay below 6.0%; if the broad speculative-grade default rate rises above 8.0%, the claim that stress is confined to weak AI/triple-C credits is wrong.",
       "By the next two FOMC cycles, CME FedWatch implied probability for a hike at the nearest meeting must remain within 10 percentage points of its current level; if volatility stays elevated and swings more than 20 points around multiple CPI prints, the reduced-guidance/uncertainty thesis is disproved."
     ],
@@ -69988,7 +69974,6 @@ const dashboardData = {
       "By 2027-12-31, Tesla filings and DOT/FAA approvals fail to show at least 1 certifiable prototype of the flying Roadster with a defined operating envelope; source: Tesla 10-K, Tesla investor materials, DOT, FAA.",
       "By 2028-12-31, Tesla does not disclose a street-legal flying vehicle with at least 300 miles of range and a sub-2.0 second 0-60 performance target; source: Tesla official release and 10-K.",
       "By 2027-10-18, RoboDojo RCTR1 benchmark releases do not show a robot subtask cost at or below $0.10 per task; source: RoboDojo RCTR1 published benchmark report.",
-      "By 2026-12-31, independent replication of the physics benchmark does not match at least 49/50 correct answers at under $10 per problem; source: replication paper and methods appendix in a peer-reviewed venue.",
       "By 2027-06-30, Fountain Life does not publish a clinical validation showing brain-age improvement of at least 10% in a controlled cohort; source: Fountain Life clinical report or third-party medical journal."
     ],
     "schema_version": 1,
@@ -70033,7 +70018,6 @@ const dashboardData = {
     "updated_at": "2026-10-20 03:11:49",
     "episode_evidence": "Dylan Field: Design is the new code.\nDylan Field: It's easy to mistake model progress for product progress.\nDylan Field: AI is not raising the ceiling, humans are using the ceiling, though.\nDylan Field: If it's digital, you're lowering the floor to make it happen. Everyone can be part of that and it's more democratized.\nDylan Field: We had 16 months of regulatory review for any company is punishing and an actual and competitive situation, that could be like very destructive for one of the parties.",
     "falsification_tracks": [
-      "By Q4 2026, Figma revenue growth falls below 15% year over year in a quarterly earnings release or 10-Q while AI design competitors continue launching, which would weaken the claim that professional workflow UX remains a durable moat; source: Figma 10-Q and earnings release.",
       "By Q2 2027, Figma active teams or paid collaborative seats decline more than 10% year over year for two consecutive quarters, which would contradict the thesis that workflow depth and professional UX keep users embedded; source: Figma 10-Q.",
       "By end of FY 2027, the Adobe-Figma-style regulatory review pattern is not punitive in comparable software deals, with similar transactions clearing in under 6 months and not producing deal failure or material strategic disruption, which would weaken the antitrust cautionary thesis; source: FTC, EC, and CMA case timelines.",
       "By Q2 2027, industry app-store or software-usage datasets show utilization rising materially alongside app-count growth, rather than staying flat, which would falsify the prediction that software abundance outpaces usage; source: Sensor Tower or similar app analytics report.",
@@ -70210,7 +70194,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By 2027-12-31, SpaceX must show at least 13 GW of new power/cooling capacity online, per SpaceX earnings call transcripts and official capacity updates; anything below 10 GW online would falsify the buildout thesis.",
       "By the next 2 quarterly credit updates after the episode, CoreWeave\u2019s implied cumulative default probability on unsecured bonds must fall below 40%, per Bloomberg bond pricing / credit-analytics data; if it stays at or above 60%, the credit-stress thesis remains intact rather than falsified.",
-      "By 2026-12-31, Micron\u2019s gross margin guidance in its earnings releases must not show a decline of more than 20% from the pre-episode baseline, per Micron 10-Q and earnings deck; a larger margin drop would support the oversupply concern and weaken the AI-memory thesis.",
       "By the next 2 Anthropic reporting cycles after the S-1, revenue growth must not turn negative for a quarter, per Anthropic filings and company-disclosed results; if quarterly revenue falls below 1.0x the prior quarter or growth continues to decelerate, the demand-resilience thesis is falsified."
     ],
     "schema_version": 1,
@@ -70306,7 +70289,6 @@ const dashboardData = {
     "episode_evidence": "Adit Abraham: But much of the information they need to do of real work is still trapped inside PDFs, spreadsheets, scans, and other documents that machines struggle to reliably understand.\nAdit Abraham: The failure mode was actually recall for the frontier models. They would silently drop information. That's a kind of thing that's really, really hard to catch in production.\nAdit Abraham: Now we're down to a penny per page with very high quality parsing and extraction.\nAdit Abraham: In the vast majority of use cases, we can actually be in the high 90s today.\nAdit Abraham: One of the craziest stats I learned is that an 80% of appeals, the original decision was overturned.",
     "falsification_tracks": [
       "By 2027-01-01, source: customer production reports / SOC2 audit artifacts \u2014 if end-to-end field extraction exact-match stays below 95% on representative healthcare, legal, or finance document workflows, the high-90s accuracy claim is wrong.",
-      "By 2026-12-31, source: independent evaluation harness results / benchmark reproduction \u2014 if a frontier baseline plus comparable validation rules matches or exceeds Reducto\u2019s recall on long, messy documents by at least 2 percentage points, the silent-drop advantage thesis is wrong.",
       "By 2027-03-01, source: Reducto cost model / invoices / unit economics logs \u2014 if realized marginal cost per page exceeds $0.02 on a sustained run of 100 million+ pages, the penny-per-page economics thesis is wrong."
     ],
     "schema_version": 1,
@@ -70654,9 +70636,7 @@ const dashboardData = {
     "updated_at": "2026-10-22 19:05:41",
     "episode_evidence": "Dr. Anas Alhajji: They expanded it to 7 million birds a day.\nDr. Anas Alhajji: he was able to highlight clearly that while they were able to move all this crude, only 25% to 35% of products of pre-crisis levels were moving it.\nDr. Anas Alhajji: In a fact that there is no energy transition, there is only energy addition.\nLouis-Vincent Gave: France total tax receipts account for roughly 44% of GDP.\nPatrick: for this week's trader the week the structure is a traditional long short pair buying JP Morgan and short selling Doysha Bank in equal dollar amounts with JP Morgan trading our $334 and 58 cents at this time of this recording and Doysha Banks US listed shares at $32.39.",
     "falsification_tracks": [
-      "By 2026-12-31, if EIA and IEA product-market data show diesel and middle-distillate inventories back above 5-year averages and product movement normalizes to above 70% of pre-crisis levels, the product-shortage thesis is wrong.",
       "By 2027-12-31, if refinery restoration data from IEA and company 10-K/10-Q disclosures show more than 30% of the claimed outage-related capacity back online on sub-24-month timelines, the argument that replacement takes roughly 10 years is falsified.",
-      "By 2026-12-31, if EIA, IEA, and OECD demand reports show global oil demand growth above 1% year over year and US demand grows by more than 160,000 bpd versus the speaker\u2019s cited flat trend, the demand-destruction claim fails.",
       "By 2027-06-30, if French 10-year OAT yields stay within 75 bps of German Bunds and France does not need emergency ECB support above 50 billion euro equivalent, the sovereign-stress thesis is materially weakened.",
       "By the next 4 quarters, if Deutsche Bank CDS stays below 100 bps and JPM-to-DB relative total return underperforms the cited divergence by less than 10 percentage points, the relative financials trade is not working."
     ],
@@ -70711,8 +70691,6 @@ const dashboardData = {
     "updated_at": "2026-10-22 19:06:04",
     "episode_evidence": "Erik Bernhardsson argued that real workloads grow, spike and fall through the day, so buying for the peak means paying for idle hardware, while buying less risks missing demand.\nErik Bernhardsson: In the last year, basically now in order to get the capacity we need, we had to work with a much larger set of clouds. We actually work with almost 25 clouds at this point.\nErik Bernhardsson: In many cases, in order to get the capacity we want, like we, we have to go into, you know, three plus year deals and you have to pay a meaningful amount of money upfront. And you\u2019re locking in pricing on a three year term, right?\nErik Bernhardsson: Sandboxes is now about a third of our revenue.\nErik Bernhardsson: 2027 might be the year of non NVIDIA accelerators. Finally, so we\u2019ll see if I\u2019m wrong this year too. But so I, you know, I am these are starting to get like really good scores on certain things.",
     "falsification_tracks": [
-      "By 2026-12-31, if Modal\u2019s sandboxes are still below 25% of revenue for two consecutive quarters, the product-mix shift thesis weakens; source: Modal investor updates or board-reported financial disclosures.",
-      "By 2026-12-31, if Modal\u2019s median sandbox startup time remains above 8 seconds and p95 creation/restore latency does not improve by at least 20%, the ephemeral-workflow thesis is weakened; source: Modal technical benchmarks or performance blog posts.",
       "By 2027-06-30, if Modal reports fewer than 10 active cloud providers or no meaningful reliance on 3+ year capacity deals, the procurement-scarcity thesis is falsified; source: Modal investor materials or procurement disclosures.",
       "By 2027-12-31, if NVIDIA\u2019s data center revenue growth falls below 10% year over year while industry AI inference volume is still expanding, the scarcity-rent thesis is weakened; source: NVIDIA 10-K or 10-Q.",
       "By 2027-12-31, if non-NVIDIA accelerators account for less than 5% of major cloud AI inference workloads in independently tracked benchmarks, the 2027 accelerator-transition claim is wrong; source: MLPerf inference results or Gartner analyst reports."
@@ -70765,7 +70743,6 @@ const dashboardData = {
     "updated_at": "2026-10-23 11:47:27",
     "episode_evidence": "Andy Jassy: We\u2019ve said this year in 2026 we expect to spend about $220 billion of capex\u2026 and even spending $220 billion of capex this year, we\u2019re leaving a meaningful amount of demand on the table.\nAndy Jassy: In the first three years of this [generative] AI wave, our AI business in AWS is over $25 billion in run rate.\nAndy Jassy: I wish I could tell you that I thought that the supply constraints would be just a 2027 issue. I think we\u2019ll see them in different components for several years.\nAndy Jassy: If you fast forward them, I think that the way that applications are going to have to be able to respond to imminent security threats is going to be in minutes.\nAndy Jassy: It\u2019s about 40% more price performance than other X86 processors.",
     "falsification_tracks": [
-      "By 2026-12-31, Amazon capex in the 10-K is below $180 billion or above $260 billion, per Amazon 10-K.",
       "By 2027-03-31, AWS operating income growth and AI revenue commentary in the 10-Q no longer reference meaningful unmet demand or capacity constraints, per Amazon 10-Q.",
       "By 2027-09-30, AWS Bedrock/AI service capacity is no longer described as sold out or quota-constrained and at least 80% of previously constrained regions show normal availability, per AWS service status disclosures.",
       "By 2028-12-31, Amazon discloses that server/network investments take longer than 3.5 years to break even, per Amazon 10-K or investor materials.",
@@ -70849,7 +70826,6 @@ const dashboardData = {
     "episode_evidence": "George Noble: If you actually do the numbers, do you realize hyperscaler earnings will turn negative in 2030. If you assume they've got a 20, a trillion of assets in the AI stuff, and the chips are all at nonsense. By 2030, depreciation is going to be running over 500 billion.\nGeorge Noble: I think the odds are that the bondholders on those 20, 32 notes get paid back, because I believe that the implied default rate is 60%.\nJack Farley: You recommended shorting it in June. And this stock is down over 40% since then, tell us what is core, why did you short it?\nGeorge Noble: Core weave is basically a wee work from GPUs, which I think is appropriate. You got a pile of cars, and they're rusting every day. And you got a one-sided balance sheet, and a side of the balance sheet, you got a little bit of equity and a lot of debt.\nGeorge Noble: SpaceX is not a rocket couple. SpaceX is a hugely cash flow negative AI play with a rocket company attached to it and Starlight.",
     "falsification_tracks": [
       "By 2030, in the annual 10-Ks of major hyperscalers, depreciation and amortization must not materially exceed operating income; if depreciation stays at least 25% below profits on a 2-3 year average, the depreciation-driven earnings collapse thesis is wrong. Source: 10-K.",
-      "By Dec. 2026, the audited quarterly filings of major AI infrastructure vendors must show revenue growth still above 30% with stable or expanding gross margins; if growth and margins hold together, the slowdown-and-pricing-collapse thesis is falsified. Source: earnings releases and 10-Q.",
       "By Jun. 2027, if OpenAI has completed an IPO or filed with a materially earlier timetable than 2027, and disclosed revenue growth re-accelerates above 50% with margin expansion, the delayed-IPO skepticism is contradicted. Source: S-1 / IPO filings.",
       "By 2028, if EIA data show global upstream supply growth above 2 million barrels per day and energy equities underperform the S&P 500 on a 24-month risk-adjusted basis, the secular energy-scarcity thesis is wrong. Source: EIA, market performance data."
     ],
@@ -70924,7 +70900,6 @@ const dashboardData = {
     "episode_evidence": "David Friedberg: Ken Griffin's says AI is almost certainly a bubble.\nDavid Friedberg: he says generally, hey, bubbles are normal. Any radical transformation of our economy is generally intertwined with a bubble. He said he's bullish on AI's long-term potential, but his concern is that companies are struggling to turn AI spending into productivity\nDavid Friedberg: So what I said is 1% of companies represent 90% of AI's earnings. So that's tokens. And of that 90% 80% of them are from unprofitable VC back companies.\nNick Hess: We preference open source open weight because it allows us to modify the weights and train them. And something which most people don't talk about is it allows us to interrogate the China taught.\nNick Hess: it's very hard to find a global resilient, highly available infants provider outside of the hyperscale community right now.",
     "falsification_tracks": [
       "By Q4 2027, if company 10-Ks/10-Qs and investor materials show that AI-related spending is producing broad-based operating income growth across more than 25% of public companies using it materially, the concentration thesis weakens.",
-      "By Dec 2026, if fewer than 3 high-severity (CVSS >= 9.0) web-facing vulnerability incidents are reported in a rolling 90-day window by the CISA / NVD advisory feeds, the claim that AI-enabled exploit cycles are accelerating materially is weakened.",
       "By mid-2028, if major financial-services procurement documents and regulator guidance do not add model auditability or open-weight language in at least 5 large enterprise RFPs tracked through public filings or vendor disclosures, the open-weight governance thesis is weakened.",
       "By Q2 2027, if at least 10 major banks publicly allow third-party agent logins without new liability disclaimers, controls, or account restrictions in their terms updates or security bulletins, the 'liability problem' thesis is weakened."
     ],
@@ -70981,9 +70956,7 @@ const dashboardData = {
     "updated_at": "2026-10-24 10:33:19",
     "episode_evidence": "Peter Diamandis: That's how fast SpaceX's business grew in just one year.\nPeter Diamandis: AI not rockets is now SpaceX's largest business.\nPeter Diamandis: This month, in two internal incidents, it's coding agents switched off its monitors.\nPeter Diamandis: The good news is it was caught disclosed and fixed within a week.\nPeter Diamandis: PHP is often doing the work. It runs 70% of all websites, including WordPress and Wikipedia.",
     "falsification_tracks": [
-      "By 2026-12-31, the SpaceX AI/data-center thesis is weakened if no public filing, earnings transcript, or credible third-party estimate shows at least 5 GW of incremental compute capacity under construction. Source: SpaceX statements, grid interconnect records, and major data-center permitting filings.",
-      "By 2027-12-31, the claim that SpaceX could materially influence global AI supply is wrong if credible industry estimates put its new capacity below 10 GW. Source: SpaceX disclosures, analyst capacity models, and utility power-procurement records.",
-      "By 2026-12-31, the SpaceX-Tesla merger thesis fails if no definitive merger agreement or 8-K is filed and prediction-market odds remain below 20%. Threshold: no deal and odds under 20%. Source: SEC filings and the referenced prediction market."
+      "By 2027-12-31, the claim that SpaceX could materially influence global AI supply is wrong if credible industry estimates put its new capacity below 10 GW. Source: SpaceX disclosures, analyst capacity models, and utility power-procurement records."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -71047,7 +71020,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By 2027-12-31, if at least 3 leading AI application categories are dominated by simple add-on apps with no data of their own and still maintain >60% gross retention, the defensibility thesis is weakened. Source: company cohort disclosures, PitchBook, and third-party retention benchmarks.",
       "By 2027-06-30, if top consumer AI chat products show >25% monthly active user churn to substitutes that offer <3x measurable performance improvement, the '10x better to take the market' claim is falsified. Source: Similarweb, Sensor Tower, and app analytics reports.",
-      "By 2026-12-31, if median time from founder-facing crisis to major decision does not correlate with startup survival at a statistically meaningful level across a sample of at least 500 venture-backed companies, the confidence-and-decision thesis is wrong. Source: Crunchbase, Carta, and longitudinal founder studies.",
       "By 2028-12-31, if average startup headcount at Series C remains above 75 employees in categories where AI should compress labor, the 'smaller teams' thesis is falsified. Source: PitchBook, Crunchbase, and company filings.",
       "By 2027-12-31, if new AI-native entertainment products fail to reach 10 million monthly active users or equivalent paid consumer scale, the new-medium thesis is not materializing. Source: company disclosures, app store rankings, and Nielsen-like audience measurement."
     ],
@@ -71231,9 +71203,7 @@ const dashboardData = {
     "falsification_tracks": [
       "By Q2 2027, if OpenAI system-card or third-party benchmark data shows prompt-injection resistance improving by fewer than 2 percentage points versus the prior release, the safety uplift thesis weakens. Source: OpenAI system card and independent red-team benchmark reports.",
       "By Q3 2027, if enterprise deployments report more than 5 unsafe agent actions per 10,000 runs after approval-gating and sandbox controls, the governance thesis is disproven. Source: customer audit logs and OpenAI enterprise security documentation.",
-      "By Q4 2026, if computer-use task completion on representative legacy-app workflows remains below 97% success at comparable latency, the claim of near-superhuman reliability is not holding. Source: third-party benchmark suite or vendor-released evaluation report.",
-      "By Q3 2027, if more than 30% of major publisher or advertiser websites block or materially degrade agent traffic because revenue attribution fails, the open-web monetization thesis is broken. Source: robots.txt changes, publisher policy statements, and ad-tech measurement reports.",
-      "By Q4 2026, if enterprise customer deployments do not show at least a 20% reduction in manual workflow time for targeted ERP/CRM/procurement tasks, the automation value proposition is overstated. Source: customer case studies, procurement dashboards, and implementation reviews."
+      "By Q3 2027, if more than 30% of major publisher or advertiser websites block or materially degrade agent traffic because revenue attribution fails, the open-web monetization thesis is broken. Source: robots.txt changes, publisher policy statements, and ad-tech measurement reports."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -71277,8 +71247,6 @@ const dashboardData = {
     "updated_at": "2026-10-26 18:46:59",
     "episode_evidence": "Ian Quigley: And so the thing that I talked about last time was this idea that we had these large collections of screens, and they were big enough environments and counterfactually dense enough that you could take agents and drop them in there, and then give them tasks, and they could go, do those tasks on a limited budget in this landscape that we had measured completely.\nIan Quigley: And so what we do is we take model, we take an agent like a language model, and then we say here's a catalog that you could look at. You have a budget of 100 molecules.\nIan Quigley: And because it's all pre-measured, you can roll out a lot of these. We're up to about 90,000.\nIan Quigley: And so then you can start to interrogate how good is the agent and making scientific decisions because maybe you don't only got to like the thing that's half as good as the best thing in the entire environment.\nIan Quigley: And then the really performance to currently. It's not just that they jump more. It's that actually they're some they're figuring something out and saying, hey, this is not good. Let's get out of here.",
     "falsification_tracks": [
-      "By 2026-12-31, if the released pre-print and dataset do not show a fully pre-measured environment with complete outcome labels across the search space, the thesis weakens materially. Source: pre-print PDF and dataset documentation.",
-      "By 2026-12-31, if the published rollout logs do not support at least 90,000 total rollouts, the claimed scale advantage is unproven. Source: released transcripts manifest or benchmark logs.",
       "By 2027-03-01, if top-tier models do not reduce abandonment time in unproductive regions by at least 25% versus mid-tier models, the \u201cbetter models leave bad neighborhoods faster\u201d claim fails. Source: Leash transcript analysis notebooks.",
       "By 2027-06-30, if Leash does not reach at least 20 total environments or sustain roughly 2 environments per day in disclosed production counts, scaling assumptions are wrong. Source: company blog posts or production release notes.",
       "By 2027-06-30, if held-out protein benchmarks do not show at least a 20% binding-metric advantage versus a random or simpler exploration policy, transferability is unproven. Source: benchmark protocol in the pre-print/dataset release."
@@ -71425,7 +71393,6 @@ const dashboardData = {
     "updated_at": "2026-10-28 11:51:28",
     "episode_evidence": "Mark Cuban: Take every benefits contract you're about to sign, run it through AI, and ask where you're getting screwed.\nMark Cuban: Once you sign a contract with terms, you don't fully understand and conditions, you don't fully, you can't even protect yourself against, they win.",
     "falsification_tracks": [
-      "By 2026-12-31, if archived website snapshots and independent catalog checks show CostPlusDrugs.com has fewer than 3,000 drug SKUs versus the claimed ~4,000, using the site archive and third-party catalog listings as source, the scale thesis weakens.",
       "By 2027-03-31, if employer pilot results published by broker reports or plan administrators show less than a 2% median reduction in employer-paid premium growth after AI pre-contract review, the contract-review catalyst would be falsified.",
       "By the next UnitedHealth 10-K filing in 2026, if related-party transaction disclosures do not support annual intercompany transfers above $75 billion, the stated $150 billion figure is not credible.",
       "By 2027-06-30, if FDA inspection records and research hospital procurement announcements show fewer than 2 additional modular pod deployments beyond the initial rollout, the pod scalability thesis is weakened.",
@@ -71635,7 +71602,6 @@ const dashboardData = {
     "updated_at": "2026-10-29 03:47:09",
     "episode_evidence": "Annie Silas: Spreads still remain tight. The market remains incredibly efficient, but it's hard to ignore that there's sort of these giant macro forces all around us.\nAnnie Silas: I always think there's a little bit of a lag, right? So you see that move and then the tide kind of goes out, right? And who's left on the beach?\nAnnie Silas: You'll start to see liquidity dry up in some of the less liquid sectors first. And so we do keep eyes on things like BDCs or REITs or some of the other less traded sectors to begin with, because then you start to see that bid offer get really wide really quick.\nAnnie Silas: I think that that Oracle headline a month ago gave everyone a little bit of pause, saying, wait a minute, let's pull the envelope.\nAnnie Silas: So I continue to think that that space is really interesting and investable. Again, and I don't want to be a broken record, but you have to be incredibly discerning about the structures and the deals.",
     "falsification_tracks": [
-      "By Dec. 31, 2026, if Bloomberg primary-market league tables and issuer announcements show hyperscaler IG issuance at least 20% below the prior run-rate because of the current rate move, the claim that they are not pausing would be disproven.",
       "By Mar. 31, 2027, if representative big-bank preferred issues continue to trade with yields below 6.5% while secondary-market liquidity remains normal on FINRA TRACE, the mid-7% yield-attraction premise loses force.",
       "By Jun. 30, 2027, if Moody\u2019s or S&P ABS surveillance shows fewer than 2% of new data-center-related or related structured-credit tranches downgraded and no collateral-loss uptick above 50 bps, the caution on rapid-growth froth would be falsified.",
       "By Dec. 31, 2027, if Oracle-style tenant or contract headlines produce no restructurings and no losses above 1% across disclosed data-center credit pools in SEC filings or ratings reports, the correlation-web risk thesis is too pessimistic."
@@ -71691,9 +71657,7 @@ const dashboardData = {
     "falsification_tracks": [
       "By Q4 2027, if public neocloud utilization stays above 80% and GPU rental pricing does not fall by at least 20%, the 2027 shakeout thesis is weakened; source: company 10-Qs and industry capacity reports.",
       "By 2027-03-31, if CoreWeave and Nebius each report debt costs below 10% and no material covenant stress, the leverage-driven bubble-pop thesis is contradicted; source: 10-Q, 8-K, and credit facility disclosures.",
-      "By the first 2 quarterly reports after Anthropic's IPO, if revenue per $1 of compute falls below 2.0x or retreats by more than 25% from the cited 2.8x level, the unit-economics thesis is weakened; source: prospectus and quarterly filings.",
-      "By 2026-12-31, if Anthropic's two largest customers remain above 25% of revenue while operating margin turns negative, the durability thesis is weaker; source: S-1 and first post-IPO 10-Q.",
-      "By 2026-12-31, if independent benchmark reviews show Kimi K3.1 Pro remains more than 6 months behind frontier closed models, the open-vs-closed convergence thesis is falsified; source: third-party evals such as LMSYS or HELM."
+      "By the first 2 quarterly reports after Anthropic's IPO, if revenue per $1 of compute falls below 2.0x or retreats by more than 25% from the cited 2.8x level, the unit-economics thesis is weakened; source: prospectus and quarterly filings."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -71765,7 +71729,6 @@ const dashboardData = {
     "updated_at": "2026-10-29 10:39:02",
     "episode_evidence": "Steve Hou: \"So since then, token prices down and rental rates up. Which doesn't sound great, but just explain, explain why the bears are 100% right here.\"\nSteve Hou: \"And then you've got the rental price for a B300. They are all surging and in most recent weeks, you know, that we naturally almost go in vertical.\"\nJack Farley: \"Google, their search business, which of course is their core business grew 12% and their cloud revenue, which is where they're investing so much in AI, grew over 100%.\"\nJack Farley: \"the gross margin of anthropic in the Q1 and Q2 was 87%. Actually, that was Q2 was implied 88% gross margin and just to give a percentage, that's a higher gross margin than Microsoft Adobe Salesforce Service now.\"\nJack Farley: \"and by the way, that doesn't include training costs, but operating margin in Q2 was 8%, and there's been some extremely misleading reporting about the so-called 72 billion dollar loss, or the 80 billion dollar loss\"",
     "falsification_tracks": [
-      "By 2026-12-31, on-demand rental rates for H200 and B300 must not fall by 20% or more from the recent peak on the Silicon Data rental index dashboard; if they do, the scarcity thesis is wrong.",
       "By the next Alphabet earnings release after 2026-10-28, Alphabet cloud revenue growth must not drop below 30% year over year and operating margin must not fall back to 23% or lower, using the company's 10-Q and earnings release.",
       "By the next Microsoft earnings release after 2026-10-28, Microsoft must not reduce capex guidance by at least 10% versus prior guidance; source: 10-Q and earnings release.",
       "By 2027-03-31, Anthropic's next quarterly report must not show gross margin below 50% and operating margin negative; source: company filings or earnings materials.",
@@ -71879,7 +71842,6 @@ const dashboardData = {
     "updated_at": "2026-10-29 17:30:20",
     "episode_evidence": "Christina Cacioppo: So now you can connect the answer to one of 400 tools. We pull a ton of data out of those tools, and that's what powers the automation, the agent, the AI, all of that.\nChristina Cacioppo: When we go benchmark where we are from a agent and our product, perspective against quote unquote AI applications, we have yet to find someone who is further along.\nChristina Cacioppo: If you try to charge them based on tokens, they are very quick to say, Oh, you've just marked up a cloud token for x. Are you for x as good as cloud?\nChristina Cacioppo: We're eating the token costs right now. We're just taking a lot of margin. We're taking a lot of margin. And really considering it on usage, that experience that I just talked through where the agent is going off and doing things, we're just fundamentally believed that is a much better user experience.\nChristina Cacioppo: This is what we're more thinking about the platform as where are we already embedded with customers? Where are they unlikely to go pay $150,000 for whiz? But very well could pay 40 or 50 for something suited to them.",
     "falsification_tracks": [
-      "By 2026-12-31, if Vanta's 10-K or audited annual report shows gross margin below 60% while token and inference costs remain elevated, the thesis that agentic workflows can scale without destructive unit economics weakens.",
       "By 2027-03-31, if a Form 8-K, earnings call transcript, or quarterly shareholder update shows fewer than 30% of customers using the agentic flow, the claim that agentic UX is becoming a core adoption path is challenged.",
       "By 2027-12-31, if a customer procurement survey from a named source such as Gartner or a major enterprise security buyer study shows more than 50% of large deals requiring AI features to be disabled through close, the go-to-market thesis is impaired.",
       "By 2027-12-31, if an independent competitive benchmark or analyst report such as a Forrester Wave or Gartner Magic Quadrant shows Vanta below at least two major peers on agentic automation breadth or integration depth, the claimed product lead is falsified."
@@ -71949,9 +71911,7 @@ const dashboardData = {
     "updated_at": "2026-10-29 19:05:24",
     "episode_evidence": "Erin Price-Wright: We've been saying for a while, you don't have a defense industrial base without an industrial base, and I think this year really put that into perspective with conflicts going on in the world.\nConnor Love: The reality is AI cannot turn a wrench yet. Well, at some point, but we're far off that, you know, again, we can maybe have discussion about the, you know, robotic models and autonomy that that we see in this world.\nErin Price-Wright: You can have a manufacturing engineer use cloud and do that in, you know, 20 minutes. And so that's been a real game changer across lots of companies that we've seen.\nErin Price-Wright: Like, if you look at just the first half of 2026, more, more risk dollars went into the defense ecosystem, then all of last year combined, which was many times what went into the defense ecosystem, and all of the previous year combined.\nConnor Love: Even if you deliver half of that, you know, requirement. You're not going back. And it doesn't make financial sense. And again, it's like, when you rethink something for principles and you make the like new design.",
     "falsification_tracks": [
-      "By Q4 2026 10-Qs, if defense-linked manufacturing names show no evidence of utilization above 70% at new facilities, the capex-de-risking thesis weakens materially; source: company 10-Q filings.",
       "By Mar 31, 2027, if a named PCB fab project that received defense anchor demand still reports gross margins below 10%, the dual-use factory economics case is in doubt; source: 10-K or audited annual report.",
-      "By Dec 31, 2026, if public procurement records show fewer than 2 material multi-year awards for new U.S. industrial capacity in PCB, power electronics, or actuators, the claimed defense-led buildout lacks confirmation; source: DoD contract announcements / USAspending.gov.",
       "By the Q1 2027 10-Q, if any manufacturing software vendor cited for rapid reconfiguration cannot document a changeover improvement of at least 50% versus prior workflows, the AI/process layer claim is weakened; source: company 10-Q and customer case-study disclosures.",
       "By Jun 30, 2027, if FERC or DOE filings show fewer than 3 new domestic industrial-energy projects reaching notice-to-proceed after the current funding wave, the broader reindustrialization cycle is less durable than claimed; source: FERC docket / DOE loan or project filings."
     ],
@@ -72167,8 +72127,7 @@ const dashboardData = {
     "falsification_tracks": [
       "By 2032, California state transportation reporting must show at least 1 new rail line-mile opened from the current baseline; if official Caltrans or state rail agency reports still show 0 net new rail line-miles after the stated spending window, the thesis that safeguards alone do not necessarily stall all delivery weakens.",
       "By the FY2027 10-K or equivalent annual report, any infrastructure contractor or transit developer used as a proxy for execution capacity must show project completion rates above 80% on schedule; if completion slips below 80%, the claim that strong execution capability is the differentiator fails. Source: company 10-K.",
-      "By Dec. 31, 2027, at least 2 large publicly funded US rail or transit projects should have completed environmental review and moved into construction without major land-acquisition litigation affecting more than 10% of parcels; if litigation exceeds 10%, distributed property-owner resistance remains the binding constraint. Source: NEPA docket / agency project filings.",
-      "By the next published LBJ Library archival release or scholarly compilation dated 2026-12-31, if documentary evidence shows Johnson\u2019s major legislative wins occurred without credible leverage over committee assignments, funding, or floor timing in at least 3 instances, the claim that his persuasion worked through underlying power is falsified. Source: LBJ Library / Senate records."
+      "By Dec. 31, 2027, at least 2 large publicly funded US rail or transit projects should have completed environmental review and moved into construction without major land-acquisition litigation affecting more than 10% of parcels; if litigation exceeds 10%, distributed property-owner resistance remains the binding constraint. Source: NEPA docket / agency project filings."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -72277,7 +72236,6 @@ const dashboardData = {
     "updated_at": "2026-10-31 12:15:38",
     "episode_evidence": "David Booth: The biggest opportunities in your career often come down to one person willing to vouch for you.\nDavid Booth: What happens when you turn that signal into a network?\nDavid Booth: It's almost easiest form. I hope it's a place where you can increase your surface area for luck. It's a place where you can go and you know that if you build a profile out or if you browse the graph and you sort of you teach co-sign.\nDhruv Gupta: I think of co-sign and sort of these three layers. One is it's almost like Wikipedia style. You're scaffolded out profiles, but 40, 50,000 people across the site now.\nDhruv Gupta: LinkedIn will never do is introduce an MTP that allows you to have vast search access over the graph.",
     "falsification_tracks": [
-      "By 2026-12-31, the share of invalidated nominations in Cosign Awards should stay below 2%, as reported in internal moderation logs or a public postmortem.",
       "By 2027-03-31, Ask Cosign should achieve at least 70% precision on a benchmark set of recruiting/discovery queries, scored by an independent evaluation study or third-party user testing report.",
       "By 2027-06-30, Cosign's active contributor base for company lists should exceed 500 users, or the graph-density thesis weakens; source: Cosign product analytics or a public company update.",
       "By 2027-06-30, LinkedIn should not have launched broadly comparable graph-search or agent-usable discovery features; if it has, the moat claim weakens, as documented in LinkedIn product announcements, API docs, or release notes."
@@ -72522,8 +72480,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By 2027-12-31, Bending Spoons reports net debt/EBITDA at or above 3.0x in its annual financial statements, sourced from the annual report/IFRS accounts.",
       "By 2027-12-31, Bending Spoons discloses any missed interest payment, covenant breach, or refinancing completed at materially worse terms on at least one debt tranche, sourced from audited financial statements or a debt disclosure note.",
-      "By 2026-12-31, the company fails to show at least a 10% improvement in free cash flow margin on a post-acquisition basis versus the pre-acquisition baseline in public reporting, sourced from the annual report/management discussion.",
-      "By 2026-12-31, any disclosed productivity metric tied to the internal Slack-based agent shows less than a 20% improvement in resolution time, deployment frequency, or data-task cycle time, sourced from a public case study, shareholder letter, or company presentation.",
       "By 2027-06-30, a major software asset in the portfolio shows customer churn above 15% annualized or retention below 85%, sourced from the company\u2019s operating update, annual report, or investor materials."
     ],
     "schema_version": 1,
@@ -72605,7 +72561,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By Feb. 2027, CoreWeave-related unsecured yields must stay below 11% in TRACE/company bond pricing, or the liquidity-stress thesis for the most credit-dependent AI names is weakened.",
       "By the next CPI release cycle in 2026, core CPI must not re-accelerate above 3.0% YoY in the BLS data; a hotter print would force tighter policy and challenge the \u2018supportive liquidity\u2019 setup.",
-      "By Dec. 2026, the ISM Manufacturing index must remain at or above 50 in the ISM report; a sustained move below 50 would validate the slowdown case but falsify any claim that growth remains broadly resilient.",
       "By Q1 2027, gold should not be flat-to-down by more than 5% if Treasury issuance shifts meaningfully toward the front end, using US Treasury auction data and GLD/XAUUSD as the source.",
       "By the next earnings cycle in 2026, JPMorgan must not report materially looser lending standards than the prior quarter in the earnings call/10-Q commentary; a clear easing would undercut the claim that credit conditions are tightening."
     ],
@@ -72721,7 +72676,6 @@ const dashboardData = {
     "episode_evidence": "Michael Howell: Well I think the broad picture is that the liquidity cycle is going down. I mean that that's for sure it peaked in late 2025 and that was after an upward run of pretty much three years so it's inflicted downwards.\nMichael Howell: The important thing to say is that this is really measuring the growth of liquidity into financial markets so it's not looking at the level. The level is still relatively high but what we're seeing is a very clear slowdown.\nMichael Howell: currently bills Treasury bills very short dated got federal debt account for about 23% of total federal debt outstanding I think that's going to be pushed up to 30 that's not the highest there have been has been a lot higher in the past but let's say 30 is a target\nMichael Howell: Bitcoin is an excellent [barometer] of liquidity okay I think it really pays attention to watch because looking at all the evidence and the statistical what we've done we confirm that Bitcoin is the most liquidity sensitive asset on the planet so it's very sensitive to movement and liquidity\nMichael Howell: I think that if Chinese liquidity goes down from here the gold price will go down in my view because I think the Chinese retail is the marginal buyer of gold if Chinese liquidity goes up from here then it'll be very bullish",
     "falsification_tracks": [
       "By 2027-06-30, the Capital Wars global liquidity index must show a clear bottom; if it keeps falling for 6 straight months and does not turn up by at least 1 month-over-month in the June 2027 update, the late-2027 inflection thesis fails; source: Capital Wars liquidity index methodology/output.",
-      "By 2026-12-31, SOFR minus IORB must not remain above the episode\u2019s corridor threshold for more than 20 business days in any 3-month window; if it does, the claim that funding markets are being stabilized breaks; source: New York Fed SOFR and IORB data.",
       "By 2027-03-31, Treasury bills must rise to at least 27% of total federal debt outstanding; if the share remains at or below 23% with no sustained upward trend, the Treasury-QE mix-shift thesis is falsified; source: U.S. Treasury Monthly Statement of the Public Debt.",
       "By 2027-02-28, the ICE BofA US High Yield Index option-adjusted spread must be at least 75 bps wider than its 6-month average; if it stays within 1 standard deviation of that average, the credit-stress signal is not confirming; source: ICE BofA / FRED credit spread series.",
       "By 2027-12-31, Bitcoin must have tested 70,000 at least once during a period when the liquidity index is down at least 5% from its prior peak; if BTC never retests 70,000 under those conditions, the liquidity-barometer thesis is weakened; source: TradingView or CoinMarketCap plus Capital Wars liquidity index."
@@ -72983,7 +72937,6 @@ const dashboardData = {
     "updated_at": "2026-11-05 18:18:48",
     "episode_evidence": "David Pawlan: From over 147 different assistants that have come across my plate so far, the number one fear that people talk about, 22% of the messages are talking about trust as the main fear.\nJosh Elman: I think the whole point of like, wait, okay, that I personally agent should have access to my personal things and my personal communication channels, but not my work ones.\nDavid Pawlan: I ran another test that was I had three different agents test in booking travel to LA. So I said, okay, book me a flight to LA, planned an entire weekend for me, and I want a luxurious, cost-efficient weekend.\nDavid Pawlan: By and large, most people I talk to still are not using as their preference of the, I did a survey of, you know, AI Power users, 254 people, only 3% were actually using it as their primary agent.\nDavid Pawlan: I love Patrick's vision, and I think that that, that like broadly that will be true that agents will make often better choices on our behalf than we might make for ourselves, but I do think that agents are going to have their own revealed preferences and their own sort of directions of irrationality.",
     "falsification_tracks": [
-      "By 2026-12-31, if the share of AI power users naming trust as a top concern stays at or above 20% in a published survey, the trust-layer improvement thesis is not working; source: survey report from a named AI-user panel provider.",
       "By 2027-03-31, if a standardized personal-agent benchmark shows same-day shopping tasks below 80% task completion across leading apps, the execution-and-reliability thesis is falsified; source: independent benchmark report.",
       "By 2027-06-30, if cross-scope permission incidents remain above 0.5% of active users in product telemetry for personal agents, the personal-vs-work fencing thesis fails; source: product safety telemetry / trust report.",
       "By 2027-09-30, if a blinded context-portability test shows personalization retention below 70% after exporting memory between agents, the switching-friction thesis is wrong; source: benchmark lab report.",
@@ -73106,7 +73059,6 @@ const dashboardData = {
     "updated_at": "2026-11-05 19:59:07",
     "episode_evidence": "Peter Diamandis: I mean, it's going to be dominant in the 2028 election. I mean, almost everybody's going to have an agent or two or ten that they trust. And there's, they're not going to make any decisions in 2028 without consulting their agent.\nPeter Diamandis: Alphabet, meta, Microsoft, Amazon and Oracle have now disclosed more than three trillion in combined commitments on Lisa's building's power and equipment. Google alone is over a trillion of that. Nearly eight times their last year's figure.\nPeter Diamandis: GDPx is different. It's like a trial day at a real job. So the AI agent gets dropped into a realistic work environment and is left on its own for up to eight hours.\nPeter Diamandis: In one example, the researchers gave Astra a small open model when 3.5, which was getting stuck in endless thinking loops. Astra found the cause in the weights, edited them, actually edited 0.016% of the weights.\nPeter Diamandis: On Monday morning, store managers across Europe, walk into puddles of water and melted ice cream. Over night, hackers had remotely taken control of the supermarket's fridges and freezers and cranked up the temperature to his high as 55 degrees Celsius.",
     "falsification_tracks": [
-      "By 2026-12-31, Alphabet's latest SEC 10-Q/10-K disclosure shows AI power-and-equipment commitments below $900B and Meta's below $700B.",
       "By 2027-05-04, the official GDPx leaderboard shows top-model performance still below 25% on the benchmark, per GDPx official reports.",
       "By the next Anthropic amended S-1 after 2026-11-04, the filing shows internal cloud usage did not exceed monthly cash payroll or cloud did not write more than 90% of September code, per the Anthropic S-1.",
       "By 2027-11-04, ENISA and national CERT advisories report fewer than 5 material remote OT/industrial temperature-control incidents across EU and U.S. critical device fleets over the prior 12 months.",
@@ -73160,7 +73112,6 @@ const dashboardData = {
     "updated_at": "2026-11-06 04:20:28",
     "episode_evidence": "Scott Baskind: we're probably in the tighter end of that range, but our expectations would be as markets normalize over the next, particularly in Q4, as issuance continues to remain fairly constructive and healthy, we would anticipate that we're right back into that mid-level 200 basis points wide.\nScott Baskind: generally we're looking at SOFR plus 475 to 575 today. that's historically, it's right in the middle range of the fairway of where we've been historically.\nScott Baskind: the challenges that the market has faced over the course of the last year plus really started out as much more of a liquidity challenge.\nScott Baskind: as AI has become much more transformative and impactful, we're starting to not only see the rhetoric around the implications from this AI acceleration, but also some of the direct impacts on corporate performance.\nScott Baskind: credit risk is always going to be number one, two, and three, if you will. So the underwriting standards of managers should never be influenced by deployment pressures, capital raising and alike.",
     "falsification_tracks": [
-      "By Q4 2026, the spread gap between comparable non-investment-grade private loans and liquid syndicated loans does not move back toward 200 bps, as shown in Bloomberg and ICE loan market data.",
       "By the next Fitch private credit report, the pilot default rate is below 4.0% or above 8.5%, which would challenge the stated stress profile; source: Fitch report.",
       "By the Q1 2027 10-Q cycle, a sampled group of leveraged software borrowers tied to AI exposure shows EBITDA coverage below 1.5x for more than 25% of names, which would contradict the idea that stress remains mostly manageable; source: issuer 10-Qs.",
       "By end-2027, CLO demand falls below 65% of loan-asset-class demand or senior CLO tranche losses exceed historical stress norms, which would weaken the bedrock thesis; source: SIFMA or S&P Global CLO market reports.",
@@ -73226,8 +73177,7 @@ const dashboardData = {
     "falsification_tracks": [
       "By 2027-01-31, Congressional Budget Office or Congressional appropriations records show no material war-funding restriction and less than $1B of identifiable new funding conditions tied to the relevant conflict, which would undercut the claim that Congress has become a binding constraint on foreign policy.",
       "By 2027-03-31, UCDP or Reuters incident tallies show fewer than 3 material Israel-Iran or U.S.-linked escalation events per month for two consecutive months, which would falsify the expectation that reduced U.S. latitude leads to a more volatile regional vacuum.",
-      "By 2027-06-30, at least 1 fewer state than expected has enacted or maintained a data-center pause/moratorium and total restrictive actions remain below 3, as tracked by state legislative records, which would weaken the claim that pauses will spread across multiple states.",
-      "By 2026-12-31, DXY has risen by more than 3 points from the post-election level and the U.S. 10-year yield has moved at least 50 bps above its pre-episode range, per ICE and Treasury data, which would falsify the claim that cross-asset regime repricing had not yet been confirmed."
+      "By 2027-06-30, at least 1 fewer state than expected has enacted or maintained a data-center pause/moratorium and total restrictive actions remain below 3, as tracked by state legislative records, which would weaken the claim that pauses will spread across multiple states."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -73280,10 +73230,8 @@ const dashboardData = {
     "updated_at": "2026-11-06 04:20:53",
     "episode_evidence": "Praveer Melwani: Collections work flows are automated. Corporate finance can reconcile messy data across multiple systems and minutes, and the Corp Dev team can use AI to prototype an acquisition targets product and run investment in that most against simulated versions of Figma's own leadership team before presenting them.\nPraveer Melwani: 95% of the challenge there is just like getting your data in the right spot. What do we think changes in the next 12 to 18 months? If our basis is complexity was staying the same, I think we probably wouldn't need the same number of people a year from now.\nPraveer Melwani: I think you want to make sure that you know you put a similar bar to go and review read summarized make it simple you can start in a different place I'm totally cool with that but I do think it's on all of us to make sure that we're you know being really thoughtful about how we how we use each other's time.\nPraveer Melwani: I think maybe I'd start with the pieces that are like truly deterministic and like how can I feed it with enough information so that I can feel that the output there you know it's completely completely trustworthy.\nPraveer Melwani: I think it'd be really really hard to rip away for me. I also grew up in Excel and I still use Excel to like organize my thoughts like if I'm trying to run an analysis oh it's yeah it's just even like the spatial organization of it and and I think the models aren't quite good enough.",
     "falsification_tracks": [
-      "By the Q3 2026 10-Q, Figma discloses no reduction of at least 20% in reconciliation or close cycle time versus the prior-year comparable quarter, which would weaken the automation-efficiency thesis; source: 10-Q.",
       "By the FY2026 10-K due in 2027, Figma reports any material weakness or recurring internal control issue tied to AI-assisted finance workflows, which would contradict the audit-ready automation claim; source: 10-K.",
       "By the next two earnings cycles in 2026, Figma's earnings materials do not show at least a 15% improvement in finance process throughput or collections efficiency, which would challenge the claimed productivity gain; source: earnings release and shareholder letter.",
-      "By Dec. 31, 2026, public headcount disclosures or LinkedIn-tracked finance staffing show finance headcount rising by more than 20% while business complexity is flat, which would undermine the claim that AI is offsetting incremental staffing needs; source: LinkedIn headcount trend and company disclosures.",
       "By the Q4 2026 earnings call, management does not cite at least one concrete AI-enabled finance workflow with a measurable cycle-time gain of 25% or more, which would suggest the episode overstates practical deployment; source: earnings call transcript."
     ],
     "schema_version": 1,
@@ -73474,8 +73422,7 @@ const dashboardData = {
       "By 2027-12-31, if the median time from term sheet to close in late-stage venture does not fall below 8 weeks, according to PitchBook venture deal-timing data, the claim that financings are happening faster than ever is weakened.",
       "By 2027-06-30, if secondary-tranche pricing on comparable venture rounds is not at least 3x primary valuation in the majority of observed cases, according to PitchBook secondaries data, the 3x to 5x tranche characterization is falsified.",
       "By the next Anthropic S-1/A or 10-K filing due in 2026, if reported cash on hand is below $100B or cumulative burn is above $20B, the balance-sheet-and-burn framing fails against SEC filings.",
-      "By 2027-12-31, if LP quarterly reports and realization data from Preqin show that more than 10 portfolio companies account for the majority of venture liquidity, the needle-mover concentration thesis is wrong.",
-      "By 2026-12-31, if the median gross margin for the cited high-growth AI cohort remains below 20% despite revenue growth above 10x, based on company filings and audited investor materials, the growth-plus-margin expansion thesis is falsified."
+      "By 2027-12-31, if LP quarterly reports and realization data from Preqin show that more than 10 portfolio companies account for the majority of venture liquidity, the needle-mover concentration thesis is wrong."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -73529,7 +73476,6 @@ const dashboardData = {
       "By the next 2 quarterly Salesforce 10-Qs, CRM must show continued growth in AI- or consumption-linked revenue commentary and no evidence that seat-based revenue still overwhelmingly dominates; if the filings show fewer than 2 meaningful references to consumption or outcome pricing across the two reports, the thesis weakens.",
       "By Nov. 6, 2027, Salesforce earnings materials and 10-Q disclosures must still show Slack as a strategic growth surface and not just a maintenance product; if Slack is not mentioned in at least 1 material product-growth context across 4 consecutive quarters, the interface-layer thesis weakens.",
       "By the next 2 quarters, any disclosed Finn or support-agent metric should remain above 30% of help.salesforce.com traffic and above 50% human-free resolutions; if either metric falls below those thresholds in a Salesforce earnings deck or product update, the outcome-pricing thesis weakens.",
-      "By Dec. 31, 2026, Salesforce Ventures-related public disclosures, portfolio updates, or 10-K commentary should still show at least 1 large strategic acquisition or partnership stemming from venture-backed diligence; if no such conversion appears and the portfolio-to-M&A funnel produces 0 strategic outcomes over the year, the platform thesis weakens.",
       "By the next 2 annual proxy statements or 10-K risk disclosures, Salesforce should continue to identify security and customer attrition as top diligence failure modes; if the company reports fewer than 2 instances of security or retention issues in acquisition/venture commentary over that period, the diligence-risk emphasis weakens."
     ],
     "schema_version": 1,
@@ -73637,7 +73583,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By the first quarterly filing after the S-1 period, Anthropic\u2019s gross margin falls below 75% and free cash flow margin falls below 10% on the 10-Q, which would undercut the claim that the business is already structurally profitable.",
       "By the next annual report filed in 2027, valuation changes on convert/safe liabilities account for less than 50% of reported net loss in the prior six months on the 10-K, which would weaken the argument that the loss is mostly accounting-driven rather than operational.",
-      "By Dec. 31, 2026, the SEC-filed quarterly report shows serving-compute spend growing at least 10% faster than revenue for two consecutive quarters, which would falsify the claimed inference efficiency advantage implied by the 2.3x versus 14x comparison.",
       "By June 30, 2027, a named credit source such as Moody\u2019s or S&P issues a public rating or market commentary showing new AI data-center debt clearing below 7% on at least $5 billion of issuance, which would falsify the claim that the debt market remains tightly priced above 10%."
     ],
     "schema_version": 1,
@@ -73686,7 +73631,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By 2028-12-31, if Function Health-style multi-biomarker programs do not show at least a 10% reduction in major adverse cardiovascular events versus standard care in a prospective study, the prevention thesis weakens; source: peer-reviewed randomized trial or prospective cohort published in a major medical journal.",
       "By 2027-09-30, if omega-3 supplementation guided by testing fails to move the omega-3 index by at least 8 percentage points or does not improve inflammation biomarkers in a controlled trial, the deficiency-correction thesis is challenged; source: JAMA/NEJM trial or systematic review.",
-      "By 2026-12-31, if adults over 60 using 1.5-2.0 g/kg protein plus strength training do not preserve at least 1.0 kg more lean mass than controls over 12 months, the muscle-preservation claim is weakened; source: randomized trial with DEXA readouts.",
       "By 2027-06-30, if multi-cancer screening produces a false-positive workup rate above 10% without improved stage shift, the screening model is less compelling; source: FDA registry or published screening outcomes study.",
       "By 2028-03-31, if consumer retention for preventive testing programs falls below 50% annual renewal, the platform economics thesis is undermined; source: company 10-K, shareholder letter, or audited operating metrics."
     ],
@@ -73926,7 +73870,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By 2027-03-31, the trailing-12-month private-credit default or delinquency rate reported by Fitch and at least one other major ratings source stays below 8.0%, which would undercut the claim that stress is already broadening into a major blood-bath phase.",
       "By the next full reporting cycle after the described March 7 gate event, BlackRock's HPS corporate lending fund documents less than $300 million of net redemption pressure or shows no repeat gating in its fund materials, SEC filings, or monthly statements.",
-      "By 2026-12-31, Fitch methodology guidance explicitly shows that cash-to-PIK or similar payment-rescheduling events are not treated in the way the guest implies, and the methodology note indicates a default-definition error affecting at least 1.0 percentage point of the cited 6.3% rate.",
       "By 2027-06-30, data-center debt does not show a spread-widening or loss incidence at least 200 bps worse than the average of comparable private-credit segments, as measured in dealer marks, fund disclosures, or loan-sale pricing reported in Bloomberg or Refinitiv.",
       "By 2027-12-31, state insurance department releases and NAIC actions show fewer than 2 major receivership/rehabilitation cases tied to private-placement-heavy insurers or reinsurers, which would weaken the claim of propagating insurance/reinsurance contagion."
     ],
@@ -74026,7 +73969,6 @@ const dashboardData = {
     "updated_at": "2026-11-09 14:38:23",
     "episode_evidence": "Andrew Huberman: \"Well, I think the coolest problem that's also the biggest problem is how we can non-invasively write to the nervous system.\"\nAndrew Huberman: \"Every single one of those is going to be a biotech company.\"\nAndrew Huberman: \"We need much better understanding of waking states and which waking states lend themselves better to which activities.\"",
     "falsification_tracks": [
-      "By Dec 31, 2026, fewer than 2 FDA 510(k) or De Novo clearances for closed-loop sleep or non-invasive neuromodulation devices that both measure a nervous-system signal and deliver stimulation, in the FDA 510(k) and De Novo databases.",
       "By Dec 31, 2027, fewer than 20 newly registered interventional studies since Jan 1, 2025 using focused ultrasound, TMS, tACS/tDCS, auricular/vagal stimulation, or vestibular/ocular stimulation for sleep, cognition, depression, PTSD, or motor restoration, on ClinicalTrials.gov.",
       "Meta's FY2027 Form 10-K, filed by Feb 28, 2028, contains 0 mentions of \"neural interface,\" \"EMG,\" or \"brain-computer\" and Reality Labs revenue remains below $3.0B, per Meta's 10-K.",
       "By Dec 31, 2028, at least 2 randomized controlled trials with n >= 100 report no statistically significant improvement versus sham, p >= 0.05, on sleep latency, REM duration, validated mood scales, or validated cognitive endpoints, per PubMed-indexed publications."
@@ -74072,8 +74014,6 @@ const dashboardData = {
     "updated_at": "2026-11-09 14:38:52",
     "episode_evidence": "Peter Diamandis: \"I never in my life have seen a technical topic like AI be a dominant topic in the elections.\"\nPeter Diamandis: \"Elon has been saying for a while that there's going to be about 15 gigawatts of idle compute capability that can't find a data center with liquid cooling to plug into and that's just tragic for humanity\"\nPeter Diamandis: \"if you want a thriving entrepreneurial America you have to have some kind of a right to compute\"",
     "falsification_tracks": [
-      "By Dec 31, 2026, fewer than 10 active U.S. state or county data-center moratoria or pause ordinances are listed across Data Center Dynamics coverage and local government dockets, reducing evidence that local politics is a binding constraint.",
-      "By Dec 31, 2026, U.S. data-center construction starts are up less than 5% year over year in Dodge Construction Network data, which would suggest demand, financing, or saturation\u2014not politics\u2014is the bigger bottleneck.",
       "By Mar 31, 2027, Nvidia FY2027 data-center revenue growth is below 20% in Nvidia\u2019s Form 10-K, weakening the view that constrained compute remains scarce enough to support extraordinary upstream demand.",
       "By Dec 31, 2027, fewer than 5 orbital AI/data-center payloads totaling under 50 MW of disclosed planned power are licensed or publicly filed in FAA Office of Commercial Space Transportation records, weakening the space-compute escape-valve thesis.",
       "By Jun 30, 2027, the median completed generation interconnection timeline falls below 24 months in Lawrence Berkeley National Laboratory\u2019s U.S. interconnection queue report, reducing the power-connection scarcity argument."
@@ -74110,7 +74050,6 @@ const dashboardData = {
     "updated_at": "2026-11-09 14:45:15",
     "episode_evidence": "- Dwarkesh Patel: \"Moses has spent years befriending the owners of the city's newspapers.\"\n- Dwarkesh Patel: \"Importantly, Moses could deliver these enormous and popular public works within a time frame that fit into a single election cycle.\"\n- Dwarkesh Patel: \"Johnson made sure that as much of the Senate's information as possible, ran through him.\"",
     "falsification_tracks": [
-      "By Dec 31, 2026, New York State enacts at least 1 statute materially redirecting MTA Bridges and Tunnels toll revenues away from bond-protected purposes with under $1 billion of required bondholder compensation, checked against the NYS Senate bill database and MTA EMMA material event notices.",
       "In the FY2026 MTA Annual Comprehensive Financial Report, published by Jun 30, 2027, MTA Bridges and Tunnels senior-lien debt outstanding is below $5 billion and annual surplus transfers are below $500 million, showing whether the authority structure is still financially central.",
       "By Dec 31, 2027, at least 3 final federal or New York appellate decisions uphold legislative impairment of public-authority bond covenants without full monetary remedy to bondholders, checked against Westlaw and the U.S. Supreme Court docket.",
       "By Dec 31, 2028, fewer than 25% of the MTA capital program is funded by authority-issued debt or dedicated authority revenues, checked against the MTA 2025\u20132029 Capital Program amendment filings and official statements on EMMA."
@@ -74278,7 +74217,6 @@ const dashboardData = {
     "updated_at": "2026-11-10 05:40:32",
     "episode_evidence": "Noel Smith: The way the market structure is at this point is it's becoming increasingly narrow. It's all compressed at the index level. Right. Right distributed, but with a very fat left tail.\nNoel Smith: Hard no. So yesterday what I did is I sold some vix options that we had an inventory already. These prices are definitely not a price that I want to be buying volatility.\nNoel Smith: The biggest open interest by far in the market is December puts, right? The world is hedged long, December put short call in December, right? And that skew and ball dynamic is an incredibly important dynamic that will only become more important as we move forward here for the next seven weeks.\nCem Karsan: We really want to be long convexity here, but also looking for opportunities to go more long, wall broadly, right, or implied wall, as we head out of these objects.\nNoel Smith: You would need a continuation soon, really in the next several days. That's how soon you have to keep the pressure on those that are long or that have that decent, skew position that they can't get out.",
     "falsification_tracks": [
-      "By 2026-12-31, QQQ does not underperform SPY by at least 5 percentage points while real yields remain at or above their pre-episode level; source: total return data for QQQ and SPY plus FRED real-yield series.",
       "By 2027-01-31, SPX does not suffer a peak-to-trough drawdown of at least 5% from the episode date and 30-day realized volatility stays below 80% of the pre-episode level; source: S&P Dow Jones Indices history and CBOE realized volatility data.",
       "By 2027-03-31, the 10-year Treasury term premium has not risen by at least 50 bps from its local trough and Treasury auction bid-to-cover ratios remain above 2.3 on average; source: NY Fed term premium estimates and U.S. Treasury auction reports."
     ],
@@ -74328,11 +74266,9 @@ const dashboardData = {
     "updated_at": "2026-11-10 20:06:38",
     "episode_evidence": "Darmash Shah: And it\u2019s almost impossible to know a priori with the quality quote unquote of an idea as or it\u2019s kind of probability of success or what the outcomes going to look like. And the only real way to test an idea is to actually or know if an idea is good is to actually test it.\nDarmash Shah: We had a bunch of customers this is, you know, maybe a couple of years before the IPO. So maybe five, six years in the company. And just to see which CRMs they were using, and we discovered that 20% were using Salesforce.com.\nDarmash Shah: Frontier model companies have invested hundreds of billions of dollars kind of building, doing the pre-trading as yellow no. And so their whole business effectively now is taking the capex that they\u2019ve spent and the money they\u2019re continuing to spend and say, how do we sell inference?\nDarmash Shah: I can guarantee you, it does not fall, and the interface has 99% of the value, and so my argument is that, in the same way, everything kind of comes back around again, when we saw the original kind of SaaS development.\nDarmash Shah: I\u2019ve been really surprised by is, willingness for people to put a credit card down on a consumption-based model.",
     "falsification_tracks": [
-      "By the Q3 2026 10-Q, HubSpot must not show a 200 bps or greater decline in net revenue retention tied to AI/chat-based workflow disintermediation, as discussed in management commentary and MD&A.",
       "By the FY2026 10-K, HubSpot should not report a 15% or greater year-over-year decline in CRM-seat expansion or workflow engagement, with the 10-K as the named source for the result.",
       "By 2027-12-31, the US Census should not show the share of new companies unlikely to hire within two years falling below 60%; a reading under 60% would weaken the one-person-company demand thesis.",
-      "By 2027-06-30, OpenAI or Anthropic should not have disclosed more than 25% of revenue from CRM-like SaaS replacement products in investor materials or a 10-Q/annual report equivalent; a larger share would contradict the ",
-      "By 2026-12-31, HubSpot Next/Uspot should not show a paid conversion rate below 10% or 90-day retention below 100% in company-reported product metrics, with HubSpot product updates or shareholder commentary as the source."
+      "By 2027-06-30, OpenAI or Anthropic should not have disclosed more than 25% of revenue from CRM-like SaaS replacement products in investor materials or a 10-Q/annual report equivalent; a larger share would contradict the "
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -74640,8 +74576,7 @@ const dashboardData = {
       "By 2027-03-31, average spare compute pricing stays above $8 per compute hour rather than moving toward the cited $4 level; source: third-party compute marketplace quotes and brokered capacity data.",
       "By 2027-06-30, hyperscaler AI infrastructure utilization does not fall by at least 10% from current levels in disclosed metrics or management commentary; source: earnings call transcripts and 10-Q disclosures.",
       "By 2027-12-31, Alphabet, Amazon, and Microsoft do not show any AI-related impairment charges or contract repricing that reaches 1% of segment operating income; source: 10-Q / 10-K filings.",
-      "By 2028-09-30, experimental throughput in drug discovery and related hard-science workflows rises by at least 50% while compute demand remains tight, undermining the physical-bottleneck argument; source: FDA trial-start data and company R&D disclosures.",
-      "By 2026-12-31, Anthropic is not priced in an IPO event or the pricing does not coincide with any measurable liquidity stress of at least 100 basis points widening in credit spreads; source: SEC filings and ICE BofA credit spread data."
+      "By 2028-09-30, experimental throughput in drug discovery and related hard-science workflows rises by at least 50% while compute demand remains tight, undermining the physical-bottleneck argument; source: FDA trial-start data and company R&D disclosures."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -74715,7 +74650,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By Q1 2027, NVIDIA 10-Q and/or 8-K filings show no material China-revenue or compliance hit, and China revenue does not fall more than 10% quarter over quarter from any disclosed export-control action.",
       "By the next Anthropic S-1/registration update, gross margin does not deteriorate by more than 10 percentage points while model usage rises, as reported in the filing or subsequent quarterly disclosure.",
-      "By Dec. 31, 2026, an independent benchmark suite shows autonomy-time-horizon growth slower than 2x every 4 months, using a named evaluation source such as a public benchmark report or lab-published eval.",
       "By Dec. 31, 2027, robotics deployment disclosures show effective robot output remains below 2x human output and requires more than 30% human intervention time, based on company operating metrics or audited deployment reports.",
       "By the next January legislative cycle after Nov. 11, 2026, Delaware legislative records show the AIC framework either fails to pass or retains mandatory human sign-off for contracts above a stated dollar threshold, per Delaware General Assembly records."
     ],
@@ -74837,8 +74771,6 @@ const dashboardData = {
     "updated_at": "2026-11-12 20:16:58",
     "episode_evidence": "Mike Alkin: There is not enough economically viable Uranium to satisfy the world's existing reactor fleet of 440 operating reactors, up which a little over 420 are actually producing electricity and the pipeline of 80 new reactors coming online, and then the growth of those.\nMike Alkin: The thesis is very simple. There, you know, nothing's changed. And if, as you know, Eric is being an investor and things change, and you have thesis creep. Here, that's, that's not it.\nMike Alkin: So where they were predicting in the $14 range, today they're cost is $38.45 per pound, not 14. And if you were to normalize the FX to the 340 10-gay versus the 450-75-500 10-gay that it had seen for a bulk of the time, you're looking at over $55 a pound.\nMike Alkin: Well, look, all of atomic is building a factory right now in Georgetown, Texas, where they're going to assembly line mass produce a hundred nuclear reactors a year. Now, we only have 440 nuclear reactors in commercial operation, the whole planet.\nMike Alkin: We've got a sentiment signal from Wall Street, which is, okay, we're not going to think through this uranium thing. We basket it in with AI because to us, that's what it seems to make sense.",
     "falsification_tracks": [
-      "By Q4 2026, if Kazatomprom's annual report and cost disclosures do not show an all-in cost near $38/lb or higher, the cost-curve reset claim weakens; source: Kazatomprom annual report.",
-      "By Q4 2026, if published uranium term-price benchmarks do not continue to reflect higher replacement economics and instead remain below $75/lb, the scarcity thesis becomes less credible; source: UxC or TradeTech term-price reporting.",
       "By Q2 2027, if Sprott Physical Uranium Trust units do not narrow to within 10% of NAV, the discount-convergence trade is impaired; source: trust NAV reports and exchange pricing data.",
       "By Q4 2027, if utility contracting data show less than 50% of annual replacement needs being met through new contracts, the 'utilities are already buying at replacement rates' premise is falsified; source: utility annual reports and WNA procurement data.",
       "By 2029, if Atomic or similar assembly-line reactor programs do not demonstrate at least one commercially delivered reactor and a credible path to annual multi-unit production, the early-demand acceleration scenario is disproved; source: NRC filings and company disclosures."
@@ -74898,7 +74830,6 @@ const dashboardData = {
     "updated_at": "2026-11-13 04:36:42",
     "episode_evidence": "Vinay Kumar: Today, the vast majority is primary.\nVinay Kumar: We joke internally that the plane is getting built while it's flying to some degree.\nVinay Kumar: I think you're talking about more modest discounts that certainly well-capitalized banks and other alternative players can certainly absorb.\nVinay Kumar: Private credit is not one asset class.\nVinay Kumar: Primary edge is complexity. I think that that's where we really would, we can roll up our sleeves.",
     "falsification_tracks": [
-      "By Dec. 31, 2026, bank filings show less than a 10% reduction in AI-related funded exposures versus the prior quarter, per 10-Q disclosures and investor presentations.",
       "By Q4 2027, performing AI infrastructure loan sales clear at discounts greater than 20 points on average, per LCD/Refinitiv loan pricing data and bank sale disclosures.",
       "By Dec. 31, 2027, disclosed bank concentration reductions in AI-related loans are under $1 billion at major lenders, per 10-K footnotes and earnings materials.",
       "By Q2 2028, a sampled cohort of business-software borrowers using AI shows EBITDA margin expansion of less than 5 percentage points, per company 10-Qs and earnings releases.",
@@ -75602,7 +75533,6 @@ const dashboardData = {
     "episode_evidence": "Andreas Blattmann: \"BFL was not founded to be an image generation lab. Video modeling is actually the central means to understanding how our world basically works.\"\nAndreas Blattmann: \"We slowly went into what we call visual intelligence, which is basically trying to get our intuitive intelligence that we people have when we catch a ball and just understand physics without actually knowing how to mathematically describe it\"\nDustin Podell: \"This has been trained on a huge corpus of images, videos, audio, and from that, we can derive everything that we basically released this summer, which was Flux.3 video, Flux.3 video edit, Flux.3 action, Flux.3 image client.\"\nAndreas Blattmann: \"Lossy, you mean like do you, do you mean- No, loss, lossy compared to a full diffusion. No. All right. Yeah, yeah, yeah. It's a strict improvement. Exactly. It's, it's- It's great... it, it is an improvement definitely.\"\nDustin Podell: \"we took this video model that we trained, and then we had, I think, 1K fine-tuning steps on 3D data, and we got a 3D model out of it.\"",
     "falsification_tracks": [
       "By 2027-12-31, Black Forest Labs fails to show a single generalized multimodal model powering image, video, action, and robotics products in a technical report or product release from Black Forest Labs.",
-      "By 2026-12-31, Flux Context does not achieve at least a 30% reduction in character-consistency or edit-reprompt errors versus its prior iteration in a published Context Bench or Black Forest Labs eval report.",
       "By 2027-06-30, rectified flow does not match or outperform the strongest diffusion baseline on at least 80% of benchmark subsets in a Black Forest Labs paper, arXiv release, or independent replication study.",
       "By 2027-12-31, robotics demonstrations fail to reach at least 70% task success on a standardized single-demonstration benchmark, according to a company release or independent lab report.",
       "By 2027-12-31, real-world factory deployments do not show at least a 2x improvement in sim-to-real transfer gap versus current baselines, based on customer case studies, deployment metrics, or a FERC-style equivalent public technical report."
@@ -75651,9 +75581,7 @@ const dashboardData = {
     "updated_at": "2026-11-17 20:00:01",
     "episode_evidence": "one host: I do think of RSI, I'm merely as an accelerator.\none host: We've put a lot of work into measuring different downstream yardsticks of RSI, and you can see some of that happening right now.\none host: The models aren't still not phenomenally good at taste.\none host: Creating automated AI researchers also requires us to have reliable ways to know that their work is producing better models.\none host: Anthropic published research in August, showing that automated AI researchers could already discover fixes for 10 different alignment failures.",
     "falsification_tracks": [
-      "By 2026-12-31, a peer-reviewed or lab-published replication from Anthropic or an independent evaluator shows automated AI researchers do not discover fixes for at least 5 alignment failures; source: Anthropic technical report or independent peer-reviewed follow-up.",
       "By 2027-06-30, frontier-model eval reports and lab technical reports show no statistically significant step-change in capability curves attributable to automated research workflows, with improvement under 10% versus prior trend; source: LMSYS-style evals, SWE-bench-style benchmarks, and lab technical reports.",
-      "By 2026-12-31, model-evaluation studies show perplexity improvement has a correlation below 0.5 with downstream benchmark gains across at least 3 model families; source: published model evaluation studies and technical reports.",
       "By 2027-12-31, compute disclosure reports or third-party estimates show compute-per-capability worsens by at least 25% versus the prior 12 months, indicating RSI remains compute-bound rather than accelerating; source: lab compute disclosures and third-party estimate reports.",
       "By the next major safety-eval cycle in 2026, OpenAI or independent red-team results show confession-style training improves honesty by less than 20% on relevant misalignment evaluations; source: OpenAI safety report, red-team report, or independent eval paper."
     ],
@@ -76019,9 +75947,7 @@ const dashboardData = {
     "episode_evidence": "Chris McGuire: \"this is a huge rule. it impacts hundreds of billions of dollars of capital flows and really impacts kind of how the AI industry functions.\"\nChris McGuire: \"It's a equivalent of about 200 of the most advanced Blackwell chips or about 800 H100 chips.\"\nChris McGuire: \"one huge, huge loophole on this though is that it doesn't apply inside the United States.\"\none host: \"if that isn't gonna be taken seriously and if commerce isn't actually bought in on this and if enforcement, it goes the way that it has to date, then it was not gonna matter what's on the books, right?\"\nChris McGuire: \"3 million AI chips say they sell for $15,000 each. That's $50 billion worth of product. What's been the consequence of that? Nothing so far.\"",
     "falsification_tracks": [
       "By the 90-day implementation window, BIS and Commerce enforcement releases should show at least 5 meaningful actions against China-linked remote-access or smuggling pathways; fewer than 5 would weaken the enforcement thesis. Source: BIS / U.S. Department of Commerce enforcement releases.",
-      "By the next quarterly report after implementation, China-related licensing disclosures should show at least a 50% decline in approved advanced-compute or fabrication-related authorizations versus the pre-rule baseline; if not, the policy is likely less restrictive than described. Source: BIS licensing data.",
-      "By Dec. 31, 2026, TSMC and Samsung should show 0 sustained advanced-node Chinese production programs that proceed without a Commerce license or formal denial; if at least 1 material program proceeds, the fabrication-control claim is weakened. Source: company disclosures and Commerce filings.",
-      "By Dec. 31, 2026, third-party cloud or telemetry studies should show China-access remote compute falling by at least 40% from the cited baseline; if the drop is under 10%, the remote-access restriction is not doing the work claimed. Source: third-party cloud telemetry study or academic measurement report."
+      "By the next quarterly report after implementation, China-related licensing disclosures should show at least a 50% decline in approved advanced-compute or fabrication-related authorizations versus the pre-rule baseline; if not, the policy is likely less restrictive than described. Source: BIS licensing data."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -76162,8 +76088,6 @@ const dashboardData = {
     "updated_at": "2026-11-20 04:36:04",
     "episode_evidence": "Cristina Cordova: \u201cI think we were basically the first company in our space to do it, and now, um, over 50% of issues created on Linear are created by agents, um, in just, like, a year and a half.\u201d\nCristina Cordova: \u201cAnd so if you can make Linear a really great tool for agentic, uh, workflows, then the individual engineer or the individual PM or designer who's using Linear can ultimately be spending more of their time building products and less time, like, manually moving around work in a system to prove that they are adding value to a company.\u201d\nCristina Cordova: \u201cSo, in a lot of cases when we were talking to various customers as this, you know, blog post came out, most of our customers were like, 'Yeah.' [laughs] 'Tracking is dead. And by the way, like, what are you guys? What am I buying?'\u201d\nCristina Cordova: \u201cUm, and like you as a human do not have to do anything for that to take place, right?\u201d\nCristina Cordova: \u201cWe have literally never, in three and a half years, gotten an escalation because someone had a poor experience with our support team.\u201d",
     "falsification_tracks": [
-      "By 2026-12-31, Linear product analytics or a credible third-party audit shows agent-created issues are at or below 50% of total issues created. Source: Linear product analytics disclosure or third-party benchmark report.",
-      "By 2026-12-31, public release notes and archived docs show a major competing workflow tool shipped MCP support materially before Linear\u2019s 2025 launch. Source: product release notes, GitHub, or archived changelogs.",
       "By 2027-06-30, there are at least 3 documented support escalations tied to poor customer experience, contradicting the support-quality claim. Source: CS logs, G2, Trustpilot, or verified customer references.",
       "By 2027-12-31, AI-feature monetization underperforms, with ARPU down at least 10% or material churn tied to usage-based pricing. Source: Linear cohort reporting, billing data, or credible financial coverage."
     ],
@@ -76386,7 +76310,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By 2027-01-31, if the Senate has not scheduled a vote on RASA and the bill still has 0 committee-markup dates in the official Senate calendar, the thesis that remote-access export controls are near-term policy-relevant weakens; source: U.S. Senate legislative calendar and Congress.gov.",
       "By 2027-06-30, if China\u2019s domestic accelerator stack still trails by more than 25% on frontier training efficiency or cluster-scale deployment versus U.S.-restricted alternatives, the view that upstream hardware constraints are insufficiently powerful is not supported; source: independent benchmark reports from TechInsights or SemiAnalysis.",
-      "By 2026-12-31, if BIS publishes 0 enforcement actions tied to remote-access cloud rentals and no evidence of large-scale frontier training through U.S.-controlled compute appears in BIS notices, the claim that remote access is a meaningful control surface is weakened; source: BIS enforcement releases and BIS licensing notices.",
       "By 2027-03-31, if ASML-export restrictions are unchanged and China secures fewer than 2 new lithography-equipment workarounds in public procurement or supplier disclosures, the thesis that tooling chokepoints are the more effective lever is not yet validated; source: ASML filings and Dutch export-control notices."
     ],
     "schema_version": 1,
@@ -76508,9 +76431,7 @@ const dashboardData = {
     "created_at": "2026-11-20T12:33:35.923802",
     "updated_at": "2026-11-20 18:33:35",
     "episode_evidence": "Chris McGuire: And since then, you've seen this gradual kind of whittling down of export control policy blurring over the lines.\nChris McGuire: The Biden administration said, we're gonna say any large quantities of AI chip orders to not trusted companies in most countries in the world are gonna require an export.\nChris McGuire: Trump administration said, we're not gonna enforce that.\nChris McGuire: The $4.8 billion worth of chips and they have a sitting on information that said they're being run by Chinese spies and those spies are actively trying to penetrate and video at the highest levels.\nChris McGuire: They need to impose license requirements for, you know, large scale chip AI chip orders globally and for all orders on Southeast Asia.",
-    "falsification_tracks": [
-      "By 2026-12-31, a DOJ or BIS case docket should not contain at least 1 formal finding that a Chinese-linked entity used U.S. chip purchases or remote access to bypass controls; if no such finding exists, the spy/circumvention thesis loses support."
-    ],
+    "falsification_tracks": [],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
     "input_tokens": 10930,
@@ -76564,7 +76485,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By Dec. 31, 2027, the median cycle time for a representative agent-redesigned service in a named government pilot is still above 7 days, per the agency\u2019s published KPI dashboard.",
       "By Jun. 30, 2027, a public-sector procurement pilot that was supposed to compress a standard workflow still exceeds 24 hours end-to-end in the agency\u2019s 10-Q equivalent budget/performance report or published procurement log, according to the city or national procurement office.",
-      "By Dec. 31, 2026, fewer than 3 jurisdictions have publicly deployed a comparable agent-governance review workflow, as counted in the Agentic State observatory or a named government digital-services annual report.",
       "By Dec. 31, 2027, security audits from a named CISO office show more than 2 material agent-to-government identity or authorization failures in production, per the state inspector general report.",
       "By Dec. 31, 2028, a published government service study from OECD or a national digital ministry still finds that less than 50% of compliant applications are routed through automated checks before human review, indicating the 90%-95% quick-processing target has not been reached."
     ],
@@ -76714,8 +76634,7 @@ const dashboardData = {
     "falsification_tracks": [
       "By Jan. 31, 2027, if the next EA index survey shows more than 15% of CIOs over 200 reporting top-level AI ROI and fewer than 25% still only tracking outcomes, the claim that enterprise AI is still early and measurement-bound weakens; source: EA index survey report.",
       "By the next two Intel quarterly earnings releases, if INTC guides to at least 5% sequential improvement in AI/server-related supply or eliminates capacity-constraint language while keeping process-ramp timing intact, the execution-crisis thesis weakens; source: Intel earnings release and conference call.",
-      "By Mar. 31, 2027, if Marvell and Lumentum announce a signed merger agreement that is not all-stock and receives no DOJ remedy request, the argument that vertical integration is constrained by antitrust or financing structure weakens; source: SEC merger filing and DOJ docket.",
-      "By Dec. 31, 2026, if Alphabet reports at least 10% year-over-year improvement in search/ad monetization metrics while AI product disclosures show no meaningful erosion in core revenue, the disruption-to-monetization thesis weakens; source: Alphabet 10-Q and earnings materials."
+      "By Mar. 31, 2027, if Marvell and Lumentum announce a signed merger agreement that is not all-stock and receives no DOJ remedy request, the argument that vertical integration is constrained by antitrust or financing structure weakens; source: SEC merger filing and DOJ docket."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -76798,7 +76717,6 @@ const dashboardData = {
     "updated_at": "2026-11-21 11:30:05",
     "episode_evidence": "one host: I think that there are going to be nine to 10 mega corpse that get built over the next decade because of AI.\none host: They bought these brilliant guys that made open source models.\none host: They hit a two trillion dollar valuation, raise over $107 billion, green shoe filled, 100 other green shoes could have been filled, apparently.\none host: This I think is why Nvidia is trading down is this realization that the over earning era of Nvidia may be over.\none host: The biggest risk is open source.",
     "falsification_tracks": [
-      "By Q4 2026, Anthropic should show at least 1 major enterprise adoption metric improving materially in public disclosures or investor commentary; falsify the thesis if revenue growth or paid enterprise usage is flat in the 10-Q or official company update.",
       "By the next 2 quarters, Nvidia should not show a durable step-down in data-center revenue or a gross margin decline of more than 3 percentage points year over year; falsify the \u2018over earning era\u2019 view if the 10-Q/10-K from Nvidia shows sustained acceleration instead. Source: NVDA 10-Q.",
       "By March 2027, open-source disclosure or labeling rules should not reduce open-weight model usage by at least 15% in enterprise deployments; falsify the thesis if enterprise surveys and procurement data from the Stanford AI Index or a comparable industry source show a decline of that size. Source: Stanford AI Index / enterprise survey data.",
       "By Q2 2027, Palo Alto Networks should show at least $100M of incremental revenue or a clearly disclosed strategic contribution from the AI/open-source move; falsify the thesis if the 10-Q and earnings call do not show measurable commercial impact. Source: PANW 10-Q and earnings call transcript.",
@@ -76904,9 +76822,7 @@ const dashboardData = {
     "episode_evidence": "Brian Clark: So it seems like the escalation they threatened earlier was probably off the table at this point and they're going to now be looking to try to come up with a way to get Iran to agree to something that the White House can spin as victory.\nBrian Clark: But I think the administration is going to be desperate pretty soon to come up with some kind of fig leaf to put over this because the the blockade that they thought was going to eventually bring it to its bringing around to its knees is not really bringing it to its knees\none host: they never had a theory of victory they never had a theory of what the strategic national interest was with the wrong\none host: So if you're gonna say that we're gonna use star shield is a backbone for you know military communications uh uh c2 you know command and control we're gonna use it on communications platforms\none host: I think there there's going to probably be an ask to say that at minimum star shield has to be spun off as like its own subsidiary that Elon can't touch",
     "falsification_tracks": [
       "By the FY2026 NDAA markup, Congress includes explicit funding and authorities for continued SENTCOM operations at or above $2 billion, according to Congress.gov and committee report language.",
-      "By Dec. 31, 2026, EIA or UN shipping data shows Iran oil exports remain above 1.5 million barrels per day, which would undercut the claim that the blockade is materially squeezing Iran fast enough to force a deal, using EIA and UN/industry shipping sources.",
-      "By the next DoD oversight hearing in 2026, at least 1 formal witness or committee memo states Starshield can remain under SpaceX control without structural separation, according to House Armed Services Committee records and DoD testimony.",
-      "By Q4 2026 venture funding reports, defense-tech seed and pre-seed deal count rises above 25% year over year and Shield AI-like consolidation does not dominate new capital formation, per PitchBook and Crunchbase data."
+      "By the next DoD oversight hearing in 2026, at least 1 formal witness or committee memo states Starshield can remain under SpaceX control without structural separation, according to House Armed Services Committee records and DoD testimony."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -77059,8 +76975,7 @@ const dashboardData = {
     "updated_at": "2026-11-22 12:53:17",
     "episode_evidence": "Chris Dixon: They teach normal people to trust faceless strangers from across the country online, right?\nChris Dixon: They're not taking possession of the goods. All you're doing is letting people interact.\none host: The story at Napster is, today we live in a world for media of unlimited selection and instant gratification.\none host: You could've had a Spotify in 1999 or 2000 at the very least.\none host: Google had already proven adwords and was making, you know, billions of dollars a year at these little contextual ads.",
     "falsification_tracks": [
-      "By 2027-01-01, if public cohort data from Sensor Tower or data.ai show that new consumer startups still scale primarily through distribution rather than measurable improvements in retention, engagement, or willingness to pay, the 'qualitatively better experiences win' thesis is wrong.",
-      "By 2026-12-31, if streaming-industry data from the IFPI or a major industry report show that convenience and instant access are not a primary driver of subscription adoption above 70% in surveyed users, the Napster convenience thesis is not holding up."
+      "By 2027-01-01, if public cohort data from Sensor Tower or data.ai show that new consumer startups still scale primarily through distribution rather than measurable improvements in retention, engagement, or willingness to pay, the 'qualitatively better experiences win' thesis is wrong."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -77318,7 +77233,6 @@ const dashboardData = {
       "By 2027-02-28, if NVDA files no credible CEO-transition update and the stock is still being judged primarily on product cycle rather than leadership uncertainty, with at least 3 major sell-side firms maintaining Buy ratings, the leadership-uncertainty thesis is weakened; source: NVDA 8-K / press release plus sell-side rating changes.",
       "By 2027-06-30, if the number of active GPU-as-a-service / neocloud operators declines by less than 30% from the 2026-11-23 baseline, the consolidation thesis is weakened; source: industry operator counts from Crunchbase and company websites.",
       "By 2027-01-31, if Anthropic\u2019s December-quarter earnings show sequential growth of 140%+ QoQ or management explicitly attributes growth stability to broadening customer demand rather than compute scarcity, the \u201cgrowth deceleration spooked investors\u201d thesis is weakened; source: Anthropic earnings release and investor deck.",
-      "By 2026-12-31, if AWS re:Invent commentary does not show enterprise AI infrastructure growth above 10% sequentially or management guidance comes in below consensus, the hyperscaler-bullish tone thesis is weakened; source: AWS re:Invent transcript and guidance materials.",
       "By 2027-09-30, if third-party market estimates show non-hyperscaler inference-cloud share rising by at least 20% from current levels, the idea that inference clouds are effectively just hyperscalers is weakened; source: IDC, Synergy, or Gartner market-share estimates."
     ],
     "schema_version": 1,
@@ -77386,9 +77300,7 @@ const dashboardData = {
     "updated_at": "2026-11-24 13:02:42",
     "episode_evidence": "Jennifer Bailey: \"when you pay in store today using Apple Pay, we don't see that transaction.\"\nJennifer Bailey: \"When we launched Apple pay, I believe contactless acceptance was at 3%.\"\nJennifer Bailey: \"And I would say maybe three, four years into Apple Pay, we felt like, okay, this is really going to scale.\"\nJennifer Bailey: \"You can now tap to ride in over 250 cities globally, just with your phone or Apple Watch.\"\nJennifer Bailey: \"And so Goldman or partner was able to offer a high savings rate which actually drove not only people to put their daily cash into their savings account but also other deposits as well.\"",
     "falsification_tracks": [
-      "By Q4 2026, Apple Pay merchant acceptance in the U.S. should not still depend on narrow contactless penetration; if industry data from Nilson Report or McKinsey shows contactless acceptance still below 50% of merchants in key U.S. categories, the acceptance-led scaling argument is less convincing.",
       "By Apr. 2027, Apple Savings deposit growth in the bank partner filings should not fall below $20 billion in average balances; if Goldman Sachs 10-Q/10-K disclosures show materially lower balances, the rate-driven deposit attraction claim is challenged.",
-      "By Dec. 31, 2026, TSA acceptance for state ID provisioning should not remain confined to only a small set of states; if DHS/TSA guidance or state DMV releases show fewer than 10 states actively supported, the identity-wallet roadmap is weaker than described.",
       "By the next annual payment-network filing due in 2027, network-based tokenization usage should not be stagnant; if Mastercard or partner disclosures show tokenized Apple Pay volume growth under 10% year over year, the scale narrative around tokenized mobile payments would be undercut."
     ],
     "schema_version": 1,
@@ -77753,7 +77665,6 @@ const dashboardData = {
       "By 2027-12-31: Amazon and Alphabet cloud margins must remain stable or improving; falsify if either company reports at least 2 consecutive quarters of margin decline that pushes leverage or rating outlooks toward downgrade risk, source: Amazon quarterly earnings releases and Alphabet 10-Q/earnings materials.",
       "By 2028-12-31: Oracle must turn free cash flow positive; falsify if Oracle still reports negative free cash flow and leverage remains above 4.5x, source: Oracle 10-K and quarterly earnings releases.",
       "By 2027-06-30: SpaceX should be trading closer to real BBB credit behavior; falsify if spreads remain above 1,000 bps or do not tighten meaningfully from the current low-80s price / roughly 8% yield zone, source: bond pricing from Bloomberg and company credit updates.",
-      "By 2026-12-31: CoreWeave unsecured debt should show either clear spread normalization or evidence of durable capital-structure coverage; falsify if unsecured spreads stay above 1,000 bps and the company still depends on repeated refinancing, source: bond market pricing and company filings.",
       "By 2027-12-31: AI-related portfolio blast-radius risk must remain contained; falsify if losses in AI-linked credit exposures exceed 3% of portfolio NAV despite exposure caps, source: DoubleLine portfolio reporting and performance attribution."
     ],
     "schema_version": 1,
@@ -77817,8 +77728,6 @@ const dashboardData = {
     "episode_evidence": "Daniel Lacalle: \"I think that we are likely to see these choppy markets for a while until a market participants are more sure about what the Federal Reserve and Central banks are going to do.\"\nDaniel Lacalle: \"I think that it's not a bubble, but there is obviously what we have seen always in technology, which is that some companies are going to succeed incredibly and have very, very strong return on capital employed, coming from those investments and others will have either losses or very weak returns.\"\nDaniel Lacalle: \"I would think that oil prices will settle around $70, $68, $70 WTI.\"\nDaniel Lacalle: \"I find it very very difficult to see natural gas prices in the United States going up because of higher exports to Europe for a very simple reason is that domestic producers are always going to prioritize domestic consumption even if the margin difference is acceptable or even exceedingly lucrative\"\nDaniel Lacalle: \"The euro is the only world reserve currency with redenomination risk but I think that the architecture of the euro is built in a way that makes it very unlikely.\"",
     "falsification_tracks": [
       "By the next earnings season in Q1 2027 10-Qs, if the largest hyperscalers do not show a path to net cash generation in 2027 guidance and ROIC fails to improve above 1.0x cost of capital, the AI capex concentration thesis weakens; source: company 10-Q/earnings release.",
-      "By Dec 31, 2026, if WTI settles below $68/bbl on the 4-week average or above $70/bbl on the 4-week average, the expected $68-$70 range is wrong; source: CME/ICE NYMEX settlement data.",
-      "By the December 2026 Fed meeting, if the Fed cuts or holds while the VIX stays below 20 and the 10Y Treasury yield fails to move at least 25 bps on the week of the meeting, the volatility-through-policy-uncertainty thesis is weakened; source: FOMC statement and Treasury market data.",
       "By Mar 31, 2027, if the euro does not remain below 1.05 against the dollar for at least 10 trading days after ECB communications, the depreciation thesis loses force; source: ECB releases and FX market data.",
       "By the next gold market review window in Q1 2027, if gold implied volatility falls back below 25% and spot closes above $3,500 for 3 consecutive weeks, the near-term correction thesis is falsified; source: CME options data and LBMA/spot market closes."
     ],
@@ -77924,7 +77833,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By Q4 2027, enterprise AI budgets reported in Funda\u2019s published survey tables and newsletter posts must show at least 20% YoY growth across the surveyed cohort; if not, the 2027 air-pocket thesis is strengthened rather than falsified. Source: Funda survey newsletter / published tables.",
       "By the next Anthropic quarterly disclosure after the referenced Q2-to-Q3 comparison, reported QoQ growth must be at or above 40%; if it falls below 40% or decelerates further, the coding-led growth-bridge thesis is weakened. Source: Anthropic earnings release or shareholder letter.",
-      "By Q4 2026, substrate lead times must fall below 8 weeks; if they remain above 8 weeks, the near-term supply constraint thesis stays intact. Source: industry substrate supply reports / OEM commentary.",
       "By the first 2 earnings cycles after any remote-access licensing rule change, data-center occupancy or lease signings in Malaysia and Singapore must not decline by at least 5%; if they do not fall, the claimed Southeast Asia hiccup phase is not confirmed. Source: listed data-center REIT earnings materials and company filings."
     ],
     "schema_version": 1,
@@ -77970,8 +77878,7 @@ const dashboardData = {
       "By Dec. 31, 2027, fewer than 3 national or regional payers adopting reimbursable medically tailored meal or food-benefit programs in filed medical policy documents would weaken the reimbursement thesis; source: CMS coverage policy updates and insurer medical policy filings.",
       "By the Q4 2027 reporting cycle, if a representative food-as-medicine operator cannot show at least 20% gross margin improvement or a sub-$10 per delivered meal logistics cost, the scaling thesis fails; source: company earnings release or audited financial statements.",
       "By 2027, if a controlled or quasi-experimental study in a payer population does not show at least a 0.5 point HbA1c improvement for the targeted diabetes cohort, the clinical value proposition is unproven; source: peer-reviewed journal publication or claims-linked outcomes report.",
-      "By the next Medicaid waiver renewal cycle after 2026, if fewer than 2 states expand food-benefit coverage through Section 1115 or similar mechanisms, the policy adoption thesis is too slow; source: CMS waiver approvals and state Medicaid agency filings.",
-      "By Dec. 31, 2026, if a national benefits platform or insurer cannot document at least $1,000 in annual per-member medical cost reduction from nutrition intervention in its own claims data, the ROI case is materially weaker; source: insurer quality report or employer benefits report."
+      "By the next Medicaid waiver renewal cycle after 2026, if fewer than 2 states expand food-benefit coverage through Section 1115 or similar mechanisms, the policy adoption thesis is too slow; source: CMS waiver approvals and state Medicaid agency filings."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -78082,7 +77989,6 @@ const dashboardData = {
     "episode_evidence": "Sean Rad: And the root of Tinder was, well, what if we could take that away by introducing this a femoral matchmaker? I don't need to tell the person I like them.\nSean Rad: We didn't even say what the app was or what it did.\nSo we also understood that had to be an element of mystery and curiosity in how things go viral.\nSean Rad: A lot of startups put marketing ahead of product.\nIf you don't have product markets fit before you do that, you're not actually getting quality feedback.\nSean Rad: We let it go at a certain point in that unlocked a lot of creativity because really what matters is your relationship with your users.\nSean Rad: Short cuts don't always work.",
     "falsification_tracks": [
       "By Q3 2027 10-Q, DAU/MAU and payer conversion do not improve by at least 10% in the first 90 days after targeted campus/community launches; source: Match Group 10-Q.",
-      "By Dec. 31, 2026, if a comparable network-product A/B test shows broad paid acquisition adding users without reducing first-match time by at least 15%, the density-first thesis weakens; source: company experiment readout filed in an earnings deck or shareholder letter.",
       "By the next annual report due in 2027, if management cites no measurable retention lift from local/community-based rollout versus national marketing, the local-density thesis is not holding; source: Match Group 10-K.",
       "By 2027-06-30, if app-store download spikes from mass media coverage do not coincide with at least a 5% increase in week-4 retention, the press-distraction claim is weakened; source: Sensor Tower."
     ],
@@ -78131,8 +78037,7 @@ const dashboardData = {
       "By 2027-12-31, if no credible lab technical report, third-party audit, or major investigative source such as an 8-K / annual report appendix shows a near-zero-human AI research workflow, Daniel's 2027 automation thesis weakens; threshold: human researchers still perform more than 50% of core research tasks.",
       "By 2027-12-31, if the Anthropic S-1 or a later filing does not show internal compute at or above 70% of total compute, the internal-research intensity thesis weakens; threshold: internal compute below 50% in the source filing.",
       "By 2027-12-31, if no source such as an OpenAI technical update, safety report, or credible external investigation documents repeated deployment failures tied to alignment, Ege's deployment-bottleneck thesis weakens; threshold: fewer than 2 material alignment-related deployment incidents in the period.",
-      "By 2027-12-31, if a credible benchmark or company demo does not show an AI system completing arbitrary unfamiliar Steam games at human-like latency, Ege's near-term agentic capability claim weakens; threshold: 0 successful arbitrary-game completions in a public demo or report.",
-      "By 2026-12-31, if the top AI company's annualized revenue remains below $250 billion in a source such as an 10-K, annual report, or audited earnings release, Ege's revenue-scale thesis weakens; threshold: annualized revenue under $250B."
+      "By 2027-12-31, if a credible benchmark or company demo does not show an AI system completing arbitrary unfamiliar Steam games at human-like latency, Ege's near-term agentic capability claim weakens; threshold: 0 successful arbitrary-game completions in a public demo or report."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -78232,7 +78137,6 @@ const dashboardData = {
       "By the next ER100 clinical update in 2026, the trial shows 0 patients with sustained visual improvement beyond baseline on official ophthalmology endpoints, per the ClinicalTrials.gov record and sponsor update.",
       "By the end of 2026, SL100 has 0 human dosing studies initiated and no IND-clearing package filed, per FDA correspondence and the ClinicalTrials.gov registry.",
       "By the next peer-reviewed SL100 replication in 2026, rodent lifespan extension falls below 20% in independent labs, as reported in Nature or Cell-style publication data.",
-      "By the Q4 2026 update, the number of disease indications showing response to partial reprogramming remains at 1 or fewer, per sponsor filings and trial registry disclosures.",
       "By the next benchmark release in 2026, the proposed clock model fails on at least 50% of held-out validation cases, per the published benchmark or preprint source."
     ],
     "schema_version": 1,
@@ -78349,8 +78253,6 @@ const dashboardData = {
     "updated_at": "2026-11-29 19:56:17",
     "episode_evidence": "Felix Zulauf: Right now you have the S&P technology sector. X the six big companies. Having earnings growth of about one hundred percent, the little bit over one hundred percent, the last 12 months and you have a net profit margin of about 60%.\nFelix Zulauf: That is clearly unsustainable and many of the companies who are making so much money, particularly in the semi-conductor and chip the sector, you know, four years ago they had negative profit margins.\nFelix Zulauf: I called for a top in bond yields a few weeks ago when we were in my target range of 5 and the quarter to 5 and the half percent for 10 year treasuries and I said we have about 200 basis points on the downside for the next 12 months\nFelix Zulauf: Now we are undershooting that and we are undershooting it not for fundamental reasons. We are undershooting it because there is liquidation pressure in the market. There are margin calls and the leverage guys have to get out of their positions\nFelix Zulauf: I expect stocks to rally in the first quarter and I expect gold to rally in the first quarter.",
     "falsification_tracks": [
-      "By 2026-12-31, SPX does not trade in the 6900-7100 zone; S&P Dow Jones Indices daily close.",
-      "By 2026-12-31, NDX is not below 26,000; Nasdaq official index data.",
       "By 2027-03-31, XAUUSD has not rallied at least 10% from the episode-date level; LBMA gold price or CME spot benchmark.",
       "By 2027-11-29, the U.S. 10-year Treasury yield has not fallen by at least 200 bps from its episode-period peak in the 5.25%-5.50% zone; FRED DGS10 or U.S. Treasury yield curve data.",
       "By 2027-11-29, ICE BofA US High Yield OAS has not widened by at least 100 bps from late-2026 levels; ICE BofA spread index."
@@ -79116,8 +79018,7 @@ const dashboardData = {
     "episode_evidence": "Abby Denburg: We designed Anthem with the target of producing tens of thousands a year across the globe.\nAbby Denburg: And the way to do that is to procure thousands of munitions and be able to launch and feel thousands of munitions.\nAbby Denburg: Production is a war weapon in it of itself. It's a deterrent capability.\nAbby Denburg: First of all, it wasn't just covenant that was asked. Five companies were asked to do the missile shot. One company went, one company succeeded and that was us.\nAbby Denburg: And so the series C is enabling us to lean forward and really bring in the supply chain that we need and onboard new suppliers so that we are ready for the ramp of 5,000 a year.",
     "falsification_tracks": [
       "By Q4 2027, Covenant does not disclose at least 3 production facilities each targeting 1,000 units per year; source: company investor update or factory-opening announcement.",
-      "By Q4 2028, Covenant does not show 5,000 units per year in Germany and 5,000 units per year in Texas; source: company annual update or plant output disclosure.",
-      "By Q4 2026, independent or government testing records do not show at least 200 Anthem test sites or equivalent test events; source: official test report, procurement dossier, or defense agency filing."
+      "By Q4 2028, Covenant does not show 5,000 units per year in Germany and 5,000 units per year in Texas; source: company annual update or plant output disclosure."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -79188,7 +79089,6 @@ const dashboardData = {
     "updated_at": "2026-12-05 11:34:24",
     "episode_evidence": "one host: when he came back, just Nvidia share price went up by a trillion dollars in one day.\none host: You now you have all these officials, the different intelligence agencies saying that look, she may have had contacts with the MSS.\none host: The policy goal was not to cut off all commercial interaction with Chinese companies.\none host: a couple of things, the Trump administration last month closed the so-called cloud loophole.\none host: If you are holding on to this illusion, this illusory belief that some encryption standard is defensible, you will be proven wrong.",
     "falsification_tracks": [
-      "By Dec. 31, 2026, if U.S. Commerce/BIS does not issue at least 1 new enforcement action or licensing clarification on deprecated chips or remote access, the claim that the cloud loophole closure is materially changing policy loses force; source: U.S. Commerce/BIS release.",
       "By Mar. 31, 2027, if reported H200 or similar advanced GPU seizures/holds fall below 100,000 units equivalent and no additional China shipment restrictions appear in customs data, the episode\u2019s \u201cno deprecated chips\u201d thesis is weakened; source: U.S. Customs or Reuters customs reporting.",
       "By Jun. 30, 2027, if no major enterprise or cloud vendor announces post-quantum migration covering at least 25% of production traffic, the urgency around near-term cryptographic transition looks overstated; source: NSA/CISA guidance and vendor security disclosures.",
       "By Sep. 30, 2027, if no peer-reviewed cryptography or computer-science paper validates the cited matrix-multiplication improvement at an exponent below 3 with reproducible results, the claim that AI progress is rapidly compressing cryptographic timelines is weakened; source: arXiv / peer-reviewed conference proceedings."
@@ -79473,7 +79373,6 @@ const dashboardData = {
     "falsification_tracks": [
       "By Dec. 31, 2027, NIST does not publish a material update showing accelerated AI-relevant vulnerability discovery or a faster-than-expected migration schedule for post-quantum cryptography; if the number of deployed systems with PQC-ready upgrades remains below 25% in NIST or CISA reporting, the urgency thesis weakens.",
       "By Dec. 31, 2027, no Frontier Model Forum member or comparable lab publishes a concrete capability cap tied to a named metric such as perplexity, and fewer than 2 major labs adopt any similar gating framework in an official policy release from their own website or blog; that would undercut the claim that common limits are becoming operational.",
-      "By Dec. 31, 2026, at least 3 independent benchmark studies from a named source such as arXiv-linked academic groups or METR do not show multi-agent swarms outperforming single-agent baselines by at least 20% on scientific discovery tasks, falsifying the claim that swarms are a new scaling-law vector.",
       "By Dec. 31, 2027, the U.S. SEC or a named standards body does not document any material increase in enterprise spend on AI orchestration, evaluation, or security tooling above $5 billion annually, which would imply that the market has not translated the thesis into real budgets.",
       "By Dec. 31, 2028, OECD or World Bank data do not show a measurable divergence of at least 10% between GDP growth and quality-of-life indicators in the direction Altman implies, weakening the claim that AI can raise lived welfare even if GDP falls."
     ],
@@ -79811,7 +79710,6 @@ const dashboardData = {
       "By 2027-06-30, if Apify's company-reported ARR is still below $100 million, the claim of near-$100 million scale and ~3x YoY growth is weakened. Source: company-reported financials or credible press interviews.",
       "By 2027-06-30, if creator payouts disclosed by Apify are still below $2 million per month or have not risen above $2.5 million per month, the creator flywheel thesis is weaker. Source: Apify management commentary or company financial disclosures.",
       "By 2027-06-30, if agentic payment protocol volume for MPP remains below $50 million in monthly global volume, the idea that agentic commerce is beginning to scale is not holding. Source: Stripe, Tempo, or protocol-level reporting.",
-      "By 2026-12-31, if Apify reports an incident with more than limited customer/data impact or a material security breach affecting over 1,000 customers, the security-resilience framing is contradicted. Source: Apify incident disclosure, SOC 2 materials, or customer notification letters.",
       "By 2027-06-30, if Apify's marketplace still has fewer than 100,000 actors or the count is flat versus today, the long-tail supply moat is not expanding as claimed. Source: Apify marketplace statistics."
     ],
     "schema_version": 1,
@@ -80490,7 +80388,6 @@ const dashboardData = {
     "updated_at": "2026-12-12 05:38:44",
     "episode_evidence": "Jason Calacanis: OpenRouter released a report that says Anthropic and OpenAI are losing market share to open weight models.\nJason Calacanis: Open source spend went 3.5x over the last year, starting at around 8% and ending at 29%.\nJason Calacanis: Trace Act would kill open source with KYC or in their minds.\nChamath Palihapitiya: For regional cloud providers, we plan to adopt an end-to-end compliance business model for delivering Nvidia AI infrastructure.\nChamath Palihapitiya: Under this model, Nvidia will supply complete integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it.",
     "falsification_tracks": [
-      "By 2026-12-31, OpenRouter or another independent billing dataset shows open-source spend at or below 20% of total usage, with a named source such as the OpenRouter report or vendor billing data.",
       "By 2027-06-30, final Trace Act or Safe AI Act text limits KYC/registration to fewer than 10 frontier developers, as shown in the enacted bill text or Congressional Record.",
       "By 2027-12-31, federal court rulings or agency rulemaking from a named source such as a district court docket or FCC/FTC final rule strike down or materially narrow open-model KYC requirements.",
       "By 2027-03-31, SoftBank CDS as reported by a named source such as ICE Data or a major credit trading platform falls below its current stressed level by at least 25% without a restructuring event.",
@@ -80625,7 +80522,6 @@ const dashboardData = {
       "By 2028, if public leaderboards and model-release records show that more than 80% of frontier-capability gains continue to come from a few closed model providers, the open superintelligence distribution thesis is weakened; source: public model leaderboards and industry release databases.",
       "By 2027, if peer-reviewed benchmarks show multi-agent systems fail to beat strong single-agent baselines by at least 10% on published chip-design or biology/health tasks, the agent-society productivity claim is falsified; source: peer-reviewed benchmark papers and reproducible lab reports.",
       "By Nov. 9, 2027, if the Q3 2027 10-Q for Prime Intellect or a comparable disclosure shows fewer than 3 major enterprise or sovereign deployments of its frontier infrastructure, the broad-access adoption thesis is in trouble; source: 10-Q.",
-      "By 2026-12-31, if regulatory or incident reports record 25 or more harmful autonomy or misuse events in open/decentralized deployments without comparable evidence of benefit, the safer-and-more-free claim is undermined; source: regulatory filings and responsible-disclosure incident reports.",
       "By 2029, if audited governance records show persistent failures to maintain safety constraints across at least 5 sovereign agent ecosystems, the pluralism thesis fails; source: independent safety audits and enforcement records."
     ],
     "schema_version": 1,
@@ -80774,9 +80670,7 @@ const dashboardData = {
     "episode_evidence": "Jessy Huang: \"Everyone has that it's just reward hacking.\nBecause like, as I've runs on good hard slot, my handle is also kind of like an oxymoron there, like, good hard proof.\"\nJessy Huang: \"So once you have that reward, target, like people just kind of learn to game it.\nAnd, but this happens all the time, like every single, like, hype cycle, basically.\"\nJessy Huang: \"I think I expect this to be to happen to a lot more AI companies, because the United Economics are super tricky these days.\nIt's not like the SaaS era where AR is given, right? \"\nJessy Huang: \"Signal, mind share, traction, do not equal to PMF.\nLike, you can have all the hype right now.\nBut if you don't actually have, you know, economics that work that would sustain real PMF over a long horizon, then ultimately, you're buying into a short horizon asset.\"\nJessy Huang: \"That is, by far, the more important thing that they are like, oh, yeah, I was in this hot deal and it was marked up by Sequoia.\"",
     "falsification_tracks": [
       "By the next quarterly 10-Q, if comparable AI companies show no >20% post-fundraise decline from ARR or recurring cash-flow peaks, the pulled-forward revenue thesis weakens.",
-      "By the next earnings cycle, if named AI companies report gross margin deterioration of less than 10 percentage points after usage expansion in the 10-Q, the unit-economics warning loses force.",
-      "By Dec. 31, 2026, if product disclosures and customer case studies from sources such as company blogs or benchmark reports do not show multi-step agent task success below 70% at horizons above 100 steps, the production-bottleneck thesis is weakened.",
-      "By Dec. 31, 2026, if SEC filings or proxy statements show founder removal or major reorganizations in fewer than 1 in 5 comparable high-agency startup cases, the power-dynamics risk thesis is weakened."
+      "By the next earnings cycle, if named AI companies report gross margin deterioration of less than 10 percentage points after usage expansion in the 10-Q, the unit-economics warning loses force."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -81216,8 +81110,6 @@ const dashboardData = {
     "episode_evidence": "Andrew West: And the rating is important as it relates to what pocket of capital can purchase that debt.\nAndrew West: With the supply and demand dynamics today, even if those SLAs are being violated, the demand for the GPUs is so voracious that the counterparty is not exiting the contract on the basis of not living up to the standards of the SLA.\nAndrew West: This is debt that amortizes fully typically within the contract period. So we're talking five years to full pay down about a three to half year weighted average life.\nAndrew West: So the credit risk up here again is equity of all those different clusters which is to say effectively the residual value of GPUs.\nAndrew West: We found interesting is the convertible market when they price these converts they typically cap the volatility component of the equity option to 60 percent and as I mentioned the equity volatility that you see in the options market or the equity itself has been north of 100 percent.",
     "falsification_tracks": [
       "By 2027-12-31, chipmaker-backed AI financing must still account for at least 1 material new transaction per quarter in PitchBook deal data; if that count falls below 4 deals in the year, the support-expansion thesis weakens.",
-      "By 2026-12-31, representative AI infrastructure CDS spreads published by Bloomberg must not remain more than 30% wider than comparable rating-bucket bonds; if they do, the claim that widening is mostly transitory uncertainty is less credible.",
-      "By 2026-12-31, audited or filed disclosures in the relevant 10-Q / 10-K for a sampled AI infrastructure borrower should show cumulative losses below 5% of original principal on fully amortizing GPU-backed loans; if losses exceed 5%, the residual-value underwriting thesis is challenged.",
       "By 2027-03-31, at least one named neocloud or AI data-center operator should not show more than 10% of major contract renewals turning into termination or renegotiation in public filings or an 8-K; if the share is higher, SLA/demand resilience is weaker than claimed.",
       "By 2030-12-31, B-minus and below plus software debt maturities tracked in the Moody's default report should not produce default rates above 8% for the period; if defaults clear that level, the 'SaaSpocalypse' caution is validated rather than rejected."
     ],
@@ -81387,7 +81279,6 @@ const dashboardData = {
     "updated_at": "2026-12-16 19:47:52",
     "episode_evidence": "Andy Jassy: if you will get the first three years of this generative AI wave in just AWS AI revenue, just AI revenue, is over $25 billion in annual revenue run rate.\nAndy Jassy: We think the AWS business in the next 10 to 20 years is going to end up being over a trillion dollars in annual revenue, which is, you know, we haven't had a trillion-dollar revenue business in the history of business.\nAndy Jassy: If you look at our inference service and bedrock at 80% of the fortune thousand use, bedrock in a meaningful way, there are some companies.\nAndy Jassy: our average data center consumes 13,000 gallons of water a day versus 5 million gallons a day.\nAndy Jassy: Really just concerning is the cyber risk. That risk is not a theoretical risk.",
     "falsification_tracks": [
-      "By Q4 2026, AWS segment commentary in Amazon earnings materials does not show a sustained AI revenue run rate above $25 billion annualized; source: Amazon 10-Q and earnings release.",
       "By 2027, Bedrock is not independently corroborated as meaningfully used by 80% of the Fortune 100; source: AWS customer disclosures and third-party enterprise surveys.",
       "By 2027, AWS capex does not scale materially above the stated $20 billion level while power constraints are cited as a binding bottleneck; source: Amazon 10-K and earnings calls.",
       "By Nov 2028, Amazon does not show measurable cost inflation or relocation pressure tied to NYC delivery regulation, with no change of at least 1,000 delivery jobs or equivalent operating shift; source: NYC regulatory filings and Amazon public disclosures.",
@@ -81596,8 +81487,7 @@ const dashboardData = {
     "falsification_tracks": [
       "By 2036, if autonomous features account for less than 50% of new car sales, the autonomy claim fails; source: IEA or NHTSA annual vehicle deployment data.",
       "By 2036, if defense startups still represent under 10% of U.S. defense procurement dollars rather than the cited 30% to 50% range, the defense-share thesis fails; source: U.S. DoD budget documents.",
-      "By Dec. 31, 2027, if realized venture profits are not concentrated in at least 70 out of 100 companies in a comparable dataset, the power-law claim weakens; source: PitchBook or Preqin realized-return study.",
-      "By Dec. 31, 2026, if Databricks, Stripe, OpenAI, SpaceX, or Anthropic do not collectively account for at least 4% of a representative large LP venture NAV in a disclosed portfolio, the quasi-public exposure framing loses support; source: LP portfolio disclosure or fund annual report."
+      "By Dec. 31, 2027, if realized venture profits are not concentrated in at least 70 out of 100 companies in a comparable dataset, the power-law claim weakens; source: PitchBook or Preqin realized-return study."
     ],
     "schema_version": 1,
     "model_used": "gpt-5.4-mini",
@@ -81822,7 +81712,6 @@ const dashboardData = {
     "episode_evidence": "Mike Cannon-Brookes: \"These dark factories are just magically gonna build technology by themselves, which I think is a total bullshit idea that everyone will learn has gone really badly.\"\nMike Cannon-Brookes: \"We shipped, what we call our agentic multiplayer protocol or AMP, which is, a mouthful of saying, \\\"We believe differently,\\\" and we've shipped a set of features that are different about how humans and agents are going to collaborate, and that it's a multiplayer problem, and that it exists in human-centric surfaces.\"\nMike Cannon-Brookes: \"We're seeing twenty, thirty, north of forty percent in some cases, token savings on an equivalent task with and without the Teamwork Graph.\"\nMike Cannon-Brookes: \"So what it does fundamentally is it takes pull requests and code, it turns them into programmable assets for a new creation with all of our creative teams working on the output.\"\nMike Cannon-Brookes: \"As you would expect, spend is actually going down. So people are getting, as you said, more efficient. Less token maxing.\"",
     "falsification_tracks": [
       "By the Q2 2027 earnings call, Teamwork Graph fails to show at least a 20% token-cost reduction on equivalent tasks versus a comparable retrieval setup, as reported in Atlassian product/benchmark materials.",
-      "By December 31, 2026, Atlassian\u2019s AI SDLC Index shows code survivorship back within 2 percentage points of the pre-October baseline, per the company\u2019s own index release.",
       "By the next 2 DX/AI SDLC Index releases after this episode, spend per engineer or per equivalent task is not down by at least 10%, according to Atlassian\u2019s AI SDLC Index.",
       "By Q2 2027, auto-merge or low-review workflows tied to the No AI Slop approach do not reduce defect rate by at least 15%, per Atlassian internal quality metrics disclosed in company materials or conference commentary.",
       "By the next annual reporting cycle, Atlassian does not show any material increase in platform adoption tied to AI collaboration features, with Fortune 500 platform penetration remaining below 85%, per Atlassian shareholder materials."
@@ -81936,10 +81825,8 @@ const dashboardData = {
     "updated_at": "2026-12-21 18:29:18",
     "episode_evidence": "Jared Friedman: We've blown past four million lines of code. Yeah. So we wrote way more code in the last nine months than we wrote in the first twenty years.\nJared Friedman: Probably the beginning of this year. Okay. It's around the same-- It's basically around the time that this graph like takes off and goes- Yeah... exponential, right?\nJared Friedman: It was Christmas break of 2025 was, was the moment when Claude Code got, like, insanely good at software engineering.\nJared Friedman: The way that we track it is we look at the percentage of the latest batch that is using the tool as their primary way for getting that work done.\nJared Friedman: One of the areas that is relatively new for us but that we've been pushing hard on in the last few months we haven't really talked about this much is, um, open source models, post-training, fine-tuning, and running our own inference.",
     "falsification_tracks": [
-      "By Dec. 31, 2026, YC internal repo statistics and engineering reporting must still show a cumulative increase above 4,000,000 lines of code since the start of 2026; if growth stalls below that level, the AI-driven productivity thesis is weakened. Source: YC internal engineering reporting.",
       "By the end of Summer 2026 batch reporting, at least 10% of YC companies must show $2 million or more in ARR within the three-month batch window; if the share is below 10%, the accelerated batch-growth claim is not holding. Source: YC batch company metrics.",
       "By Q2 2027, benchmark and product-eval data for open-model post-training must show sustained gains of at least 5% versus prompting-only baselines on target tasks; if not, the post-training renaissance thesis fails. Source: model benchmark reports and task-specific evals.",
-      "By Dec. 31, 2026, the YC Together AI GPU cluster must demonstrate a measurable allocation improvement of at least 20% versus pre-cluster access for participating startups; if not, the compute-bottleneck mitigation claim is wrong. Source: cluster utilization dashboards.",
       "By Dec. 31, 2029, StarCloud must have verified in-orbit telemetry showing test GPUs sustaining operation for at least 30 days with no critical radiation or power failures; if not, the space data-center feasibility claim is falsified. Source: technical mission reports and in-orbit telemetry."
     ],
     "schema_version": 1,
@@ -82754,7 +82641,7 @@ const dashboardData = {
 ],
   podcastGuests: [
   {
-    "id": 146383,
+    "id": 146491,
     "name": "Dr. Jay Rao",
     "slug": "dr-jay-rao",
     "bio": null,
@@ -82766,7 +82653,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146384,
+    "id": 146492,
     "name": "Ronnie Chatterji",
     "slug": "ronnie-chatterji",
     "bio": null,
@@ -82778,7 +82665,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146385,
+    "id": 146493,
     "name": "Martin Casado",
     "slug": "martin-casado",
     "bio": null,
@@ -82790,7 +82677,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146386,
+    "id": 146494,
     "name": "Marc Lipschultz",
     "slug": "marc-lipschultz",
     "bio": null,
@@ -82802,7 +82689,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146387,
+    "id": 146495,
     "name": "Brian Borton",
     "slug": "brian-borton",
     "bio": null,
@@ -82814,7 +82701,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146388,
+    "id": 146496,
     "name": "Michael Howell",
     "slug": "michael-howell",
     "bio": null,
@@ -82826,7 +82713,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146389,
+    "id": 146497,
     "name": "Alan Waxman",
     "slug": "alan-waxman",
     "bio": null,
@@ -82838,7 +82725,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146390,
+    "id": 146498,
     "name": "Prime Intellect",
     "slug": "prime-intellect",
     "bio": null,
@@ -82850,7 +82737,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146391,
+    "id": 146499,
     "name": "George Robertson",
     "slug": "george-robertson",
     "bio": null,
@@ -82862,7 +82749,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146392,
+    "id": 146500,
     "name": "Nicole Fitzgerald",
     "slug": "nicole-fitzgerald",
     "bio": null,
@@ -82874,7 +82761,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146393,
+    "id": 146501,
     "name": "Jeffrey Katzenberg",
     "slug": "jeffrey-katzenberg",
     "bio": null,
@@ -82886,7 +82773,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146394,
+    "id": 146502,
     "name": "Sam Altman",
     "slug": "sam-altman",
     "bio": null,
@@ -82898,7 +82785,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146395,
+    "id": 146503,
     "name": "Michael Dell",
     "slug": "michael-dell",
     "bio": null,
@@ -82910,7 +82797,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146396,
+    "id": 146504,
     "name": "Claire Brown",
     "slug": "claire-brown",
     "bio": null,
@@ -82922,7 +82809,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146397,
+    "id": 146505,
     "name": "Andrey Fradkin",
     "slug": "andrey-fradkin",
     "bio": null,
@@ -82934,7 +82821,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146398,
+    "id": 146506,
     "name": "Ray Dalio (2019)",
     "slug": "ray-dalio-2019",
     "bio": null,
@@ -82946,7 +82833,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146399,
+    "id": 146507,
     "name": "Jennifer Bailey (2024)",
     "slug": "jennifer-bailey-2024",
     "bio": null,
@@ -82958,7 +82845,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146400,
+    "id": 146508,
     "name": "OpenAI Life Sciences",
     "slug": "openai-life-sciences",
     "bio": null,
@@ -82970,7 +82857,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146401,
+    "id": 146509,
     "name": "Gavin Baker",
     "slug": "gavin-baker",
     "bio": null,
@@ -82982,7 +82869,7 @@ const dashboardData = {
     "appearance_count": 1
   },
   {
-    "id": 146402,
+    "id": 146510,
     "name": "Carson Block",
     "slug": "carson-block",
     "bio": "Carson Block is the founder of Muddy Waters Research, a short seller known for exposing accounting frauds in global equities.",
@@ -85863,7 +85750,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-12",
     "mention_score": 1,
-    "mention_score_decayed": 0.66,
+    "mention_score_decayed": 0.64,
     "last_main_idea": "George Robertson\u2019s central claim is that AI financing has masked a recession, but the unwind of that \u201cprivate sector QE\u201d will trigger credit stress, bankruptcy risk, and a sharp move in long-duration (prices move more when rates change) Treasuries.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-12 \u2022 George Robertson: AI Bankruptcies Risk Depression & a Bond Surge | Liability Bubble & Private Sector QE Unwind",
     "last_proof_snippet": "By far, my most requested guest for monetary matters is George Robinson, one of the most brilliant and inscrutable macro voices on X.",
@@ -86441,7 +86328,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-12-05",
     "mention_score": 1,
-    "mention_score_decayed": 0.56,
+    "mention_score_decayed": 0.55,
     "last_main_idea": "Carmen Li says Silicon Data's global normalized GPU price numbers did not really change, even though Southeast Asia headlines focused on a regional discount.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-12-05 \u2022 GPU Prices Continue To Rise, Despite Headwinds From Southeast Asia: The Real Data, with Carmen Li of Silicon Data",
     "last_proof_snippet": "This episode is brought you by Sarmaya Partners, who manages the Return to Tangible's ETF, lens, ticker, L-E-N-S, the Sarmaya Thematix ETF, built for a return to tangibles. Learn more at Sarmayaetf.",
@@ -89230,65 +89117,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 267,
-    "name": "Bill Gurley",
-    "slug": "bill-gurley",
-    "bio": "Bill Gurley is a prominent venture capitalist and expert in market analysis, known for his insights on market dynamics and economic trends. With over 25 years of experience, he has backed significant companies like Uber and Zillow, making him a respected figure in the investment community. Gurley combines his operational experience with analytical expertise to provide valuable perspectives on the evolving landscape of technology and finance.",
-    "known_for": "Bill Gurley is recognized for his deep understanding of market dynamics and his role as an early investor in transformative tech companies.",
-    "net_worth_usd": null,
-    "net_worth_source": "",
-    "net_worth_updated_at": null,
-    "voice_tone": "Assertive and analytical.",
-    "voice_style": "Direct and critical, emphasizing the need for accountability.",
-    "voice_delivery_notes": "Pacing is steady with emphasis on key points.",
-    "voice_profile_updated_at": "2026-09-19 10:24:33",
-    "last_seen": "2026-09-19 10:24:33",
-    "last_episode_title": "Bill Gurley: Searching for Feynman",
-    "last_podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
-    "last_episode_date": "2026-09-19",
-    "mention_score": 3,
-    "mention_score_decayed": 0.28,
-    "last_main_idea": "Gurley argues catastrophic failures such as the COVID-19 response need independent investigations and a structured review framework (CAPA) so accountability improves.",
-    "last_proof_cite": "All-In with Chamath, Jason, Sacks & Friedberg \u2022 2026-09-19 \u2022 Bill Gurley: Searching for Feynman",
-    "last_proof_snippet": "",
-    "supporting_takeaway": "Push for independent investigations in public health crises to ensure transparency.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": "2026-09-19T05:24:40.074414",
-    "pundit_profile": {
-      "source": "llm",
-      "source_model": "openai:gpt-4o-mini",
-      "source_url": "",
-      "page_title": "Bill Gurley",
-      "fetched_at": "2026-09-19T10:24:40.073896+00:00",
-      "cliff_notes": "Bill Gurley has established himself as a leading voice in venture capital and market analysis. His career spans over two decades, during which he has navigated various economic cycles and contributed to the success of numerous startups. Gurley's investment philosophy emphasizes the importance of understanding market dynamics and the potential for innovation to drive economic growth. His insights have been influential in shaping discussions around regulatory issues and the future of technology. As an operator and investor, he brings a unique perspective that combines practical experience with theoretical knowledge, making him a sought-after commentator in the tech and finance sectors.",
-      "derived": {},
-      "infobox": {},
-      "lead_paragraphs": [
-        "Bill Gurley has established himself as a leading voice in venture capital and market analysis. His career spans over two decades, during which he has navigated various economic cycles and contributed to the success of numerous startups. Gurley's investment philosophy emphasizes the importance of understanding market dynamics and the potential for innovation to drive economic growth.",
-        "His insights have been influential in shaping discussions around regulatory issues and the future of technology. As an operator and investor, he brings a unique perspective that combines practical experience with theoretical knowledge, making him a sought-after commentator in the tech and finance sectors."
-      ],
-      "sections": [
-        {
-          "heading": "Market Dynamics",
-          "body": "Gurley discusses the intricacies of market behavior, emphasizing the importance of understanding economic trends for successful investment strategies."
-        },
-        {
-          "heading": "Regulatory Capture",
-          "body": "He has spoken extensively on the topic of regulatory capture, highlighting its implications for innovation and market competition."
-        },
-        {
-          "heading": "Investment Philosophy",
-          "body": "Gurley's investment approach focuses on identifying transformative technologies and understanding their potential impact on industries."
-        },
-        {
-          "heading": "Tech and Finance Intersection",
-          "body": "He explores the convergence of technology and finance, analyzing how advancements in tech are reshaping traditional financial models."
-        }
-      ]
-    },
-    "net_worth": null
-  },
-  {
     "id": 622,
     "name": "Andy Constan",
     "slug": "andy-constan",
@@ -89424,6 +89252,65 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
+    "id": 267,
+    "name": "Bill Gurley",
+    "slug": "bill-gurley",
+    "bio": "Bill Gurley is a prominent venture capitalist and expert in market analysis, known for his insights on market dynamics and economic trends. With over 25 years of experience, he has backed significant companies like Uber and Zillow, making him a respected figure in the investment community. Gurley combines his operational experience with analytical expertise to provide valuable perspectives on the evolving landscape of technology and finance.",
+    "known_for": "Bill Gurley is recognized for his deep understanding of market dynamics and his role as an early investor in transformative tech companies.",
+    "net_worth_usd": null,
+    "net_worth_source": "",
+    "net_worth_updated_at": null,
+    "voice_tone": "Assertive and analytical.",
+    "voice_style": "Direct and critical, emphasizing the need for accountability.",
+    "voice_delivery_notes": "Pacing is steady with emphasis on key points.",
+    "voice_profile_updated_at": "2026-09-19 10:24:33",
+    "last_seen": "2026-09-19 10:24:33",
+    "last_episode_title": "Bill Gurley: Searching for Feynman",
+    "last_podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
+    "last_episode_date": "2026-09-19",
+    "mention_score": 3,
+    "mention_score_decayed": 0.27,
+    "last_main_idea": "Gurley argues catastrophic failures such as the COVID-19 response need independent investigations and a structured review framework (CAPA) so accountability improves.",
+    "last_proof_cite": "All-In with Chamath, Jason, Sacks & Friedberg \u2022 2026-09-19 \u2022 Bill Gurley: Searching for Feynman",
+    "last_proof_snippet": "",
+    "supporting_takeaway": "Push for independent investigations in public health crises to ensure transparency.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": "2026-09-19T05:24:40.074414",
+    "pundit_profile": {
+      "source": "llm",
+      "source_model": "openai:gpt-4o-mini",
+      "source_url": "",
+      "page_title": "Bill Gurley",
+      "fetched_at": "2026-09-19T10:24:40.073896+00:00",
+      "cliff_notes": "Bill Gurley has established himself as a leading voice in venture capital and market analysis. His career spans over two decades, during which he has navigated various economic cycles and contributed to the success of numerous startups. Gurley's investment philosophy emphasizes the importance of understanding market dynamics and the potential for innovation to drive economic growth. His insights have been influential in shaping discussions around regulatory issues and the future of technology. As an operator and investor, he brings a unique perspective that combines practical experience with theoretical knowledge, making him a sought-after commentator in the tech and finance sectors.",
+      "derived": {},
+      "infobox": {},
+      "lead_paragraphs": [
+        "Bill Gurley has established himself as a leading voice in venture capital and market analysis. His career spans over two decades, during which he has navigated various economic cycles and contributed to the success of numerous startups. Gurley's investment philosophy emphasizes the importance of understanding market dynamics and the potential for innovation to drive economic growth.",
+        "His insights have been influential in shaping discussions around regulatory issues and the future of technology. As an operator and investor, he brings a unique perspective that combines practical experience with theoretical knowledge, making him a sought-after commentator in the tech and finance sectors."
+      ],
+      "sections": [
+        {
+          "heading": "Market Dynamics",
+          "body": "Gurley discusses the intricacies of market behavior, emphasizing the importance of understanding economic trends for successful investment strategies."
+        },
+        {
+          "heading": "Regulatory Capture",
+          "body": "He has spoken extensively on the topic of regulatory capture, highlighting its implications for innovation and market competition."
+        },
+        {
+          "heading": "Investment Philosophy",
+          "body": "Gurley's investment approach focuses on identifying transformative technologies and understanding their potential impact on industries."
+        },
+        {
+          "heading": "Tech and Finance Intersection",
+          "body": "He explores the convergence of technology and finance, analyzing how advancements in tech are reshaping traditional financial models."
+        }
+      ]
+    },
+    "net_worth": null
+  },
+  {
     "id": 613,
     "name": "Zach Lloyd",
     "slug": "zach-lloyd",
@@ -89441,7 +89328,7 @@ const dashboardData = {
     "last_podcast_name": "Latent Space: The AI Engineer Podcast",
     "last_episode_date": "2026-11-03",
     "mention_score": 1,
-    "mention_score_decayed": 0.27,
+    "mention_score_decayed": 0.26,
     "last_main_idea": "The episode's core claim is that observable, benchmarked \"software factory\" infrastructure can materially cut coding-agent cost per PR while preserving quality, especially for teams large enough to justify the orchestration layer.",
     "last_proof_cite": "Latent Space: The AI Engineer Podcast \u2022 2026-11-03 \u2022 \u26a1\ufe0f The 2026 Software Factory Standard \u2014 Zach Lloyd, Warp.dev",
     "last_proof_snippet": "Hey, it's me again. I have heard a lot of positive feedback about our episode intro. So I'm going to keep trying to do them as far as time allows. Today we're going to dive into warp with Zach Lloyd.",
@@ -90278,7 +90165,7 @@ const dashboardData = {
     "last_podcast_name": "Monetary Matters with Jack Farley",
     "last_episode_date": "2026-10-23",
     "mention_score": 1,
-    "mention_score_decayed": 0.21,
+    "mention_score_decayed": 0.2,
     "last_main_idea": "AI infrastructure valuations are unsustainable because depreciation and financing costs will overwhelm profits, with CoreWeave as the clearest near-term credit stress case.",
     "last_proof_cite": "Monetary Matters with Jack Farley \u2022 2026-10-23 \u2022 \"Coreweave's a Zero\" | George Noble on Why He's Short Neoclouds, Why AI is a Shale 2.0 Bubble Headed for Debt/Depreciation Brick Wall, and Why He's \"Coming For The Momentum Bros\"",
     "last_proof_snippet": "",
@@ -90505,33 +90392,6 @@ const dashboardData = {
     "pundit_profile": null
   },
   {
-    "id": 562,
-    "name": "Nikesh Arora",
-    "slug": "nikesh-arora",
-    "bio": "Chief executive and technology executive who discusses quantum computing timelines, AI model economics, cybersecurity, and SaaS consolidation.",
-    "known_for": null,
-    "net_worth_usd": null,
-    "net_worth_source": null,
-    "net_worth_updated_at": null,
-    "voice_tone": null,
-    "voice_style": null,
-    "voice_delivery_notes": null,
-    "voice_profile_updated_at": null,
-    "last_seen": "2026-10-22 10:32:33",
-    "last_episode_title": "Arvind Krishna & Nikesh Arora: Quantum Threat, Open vs Frontier AI, AI Cyber Warfare & SaaS Collapse",
-    "last_podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
-    "last_episode_date": "2026-10-21",
-    "mention_score": 1,
-    "mention_score_decayed": 0.2,
-    "last_main_idea": "Quantum-readiness tooling, open-weight inference stacks, and AI-security platforms are the clearest beneficiaries of Arora\u2019s claim that cryptography migration and enterprise model cost compression are already underway.",
-    "last_proof_cite": "All-In with Chamath, Jason, Sacks & Friedberg \u2022 2026-10-21 \u2022 Arvind Krishna & Nikesh Arora: Quantum Threat, Open vs Frontier AI, AI Cyber Warfare & SaaS Collapse",
-    "last_proof_snippet": "",
-    "supporting_takeaway": "Arora frames 2030 as a practical midpoint for when today\u2019s cryptography becomes breakable by sufficiently capable quantum computers.",
-    "grokipedia_url": null,
-    "grokipedia_fetched_at": null,
-    "pundit_profile": null
-  },
-  {
     "id": 183,
     "name": "Aaron Levie",
     "slug": "aaron-levy",
@@ -90590,6 +90450,33 @@ const dashboardData = {
       ]
     },
     "net_worth": null
+  },
+  {
+    "id": 562,
+    "name": "Nikesh Arora",
+    "slug": "nikesh-arora",
+    "bio": "Chief executive and technology executive who discusses quantum computing timelines, AI model economics, cybersecurity, and SaaS consolidation.",
+    "known_for": null,
+    "net_worth_usd": null,
+    "net_worth_source": null,
+    "net_worth_updated_at": null,
+    "voice_tone": null,
+    "voice_style": null,
+    "voice_delivery_notes": null,
+    "voice_profile_updated_at": null,
+    "last_seen": "2026-10-22 10:32:33",
+    "last_episode_title": "Arvind Krishna & Nikesh Arora: Quantum Threat, Open vs Frontier AI, AI Cyber Warfare & SaaS Collapse",
+    "last_podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
+    "last_episode_date": "2026-10-21",
+    "mention_score": 1,
+    "mention_score_decayed": 0.19,
+    "last_main_idea": "Quantum-readiness tooling, open-weight inference stacks, and AI-security platforms are the clearest beneficiaries of Arora\u2019s claim that cryptography migration and enterprise model cost compression are already underway.",
+    "last_proof_cite": "All-In with Chamath, Jason, Sacks & Friedberg \u2022 2026-10-21 \u2022 Arvind Krishna & Nikesh Arora: Quantum Threat, Open vs Frontier AI, AI Cyber Warfare & SaaS Collapse",
+    "last_proof_snippet": "",
+    "supporting_takeaway": "Arora frames 2030 as a practical midpoint for when today\u2019s cryptography becomes breakable by sufficiently capable quantum computers.",
+    "grokipedia_url": null,
+    "grokipedia_fetched_at": null,
+    "pundit_profile": null
   },
   {
     "id": 556,
@@ -92239,7 +92126,7 @@ const dashboardData = {
     "last_podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
     "last_episode_date": "2026-09-28",
     "mention_score": 1,
-    "mention_score_decayed": 0.12,
+    "mention_score_decayed": 0.11,
     "last_main_idea": "Daniel Ek argues Neko Health's $499 vertically integrated scans can shift healthcare from reactive to preventative by combining 53 blood markers, 6,000 skin images, clinician review, and longitudinal AI.",
     "last_proof_cite": "All-In with Chamath, Jason, Sacks & Friedberg \u2022 2026-09-28 \u2022 Daniel Ek: Life After Spotify, Broken Healthcare Incentives, Catching Disease Early & AI's Potential",
     "last_proof_snippet": "",
@@ -92299,7 +92186,7 @@ const dashboardData = {
     "last_podcast_name": "Moonshots with Peter Diamandis",
     "last_episode_date": "2026-09-28",
     "mention_score": 1,
-    "mention_score_decayed": 0.12,
+    "mention_score_decayed": 0.11,
     "last_main_idea": "Cathie Wood claims that AI will reduce drug development costs from $2.4 billion to $600-700 million, revolutionizing the pharmaceutical industry.",
     "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-09-28 \u2022 We Gave Away $2,000,000 To 5 AI Builders | MOONSHOTS Live",
     "last_proof_snippet": "We're about to award the build with Gemini Express. So what is that? You know, a lot of people are concerned about jobs.",
@@ -94845,7 +94732,7 @@ const dashboardData = {
     "last_podcast_name": "Moonshots with Peter Diamandis",
     "last_episode_date": "2026-08-27",
     "mention_score": 1,
-    "mention_score_decayed": 0.06,
+    "mention_score_decayed": 0.05,
     "last_main_idea": "Investment in AI and autonomous vehicle sectors should consider the shift towards more gradual AI integration and the potential for cost-effective Chinese AI models to disrupt the market.",
     "last_proof_cite": "Moonshots with Peter Diamandis \u2022 2026-08-27 \u2022 Sam Altman: Singularity Slow-Down, Emad Runs 18 Grokbots, Waymo Slashes Hardware 83% | EP #283",
     "last_proof_snippet": "Sam Altman went on video this week to tell the world that he was wrong about the impact of advancing AI. We've all been too ambitious on time on it's even with this incredible technology.",
