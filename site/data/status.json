@@ -1,5 +1,5 @@
 {
-  "last_pipeline_run": "2026-12-31T13:58:22.762199",
+  "last_pipeline_run": "2026-12-31T22:19:47.038516",
   "last_steps": {
     "podcasts_analyzed": 2,
     "overton_terms": 302,
@@ -17,8 +17,6 @@
     "daily_scores": 260,
     "overton_terms_total": 302,
     "latest_insights_total": 819,
-    "today_mentions": {
-      "podcast": 1
-    }
+    "today_mentions": {}
   }
 }
