@@ -187,15 +187,16 @@ def test_dec17_recap_exports_both_tables_without_raw_pipes():
     assert "<th>We are wrong if</th><th>Dated test</th><th>Weakens the thesis</th><th>Supports it</th>" in h
 
 
-def test_dec24_recap_is_latest_and_exports_tables_with_episode_links():
+def test_dec24_recap_exports_tables_with_episode_links():
     src = Path(__file__).resolve().parents[1] / "commentary" / "2026-12-24.md"
     if not src.exists():
         import pytest
         pytest.skip("commentary/2026-12-24.md not present")
-    d = ec.build(src.parent)
-    assert d["date"] == "2026-12-24"
-    assert "Crowding Out" in d["title"]
-    h = d["html"]
+    # Parse this file directly so a newer weekly recap does not shadow it.
+    post = ec.parse_post(src.read_text(encoding="utf-8"))
+    h = ec.render_markdown(ec.strip_signup_section(post["body"]))
+    assert post["date"] == "2026-12-24"
+    assert "Crowding Out" in post["title"]
     assert h.count('<div class="table-wrap"><table>') == 2
     assert "|---" not in h and "##" not in h
     assert "1000808056452" in h  # Howell Apple episode id
@@ -204,6 +205,31 @@ def test_dec24_recap_is_latest_and_exports_tables_with_episode_links():
     assert "Not investment advice. The author may hold positions in companies discussed." in h
     assert "Consistency check" not in h
     assert "Deeper look" not in h
+
+
+def test_dec31_recap_is_latest_and_exports_episode_links_without_tables():
+    src = Path(__file__).resolve().parents[1] / "commentary" / "2026-12-31.md"
+    if not src.exists():
+        import pytest
+        pytest.skip("commentary/2026-12-31.md not present")
+    d = ec.build(src.parent)
+    assert d["date"] == "2026-12-31"
+    assert "Inputs Are Getting Pricier" in d["title"]
+    assert d["author"] == "Ric Rations"
+    h = d["html"]
+    assert "<table>" not in h
+    assert "|---" not in h and "##" not in h
+    assert "1662-macrovoices-564-nat-bullard" in h
+    assert "1000809182331" in h  # Delangue All-In Apple episode id
+    assert "1000810191310" in h  # Parthasarathy Latent Space
+    assert "1000809962943" in h  # Paolini Monetary Matters
+    assert "1000809104168" in h  # Menon Monetary Matters (same URL as Dec 24)
+    assert "1000809551460" in h  # Balsam Latent Space
+    assert "1000809799260" in h  # Moonshots EP #324
+    assert "Not investment advice. The author may hold positions in companies discussed." in h
+    assert "Consistency check" not in h
+    assert "Deeper look" not in h
+    assert "Candidate research angles" in h
 
 
 def test_heading_directly_above_list_still_renders_as_heading():
