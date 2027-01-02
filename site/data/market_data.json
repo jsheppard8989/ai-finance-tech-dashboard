@@ -12,10 +12,10 @@
     "_source_url": "https://gpu-index.semianalysis.com/",
     "_api_url": "https://gpu-index.semianalysis.com/api/public-data",
     "_data_type": "api_index",
-    "last_fetched": "2027-01-01T15:39:22.896568",
+    "last_fetched": "2027-01-01T19:59:59.031966",
     "h100": {
-      "daily_date": "Jan 01, 2027",
-      "daily_date_iso": "2027-01-01",
+      "daily_date": "Jan 02, 2027",
+      "daily_date_iso": "2027-01-02",
       "composite_index": {
         "display": "$3.71",
         "type": "single",
@@ -47,23 +47,23 @@
         "Sep 2026"
       ],
       "daily_trend": {
-        "data_points": 1178,
+        "data_points": 1179,
         "latest_value": 3.71,
-        "latest_date": "Jan 01, 2027",
+        "latest_date": "Jan 02, 2027",
         "short_term": {
           "change_pct": 1.1,
-          "comparison_date": "Dec 25, 2026",
+          "comparison_date": "Dec 26, 2026",
           "comparison_value": 3.67,
           "days_back": 7
         },
         "long_term": {
-          "change_pct": 5.7,
-          "anchor_date": "Dec 02, 2026",
-          "anchor_value": 3.51,
+          "change_pct": 5.1,
+          "anchor_date": "Dec 03, 2026",
+          "anchor_value": 3.53,
           "days_back": 30
         },
         "change_pct": 1.1,
-        "comparison_date": "Dec 25, 2026"
+        "comparison_date": "Dec 26, 2026"
       },
       "contract_trend": {
         "data_points": 25,
@@ -114,24 +114,24 @@
       "period": "Dec 2026"
     },
     "b200": {
-      "daily_date": "Jan 01, 2027",
+      "daily_date": "Jan 02, 2027",
       "composite_index": {
-        "display": "$7.46",
+        "display": "$7.52",
         "type": "single",
-        "value": 7.46
+        "value": 7.52
       }
     },
     "a100": {
-      "daily_date": "Jan 01, 2027",
+      "daily_date": "Jan 02, 2027",
       "composite_index": {
-        "display": "$1.70",
+        "display": "$1.68",
         "type": "single",
-        "value": 1.7
+        "value": 1.68
       }
     },
     "spot_history": {
-      "start": "2026-07-03",
-      "end": "2027-01-01",
+      "start": "2026-07-04",
+      "end": "2027-01-02",
       "days": 183,
       "points": 183,
       "available_from": {
@@ -140,7 +140,6 @@
         "b200": "2025-06-08"
       },
       "dates": [
-        "2026-07-03",
         "2026-07-04",
         "2026-07-05",
         "2026-07-06",
@@ -322,10 +321,10 @@
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "a100": [
-        1.57,
         1.63,
         1.58,
         1.59,
@@ -507,10 +506,10 @@
         1.67,
         1.68,
         1.69,
-        1.7
+        1.7,
+        1.68
       ],
       "h100": [
-        3.09,
         3.17,
         3.09,
         3.09,
@@ -692,10 +691,10 @@
         3.7,
         3.71,
         3.71,
+        3.71,
         3.71
       ],
       "b200": [
-        4.73,
         4.78,
         4.8,
         4.81,
@@ -877,14 +876,15 @@
         6.98,
         7.31,
         7.42,
-        7.46
+        7.46,
+        7.52
       ]
     },
     "history_summary": {
       "oldest_period": "1H 2023",
       "newest_period": "Dec 2026",
-      "newest_daily": "Jan 01, 2027",
-      "total_daily_points": 1299,
+      "newest_daily": "Jan 02, 2027",
+      "total_daily_points": 1300,
       "total_contract_periods": 26,
       "recent_5": [
         {
@@ -924,7 +924,7 @@
     "as_of": "2026-12-07T18:37:43.368Z",
     "unit": "USD per GPU-hour",
     "methodology": "kalshi-ladder-median-50-v2+unsmoothed-v1",
-    "last_fetched": "2027-01-01T15:39:23.019028",
+    "last_fetched": "2027-01-01T19:59:59.391868",
     "b200": {
       "points": [
         {
@@ -1104,32 +1104,32 @@
     "explanation": "demand strong for H100, supply catching up on older ones.",
     "chips": {
       "b200": {
-        "spot": 7.46,
-        "spot_30d_pct": 12.7,
-        "spot_90d_pct": 24.7,
-        "forward_vs_spot_pct": -30.3,
-        "score": 2.4,
+        "spot": 7.52,
+        "spot_30d_pct": 12.9,
+        "spot_90d_pct": 24.1,
+        "forward_vs_spot_pct": -30.9,
+        "score": 2.0,
         "trend": "steady"
       },
       "h100": {
         "spot": 3.71,
-        "spot_30d_pct": 5.7,
+        "spot_30d_pct": 5.1,
         "spot_90d_pct": 12.4,
         "forward_vs_spot_pct": null,
-        "score": 9.1,
+        "score": 8.8,
         "trend": "rising"
       },
       "a100": {
-        "spot": 1.7,
-        "spot_30d_pct": 0.0,
-        "spot_90d_pct": -2.3,
-        "forward_vs_spot_pct": -38.8,
-        "score": -13.7,
+        "spot": 1.68,
+        "spot_30d_pct": -1.2,
+        "spot_90d_pct": -2.9,
+        "forward_vs_spot_pct": -38.1,
+        "score": -14.1,
         "trend": "dropping"
       }
     },
     "rule": "mean of spot 30d %, spot 90d % and forward avg vs today %; >+3% rising, <-3% dropping, else steady",
-    "as_of": "2027-01-01",
-    "generated_at": "2027-01-01T15:39:23"
+    "as_of": "2027-01-02",
+    "generated_at": "2027-01-01T19:59:59"
   }
 }
