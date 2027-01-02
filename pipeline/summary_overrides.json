@@ -4016,10 +4016,22 @@
       ]
     },
     {
+      "insight_id": 845,
       "podcast_episode_id": 835,
       "episode_title": "Bestie Awards",
       "podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
-      "_note": "Jan 2 2027: All-In Bestie Awards (Dec 31 2026, episode/summary 835; not yet on main). Quote ASR has raw 'Open AI' / 'andthropic'. Global name_replacements 'Open AI'→'OpenAI' deliberately skips quotes, so the phrase survives into podcast_summaries / archive / data.js / home_data.js and publish_guard blocks ('override fix undone: name_replacements Open AI'). Same class as insight 803 Dec 23 skydive pairs: write the needle against the raw pre-normalizer text because summaries[] runs before name_replacements/name_normalizer; also keep the OpenAI-already-normalized form for non-quote surfaces where the normalizer already fixed the company name but left 'andthropic'. Spelling/punctuation of the two names only. Scoped by podcast_episode_id 835 + Bestie Awards title (+ podcast_name metadata) so it cannot hit other cards (incl. Latent Space insight 835).",
+      "match_all_anchors": true,
+      "_note": "Jan 2 2027: All-In Bestie Awards (episode 835, insight 845). Quote ASR Open AI/andthropic (803 ordering: needle raw pre-normalizer text). Scout FAIL PR #1266: Mehrotra, El-Sayed, strip extraction leak, clean Cuba one-host line, Chamath not Sacks for Anthropic overtaking OpenAI, tempo/door captions, 10 acts->10x. match_all_anchors requires id AND title AND podcast_name.",
+      "relabel_quotes": [
+        [
+          "biggest surprise in business was Anthropic overtaking OpenAI",
+          "Chamath Palihapitiya"
+        ],
+        [
+          "biggest surprise in business was anthropic overtaking open AI",
+          "Chamath Palihapitiya"
+        ]
+      ],
       "replacements": [
         [
           "Open AI acquired users andthropic acquired budgets",
@@ -4028,6 +4040,117 @@
         [
           "OpenAI acquired users andthropic acquired budgets",
           "OpenAI acquired users, Anthropic acquired budgets"
+        ],
+        [
+          "Sanjay Murotra",
+          "Sanjay Mehrotra"
+        ],
+        [
+          "Abdul El-Sai(d)",
+          "Abdul El-Sayed"
+        ],
+        [
+          "The extraction says ",
+          ""
+        ],
+        [
+          "Two hosts, one host, and one host frame the Cuba action as an uncertain opening salvo, with the episode\u2019s narration saying",
+          "The hosts treat the Cuba action as an uncertain opening salvo; the episode\u2019s narration says"
+        ],
+        [
+          "Two hosts, one host, and one host frame the Cuba action as an uncertain opening salvo, with the episode's narration saying",
+          "The hosts treat the Cuba action as an uncertain opening salvo; the episode's narration says"
+        ],
+        [
+          "David Sacks says the biggest surprise in business was Anthropic overtaking OpenAI",
+          "Chamath Palihapitiya says the biggest surprise in business was Anthropic overtaking OpenAI"
+        ],
+        [
+          "David Sacks: The biggest surprise in business was anthropic overtaking open AI.",
+          "Chamath Palihapitiya: The biggest surprise in business was Anthropic overtaking OpenAI."
+        ],
+        [
+          "David Sacks: The biggest surprise in business was Anthropic overtaking OpenAI.",
+          "Chamath Palihapitiya: The biggest surprise in business was Anthropic overtaking OpenAI."
+        ],
+        [
+          "anthropic overtaking open AI",
+          "Anthropic overtaking OpenAI"
+        ],
+        [
+          "lose a tempo to anthropic, which then got off the door first. Got his IPO done.",
+          "lose the tempo to Anthropic, which then got out the door first, got this IPO done."
+        ],
+        [
+          "lose a tempo to Anthropic, which then got off the door first. Got his IPO done.",
+          "lose the tempo to Anthropic, which then got out the door first, got this IPO done."
+        ],
+        [
+          "10 acts",
+          "10x"
+        ]
+      ]
+    },
+    {
+      "insight_id": 840,
+      "podcast_episode_id": 830,
+      "episode_title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot",
+      "podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+      "match_all_anchors": true,
+      "_note": "Jan 2 2027 (Scout FAIL PR #1266): ILTB EP.507 / ep 830 / insight 840. Audio 44:18 at it / a penny; 43:29 late fees shouldn't exist. Drop truncated AI quote (completion non-idempotent under substring replace) and garbled max-bench evidence line.",
+      "drop_quotes": [
+        "what if AI doesn't generate"
+      ],
+      "replacements": [
+        [
+          "we've been added for 15 years",
+          "we've been at it for 15 years"
+        ],
+        [
+          "charged the penny",
+          "charged a penny"
+        ],
+        [
+          "late fees should exist",
+          "late fees shouldn't exist"
+        ],
+        [
+          "Max Levchin: \"I think as these questions no one thought to ask or no one had yet run into, become scarcer, it will fall to humans, at least for some long period of time to regenerate the supply of like, oh, I think that I thought of like, what if AI doesn't generate\"\n",
+          ""
+        ],
+        [
+          "Max Levchin: \"I think as these questions no one thought to ask or no one had yet run into, become scarcer, it will fall to humans, at least for some long period of time to regenerate the supply of like, oh, I think that I thought of like, what if AI doesn't generate\"",
+          ""
+        ],
+        [
+          "Max Levchin: \"I think the frontier models today on max bench 70 to 75 and what does that mean like contextualize that what remains so I value it models interacting with them\"\n",
+          ""
+        ],
+        [
+          "Max Levchin: \"I think the frontier models today on max bench 70 to 75 and what does that mean like contextualize that what remains so I value it models interacting with them\"",
+          ""
+        ]
+      ]
+    },
+    {
+      "insight_id": 846,
+      "podcast_episode_id": 837,
+      "episode_title": "MacroVoices #565 Vincent Deluard",
+      "podcast_name": "Macro Voices",
+      "match_all_anchors": true,
+      "_note": "Jan 2 2027 (Scout FAIL PR #1266): MacroVoices #565 / ep 837 / insight 846. Audio 43:42 yen and the won; clip 13:03 in a generation; Gave quote restores middle sentence from Scout notes ('It contributed a lot of profits').",
+      "replacements": [
+        [
+          "yen and the one",
+          "yen and the won"
+        ],
+        [
+          "haven't seen in generation",
+          "haven't seen in a generation"
+        ],
+        [
+          "The AI capital spending boom was epic. It contributed for a few quarters roughly half of US GDP growth. It is now over.",
+          "The AI capital spending boom was epic. It contributed for a few quarters roughly half of US GDP growth. It contributed a lot of profits. It is now over."
         ]
       ]
     }
