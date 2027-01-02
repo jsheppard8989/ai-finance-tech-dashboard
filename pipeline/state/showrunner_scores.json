@@ -14,9 +14,9 @@
     "applies_to": "every show except Moonshots and any episode featuring Lyn Alden, which are never blocked (Jared, 2026-12-17 1:10 PM CT)",
     "score_source": "score, insight_marks, publish, publish_block_reason and top_pick use Red Team 2.0's score and marks when present, else Ditka's (gate_score_source). total_score and ditka_score are Ditka's score."
   },
-  "exported_at": "2026-12-30T21:29:41-06:00",
+  "exported_at": "2027-01-01T21:29:35-06:00",
   "source": "/workspace/cos/showrunner/ledger.db",
-  "episode_count": 247,
+  "episode_count": 253,
   "episodes": [
     {
       "guid": "017e25c6-d8aa-11f1-8784-4f489f5233d2",
@@ -927,16 +927,19 @@
       "insight_mark_count": 2,
       "publish": true,
       "publish_block_reason": null,
-      "top_pick": false,
+      "top_pick": true,
       "week_ct": "2026-12-21",
       "replay_status": "clear",
       "ditka_score": 61.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 61.0,
+      "redteam_score": 71.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 10.0,
+      "score": 71.0,
       "ditka_insight_marks": [
         "original_data",
         "practitioner_firsthand"
@@ -964,12 +967,15 @@
       "week_ct": "2026-12-21",
       "replay_status": "clear",
       "ditka_score": 57.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 57.0,
+      "redteam_score": 55.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -2.0,
+      "score": 55.0,
       "ditka_insight_marks": [
         "original_data",
         "practitioner_firsthand"
@@ -992,18 +998,22 @@
         "changed_or_contrarian_view"
       ],
       "insight_mark_count": 3,
-      "publish": false,
-      "publish_block_reason": "show_cap",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-28",
       "replay_status": "clear",
       "ditka_score": 52.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 52.0,
+      "redteam_score": 59.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 7.0,
+      "score": 59.0,
       "ditka_insight_marks": [
         "original_data",
         "practitioner_firsthand",
@@ -1023,29 +1033,61 @@
       "is_replay": false,
       "insight_marks": [
         "original_data",
-        "practitioner_firsthand",
-        "dated_testable_claim",
-        "changed_or_contrarian_view"
+        "practitioner_firsthand"
       ],
-      "insight_mark_count": 4,
+      "insight_mark_count": 2,
       "publish": true,
       "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-28",
       "replay_status": "clear",
       "ditka_score": 61.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 61.0,
+      "redteam_score": 63.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 2.0,
+      "score": 63.0,
       "ditka_insight_marks": [
         "original_data",
         "practitioner_firsthand",
         "dated_testable_claim",
         "changed_or_contrarian_view"
       ]
+    },
+    {
+      "guid": "01a2ce05-ad66-7654-ad6a-6dc07f7b4612",
+      "url": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2ce05-ad66-75b9-b1f7-30f7b7935193/01a2ce83-694b-7001-baa9-6ed2652ac275.mp3",
+      "feed_name": "Latent Space: The AI Engineer Podcast",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "published_at": "2026-12-31T21:37:40+00:00",
+      "total_score": 30.0,
+      "decision": "DEFER",
+      "published_summary_id": null,
+      "run_date": "2026-12-31_evening",
+      "is_replay": false,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": false,
+      "publish_block_reason": "score_lt_50",
+      "top_pick": false,
+      "week_ct": "2026-12-28",
+      "replay_status": "clear",
+      "ditka_score": 30.0,
+      "redteam_score": 36.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 6.0,
+      "score": 36.0,
+      "ditka_insight_marks": []
     },
     {
       "guid": "0211081a-5243-4c18-ac57-e7ece5cac75d",
@@ -1311,23 +1353,27 @@
       "run_date": "2026-12-29_midday",
       "is_replay": false,
       "insight_marks": [
-        "original_data",
         "practitioner_firsthand",
-        "dated_testable_claim"
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
       ],
       "insight_mark_count": 3,
-      "publish": true,
-      "publish_block_reason": null,
+      "publish": false,
+      "publish_block_reason": "show_cap",
       "top_pick": false,
       "week_ct": "2026-12-28",
       "replay_status": "clear",
       "ditka_score": 64.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 64.0,
+      "redteam_score": 70.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 6.0,
+      "score": 70.0,
       "ditka_insight_marks": [
         "original_data",
         "practitioner_firsthand",
@@ -1500,20 +1546,24 @@
       "published_summary_id": null,
       "run_date": "2026-12-25_midday",
       "is_replay": true,
-      "insight_marks": [],
-      "insight_mark_count": 0,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
       "publish": false,
       "publish_block_reason": "replay",
       "top_pick": false,
       "week_ct": "2026-12-21",
       "replay_status": "replay",
       "ditka_score": 9.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 9.0,
+      "redteam_score": 37.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 28.0,
+      "score": 37.0,
       "ditka_insight_marks": []
     },
     {
@@ -1774,7 +1824,7 @@
       "run_date": "2026-12-28_midday",
       "is_replay": false,
       "insight_marks": [
-        "dated_testable_claim"
+        "changed_or_contrarian_view"
       ],
       "insight_mark_count": 1,
       "publish": true,
@@ -1783,12 +1833,14 @@
       "week_ct": "2026-12-28",
       "replay_status": "clear",
       "ditka_score": 23.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 23.0,
+      "redteam_score": 44.0,
+      "redteam_insight_marks": [
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 21.0,
+      "score": 44.0,
       "ditka_insight_marks": [
         "dated_testable_claim"
       ]
@@ -2696,6 +2748,37 @@
       "ditka_insight_marks": []
     },
     {
+      "guid": "486c8c67-e811-4c8e-913e-9ca9c60fb337",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/cfbf2968-b9b1-4dc5-b715-48925e2e9d9a/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=cfbf2968-b9b1-4dc5-b715-48925e2e9d9a&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "REPLAY: Why We Should Be Optimistic About the Future [Jan, 2020]",
+      "published_at": "2027-01-01T23:04:09+00:00",
+      "total_score": 18.0,
+      "decision": "SKIP",
+      "published_summary_id": null,
+      "run_date": "2027-01-01_evening",
+      "is_replay": true,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": false,
+      "publish_block_reason": "replay",
+      "top_pick": false,
+      "week_ct": "2026-12-28",
+      "replay_status": "replay",
+      "ditka_score": 18.0,
+      "redteam_score": null,
+      "redteam_insight_marks": null,
+      "redteam_scored_at": null,
+      "gate_score_source": "ditka",
+      "score_delta": null,
+      "score": 18.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand"
+      ]
+    },
+    {
       "guid": "494794a3-ab09-4894-850a-f7a611705be6",
       "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/9604bbcf-7c71-4ab5-8e4a-ed92628d1101/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=9604bbcf-7c71-4ab5-8e4a-ed92628d1101&feed=JGE3yC0V",
       "feed_name": "The a16z Show",
@@ -2706,20 +2789,24 @@
       "published_summary_id": null,
       "run_date": "2026-12-28_midday",
       "is_replay": true,
-      "insight_marks": [],
-      "insight_mark_count": 0,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
       "publish": false,
       "publish_block_reason": "replay",
       "top_pick": false,
       "week_ct": "2026-12-28",
       "replay_status": "replay",
       "ditka_score": 23.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 23.0,
+      "redteam_score": 37.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 14.0,
+      "score": 37.0,
       "ditka_insight_marks": []
     },
     {
@@ -3638,6 +3725,45 @@
       ]
     },
     {
+      "guid": "67059c28-0553-11f2-b2a7-3bc3fd9d754d",
+      "url": "https://traffic.megaphone.fm/EWWMN1644458641.mp3",
+      "feed_name": "Monetary Matters with Jack Farley",
+      "title": "Laks Ganapathi on Private Credit Redemption Queue, Cliffwater, and BCRED",
+      "published_at": "2026-12-31T19:50:00+00:00",
+      "total_score": 79.0,
+      "decision": "PROCESS",
+      "published_summary_id": null,
+      "run_date": "2026-12-31_evening",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "insight_mark_count": 3,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "week_ct": "2026-12-28",
+      "replay_status": "clear",
+      "ditka_score": 79.0,
+      "redteam_score": 75.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": -4.0,
+      "score": 75.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ]
+    },
+    {
       "guid": "685a511e-d6cc-11f1-a197-6f0c9e6c0a95",
       "url": "https://traffic.megaphone.fm/EWWMN1611172823.mp3",
       "feed_name": "Monetary Matters with Jack Farley",
@@ -4402,22 +4528,29 @@
       "run_date": "2026-12-27_evening",
       "is_replay": false,
       "insight_marks": [
+        "original_data",
         "practitioner_firsthand",
+        "dated_testable_claim",
         "changed_or_contrarian_view"
       ],
-      "insight_mark_count": 2,
+      "insight_mark_count": 4,
       "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish_block_reason": "show_cap",
       "top_pick": false,
       "week_ct": "2026-12-21",
       "replay_status": "clear",
       "ditka_score": 45.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 45.0,
+      "redteam_score": 58.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 13.0,
+      "score": 58.0,
       "ditka_insight_marks": [
         "practitioner_firsthand",
         "changed_or_contrarian_view"
@@ -4538,6 +4671,37 @@
       "ditka_insight_marks": [
         "practitioner_firsthand"
       ]
+    },
+    {
+      "guid": "8caaaa3f-fbed-4d07-b85e-63b15b7f5fba",
+      "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/62cd02b9-0224-49ed-a6ca-aa37b448adb2/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=62cd02b9-0224-49ed-a6ca-aa37b448adb2&feed=JGE3yC0V",
+      "feed_name": "The a16z Show",
+      "title": "REPLAY: Making Culture, Making Influence: Dapper Dan [2019]",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "total_score": 14.0,
+      "decision": "SKIP",
+      "published_summary_id": null,
+      "run_date": "2026-12-31_midday",
+      "is_replay": true,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
+      "publish": false,
+      "publish_block_reason": "replay",
+      "top_pick": false,
+      "week_ct": "2026-12-28",
+      "replay_status": "replay",
+      "ditka_score": 14.0,
+      "redteam_score": 30.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 16.0,
+      "score": 30.0,
+      "ditka_insight_marks": []
     },
     {
       "guid": "8d7490d5-bfbf-4ee5-b1d8-a75c1c862e77",
@@ -5107,22 +5271,25 @@
       "run_date": "2026-12-29_midday",
       "is_replay": false,
       "insight_marks": [
-        "practitioner_firsthand",
-        "dated_testable_claim"
+        "original_data",
+        "practitioner_firsthand"
       ],
       "insight_mark_count": 2,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-28",
       "replay_status": "clear",
       "ditka_score": 38.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 38.0,
+      "redteam_score": 58.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 20.0,
+      "score": 58.0,
       "ditka_insight_marks": [
         "practitioner_firsthand",
         "dated_testable_claim"
@@ -5926,20 +6093,26 @@
       "published_summary_id": null,
       "run_date": "2026-12-30_evening",
       "is_replay": false,
-      "insight_marks": [],
-      "insight_mark_count": 0,
-      "publish": false,
-      "publish_block_reason": "score_lt_50",
+      "insight_marks": [
+        "original_data",
+        "dated_testable_claim"
+      ],
+      "insight_mark_count": 2,
+      "publish": true,
+      "publish_block_reason": null,
       "top_pick": false,
       "week_ct": "2026-12-28",
       "replay_status": "clear",
       "ditka_score": 34.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 34.0,
+      "redteam_score": 57.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "dated_testable_claim"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 23.0,
+      "score": 57.0,
       "ditka_insight_marks": []
     },
     {
@@ -6001,6 +6174,44 @@
       "ditka_insight_marks": []
     },
     {
+      "guid": "d09245ac-04f8-11f2-9da7-9b86645d284b",
+      "url": "https://traffic.megaphone.fm/EWWMN2626781750.mp3",
+      "feed_name": "Monetary Matters with Jack Farley",
+      "title": "Stocks Won’t Fall Until Unemployment Hits 5% (Here’s Why) | Harley Bassman",
+      "published_at": "2026-12-31T14:00:00+00:00",
+      "total_score": 68.0,
+      "decision": "LIGHT_SCREEN",
+      "published_summary_id": null,
+      "run_date": "2026-12-31_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "insight_mark_count": 3,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "week_ct": "2026-12-28",
+      "replay_status": "clear",
+      "ditka_score": 68.0,
+      "redteam_score": 72.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 4.0,
+      "score": 72.0,
+      "ditka_insight_marks": [
+        "original_data",
+        "practitioner_firsthand"
+      ]
+    },
+    {
       "guid": "d11eab0d-1d14-4dfa-9bbd-76e68e8d6741",
       "url": "https://mgln.ai/e/1344/afp-848985-injected.calisto.simplecastaudio.com/3f86df7b-51c6-4101-88a2-550dba782de8/episodes/517cea1e-8490-451b-b281-6a6e46982ecd/audio/128/default.mp3?aid=rss_feed&awCollectionId=3f86df7b-51c6-4101-88a2-550dba782de8&awEpisodeId=517cea1e-8490-451b-b281-6a6e46982ecd&feed=JGE3yC0V",
       "feed_name": "The a16z Show",
@@ -6011,20 +6222,24 @@
       "published_summary_id": null,
       "run_date": "2026-12-29_midday",
       "is_replay": true,
-      "insight_marks": [],
-      "insight_mark_count": 0,
+      "insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "insight_mark_count": 1,
       "publish": false,
       "publish_block_reason": "replay",
       "top_pick": false,
       "week_ct": "2026-12-28",
       "replay_status": "replay",
       "ditka_score": 14.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 14.0,
+      "redteam_score": 41.0,
+      "redteam_insight_marks": [
+        "practitioner_firsthand"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 27.0,
+      "score": 41.0,
       "ditka_insight_marks": []
     },
     {
@@ -6751,12 +6966,12 @@
       "week_ct": "2026-12-28",
       "replay_status": "replay",
       "ditka_score": 14.0,
-      "redteam_score": null,
-      "redteam_insight_marks": null,
-      "redteam_scored_at": null,
-      "gate_score_source": "ditka",
-      "score_delta": null,
-      "score": 14.0,
+      "redteam_score": 22.0,
+      "redteam_insight_marks": [],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 8.0,
+      "score": 22.0,
       "ditka_insight_marks": []
     },
     {
@@ -6850,6 +7065,47 @@
       "score": 54.0,
       "ditka_insight_marks": [
         "practitioner_firsthand"
+      ]
+    },
+    {
+      "guid": "macrovoices.podbean.com/24ba74fd-765f-3451-9f1d-f6da3bc0c6a4",
+      "url": "https://dts.podtrac.com/redirect.mp3/mcdn.podbean.com/mf/web/kzg2a2b8urrz4nrv/MV-565-paid-master.mp3",
+      "feed_name": "Macro Voices",
+      "title": "MacroVoices #565 Vincent Deluard: French Debt Crisis--Existential Threat to the EU?",
+      "published_at": "2026-12-31T06:00:00-05:00",
+      "total_score": 74.0,
+      "decision": "PROCESS",
+      "published_summary_id": null,
+      "run_date": "2026-12-31_midday",
+      "is_replay": false,
+      "insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
+      ],
+      "insight_mark_count": 4,
+      "publish": true,
+      "publish_block_reason": null,
+      "top_pick": true,
+      "week_ct": "2026-12-28",
+      "replay_status": "clear",
+      "ditka_score": 74.0,
+      "redteam_score": 82.0,
+      "redteam_insight_marks": [
+        "original_data",
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
+      ],
+      "redteam_scored_at": "2027-01-01T12:26:30-06:00",
+      "gate_score_source": "redteam",
+      "score_delta": 8.0,
+      "score": 82.0,
+      "ditka_insight_marks": [
+        "practitioner_firsthand",
+        "dated_testable_claim",
+        "changed_or_contrarian_view"
       ]
     },
     {
