@@ -168,15 +168,42 @@ def _is_episode_record(o: dict, episode_id) -> bool:
 
 
 def _card_matches_rule(card: tuple, rule: dict) -> bool:
-    """card = (insight_id, podcast_episode_id, own_id, titles)."""
-    c_iid, c_pe, c_id, titles = card
+    """card = (insight_id, podcast_episode_id, own_id, titles[, podcast_name])."""
+    c_iid, c_pe, c_id, titles = card[0], card[1], card[2], card[3]
+    pod = card[4] if len(card) > 4 else ""
     pe, iid, et = rule.get("podcast_episode_id"), rule.get("insight_id"), rule.get("episode_title")
+    pn = rule.get("podcast_name")
+
+    def id_match():
+        if pe is not None:
+            if c_pe == pe or (c_id == pe and c_pe is None and titles.get("episode_title")):
+                return True
+            return iid is not None and (c_iid == iid or c_id == iid)
+        if iid is not None:
+            return c_iid == iid or c_id == iid
+        return False
+
+    def title_match():
+        return bool(et) and any(isinstance(v, str) and et in v for v in titles.values())
+
+    def podcast_match():
+        return bool(pn) and isinstance(pod, str) and (pn == pod or pn in pod)
+
+    # Jan 2 2027: match_all_anchors requires every declared id/title/podcast_name anchor.
+    if rule.get("match_all_anchors"):
+        checks = []
+        if pe is not None or iid is not None:
+            checks.append(id_match())
+        if et:
+            checks.append(title_match())
+        if pn:
+            checks.append(podcast_match())
+        return bool(checks) and all(checks)
+
     if pe is not None:
-        if c_pe == pe or (c_id == pe and c_pe is None and titles.get("episode_title")):
-            return True
-        return iid is not None and (c_iid == iid or c_id == iid)
+        return id_match()
     if et:
-        return any(isinstance(v, str) and et in v for v in titles.values())
+        return title_match()
     if iid is not None:
         return c_iid == iid or c_id == iid
     return False
@@ -185,12 +212,17 @@ def _card_matches_rule(card: tuple, rule: dict) -> bool:
 def _card_identity(o: dict):
     """Return a card tuple if dict o is a card/episode/insight/deep-dive record, else None."""
     titles = {k: o.get(k) for k in ("episode_title", "title", "insight_title") if isinstance(o.get(k), str)}
+    pod = ""
+    for k in ("podcast_name", "source_name", "podcast"):
+        if isinstance(o.get(k), str) and o.get(k).strip():
+            pod = o[k]
+            break
     if "podcast_episode_id" in o or "insight_id" in o:
-        return (o.get("insight_id"), o.get("podcast_episode_id"), o.get("id"), titles)
+        return (o.get("insight_id"), o.get("podcast_episode_id"), o.get("id"), titles, pod)
     if "podcast_name" in o and "episode_title" in o and "id" in o:
-        return (None, None, o.get("id"), titles)  # podcast_summaries episode record
+        return (None, None, o.get("id"), titles, pod)  # podcast_summaries episode record
     if "id" in o and ("summary" in o or "key_takeaway" in o) and titles:
-        return (None, None, o.get("id"), titles)
+        return (None, None, o.get("id"), titles, pod)
     return None
 
 

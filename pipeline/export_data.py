@@ -409,9 +409,13 @@ def _apply_summary_overrides(obj):
     """Apply pipeline/summary_overrides.json text fixes (in place).
 
     - 'summaries' rules: for any record whose episode_title/title/insight_title contains
-      the rule's 'episode_title', apply 'replacements' to the WHOLE card: every string
+      the rule's 'episode_title' OR whose podcast_episode_id/insight_id matches (legacy OR),
+      apply 'replacements' to the WHOLE card: every string
       field (summary, key_takeaway(s), investment_thesis, notable_quotes quote+speaker,
       Deep Dive overview/evidence/falsification tracks, ...) except the title fields.
+      Optional 'match_all_anchors': true requires every declared anchor among
+      podcast_episode_id/insight_id, episode_title, and podcast_name (checked against
+      podcast_name or source_name) to match — AND, not OR (Jan 2 2027, All-In 835).
       Optional 'drop_tickers' removes symbols from tickers_mentioned / key_tickers.
       Optional 'rename_tickers' renames symbols in those fields and ticker_analysis keys.
       Optional 'add_key_tickers' appends missing symbols to key_tickers (idempotent).
@@ -512,7 +516,7 @@ def _apply_summary_overrides(obj):
         if isinstance(o, dict):
             title = " ".join(str(o.get(f) or "") for f in TITLE_FIELDS)
             for r in rules:
-                if (r.get("episode_title") and r["episode_title"] in title) or _rule_matches_episode_id(o, r):
+                if _summaries_rule_matches(o, r, title):
                     fix_record(o, r)
             if global_reps:
                 for k in list(o.keys()):
@@ -612,7 +616,46 @@ def _rule_matches_episode_id(o, r):
     if o.get("podcast_episode_id") == pe or _is_episode_record(o, pe):
         return True
     iid = r.get("insight_id")
-    return iid is not None and o.get("insight_id") == iid
+    return iid is not None and (o.get("insight_id") == iid or o.get("id") == iid)
+
+
+def _podcast_name_of(o):
+    """Show / source name on summary, insight, or deep-dive records."""
+    if not isinstance(o, dict):
+        return ""
+    for k in ("podcast_name", "source_name", "podcast"):
+        v = o.get(k)
+        if isinstance(v, str) and v.strip():
+            return v
+    return ""
+
+
+def _summaries_rule_matches(o, r, title=""):
+    """Whether a summaries[] rule applies to record o.
+
+    Legacy default: episode_title substring OR podcast_episode_id/insight_id match.
+    With match_all_anchors true: every declared anchor among id, episode_title, and
+    podcast_name must match (AND). podcast_name is checked against podcast_name or
+    source_name so deep-dive and insight cards are covered.
+    """
+    if not isinstance(o, dict) or not isinstance(r, dict):
+        return False
+    if r.get("match_all_anchors"):
+        checks = []
+        if r.get("podcast_episode_id") is not None or r.get("insight_id") is not None:
+            id_ok = _rule_matches_episode_id(o, r)
+            if not id_ok and r.get("insight_id") is not None and r.get("podcast_episode_id") is None:
+                id_ok = o.get("insight_id") == r["insight_id"] or o.get("id") == r["insight_id"]
+            checks.append(id_ok)
+        et = r.get("episode_title")
+        if et:
+            checks.append(et in (title or ""))
+        pn = r.get("podcast_name")
+        if pn:
+            pod = _podcast_name_of(o)
+            checks.append(bool(pod) and (pn == pod or pn in pod))
+        return bool(checks) and all(checks)
+    return bool(r.get("episode_title") and r["episode_title"] in (title or "")) or _rule_matches_episode_id(o, r)
 
 
 def _drop_quotes(value, needles):
