@@ -4014,6 +4014,22 @@
           "My approach to fashion is like you see designers, they come from their ideas. And that's good. They approach it like they're painting a canvas. And that's good, because that's an input. But what I've always done was to embrace the culture and translate the culture."
         ]
       ]
+    },
+    {
+      "podcast_episode_id": 835,
+      "episode_title": "Bestie Awards",
+      "podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
+      "_note": "Jan 2 2027: All-In Bestie Awards (Dec 31 2026, episode/summary 835; not yet on main). Quote ASR has raw 'Open AI' / 'andthropic'. Global name_replacements 'Open AI'→'OpenAI' deliberately skips quotes, so the phrase survives into podcast_summaries / archive / data.js / home_data.js and publish_guard blocks ('override fix undone: name_replacements Open AI'). Same class as insight 803 Dec 23 skydive pairs: write the needle against the raw pre-normalizer text because summaries[] runs before name_replacements/name_normalizer; also keep the OpenAI-already-normalized form for non-quote surfaces where the normalizer already fixed the company name but left 'andthropic'. Spelling/punctuation of the two names only. Scoped by podcast_episode_id 835 + Bestie Awards title (+ podcast_name metadata) so it cannot hit other cards (incl. Latent Space insight 835).",
+      "replacements": [
+        [
+          "Open AI acquired users andthropic acquired budgets",
+          "OpenAI acquired users, Anthropic acquired budgets"
+        ],
+        [
+          "OpenAI acquired users andthropic acquired budgets",
+          "OpenAI acquired users, Anthropic acquired budgets"
+        ]
+      ]
     }
   ],
   "terms": [
