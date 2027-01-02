@@ -1,6 +1,6 @@
 {
   "schema": "pipeline_strip.v1",
-  "generated_at": "2027-01-01T22:03:22-06:00",
+  "generated_at": "2027-01-01T22:09:17-06:00",
   "as_of_date": "2027-01-01",
   "window": {
     "start": "2026-12-26",
@@ -20,11 +20,12 @@
       "window": [
         "2026-12-26",
         "2027-01-01"
-      ]
+      ],
+      "carried_forward": true
     },
     "summaries_week": {
       "value": 5,
-      "as_of": "2027-01-01T13:47:14-06:00",
+      "as_of": "2027-01-01T22:08:47-06:00",
       "source": "site/data/podcast_summaries.json",
       "window": [
         "2026-12-26",
@@ -33,7 +34,7 @@
     },
     "summaries_library": {
       "value": 614,
-      "as_of": "2027-01-01T13:47:14-06:00",
+      "as_of": "2027-01-01T22:08:47-06:00",
       "source": "site/data/podcast_summaries.json"
     },
     "publishes_week": {
@@ -55,7 +56,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 12:22 PM CT"
+      "when": "today 12:22 PM CT",
+      "carried_forward": true
     },
     "ditka": {
       "now": "picked 9 episodes this week. Latent Space: The AI Engineer Podcast leads.",
@@ -65,7 +67,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "33m ago"
+      "when": "39m ago",
+      "carried_forward": true
     },
     "ric": {
       "now": "recap for week of Dec 31 is out.",
@@ -95,7 +98,8 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 7:00 AM CT"
+      "when": "today 7:00 AM CT",
+      "carried_forward": true
     },
     "redteam": {
       "now": "scored 16 episodes. 13 matched Ditka.",
@@ -105,17 +109,18 @@
       "show_now": true,
       "show_stamp": true,
       "inline_when": false,
-      "when": "today 12:26 PM CT"
+      "when": "today 12:26 PM CT",
+      "carried_forward": true
     },
     "tony": {
-      "now": "shipped #1258.",
-      "now_as_of": "2027-01-01T20:00:06-06:00",
+      "now": "shipped #1259.",
+      "now_as_of": "2027-01-01T22:03:32-06:00",
       "now_source": "git history of origin/main: latest merged pull request on main",
       "template": "primary",
       "show_now": true,
       "show_stamp": false,
       "inline_when": true,
-      "when": "2h ago"
+      "when": "5m ago"
     }
   },
   "bots_note": "Each bot's Now line is computed by pipeline/team_now.py from real activity data; now_as_of is when that activity happened. Fallback lines (show_now false) mean no fresh event in the last 7 days.",
@@ -133,7 +138,7 @@
       "method": "summaries whose episode_date falls in the trailing 7-day window",
       "label": "summaries live (window episodes)",
       "value": 5,
-      "as_of": "2027-01-01T13:47:14-06:00",
+      "as_of": "2027-01-01T22:08:47-06:00",
       "status": "fresh",
       "window": [
         "2026-12-26",
@@ -145,7 +150,7 @@
       "method": "total number of summaries in the library",
       "label": "summaries in the library",
       "value": 614,
-      "as_of": "2027-01-01T13:47:14-06:00",
+      "as_of": "2027-01-01T22:08:47-06:00",
       "status": "fresh"
     },
     "scored_week": {
@@ -154,7 +159,7 @@
       "label": "episodes scored (window)",
       "value": 17,
       "as_of": "2027-01-01T21:29:35-06:00",
-      "status": "fresh",
+      "status": "carried_forward",
       "window": [
         "2026-12-26",
         "2027-01-01"
