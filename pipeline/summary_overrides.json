@@ -4014,6 +4014,149 @@
           "My approach to fashion is like you see designers, they come from their ideas. And that's good. They approach it like they're painting a canvas. And that's good, because that's an input. But what I've always done was to embrace the culture and translate the culture."
         ]
       ]
+    },
+    {
+      "insight_id": 845,
+      "podcast_episode_id": 835,
+      "episode_title": "Bestie Awards",
+      "podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
+      "match_all_anchors": true,
+      "_note": "Jan 2 2027: All-In Bestie Awards (episode 835, insight 845). Quote ASR Open AI/andthropic (803 ordering: needle raw pre-normalizer text). Scout FAIL PR #1266: Mehrotra, El-Sayed, strip extraction leak, DROP broken Cuba one-host sentence entirely (no rewrite), Chamath not Sacks for Anthropic overtaking OpenAI, tempo/door captions, 10 acts->10x. match_all_anchors requires episode-id AND title AND exact podcast_name.",
+      "relabel_quotes": [
+        [
+          "biggest surprise in business was Anthropic overtaking OpenAI",
+          "Chamath Palihapitiya"
+        ],
+        [
+          "biggest surprise in business was anthropic overtaking open AI",
+          "Chamath Palihapitiya"
+        ]
+      ],
+      "replacements": [
+        [
+          "Open AI acquired users andthropic acquired budgets",
+          "OpenAI acquired users, Anthropic acquired budgets"
+        ],
+        [
+          "OpenAI acquired users andthropic acquired budgets",
+          "OpenAI acquired users, Anthropic acquired budgets"
+        ],
+        [
+          "Sanjay Murotra",
+          "Sanjay Mehrotra"
+        ],
+        [
+          "Abdul El-Sai(d)",
+          "Abdul El-Sayed"
+        ],
+        [
+          "The extraction says ",
+          ""
+        ],
+        [
+          "Two hosts, one host, and one host frame the Cuba action as an uncertain opening salvo, with the episode\u2019s narration saying CBS News reported four warehouses at a Havana shipyard were hit by F-35s, no deaths were reported so far, and one person was injured. ",
+          ""
+        ],
+        [
+          "Two hosts, one host, and one host frame the Cuba action as an uncertain opening salvo, with the episode's narration saying CBS News reported four warehouses at a Havana shipyard were hit by F-35s, no deaths were reported so far, and one person was injured. ",
+          ""
+        ],
+        [
+          "David Sacks says the biggest surprise in business was Anthropic overtaking OpenAI",
+          "Chamath Palihapitiya says the biggest surprise in business was Anthropic overtaking OpenAI"
+        ],
+        [
+          "David Sacks: The biggest surprise in business was anthropic overtaking open AI.",
+          "Chamath Palihapitiya: The biggest surprise in business was Anthropic overtaking OpenAI."
+        ],
+        [
+          "David Sacks: The biggest surprise in business was Anthropic overtaking OpenAI.",
+          "Chamath Palihapitiya: The biggest surprise in business was Anthropic overtaking OpenAI."
+        ],
+        [
+          "anthropic overtaking open AI",
+          "Anthropic overtaking OpenAI"
+        ],
+        [
+          "lose a tempo to anthropic, which then got off the door first. Got his IPO done.",
+          "lose the tempo to Anthropic, which then got out the door first, got this IPO done."
+        ],
+        [
+          "lose a tempo to Anthropic, which then got off the door first. Got his IPO done.",
+          "lose the tempo to Anthropic, which then got out the door first, got this IPO done."
+        ],
+        [
+          "10 acts",
+          "10x"
+        ]
+      ]
+    },
+    {
+      "insight_id": 840,
+      "podcast_episode_id": 830,
+      "episode_title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot",
+      "podcast_name": "Invest Like the Best with Patrick O'Shaughnessy",
+      "match_all_anchors": true,
+      "_note": "Jan 2 2027 (Scout FAIL PR #1266): ILTB EP.507 / ep 830 / insight 840. Audio 44:18 at it / a penny; 43:29 late fees shouldn't exist. Drop truncated AI quote (completion non-idempotent under substring replace) and garbled max-bench evidence line.",
+      "drop_quotes": [
+        "what if AI doesn't generate"
+      ],
+      "replacements": [
+        [
+          "we've been added for 15 years",
+          "we've been at it for 15 years"
+        ],
+        [
+          "charged the penny",
+          "charged a penny"
+        ],
+        [
+          "late fees should exist",
+          "late fees shouldn't exist"
+        ],
+        [
+          "Max Levchin: \"I think as these questions no one thought to ask or no one had yet run into, become scarcer, it will fall to humans, at least for some long period of time to regenerate the supply of like, oh, I think that I thought of like, what if AI doesn't generate\"\n",
+          ""
+        ],
+        [
+          "Max Levchin: \"I think as these questions no one thought to ask or no one had yet run into, become scarcer, it will fall to humans, at least for some long period of time to regenerate the supply of like, oh, I think that I thought of like, what if AI doesn't generate\"",
+          ""
+        ],
+        [
+          "Max Levchin: \"I think the frontier models today on max bench 70 to 75 and what does that mean like contextualize that what remains so I value it models interacting with them\"\n",
+          ""
+        ],
+        [
+          "Max Levchin: \"I think the frontier models today on max bench 70 to 75 and what does that mean like contextualize that what remains so I value it models interacting with them\"",
+          ""
+        ]
+      ]
+    },
+    {
+      "insight_id": 846,
+      "podcast_episode_id": 837,
+      "episode_title": "MacroVoices #565 Vincent Deluard",
+      "podcast_name": "Macro Voices",
+      "match_all_anchors": true,
+      "_note": "Jan 2 2027 (Scout FAIL PR #1266): MacroVoices #565 / ep 837 / insight 846. Audio 43:42 yen and the won; clip 13:03 in a generation; Gave quote restores middle sentence exactly: 'It contributed a lot of the growth in profits.'",
+      "replacements": [
+        [
+          "yen and the one",
+          "yen and the won"
+        ],
+        [
+          "haven't seen in generation",
+          "haven't seen in a generation"
+        ],
+        [
+          "The AI capital spending boom was epic. It contributed for a few quarters roughly half of US GDP growth. It is now over.",
+          "The AI capital spending boom was epic. It contributed for a few quarters roughly half of US GDP growth. It contributed a lot of the growth in profits. It is now over."
+        ],
+        [
+          "It contributed a lot of profits.",
+          "It contributed a lot of the growth in profits."
+        ]
+      ]
     }
   ],
   "terms": [
