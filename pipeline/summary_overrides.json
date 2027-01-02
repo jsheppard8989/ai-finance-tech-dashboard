@@ -4021,7 +4021,7 @@
       "episode_title": "Bestie Awards",
       "podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg",
       "match_all_anchors": true,
-      "_note": "Jan 2 2027: All-In Bestie Awards (episode 835, insight 845). Quote ASR Open AI/andthropic (803 ordering: needle raw pre-normalizer text). Scout FAIL PR #1266: Mehrotra, El-Sayed, strip extraction leak, clean Cuba one-host line, Chamath not Sacks for Anthropic overtaking OpenAI, tempo/door captions, 10 acts->10x. match_all_anchors requires id AND title AND podcast_name.",
+      "_note": "Jan 2 2027: All-In Bestie Awards (episode 835, insight 845). Quote ASR Open AI/andthropic (803 ordering: needle raw pre-normalizer text). Scout FAIL PR #1266: Mehrotra, El-Sayed, strip extraction leak, DROP broken Cuba one-host sentence entirely (no rewrite), Chamath not Sacks for Anthropic overtaking OpenAI, tempo/door captions, 10 acts->10x. match_all_anchors requires episode-id AND title AND exact podcast_name.",
       "relabel_quotes": [
         [
           "biggest surprise in business was Anthropic overtaking OpenAI",
@@ -4054,12 +4054,12 @@
           ""
         ],
         [
-          "Two hosts, one host, and one host frame the Cuba action as an uncertain opening salvo, with the episode\u2019s narration saying",
-          "The hosts treat the Cuba action as an uncertain opening salvo; the episode\u2019s narration says"
+          "Two hosts, one host, and one host frame the Cuba action as an uncertain opening salvo, with the episode\u2019s narration saying CBS News reported four warehouses at a Havana shipyard were hit by F-35s, no deaths were reported so far, and one person was injured. ",
+          ""
         ],
         [
-          "Two hosts, one host, and one host frame the Cuba action as an uncertain opening salvo, with the episode's narration saying",
-          "The hosts treat the Cuba action as an uncertain opening salvo; the episode's narration says"
+          "Two hosts, one host, and one host frame the Cuba action as an uncertain opening salvo, with the episode's narration saying CBS News reported four warehouses at a Havana shipyard were hit by F-35s, no deaths were reported so far, and one person was injured. ",
+          ""
         ],
         [
           "David Sacks says the biggest surprise in business was Anthropic overtaking OpenAI",
@@ -4138,7 +4138,7 @@
       "episode_title": "MacroVoices #565 Vincent Deluard",
       "podcast_name": "Macro Voices",
       "match_all_anchors": true,
-      "_note": "Jan 2 2027 (Scout FAIL PR #1266): MacroVoices #565 / ep 837 / insight 846. Audio 43:42 yen and the won; clip 13:03 in a generation; Gave quote restores middle sentence from Scout notes ('It contributed a lot of profits').",
+      "_note": "Jan 2 2027 (Scout FAIL PR #1266): MacroVoices #565 / ep 837 / insight 846. Audio 43:42 yen and the won; clip 13:03 in a generation; Gave quote restores middle sentence exactly: 'It contributed a lot of the growth in profits.'",
       "replacements": [
         [
           "yen and the one",
@@ -4150,7 +4150,11 @@
         ],
         [
           "The AI capital spending boom was epic. It contributed for a few quarters roughly half of US GDP growth. It is now over.",
-          "The AI capital spending boom was epic. It contributed for a few quarters roughly half of US GDP growth. It contributed a lot of profits. It is now over."
+          "The AI capital spending boom was epic. It contributed for a few quarters roughly half of US GDP growth. It contributed a lot of the growth in profits. It is now over."
+        ],
+        [
+          "It contributed a lot of profits.",
+          "It contributed a lot of the growth in profits."
         ]
       ]
     }

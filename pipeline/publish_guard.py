@@ -167,43 +167,45 @@ def _is_episode_record(o: dict, episode_id) -> bool:
     return o.get("id") == episode_id and "podcast_name" in o and "episode_title" in o
 
 
+def _norm_podcast_name(s: str) -> str:
+    if not isinstance(s, str):
+        return ""
+    s = s.replace("\u201c", '"').replace("\u201d", '"').replace("\u2018", "'").replace("\u2019", "'")
+    return " ".join(s.split())
+
+
 def _card_matches_rule(card: tuple, rule: dict) -> bool:
-    """card = (insight_id, podcast_episode_id, own_id, titles[, podcast_name])."""
+    """card = (insight_id, podcast_episode_id, own_id, titles[, podcast_name]).
+
+    Legacy path is byte-compatible with main: when podcast_episode_id is set, match that
+    episode id (or fall through to insight_id/own id). match_all_anchors is a separate
+    AND path: episode id only against episode-id fields, podcast_name exact after norm.
+    """
     c_iid, c_pe, c_id, titles = card[0], card[1], card[2], card[3]
     pod = card[4] if len(card) > 4 else ""
     pe, iid, et = rule.get("podcast_episode_id"), rule.get("insight_id"), rule.get("episode_title")
     pn = rule.get("podcast_name")
 
-    def id_match():
-        if pe is not None:
-            if c_pe == pe or (c_id == pe and c_pe is None and titles.get("episode_title")):
-                return True
-            return iid is not None and (c_iid == iid or c_id == iid)
-        if iid is not None:
-            return c_iid == iid or c_id == iid
-        return False
-
-    def title_match():
-        return bool(et) and any(isinstance(v, str) and et in v for v in titles.values())
-
-    def podcast_match():
-        return bool(pn) and isinstance(pod, str) and (pn == pod or pn in pod)
-
-    # Jan 2 2027: match_all_anchors requires every declared id/title/podcast_name anchor.
     if rule.get("match_all_anchors"):
         checks = []
-        if pe is not None or iid is not None:
-            checks.append(id_match())
+        if pe is not None:
+            # Episode id only — never treat insight id / own insight id as the episode id.
+            checks.append(c_pe == pe or (c_id == pe and titles.get("episode_title")))
+        elif iid is not None:
+            checks.append(c_iid == iid)
         if et:
-            checks.append(title_match())
+            checks.append(any(isinstance(v, str) and et in v for v in titles.values()))
         if pn:
-            checks.append(podcast_match())
+            checks.append(bool(pod) and _norm_podcast_name(pn) == _norm_podcast_name(pod))
         return bool(checks) and all(checks)
 
+    # Legacy (main):
     if pe is not None:
-        return id_match()
+        if c_pe == pe or (c_id == pe and c_pe is None and titles.get("episode_title")):
+            return True
+        return iid is not None and (c_iid == iid or c_id == iid)
     if et:
-        return title_match()
+        return any(isinstance(v, str) and et in v for v in titles.values())
     if iid is not None:
         return c_iid == iid or c_id == iid
     return False
@@ -217,6 +219,8 @@ def _card_identity(o: dict):
         if isinstance(o.get(k), str) and o.get(k).strip():
             pod = o[k]
             break
+    # Fifth element is optional podcast/source name for match_all_anchors; legacy callers
+    # that unpack four values still work via card[0:4].
     if "podcast_episode_id" in o or "insight_id" in o:
         return (o.get("insight_id"), o.get("podcast_episode_id"), o.get("id"), titles, pod)
     if "podcast_name" in o and "episode_title" in o and "id" in o:

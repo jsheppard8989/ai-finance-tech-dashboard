@@ -51,8 +51,13 @@ def _summary_835(**extra):
         "podcast_name": POD_835,
         "episode_title": TITLE_835,
         "summary": (
-            f"Two hosts, one host, and one host frame the Cuba action as an uncertain "
-            f"opening salvo, with the episode\u2019s narration saying CBS News reported. "
+            "The episode opens with the hosts treating the Bestie Awards as repetitive, "
+            "while also reacting to a U.S. strike on Cuba. "
+            "Two hosts, one host, and one host frame the Cuba action as an uncertain "
+            "opening salvo, with the episode\u2019s narration saying CBS News reported "
+            "four warehouses at a Havana shipyard were hit by F-35s, no deaths were "
+            "reported so far, and one person was injured. "
+            "The discussion also notes Trump saying the site was building attack drones. "
             f"The extraction says Anthropic was described as huge. "
             f"Hosts note that {RAW} in the awards segment. "
             f"Sanjay Murotra and Abdul El-Sai(d) are named."
@@ -229,6 +234,102 @@ def test_rule_present_and_and_anchored():
     assert ["Sanjay Murotra", "Sanjay Mehrotra"] in rule["replacements"]
     assert ["Abdul El-Sai(d)", "Abdul El-Sayed"] in rule["replacements"]
     assert ["10 acts", "10x"] in rule["replacements"]
+    cuba_needles = [pair for pair in rule["replacements"] if "Two hosts, one host" in pair[0]]
+    assert cuba_needles and all(pair[1] == "" for pair in cuba_needles)
+    assert all("The hosts treat the Cuba action" not in pair[1] for pair in rule["replacements"])
+
+
+def test_legacy_insight_id_420_does_not_touch_record_id_431():
+    """Deep dive rows use their own id (420) for insight 431; legacy must not match id==insight_id."""
+    # Shape matches Mac DB: deep_dive_content.id=420, insight_id=431, pe=416.
+    deep_431 = {
+        "id": 420,
+        "insight_id": 431,
+        "podcast_episode_id": 416,
+        "insight_title": "Unrelated AAPL episode",
+        "source_name": "Some Other Show",
+        "overview": "AAPL analysis should survive.",
+        "ticker_analysis": {
+            "AAPL": {"role_in_thesis": "Primary", "analysis": "Keep me"},
+            "MSFT": {"role_in_thesis": "Secondary", "analysis": "Also keep"},
+        },
+        "tickers_mentioned": ["AAPL", "MSFT"],
+        "key_tickers": ["AAPL", "MSFT"],
+    }
+    before = copy.deepcopy(deep_431)
+    export_data._apply_summary_overrides({"deepDives": {"431": deep_431}})
+    assert deep_431 == before
+    assert "AAPL" in deep_431["ticker_analysis"]
+    assert "AAPL" in deep_431["tickers_mentioned"]
+    # Direct matcher: legacy episode-id helper must not treat own id as insight_id.
+    rule_420 = {
+        "insight_id": 420,
+        "podcast_episode_id": 405,
+        "drop_tickers": ["AAPL"],
+    }
+    assert export_data._rule_matches_episode_id(deep_431, rule_420) is False
+
+
+def test_match_all_anchors_podcast_name_exact_not_substring():
+    """Substring podcast_name must fail match_all_anchors (exact after whitespace/quote norm)."""
+    base = {
+        "id": 835,
+        "podcast_episode_id": 835,
+        "podcast_name": "All-In with Chamath, Jason, Sacks & Friedberg Extra",
+        "episode_title": TITLE_835,
+        "title": TITLE_835,
+        "source_name": "All-In with Chamath, Jason, Sacks & Friedberg Extra",
+        "summary": RAW,
+        "notable_quotes": [{"speaker": "x", "quote": RAW}],
+    }
+    export_data._apply_summary_overrides([base])
+    assert "Anthropic acquired budgets" not in json.dumps(base)
+
+    # Exact (with curly quotes / whitespace) still matches.
+    ok = {
+        "id": 835,
+        "podcast_episode_id": 835,
+        "podcast_name": "  All-In with Chamath, Jason, Sacks & Friedberg  ",
+        "episode_title": TITLE_835,
+        "title": TITLE_835,
+        "source_name": "  All-In with Chamath, Jason, Sacks & Friedberg  ",
+        "summary": RAW,
+        "notable_quotes": [{"speaker": "x", "quote": RAW}],
+    }
+    export_data._apply_summary_overrides([ok])
+    assert FIXED in ok["summary"]
+
+
+def test_835_episode_id_not_satisfied_by_insight_id_845_or_latent_space_835():
+    """Episode-id check is pe/summary-id only — never insight id 845 or Latent Space id 835."""
+    # Latent Space insight whose own id is 835 (real collision with All-In episode id).
+    latent = _other_insight()
+    export_data._apply_summary_overrides([latent])
+    assert latent["notable_quotes"][0]["quote"] == OTHER_RAW
+    assert "Anthropic acquired budgets" not in json.dumps(latent)
+
+    # Record that is insight 845 but not episode 835.
+    only_insight = {
+        "id": 845,
+        "insight_id": 845,
+        "podcast_episode_id": 999,
+        "title": TITLE_835,
+        "source_name": POD_835,
+        "summary": RAW,
+        "notable_quotes": [{"speaker": "x", "quote": RAW}],
+    }
+    export_data._apply_summary_overrides([only_insight])
+    assert "Anthropic acquired budgets" not in json.dumps(only_insight)
+
+    rule = {
+        "insight_id": 845,
+        "podcast_episode_id": 835,
+        "episode_title": "Bestie Awards",
+        "podcast_name": POD_835,
+        "match_all_anchors": True,
+    }
+    assert export_data._match_all_anchors(latent, rule, title=latent["title"]) is False
+    assert export_data._match_all_anchors(only_insight, rule, title=TITLE_835) is False
 
 
 def test_match_all_anchors_requires_id_and_title_and_podcast():
@@ -297,6 +398,9 @@ def test_835_surfaces_fixed_other_episode_untouched():
         "Abdul El-Sai(d)",
         "The extraction says",
         "Two hosts, one host, and one host",
+        "The hosts treat the Cuba action",
+        "narration saying",
+        "narration says",
         "lose a tempo",
         "off the door",
         "10 acts",
@@ -315,7 +419,9 @@ def test_835_surfaces_fixed_other_episode_untouched():
     assert "Chamath Palihapitiya says the biggest surprise" in summary["key_takeaways"][0]
     assert "10x" in deep["episode_evidence"]
     assert "Chamath Palihapitiya: The biggest surprise" in deep["episode_evidence"]
-    assert "The hosts treat the Cuba action" in insight["summary"]
+    assert "reacting to a U.S. strike on Cuba." in insight["summary"]
+    assert "The discussion also notes Trump" in insight["summary"]
+    assert "CBS News reported" not in insight["summary"]
 
     assert other["notable_quotes"][0]["quote"] == OTHER_RAW
     assert FIXED not in other["summary"]
@@ -365,7 +471,8 @@ def test_837_deluard_won_generation_gave_sentence():
     assert "yen and the won" in blob
     assert "seen in generation." not in blob
     assert "seen in a generation." in blob
-    assert "It contributed a lot of profits." in blob
+    assert "It contributed a lot of the growth in profits." in blob
+    assert "It contributed a lot of profits." not in blob
     assert summary["notable_quotes"][1]["quote"].count("It contributed") == 2
 
 
